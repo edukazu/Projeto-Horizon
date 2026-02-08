@@ -1,0 +1,966 @@
+{
+	"headers": [
+		{
+			"name": "BlackJackMessage",
+			"schema": "Kai"
+		},
+		{
+			"name": "BlackJackMedal"
+		},
+		{
+			"name": "BlackJackHelp",
+			"schema": "Kai"
+		},
+		{
+			"name": "BlackJackProb"
+		}
+	],
+	"data": [
+		{
+			"name": "BlackJackMessage",
+			"data": [
+				{
+					"uint1": 65535,
+					"uint2": 0,
+					"text": "Não vai comprar uma carta? Talvez você\njá tenha uma mão muito boa.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 1,
+					"text": "Certo, vamos ver o que eu compro.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 2,
+					"text": "Você comprou várias cartas.\nFinalmente está satisfeito com sua mão?",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 3,
+					"text": "Bem-vindo. Aqui você pode desfrutar\nde um jogo de blackjack.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 4,
+					"text": "Tem certeza de que quer desistir?\nTerei que ficar com sua aposta.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 5,
+					"text": "Você venceu! Devo admitir,\nvocê é muito bom nisso.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 6,
+					"text": "Blackjack. Trabalho fantástico.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 7,
+					"text": "Hihi... Blackjack.\nParece que a sorte estava do meu lado.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 8,
+					"text": "Sete cartas inteiras sem\nestourar? Isso sim é impressionante.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 9,
+					"text": "Hihi! Parece que a Deusa\nestava torcendo por mim.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 10,
+					"text": "Veja só isso. Um empate.\nVamos jogar outra rodada.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 11,
+					"text": "Estourou... Que pena. Certifique-se\nde pensar bem antes de pedir carta.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 12,
+					"text": "Eu? Estourando? Hmm, eu não\ndevia ter pedido carta.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 13,
+					"text": "Não acredito no que vejo!\nÉ um empate!\nQue jogo, pessoal.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 14,
+					"text": "Incrível, nós dois pegamos sete\ncartas sem estourar. Isso sim\né raro. Vamos ter uma revanche.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 15,
+					"text": "Droga, perdi. Muito bem, então,\naqui está o seu prêmio em dinheiro.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 16,
+					"text": "É uma pena. Espero que você\naceite o desafio em outra ocasião.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 17,
+					"text": "Ok, vou dar as cartas.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 18,
+					"text": "Este será nosso jogo final.\nPrepare-se — não vou me segurar.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 19,
+					"text": "Então vamos retomar o jogo.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 20,
+					"text": "Ok, hora de fazer sua aposta.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 21,
+					"text": "Aqui está o prêmio em dinheiro.\nÉ todo seu.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 22,
+					"text": "O prêmio em dinheiro aumentará\nno próximo jogo. Você\ngostaria de tentar de novo?",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 23,
+					"text": "Oh, você não tem fichas suficientes.\nPor favor, compre algumas na recepção primeiro.",
+					"long": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 24,
+					"text": "Espero jogar com você novamente.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 0,
+					"text": "Não vai comprar uma carta? Talvez você\njá tenha uma mão muito boa.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 1,
+					"text": "Certo, vamos ver o que eu compro.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 2,
+					"text": "Você comprou várias cartas.\nFinalmente está satisfeito com sua mão?",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 3,
+					"text": "Bem-vindo. Aqui você pode desfrutar\nde um jogo de blackjack.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 4,
+					"text": "Oh, você quer desistir?\nNão receberá sua aposta de volta.\nTudo bem para você?",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 5,
+					"text": "Você venceu! Devo admitir,\nvocê é muito bom nisso.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 6,
+					"text": "Blackjack. Trabalho fantástico.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 7,
+					"text": "Hihi... Blackjack.\nParece que a sorte estava do meu lado.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 8,
+					"text": "Sete cartas inteiras sem\nestourar? Isso sim é impressionante.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 9,
+					"text": "Hihi! Parece que a Deusa\nestava torcendo por mim.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 10,
+					"text": "Veja só isso. Um empate.\nVamos jogar outra rodada.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 11,
+					"text": "Estourou... Que pena. Certifique-se\nde pensar bem antes de pedir carta.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 12,
+					"text": "Eu? Estourando? Hmm, eu não\ndevia ter pedido carta.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 13,
+					"text": "Não acredito no que vejo!\nÉ um empate!\nQue jogo, pessoal.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 14,
+					"text": "Incrível, nós dois pegamos sete\ncartas sem estourar. Isso sim\né raro. Vamos ter uma revanche.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 15,
+					"text": "Droga, perdi. Muito bem, então,\naqui está o seu prêmio em dinheiro.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 16,
+					"text": "É uma pena. Espero que você\naceite o desafio em outra ocasião.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 17,
+					"text": "Ok, vou dar as cartas.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 18,
+					"text": "Este será nosso jogo final.\nPrepare-se — não vou me segurar.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 19,
+					"text": "Então vamos retomar o jogo.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 20,
+					"text": "Ok, hora de fazer sua aposta.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 21,
+					"text": "Aqui está o prêmio em dinheiro.\nÉ todo seu.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 22,
+					"text": "Se prosseguir para o próximo jogo, o prêmio\naumentará. Desafiar novamente?",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 23,
+					"text": "Oh, você não tem fichas suficientes.\nPor favor, compre algumas na recepção primeiro.",
+					"long": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 24,
+					"text": "Espero jogar com você novamente.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 0,
+					"text": "Não vai comprar uma carta? Talvez você\njá tenha uma mão muito boa.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 1,
+					"text": "Certo, vamos ver o que eu compro.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 2,
+					"text": "Você comprou várias cartas.\nFinalmente está satisfeito com sua mão?",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 3,
+					"text": "Bem-vindo. Aqui você pode desfrutar\nde um jogo de blackjack.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 4,
+					"text": "Oh, você quer desistir?\nNão receberá sua aposta de volta.\nTudo bem para você?",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 5,
+					"text": "Você venceu! Devo admitir,\nvocê é muito bom nisso.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 6,
+					"text": "Blackjack. Trabalho fantástico.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 7,
+					"text": "Hihi... Blackjack.\nParece que a sorte estava do meu lado.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 8,
+					"text": "Sete cartas inteiras sem\nestourar? Isso sim é impressionante.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 9,
+					"text": "Hihi. Parece que a Deusa\nestava do meu lado.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 10,
+					"text": "Veja só isso. Um empate.\nVamos jogar outra rodada.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 11,
+					"text": "Estourou... Que pena. Certifique-se\nde pensar bem antes de pedir carta.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 12,
+					"text": "Eu? Estourando? Hmm, eu não\ndevia ter pedido carta.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 13,
+					"text": "Não acredito no que vejo!\nÉ um empate!\nQue jogo, pessoal.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 14,
+					"text": "Incrível, nós dois pegamos sete\ncartas sem estourar. Isso sim\né raro. Vamos ter uma revanche.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 15,
+					"text": "Droga, perdi. Muito bem, então,\naqui está o seu prêmio em dinheiro.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 16,
+					"text": "É uma pena. Espero que você\naceite o desafio em outra ocasião.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 17,
+					"text": "Ok, vou dar as cartas.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 18,
+					"text": "Este será nosso jogo final.\nPrepare-se — não vou me segurar.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 19,
+					"text": "Então vamos retomar o jogo.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 20,
+					"text": "Ok, hora de fazer sua aposta.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 21,
+					"text": "Aqui está o prêmio em dinheiro.\nÉ todo seu.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 22,
+					"text": "O prêmio em dinheiro aumentará\nno próximo jogo. Você\ngostaria de tentar de novo?",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 23,
+					"text": "Oh, você não tem fichas suficientes.\nPor favor, compre algumas na recepção primeiro.",
+					"long": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 24,
+					"text": "Espero jogar com você novamente.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 0,
+					"text": "Ah? Não vai comprar? Você deve ter\numa mão muito boa.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 1,
+					"text": "Vou comprar também.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 2,
+					"text": "Você comprou várias cartas.\nConseguiu a mão que queria?",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 3,
+					"text": "O nome do jogo é Blackjack.",
+					"long": 26370
+				},
+				{
+					"uint1": 882,
+					"uint2": 4,
+					"text": "Ah, está desistindo? Sabe que vai\nperder o que apostou, né? Tem\ncerteza de que aceita isso?",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 5,
+					"text": "A vitória é sua.\nVocê é um verdadeiro mestre das cartas.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 6,
+					"text": "Olha só. Um blackjack.\nMuito bem!",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 7,
+					"text": "Eee blackjack. Hihi.\nAcho que essa rodada é minha.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 8,
+					"text": "Sete cartas sem estourar?\nUau, isso é surpreendente.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 9,
+					"text": "Hihi. Parece que eu ganhei.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 10,
+					"text": "Um empate. Acho que teremos que ir de novo.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 11,
+					"text": "Bom, você estourou. Se empolgou um\npouco aí. Tente julgar sua mão um\npouco melhor antes de comprar da próxima vez.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 12,
+					"text": "Sério? Eu estourei? Ugh. É isso que\neu ganho por excesso de confiança.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 13,
+					"text": "Espera, NÓS DOIS fizemos blackjack?\nEssa foi uma baita rodada, hein?",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 14,
+					"text": "Não acredito que nós dois pegamos sete cartas.\nEsse tipo de coisa quase nunca acontece.\nVamos jogar outra rodada.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 15,
+					"text": "Odeio admitir, mas você me pegou.\nBom, os espólios vão para o vencedor.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 16,
+					"text": "Hihi. Eu venci. Volte sempre que\nquiser uma revanche.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 17,
+					"text": "Vou dar as cartas.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 18,
+					"text": "Esta é a última rodada.\nNão espere que eu pegue leve com você.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 19,
+					"text": "Belo jeito de se manter firme.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 20,
+					"text": "Heh. Eu não vou perder.",
+					"long": 26371
+				},
+				{
+					"uint1": 882,
+					"uint2": 21,
+					"text": "Parabéns. Aqui estão suas fichas.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 22,
+					"text": "Você apostará o que já\nganhou se decidir continuar jogando.\nE aí? O que vai ser?",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 23,
+					"text": "Parece que você não tem fichas suficientes.\nVá até o balcão e compre\nalgumas primeiro.",
+					"long": 0
+				},
+				{
+					"uint1": 882,
+					"uint2": 24,
+					"text": "Vamos jogar novamente algum dia.",
+					"long": 26372
+				},
+				{
+					"uint1": 884,
+					"uint2": 0,
+					"text": "Oh? Não vai comprar? Presumo que\ntenha uma mão enviada pela Deusa, então?",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 1,
+					"text": "Suponho que vou mostrar minha mão.",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 2,
+					"text": "Oh, nossa. Você comprou várias cartas\naí. Saiu como você esperava?",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 3,
+					"text": "Sinto uma maré de sorte chegando! ❤",
+					"long": 26806
+				},
+				{
+					"uint1": 884,
+					"uint2": 4,
+					"text": "Oh? Já está levantando a bandeira branca?\nMas perderá todas as fichas que\napostou. Tem certeza absoluta?",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 5,
+					"text": "Hihi. Uma vitória para você.\nIsso foi positivamente emocionante. ❤",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 6,
+					"text": "Você conseguiu um blackjack!\nMuito bem!",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 7,
+					"text": "Isso é um blackjack para mim!\nHoje é meu dia de sorte. ♪",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 8,
+					"text": "Ora, ora. São sete cartas que você tem?\nMaravilhoso. Simplesmente, maravilhoso.",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 9,
+					"text": "E a vencedora sou euzinha! ♪",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 10,
+					"text": "Oh, nossa. Um empate. Que tal jogarmos\noutra rodada? ❤",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 11,
+					"text": "Aww, você estourou. Que pena. Certifique-se\nde checar sua mão com mais cuidado\nda próxima vez, tá bom?",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 12,
+					"text": "Oh, céus. Eu estourei. Suponho que\njoguei de forma um pouco agressiva demais.",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 13,
+					"text": "Nossa, nós dois fizemos blackjack?\nOoh! Partidas assim sempre me deixam\ntão agitada. ❤",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 14,
+					"text": "Pensar que nós dois pegamos sete cartas.\nEsse tipo de coisa é bem raro!\nAgora, vamos jogar outra rodada.",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 15,
+					"text": "Admito a derrota. Aqui está sua recompensa. ❤",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 16,
+					"text": "Hihi. Tudo bem. Nem todos nós somos\nabençoados com sorte. Mas adoraria\njogar com você de novo, se quiser.",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 17,
+					"text": "Vou nos dar as cartas!",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 18,
+					"text": "Estamos no fim do jogo agora. É hora\nde eu colocar minha cara de séria.",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 19,
+					"text": "Agora, vamos continuar!",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 20,
+					"text": "Permita-me tirar essas fichas de você.",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 21,
+					"text": "O fruto do seu trabalho. ❤",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 22,
+					"text": "Se jogarmos de novo, seus ganhos anteriores\nserão somados ao pote. Topa mais\numa rodada?",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 23,
+					"text": "Ops. Receio que você precise de mais fichas.\nPor que não vai até o balcão e\npega mais algumas?",
+					"long": 0
+				},
+				{
+					"uint1": 884,
+					"uint2": 24,
+					"text": "Hehe. Obrigada pela rodada emocionante. ❤",
+					"long": 26807
+				},
+				{
+					"uint1": 886,
+					"uint2": 0,
+					"text": "Não vai comprar, hein? Deve estar com uma mão razoável, então.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 1,
+					"text": "Eu vou comprar também.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 2,
+					"text": "Você comprou um monte de cartas.\nConseguiu as que queria?",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 3,
+					"text": "Que os jogos comecem!",
+					"long": 26928
+				},
+				{
+					"uint1": 886,
+					"uint2": 4,
+					"text": "O quê, vai desistir? Você não\nvai receber as fichas que apostou\nde volta. Tudo bem por você?",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 5,
+					"text": "Essa foi toda sua. Você não é\nnada mal nisso.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 6,
+					"text": "Você conseguiu um blackjack. Bom trabalho!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 7,
+					"text": "Blackjack! Parece que a sorte está do meu lado!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 8,
+					"text": "Sete cartas? Uau!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 9,
+					"text": "Sim! Ganhei! Acho que tive sorte dessa vez!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 10,
+					"text": "Empate. Vamos de novo!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 11,
+					"text": "Você estourou... Droga. Tem que ter\ncuidado ao decidir comprar ou não.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 12,
+					"text": "Eu estourei? Putz. Tomei uma decisão\nruim, eu acho.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 13,
+					"text": "Blackjacks duplos? Uau, que\nrodada louca foi essa!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 14,
+					"text": "Nós dois realmente compramos sete cartas?!\nNem sabia que isso era possível.\nVamos outra rodada!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 15,
+					"text": "Bem, você me venceu.\nDeixe-me pegar seus ganhos.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 16,
+					"text": "Tente não deixar isso te abalar.\nVamos jogar de novo qualquer hora, tá bom?",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 17,
+					"text": "Vou dar as cartas.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 18,
+					"text": "Último jogo. Só saiba que vou jogar\npara ganhar!",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 19,
+					"text": "Certo, vamos voltar ao jogo, então.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 20,
+					"text": "Vou segurar suas fichas por enquanto.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 21,
+					"text": "Aqui estão seus ganhos.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 22,
+					"text": "Se jogarmos de novo, seus ganhos serão\nadicionados de volta ao pote. Gostaria\nde ir mais uma rodada?",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 23,
+					"text": "Opa. Fichas insuficientes.\nVocê pode comprar algumas no balcão.",
+					"long": 0
+				},
+				{
+					"uint1": 886,
+					"uint2": 24,
+					"text": "Volte sempre!",
+					"long": 26929
+				}
+			]
+		},
+		{
+			"name": "BlackJackMedal",
+			"data": [
+				{
+					"data": "05 00 00 00 14 00 00 00 32 00 00 00 C8 00 00 00 F4 01 00 00 C4 09 00 00"
+				}
+			]
+		},
+		{
+			"name": "BlackJackHelp",
+			"data": [
+				{
+					"id": 0,
+					"text": "Comprar outra carta."
+				},
+				{
+					"id": 1,
+					"text": "Jogar com a mão atual."
+				}
+			]
+		},
+		{
+			"name": "BlackJackProb",
+			"data": [
+				{
+					"data": "41 00 00 00 1E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 05 00 00 00"
+				},
+				{
+					"data": "37 00 00 00 19 00 00 00 09 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 0A 00 00 00"
+				},
+				{
+					"data": "2D 00 00 00 19 00 00 00 09 00 00 00 03 00 00 00 02 00 00 00 01 00 00 00 0F 00 00 00"
+				},
+				{
+					"data": "2D 00 00 00 19 00 00 00 09 00 00 00 03 00 00 00 02 00 00 00 01 00 00 00 0F 00 00 00"
+				},
+				{
+					"data": "2D 00 00 00 19 00 00 00 09 00 00 00 03 00 00 00 02 00 00 00 01 00 00 00 0F 00 00 00"
+				}
+			]
+		}
+	]
+}

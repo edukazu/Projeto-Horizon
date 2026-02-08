@@ -1,0 +1,3758 @@
+[
+	{
+		"offset": 20016,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 20448,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 24408,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 24888,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 25504,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 26880,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 29200,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 29792,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 47864,
+		"max_len": 4,
+		"original": "hy",
+		"translation": "hy"
+	},
+	{
+		"offset": 49272,
+		"max_len": 4,
+		"original": "hy",
+		"translation": "hy"
+	},
+	{
+		"offset": 78459,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 78478,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 78498,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 78508,
+		"max_len": 54,
+		"original": "複数キャラ絡みモーション確認部屋です",
+		"translation": "複数キャラ絡みモーション確認部屋です"
+	},
+	{
+		"offset": 78572,
+		"max_len": 13,
+		"original": "a1111.TKFront",
+		"translation": "a1111.TKFront"
+	},
+	{
+		"offset": 78593,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 78605,
+		"max_len": 75,
+		"original": "01_70500: Agnès dá um passo à frente e Van a impede segurando seu ombro.",
+		"translation": "01_70500: Agnès dá um passo à frente e Van a impede segurando seu ombro."
+	},
+	{
+		"offset": 78681,
+		"max_len": 41,
+		"original": "02_73515: Van gentilmente segura Risette.",
+		"translation": "02_73515: Van gentilmente segura Risette."
+	},
+	{
+		"offset": 78723,
+		"max_len": 74,
+		"original": "03_74500: Yumé (chr5311) está meio adormecida, encostada no colo de Van.",
+		"translation": "03_74500: Yumé (chr5311) está meio adormecida, encostada no colo de Van."
+	},
+	{
+		"offset": 78798,
+		"max_len": 59,
+		"original": "04_79130: Agachado com uma espada de disparo: o fim de Aida",
+		"translation": "04_79130: Agachado com uma espada de disparo: o fim de Aida"
+	},
+	{
+		"offset": 78858,
+		"max_len": 59,
+		"original": "05_79105: Grimcats cambaleiam e Van os segura pelos ombros.",
+		"translation": "05_79105: Grimcats cambaleiam e Van os segura pelos ombros."
+	},
+	{
+		"offset": 78918,
+		"max_len": 38,
+		"original": "06_05010: Pole Dance (Olympia e Saara)",
+		"translation": "06_05010: Pole Dance (Olympia e Saara)"
+	},
+	{
+		"offset": 78957,
+		"max_len": 61,
+		"original": "07_31000: Fie intervém entre Van e Naje para parar o ataque.",
+		"translation": "07_31000: Fie intervém entre Van e Naje para parar o ataque."
+	},
+	{
+		"offset": 79019,
+		"max_len": 37,
+		"original": "08_50000: Agarre a maçaneta e gire-a",
+		"translation": "08_50000: Agarre a maçaneta e gire-a"
+	},
+	{
+		"offset": 79057,
+		"max_len": 67,
+		"original": "09_50025: Olhando através de um grande telescópio (Feri e Quatre)",
+		"translation": "09_50025: Olhando através de um grande telescópio (Feri e Quatre)"
+	},
+	{
+		"offset": 79125,
+		"max_len": 62,
+		"original": "10_55030: Assento do carro rebatido para a posição de dormir",
+		"translation": "10_55030: Assento do carro rebatido para a posição de dormir"
+	},
+	{
+		"offset": 79188,
+		"max_len": 81,
+		"original": "11_55075: Pressionando um interruptor em algo no assento do motorista de um carro",
+		"translation": "11_55075: Pressionando um interruptor em algo no assento do motorista de um carro"
+	},
+	{
+		"offset": 79270,
+		"max_len": 85,
+		"original": "12_55055: Amarradas para trás e rolando em um assento de carro (Shaheena e Marielle)",
+		"translation": "12_55055: Amarradas para trás e rolando em um assento de carro (Shaheena e Marielle)"
+	},
+	{
+		"offset": 79356,
+		"max_len": 85,
+		"original": "13_55065: Sentado com os joelhos para cima no banco de trás de um carro em movimento",
+		"translation": "13_55065: Sentado com os joelhos para cima no banco de trás de um carro em movimento"
+	},
+	{
+		"offset": 79442,
+		"max_len": 52,
+		"original": "14_55070: Deitado e relaxando em um assento de carro",
+		"translation": "14_55070: Deitado e relaxando em um assento de carro"
+	},
+	{
+		"offset": 79495,
+		"max_len": 41,
+		"original": "15_50030: Deitado em uma espreguiçadeira",
+		"translation": "15_50030: Deitado em uma espreguiçadeira"
+	},
+	{
+		"offset": 79537,
+		"max_len": 69,
+		"original": "16_55034: Colocando a mão direita na caçamba da van (chr0318 Maxim)",
+		"translation": "16_55034: Colocando a mão direita na caçamba da van (chr0318 Maxim)"
+	},
+	{
+		"offset": 79607,
+		"max_len": 101,
+		"original": "17_55040: Piscando e provocando com o dedo indicador da mão esquerda enquanto dirige (chr0318 Maxim)",
+		"translation": "17_55040: Piscando e provocando com o dedo indicador da mão esquerda enquanto dirige (chr0318 Maxim)"
+	},
+	{
+		"offset": 79709,
+		"max_len": 75,
+		"original": "18_00085s: sit down and hit the table as hard as you can (chr0323 Callahan)",
+		"translation": "18_00085s: sit down and hit the table as hard as you can (chr0323 Callahan)"
+	},
+	{
+		"offset": 79785,
+		"max_len": 40,
+		"original": "19_42535s: smoking shisha (sitting) \t\t\t\t",
+		"translation": "19_42535s: smoking shisha (sitting) \t\t\t\t"
+	},
+	{
+		"offset": 79826,
+		"max_len": 41,
+		"original": "20_45045: Tocando bateria com uma baqueta",
+		"translation": "20_45045: Tocando bateria com uma baqueta"
+	},
+	{
+		"offset": 79868,
+		"max_len": 27,
+		"original": "21_41015: Pintando (em pé)",
+		"translation": "21_41015: Pintando (em pé)"
+	},
+	{
+		"offset": 79896,
+		"max_len": 26,
+		"original": "22_00110: Batendo na porta",
+		"translation": "22_00110: Batendo na porta"
+	},
+	{
+		"offset": 79925,
+		"max_len": 14,
+		"original": "<#E_0#B_0#M_0>",
+		"translation": "<#E_0#B_0#M_0>"
+	},
+	{
+		"offset": 79958,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 79969,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 79980,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 79991,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 80020,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 80031,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 80042,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 80053,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 80086,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 80097,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 80108,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 80119,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 80130,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 80141,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 80180,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 80191,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 80202,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 80213,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 80224,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 80235,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 80246,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 80257,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 80295,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 80311,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 80322,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 80333,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 80344,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 80355,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 80366,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 80377,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 80388,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 80399,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 80410,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 80421,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 80432,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 80443,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 80454,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 80465,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 80476,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 80492,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 80503,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 80514,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 80525,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 80536,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 80547,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 80558,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 80569,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 80615,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 80626,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 80637,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 80648,
+		"max_len": 16,
+		"original": "AniAttachEqu0328",
+		"translation": "AniAttachEqu0328"
+	},
+	{
+		"offset": 80665,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 80676,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 80687,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 80698,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 80709,
+		"max_len": 10,
+		"original": "AniEv79120",
+		"translation": "AniEv79120"
+	},
+	{
+		"offset": 80720,
+		"max_len": 10,
+		"original": "AniEv79125",
+		"translation": "AniEv79125"
+	},
+	{
+		"offset": 80731,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 80742,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 80753,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 80764,
+		"max_len": 16,
+		"original": "AniAttachEqu0328",
+		"translation": "AniAttachEqu0328"
+	},
+	{
+		"offset": 80781,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 80792,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 80803,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 80814,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 80825,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 80836,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 80847,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 80858,
+		"max_len": 10,
+		"original": "AniEv79120",
+		"translation": "AniEv79120"
+	},
+	{
+		"offset": 80869,
+		"max_len": 10,
+		"original": "AniEv79125",
+		"translation": "AniEv79125"
+	},
+	{
+		"offset": 80916,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 80927,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 80938,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 80949,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 80960,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 80971,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 81009,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 81025,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 81041,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 81057,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81068,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81079,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81090,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81101,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81112,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81123,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 81139,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 81155,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 81171,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81182,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81193,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 81223,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 81234,
+		"max_len": 10,
+		"original": "AniEv50002",
+		"translation": "AniEv50002"
+	},
+	{
+		"offset": 81245,
+		"max_len": 10,
+		"original": "AniEv50005",
+		"translation": "AniEv50005"
+	},
+	{
+		"offset": 81256,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 81267,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 81278,
+		"max_len": 10,
+		"original": "AniEv50002",
+		"translation": "AniEv50002"
+	},
+	{
+		"offset": 81289,
+		"max_len": 10,
+		"original": "AniEv50005",
+		"translation": "AniEv50005"
+	},
+	{
+		"offset": 81328,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 81339,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 81350,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 81361,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 81372,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 81383,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 81412,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 81423,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 81434,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 81446,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 81457,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 81468,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 81479,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 81508,
+		"max_len": 10,
+		"original": "AniEv55015",
+		"translation": "AniEv55015"
+	},
+	{
+		"offset": 81519,
+		"max_len": 10,
+		"original": "AniEv55075",
+		"translation": "AniEv55075"
+	},
+	{
+		"offset": 81530,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 81542,
+		"max_len": 10,
+		"original": "AniEv55015",
+		"translation": "AniEv55015"
+	},
+	{
+		"offset": 81553,
+		"max_len": 10,
+		"original": "AniEv55075",
+		"translation": "AniEv55075"
+	},
+	{
+		"offset": 81592,
+		"max_len": 10,
+		"original": "AniEv55055",
+		"translation": "AniEv55055"
+	},
+	{
+		"offset": 81603,
+		"max_len": 10,
+		"original": "AniEv55060",
+		"translation": "AniEv55060"
+	},
+	{
+		"offset": 81614,
+		"max_len": 11,
+		"original": "Ride_Point8",
+		"translation": "Ride_Point8"
+	},
+	{
+		"offset": 81626,
+		"max_len": 11,
+		"original": "Ride_Point6",
+		"translation": "Ride_Point6"
+	},
+	{
+		"offset": 81638,
+		"max_len": 10,
+		"original": "AniEv55055",
+		"translation": "AniEv55055"
+	},
+	{
+		"offset": 81649,
+		"max_len": 10,
+		"original": "AniEv55060",
+		"translation": "AniEv55060"
+	},
+	{
+		"offset": 81678,
+		"max_len": 10,
+		"original": "AniEv55065",
+		"translation": "AniEv55065"
+	},
+	{
+		"offset": 81689,
+		"max_len": 12,
+		"original": "Ride_Point21",
+		"translation": "Ride_Point21"
+	},
+	{
+		"offset": 81702,
+		"max_len": 10,
+		"original": "AniEv55065",
+		"translation": "AniEv55065"
+	},
+	{
+		"offset": 81731,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 81742,
+		"max_len": 11,
+		"original": "Ride_Point7",
+		"translation": "Ride_Point7"
+	},
+	{
+		"offset": 81754,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 81765,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 81804,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 81815,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 81826,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 81837,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 81848,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 81859,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 81870,
+		"max_len": 17,
+		"original": "AniAttachE09eat31",
+		"translation": "AniAttachE09eat31"
+	},
+	{
+		"offset": 81888,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 81899,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 81910,
+		"max_len": 17,
+		"original": "AniAttachE09eat31",
+		"translation": "AniAttachE09eat31"
+	},
+	{
+		"offset": 81946,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 81957,
+		"max_len": 10,
+		"original": "AniEv55035",
+		"translation": "AniEv55035"
+	},
+	{
+		"offset": 81968,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 81979,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 81990,
+		"max_len": 10,
+		"original": "AniEv55035",
+		"translation": "AniEv55035"
+	},
+	{
+		"offset": 82019,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 82030,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 82042,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 82053,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 82094,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 82106,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 82118,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 82178,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 82190,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 82204,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 82216,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 82230,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 82241,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 82253,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 82271,
+		"max_len": 17,
+		"original": "AniDetachE03kmo07",
+		"translation": "AniDetachE03kmo07"
+	},
+	{
+		"offset": 82289,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 82303,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 82321,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 82333,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 82351,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 82365,
+		"max_len": 25,
+		"original": "AniAttachE03kmo07LeftHand",
+		"translation": "AniAttachE03kmo07LeftHand"
+	},
+	{
+		"offset": 82409,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 82420,
+		"max_len": 10,
+		"original": "AniEv45046",
+		"translation": "AniEv45046"
+	},
+	{
+		"offset": 82431,
+		"max_len": 16,
+		"original": "AniAttachEqu0347",
+		"translation": "AniAttachEqu0347"
+	},
+	{
+		"offset": 82448,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 82459,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 82470,
+		"max_len": 10,
+		"original": "AniEv45046",
+		"translation": "AniEv45046"
+	},
+	{
+		"offset": 82500,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 82511,
+		"max_len": 17,
+		"original": "AniAttachE09kmo20",
+		"translation": "AniAttachE09kmo20"
+	},
+	{
+		"offset": 82529,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 82540,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 82570,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 82581,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 82592,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 82603,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 82608,
+		"max_len": 15,
+		"original": "PlayAniEv00085s",
+		"translation": "PlayAniEv00085s"
+	},
+	{
+		"offset": 82624,
+		"max_len": 14,
+		"original": "PlayAniEv00110",
+		"translation": "PlayAniEv00110"
+	},
+	{
+		"offset": 82639,
+		"max_len": 14,
+		"original": "PlayAniEv05010",
+		"translation": "PlayAniEv05010"
+	},
+	{
+		"offset": 82654,
+		"max_len": 14,
+		"original": "PlayAniEv31000",
+		"translation": "PlayAniEv31000"
+	},
+	{
+		"offset": 82669,
+		"max_len": 14,
+		"original": "PlayAniEv41015",
+		"translation": "PlayAniEv41015"
+	},
+	{
+		"offset": 82684,
+		"max_len": 15,
+		"original": "PlayAniEv42535s",
+		"translation": "PlayAniEv42535s"
+	},
+	{
+		"offset": 82700,
+		"max_len": 14,
+		"original": "PlayAniEv45045",
+		"translation": "PlayAniEv45045"
+	},
+	{
+		"offset": 82715,
+		"max_len": 14,
+		"original": "PlayAniEv50000",
+		"translation": "PlayAniEv50000"
+	},
+	{
+		"offset": 82730,
+		"max_len": 14,
+		"original": "PlayAniEv50025",
+		"translation": "PlayAniEv50025"
+	},
+	{
+		"offset": 82745,
+		"max_len": 14,
+		"original": "PlayAniEv50030",
+		"translation": "PlayAniEv50030"
+	},
+	{
+		"offset": 82760,
+		"max_len": 14,
+		"original": "PlayAniEv55030",
+		"translation": "PlayAniEv55030"
+	},
+	{
+		"offset": 82775,
+		"max_len": 14,
+		"original": "PlayAniEv55034",
+		"translation": "PlayAniEv55034"
+	},
+	{
+		"offset": 82790,
+		"max_len": 14,
+		"original": "PlayAniEv55040",
+		"translation": "PlayAniEv55040"
+	},
+	{
+		"offset": 82805,
+		"max_len": 14,
+		"original": "PlayAniEv55055",
+		"translation": "PlayAniEv55055"
+	},
+	{
+		"offset": 82820,
+		"max_len": 14,
+		"original": "PlayAniEv55065",
+		"translation": "PlayAniEv55065"
+	},
+	{
+		"offset": 82835,
+		"max_len": 14,
+		"original": "PlayAniEv55070",
+		"translation": "PlayAniEv55070"
+	},
+	{
+		"offset": 82850,
+		"max_len": 14,
+		"original": "PlayAniEv55075",
+		"translation": "PlayAniEv55075"
+	},
+	{
+		"offset": 82865,
+		"max_len": 14,
+		"original": "PlayAniEv70500",
+		"translation": "PlayAniEv70500"
+	},
+	{
+		"offset": 82880,
+		"max_len": 14,
+		"original": "PlayAniEv73515",
+		"translation": "PlayAniEv73515"
+	},
+	{
+		"offset": 82895,
+		"max_len": 14,
+		"original": "PlayAniEv74500",
+		"translation": "PlayAniEv74500"
+	},
+	{
+		"offset": 82910,
+		"max_len": 14,
+		"original": "PlayAniEv79105",
+		"translation": "PlayAniEv79105"
+	},
+	{
+		"offset": 82925,
+		"max_len": 14,
+		"original": "PlayAniEv79130",
+		"translation": "PlayAniEv79130"
+	},
+	{
+		"offset": 82940,
+		"max_len": 15,
+		"original": "PlayTestEv00000",
+		"translation": "PlayTestEv00000"
+	},
+	{
+		"offset": 82956,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 82983,
+		"max_len": 7,
+		"original": "TKFront",
+		"translation": "TKFront"
+	},
+	{
+		"offset": 83359,
+		"max_len": 10,
+		"original": "motionTest",
+		"translation": "motionTest"
+	},
+	{
+		"offset": 83447,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 83459,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 83471,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 83513,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 83525,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 83537,
+		"max_len": 11,
+		"original": "AniEv00085s",
+		"translation": "AniEv00085s"
+	},
+	{
+		"offset": 83568,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 83579,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 83590,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 83620,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 83631,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 83642,
+		"max_len": 10,
+		"original": "AniEv00110",
+		"translation": "AniEv00110"
+	},
+	{
+		"offset": 83689,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83700,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83711,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83722,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83733,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83744,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83791,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83802,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83813,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83824,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83835,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83846,
+		"max_len": 10,
+		"original": "AniEv05010",
+		"translation": "AniEv05010"
+	},
+	{
+		"offset": 83884,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 83900,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 83916,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 83932,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 83943,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 83954,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 83965,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 83976,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 83987,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 83998,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84014,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84030,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84046,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84057,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84068,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84106,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84122,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84138,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84154,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84165,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84176,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84187,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84198,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84209,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84220,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84236,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84252,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 84268,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84279,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84290,
+		"max_len": 10,
+		"original": "AniEv31005",
+		"translation": "AniEv31005"
+	},
+	{
+		"offset": 84320,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 84331,
+		"max_len": 17,
+		"original": "AniAttachE09kmo20",
+		"translation": "AniAttachE09kmo20"
+	},
+	{
+		"offset": 84349,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 84360,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 84390,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 84401,
+		"max_len": 17,
+		"original": "AniAttachE09kmo20",
+		"translation": "AniAttachE09kmo20"
+	},
+	{
+		"offset": 84419,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 84430,
+		"max_len": 10,
+		"original": "AniEv41015",
+		"translation": "AniEv41015"
+	},
+	{
+		"offset": 84489,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84501,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84515,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84527,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84541,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 84552,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84564,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 84582,
+		"max_len": 17,
+		"original": "AniDetachE03kmo07",
+		"translation": "AniDetachE03kmo07"
+	},
+	{
+		"offset": 84600,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84614,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 84632,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84644,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 84662,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84676,
+		"max_len": 25,
+		"original": "AniAttachE03kmo07LeftHand",
+		"translation": "AniAttachE03kmo07LeftHand"
+	},
+	{
+		"offset": 84750,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84762,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84776,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84788,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84802,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 84813,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84825,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 84843,
+		"max_len": 17,
+		"original": "AniDetachE03kmo07",
+		"translation": "AniDetachE03kmo07"
+	},
+	{
+		"offset": 84861,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84875,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 84893,
+		"max_len": 11,
+		"original": "AniEv42535s",
+		"translation": "AniEv42535s"
+	},
+	{
+		"offset": 84905,
+		"max_len": 17,
+		"original": "AniAttachE03kmo07",
+		"translation": "AniAttachE03kmo07"
+	},
+	{
+		"offset": 84923,
+		"max_len": 13,
+		"original": "AniEv42535s_2",
+		"translation": "AniEv42535s_2"
+	},
+	{
+		"offset": 84937,
+		"max_len": 25,
+		"original": "AniAttachE03kmo07LeftHand",
+		"translation": "AniAttachE03kmo07LeftHand"
+	},
+	{
+		"offset": 84981,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 84992,
+		"max_len": 10,
+		"original": "AniEv45046",
+		"translation": "AniEv45046"
+	},
+	{
+		"offset": 85003,
+		"max_len": 16,
+		"original": "AniAttachEqu0347",
+		"translation": "AniAttachEqu0347"
+	},
+	{
+		"offset": 85020,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 85031,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 85042,
+		"max_len": 10,
+		"original": "AniEv45046",
+		"translation": "AniEv45046"
+	},
+	{
+		"offset": 85071,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 85082,
+		"max_len": 10,
+		"original": "AniEv45046",
+		"translation": "AniEv45046"
+	},
+	{
+		"offset": 85093,
+		"max_len": 16,
+		"original": "AniAttachEqu0347",
+		"translation": "AniAttachEqu0347"
+	},
+	{
+		"offset": 85110,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 85121,
+		"max_len": 10,
+		"original": "AniEv45045",
+		"translation": "AniEv45045"
+	},
+	{
+		"offset": 85132,
+		"max_len": 10,
+		"original": "AniEv45046",
+		"translation": "AniEv45046"
+	},
+	{
+		"offset": 85162,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 85173,
+		"max_len": 10,
+		"original": "AniEv50002",
+		"translation": "AniEv50002"
+	},
+	{
+		"offset": 85184,
+		"max_len": 10,
+		"original": "AniEv50005",
+		"translation": "AniEv50005"
+	},
+	{
+		"offset": 85195,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 85206,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 85217,
+		"max_len": 10,
+		"original": "AniEv50002",
+		"translation": "AniEv50002"
+	},
+	{
+		"offset": 85228,
+		"max_len": 10,
+		"original": "AniEv50005",
+		"translation": "AniEv50005"
+	},
+	{
+		"offset": 85258,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 85269,
+		"max_len": 10,
+		"original": "AniEv50002",
+		"translation": "AniEv50002"
+	},
+	{
+		"offset": 85280,
+		"max_len": 10,
+		"original": "AniEv50005",
+		"translation": "AniEv50005"
+	},
+	{
+		"offset": 85291,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 85302,
+		"max_len": 10,
+		"original": "AniEv50000",
+		"translation": "AniEv50000"
+	},
+	{
+		"offset": 85313,
+		"max_len": 10,
+		"original": "AniEv50002",
+		"translation": "AniEv50002"
+	},
+	{
+		"offset": 85324,
+		"max_len": 10,
+		"original": "AniEv50005",
+		"translation": "AniEv50005"
+	},
+	{
+		"offset": 85363,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85374,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85385,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85396,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85407,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85418,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85457,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85468,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85479,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85490,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85501,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85512,
+		"max_len": 10,
+		"original": "AniEv50025",
+		"translation": "AniEv50025"
+	},
+	{
+		"offset": 85551,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85562,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85573,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85584,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85595,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85606,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85617,
+		"max_len": 17,
+		"original": "AniAttachE09eat31",
+		"translation": "AniAttachE09eat31"
+	},
+	{
+		"offset": 85635,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85646,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85657,
+		"max_len": 17,
+		"original": "AniAttachE09eat31",
+		"translation": "AniAttachE09eat31"
+	},
+	{
+		"offset": 85703,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85714,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85725,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85736,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85747,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85758,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85769,
+		"max_len": 17,
+		"original": "AniAttachE09eat31",
+		"translation": "AniAttachE09eat31"
+	},
+	{
+		"offset": 85787,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 85798,
+		"max_len": 10,
+		"original": "AniEv50035",
+		"translation": "AniEv50035"
+	},
+	{
+		"offset": 85809,
+		"max_len": 17,
+		"original": "AniAttachE09eat31",
+		"translation": "AniAttachE09eat31"
+	},
+	{
+		"offset": 85845,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85856,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85867,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 85879,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85890,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85901,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85912,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85941,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85952,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85963,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 85975,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85986,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 85997,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 86008,
+		"max_len": 10,
+		"original": "AniEv55030",
+		"translation": "AniEv55030"
+	},
+	{
+		"offset": 86037,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 86048,
+		"max_len": 10,
+		"original": "AniEv55035",
+		"translation": "AniEv55035"
+	},
+	{
+		"offset": 86059,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 86070,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 86081,
+		"max_len": 10,
+		"original": "AniEv55035",
+		"translation": "AniEv55035"
+	},
+	{
+		"offset": 86110,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 86121,
+		"max_len": 10,
+		"original": "AniEv55035",
+		"translation": "AniEv55035"
+	},
+	{
+		"offset": 86132,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 86143,
+		"max_len": 10,
+		"original": "AniEv55034",
+		"translation": "AniEv55034"
+	},
+	{
+		"offset": 86154,
+		"max_len": 10,
+		"original": "AniEv55035",
+		"translation": "AniEv55035"
+	},
+	{
+		"offset": 86183,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 86194,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 86206,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 86217,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 86246,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 86257,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 86269,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 86280,
+		"max_len": 10,
+		"original": "AniEv55040",
+		"translation": "AniEv55040"
+	},
+	{
+		"offset": 86319,
+		"max_len": 10,
+		"original": "AniEv55055",
+		"translation": "AniEv55055"
+	},
+	{
+		"offset": 86330,
+		"max_len": 10,
+		"original": "AniEv55060",
+		"translation": "AniEv55060"
+	},
+	{
+		"offset": 86341,
+		"max_len": 11,
+		"original": "Ride_Point8",
+		"translation": "Ride_Point8"
+	},
+	{
+		"offset": 86353,
+		"max_len": 11,
+		"original": "Ride_Point6",
+		"translation": "Ride_Point6"
+	},
+	{
+		"offset": 86365,
+		"max_len": 10,
+		"original": "AniEv55055",
+		"translation": "AniEv55055"
+	},
+	{
+		"offset": 86376,
+		"max_len": 10,
+		"original": "AniEv55060",
+		"translation": "AniEv55060"
+	},
+	{
+		"offset": 86415,
+		"max_len": 10,
+		"original": "AniEv55055",
+		"translation": "AniEv55055"
+	},
+	{
+		"offset": 86426,
+		"max_len": 10,
+		"original": "AniEv55060",
+		"translation": "AniEv55060"
+	},
+	{
+		"offset": 86437,
+		"max_len": 11,
+		"original": "Ride_Point8",
+		"translation": "Ride_Point8"
+	},
+	{
+		"offset": 86449,
+		"max_len": 11,
+		"original": "Ride_Point6",
+		"translation": "Ride_Point6"
+	},
+	{
+		"offset": 86461,
+		"max_len": 10,
+		"original": "AniEv55055",
+		"translation": "AniEv55055"
+	},
+	{
+		"offset": 86472,
+		"max_len": 10,
+		"original": "AniEv55060",
+		"translation": "AniEv55060"
+	},
+	{
+		"offset": 86501,
+		"max_len": 10,
+		"original": "AniEv55065",
+		"translation": "AniEv55065"
+	},
+	{
+		"offset": 86512,
+		"max_len": 12,
+		"original": "Ride_Point21",
+		"translation": "Ride_Point21"
+	},
+	{
+		"offset": 86525,
+		"max_len": 10,
+		"original": "AniEv55065",
+		"translation": "AniEv55065"
+	},
+	{
+		"offset": 86554,
+		"max_len": 10,
+		"original": "AniEv55065",
+		"translation": "AniEv55065"
+	},
+	{
+		"offset": 86565,
+		"max_len": 12,
+		"original": "Ride_Point21",
+		"translation": "Ride_Point21"
+	},
+	{
+		"offset": 86578,
+		"max_len": 10,
+		"original": "AniEv55065",
+		"translation": "AniEv55065"
+	},
+	{
+		"offset": 86607,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 86618,
+		"max_len": 11,
+		"original": "Ride_Point7",
+		"translation": "Ride_Point7"
+	},
+	{
+		"offset": 86630,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 86641,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 86670,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 86681,
+		"max_len": 11,
+		"original": "Ride_Point7",
+		"translation": "Ride_Point7"
+	},
+	{
+		"offset": 86693,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 86704,
+		"max_len": 10,
+		"original": "AniEv55070",
+		"translation": "AniEv55070"
+	},
+	{
+		"offset": 86733,
+		"max_len": 10,
+		"original": "AniEv55015",
+		"translation": "AniEv55015"
+	},
+	{
+		"offset": 86744,
+		"max_len": 10,
+		"original": "AniEv55075",
+		"translation": "AniEv55075"
+	},
+	{
+		"offset": 86755,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 86767,
+		"max_len": 10,
+		"original": "AniEv55015",
+		"translation": "AniEv55015"
+	},
+	{
+		"offset": 86778,
+		"max_len": 10,
+		"original": "AniEv55075",
+		"translation": "AniEv55075"
+	},
+	{
+		"offset": 86807,
+		"max_len": 10,
+		"original": "AniEv55015",
+		"translation": "AniEv55015"
+	},
+	{
+		"offset": 86818,
+		"max_len": 10,
+		"original": "AniEv55075",
+		"translation": "AniEv55075"
+	},
+	{
+		"offset": 86829,
+		"max_len": 11,
+		"original": "Ride_Point1",
+		"translation": "Ride_Point1"
+	},
+	{
+		"offset": 86841,
+		"max_len": 10,
+		"original": "AniEv55015",
+		"translation": "AniEv55015"
+	},
+	{
+		"offset": 86852,
+		"max_len": 10,
+		"original": "AniEv55075",
+		"translation": "AniEv55075"
+	},
+	{
+		"offset": 86881,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 86892,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 86903,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 86914,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 86943,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 86954,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 86965,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 86976,
+		"max_len": 10,
+		"original": "AniEv70500",
+		"translation": "AniEv70500"
+	},
+	{
+		"offset": 87009,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87020,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87031,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87042,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87053,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87064,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87097,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87108,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87119,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87130,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87141,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87152,
+		"max_len": 10,
+		"original": "AniEv73515",
+		"translation": "AniEv73515"
+	},
+	{
+		"offset": 87191,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87202,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87213,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87224,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87235,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87246,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87257,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87268,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87307,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87318,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87329,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87340,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87351,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87362,
+		"max_len": 10,
+		"original": "AniEv74500",
+		"translation": "AniEv74500"
+	},
+	{
+		"offset": 87373,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87384,
+		"max_len": 10,
+		"original": "AniEv74501",
+		"translation": "AniEv74501"
+	},
+	{
+		"offset": 87430,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87441,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87452,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87463,
+		"max_len": 16,
+		"original": "AniAttachEqu0328",
+		"translation": "AniAttachEqu0328"
+	},
+	{
+		"offset": 87480,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87491,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87502,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87513,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87524,
+		"max_len": 10,
+		"original": "AniEv79120",
+		"translation": "AniEv79120"
+	},
+	{
+		"offset": 87535,
+		"max_len": 10,
+		"original": "AniEv79125",
+		"translation": "AniEv79125"
+	},
+	{
+		"offset": 87546,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87557,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87568,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87579,
+		"max_len": 16,
+		"original": "AniAttachEqu0328",
+		"translation": "AniAttachEqu0328"
+	},
+	{
+		"offset": 87596,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87607,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87618,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87629,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87640,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87651,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87662,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87673,
+		"max_len": 10,
+		"original": "AniEv79120",
+		"translation": "AniEv79120"
+	},
+	{
+		"offset": 87684,
+		"max_len": 10,
+		"original": "AniEv79125",
+		"translation": "AniEv79125"
+	},
+	{
+		"offset": 87730,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87741,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87752,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87763,
+		"max_len": 16,
+		"original": "AniAttachEqu0328",
+		"translation": "AniAttachEqu0328"
+	},
+	{
+		"offset": 87780,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87791,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87802,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87813,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87824,
+		"max_len": 10,
+		"original": "AniEv79120",
+		"translation": "AniEv79120"
+	},
+	{
+		"offset": 87835,
+		"max_len": 10,
+		"original": "AniEv79125",
+		"translation": "AniEv79125"
+	},
+	{
+		"offset": 87846,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87857,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87868,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87879,
+		"max_len": 16,
+		"original": "AniAttachEqu0328",
+		"translation": "AniAttachEqu0328"
+	},
+	{
+		"offset": 87896,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87907,
+		"max_len": 10,
+		"original": "AniEv79105",
+		"translation": "AniEv79105"
+	},
+	{
+		"offset": 87918,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87929,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87940,
+		"max_len": 10,
+		"original": "AniEv79110",
+		"translation": "AniEv79110"
+	},
+	{
+		"offset": 87951,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87962,
+		"max_len": 10,
+		"original": "AniEv79115",
+		"translation": "AniEv79115"
+	},
+	{
+		"offset": 87973,
+		"max_len": 10,
+		"original": "AniEv79120",
+		"translation": "AniEv79120"
+	},
+	{
+		"offset": 87984,
+		"max_len": 10,
+		"original": "AniEv79125",
+		"translation": "AniEv79125"
+	},
+	{
+		"offset": 88022,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 88038,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88049,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88060,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88071,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88082,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88093,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88104,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88115,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88126,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88137,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88148,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88159,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88170,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88181,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88192,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88203,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 88219,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88230,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88241,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88252,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88263,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88274,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88285,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88296,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88334,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 88350,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88361,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88372,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88383,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88394,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88405,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88416,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88427,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88438,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88449,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88460,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88471,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88482,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88493,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88504,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88515,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 88531,
+		"max_len": 10,
+		"original": "AniEv79130",
+		"translation": "AniEv79130"
+	},
+	{
+		"offset": 88542,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88553,
+		"max_len": 10,
+		"original": "AniEv79135",
+		"translation": "AniEv79135"
+	},
+	{
+		"offset": 88564,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88575,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88586,
+		"max_len": 10,
+		"original": "AniEv79140",
+		"translation": "AniEv79140"
+	},
+	{
+		"offset": 88597,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88608,
+		"max_len": 10,
+		"original": "AniEv79145",
+		"translation": "AniEv79145"
+	},
+	{
+		"offset": 88637,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88648,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88659,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88670,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88699,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88710,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88721,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88732,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 88752,
+		"max_len": 13,
+		"original": "a1111.TKFront",
+		"translation": "a1111.TKFront"
+	},
+	{
+		"offset": 88841,
+		"max_len": 80,
+		"original": "01_70500: Agnès takes a step forward and Van stops her by holding her shoulder.",
+		"translation": "01_70500: Agnès takes a step forward and Van stops her by holding her shoulder."
+	},
+	{
+		"offset": 88922,
+		"max_len": 38,
+		"original": "02_73515: Van gently holds Risette up.",
+		"translation": "02_73515: Van gently holds Risette up."
+	},
+	{
+		"offset": 88961,
+		"max_len": 63,
+		"original": "03_74500: Yumé (chr5311) is half asleep, leaning on Van's lap.",
+		"translation": "03_74500: Yumé (chr5311) is half asleep, leaning on Van's lap."
+	},
+	{
+		"offset": 89025,
+		"max_len": 58,
+		"original": "04_79130: Crouching with a shooting sword: the end of Aida",
+		"translation": "04_79130: Crouching with a shooting sword: the end of Aida"
+	},
+	{
+		"offset": 89084,
+		"max_len": 63,
+		"original": "05_79105: Grimcats stagger and Van holds them by the shoulders.",
+		"translation": "05_79105: Grimcats stagger and Van holds them by the shoulders."
+	},
+	{
+		"offset": 89148,
+		"max_len": 37,
+		"original": "06_05010:Pole Dance (Olympia & Saara)",
+		"translation": "06_05010:Pole Dance (Olympia & Saara)"
+	},
+	{
+		"offset": 89186,
+		"max_len": 65,
+		"original": "07_31000: Fie intervenes between Van and Naje to stop the attack.",
+		"translation": "07_31000: Fie intervenes between Van and Naje to stop the attack."
+	},
+	{
+		"offset": 89252,
+		"max_len": 39,
+		"original": "08_50000: Grab the doorknob and turn it",
+		"translation": "08_50000: Grab the doorknob and turn it"
+	},
+	{
+		"offset": 89292,
+		"max_len": 59,
+		"original": "09_50025: Looking through a large telescope (Feri & Quatre)",
+		"translation": "09_50025: Looking through a large telescope (Feri & Quatre)"
+	},
+	{
+		"offset": 89352,
+		"max_len": 51,
+		"original": "10_55030: Car seat folded down to sleeping position",
+		"translation": "10_55030: Car seat folded down to sleeping position"
+	},
+	{
+		"offset": 89404,
+		"max_len": 70,
+		"original": "11_55075: Pressing a switch on something in the driver's seat of a car",
+		"translation": "11_55075: Pressing a switch on something in the driver's seat of a car"
+	},
+	{
+		"offset": 89475,
+		"max_len": 76,
+		"original": "12_55055: Tied backwards and rolled over on a car seat (Shaheena & Marielle)",
+		"translation": "12_55055: Tied backwards and rolled over on a car seat (Shaheena & Marielle)"
+	},
+	{
+		"offset": 89552,
+		"max_len": 66,
+		"original": "13_55065: Sitting with knees up in the back of a car while driving",
+		"translation": "13_55065: Sitting with knees up in the back of a car while driving"
+	},
+	{
+		"offset": 89619,
+		"max_len": 47,
+		"original": "14_55070: Lying down and relaxing on a car seat",
+		"translation": "14_55070: Lying down and relaxing on a car seat"
+	},
+	{
+		"offset": 89667,
+		"max_len": 31,
+		"original": "15_50030: Lying on a deck chair",
+		"translation": "15_50030: Lying on a deck chair"
+	},
+	{
+		"offset": 89699,
+		"max_len": 75,
+		"original": "16_55034: Putting the right hand on the PU track of the van (chr0318 Maxim)",
+		"translation": "16_55034: Putting the right hand on the PU track of the van (chr0318 Maxim)"
+	},
+	{
+		"offset": 89775,
+		"max_len": 101,
+		"original": "17_55040: Quiquing and provoking with the index finger of the left hand while driving (chr0318 Maxim)",
+		"translation": "17_55040: Quiquing and provoking with the index finger of the left hand while driving (chr0318 Maxim)"
+	},
+	{
+		"offset": 89877,
+		"max_len": 75,
+		"original": "18_00085s: sit down and hit the table as hard as you can (chr0323 Callahan)",
+		"translation": "18_00085s: sit down and hit the table as hard as you can (chr0323 Callahan)"
+	},
+	{
+		"offset": 89953,
+		"max_len": 40,
+		"original": "19_42535s: smoking shisha (sitting) \t\t\t\t",
+		"translation": "19_42535s: smoking shisha (sitting) \t\t\t\t"
+	},
+	{
+		"offset": 89994,
+		"max_len": 31,
+		"original": "20_45045: Drumming with a bachi",
+		"translation": "20_45045: Drumming with a bachi"
+	},
+	{
+		"offset": 90026,
+		"max_len": 29,
+		"original": "21_41015: Painting (standing)",
+		"translation": "21_41015: Painting (standing)"
+	},
+	{
+		"offset": 90056,
+		"max_len": 30,
+		"original": "22_00110: Knocking on the door",
+		"translation": "22_00110: Knocking on the door"
+	},
+	{
+		"offset": 90087,
+		"max_len": 14,
+		"original": "<#E_0#B_0#M_0>",
+		"translation": "<#E_0#B_0#M_0>"
+	},
+	{
+		"offset": 90102,
+		"max_len": 11,
+		"original": "lastMenuSel",
+		"translation": "lastMenuSel"
+	},
+	{
+		"offset": 90114,
+		"max_len": 8,
+		"original": "oldAsset",
+		"translation": "oldAsset"
+	}
+]

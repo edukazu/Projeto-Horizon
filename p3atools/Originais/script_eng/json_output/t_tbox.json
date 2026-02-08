@@ -1,0 +1,8575 @@
+{
+	"headers": [
+		{
+			"name": "TBoxParam",
+			"schema": "Kuro2"
+		}
+	],
+	"data": [
+		{
+			"name": "TBoxParam",
+			"data": [
+				{
+					"scena": "d6010",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3800,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6010",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1612,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6010",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4010,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6010",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1621,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6010",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3710,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6010",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1609,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6010",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4310,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6010",
+					"name": "Treasure07",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1624,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m2000",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1636,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m2000",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						2,
+						1,
+						6,
+						1,
+						31,
+						1,
+						30,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m2000",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						100,
+						311,
+						100,
+						312,
+						100,
+						313,
+						100,
+						314,
+						100,
+						315,
+						100,
+						316,
+						100
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m2000",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3720,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m2000",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1616,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m2000",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6500",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3830,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6500",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						100,
+						311,
+						100,
+						312,
+						100,
+						313,
+						100,
+						314,
+						100,
+						315,
+						100,
+						316,
+						100
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6500",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3430,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37166,
+					"hack_box_thing_2": [
+						310,
+						100,
+						311,
+						100,
+						312,
+						100,
+						313,
+						100,
+						314,
+						100,
+						315,
+						100,
+						316,
+						100
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d6500",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1639,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6500",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						11,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3911,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						2,
+						1,
+						6,
+						1,
+						31,
+						1,
+						30,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1633,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						150,
+						311,
+						150,
+						312,
+						150,
+						313,
+						150,
+						314,
+						150,
+						315,
+						150,
+						316,
+						150
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4111,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure06",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						11,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6600",
+					"name": "Treasure07",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4350,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						405,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4011,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1630,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 18,
+					"item_list": [
+						3442,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37178,
+					"hack_box_thing_2": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						2,
+						1,
+						6,
+						1,
+						31,
+						1,
+						30,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3801,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d6700",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						2,
+						1,
+						6,
+						1,
+						31,
+						1,
+						30,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						150,
+						311,
+						150,
+						312,
+						150,
+						313,
+						150,
+						314,
+						150,
+						315,
+						150,
+						316,
+						150
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1628,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3850,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1613,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4341,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "Treasure06",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						11,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4000",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4221,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4000",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						4
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4000",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1637,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4000",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4131,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4000",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						150,
+						311,
+						150,
+						312,
+						150,
+						313,
+						150,
+						314,
+						150,
+						315,
+						150,
+						316,
+						150
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						11,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3702,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						2,
+						1,
+						6,
+						1,
+						31,
+						1,
+						30,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1637,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						4
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4061,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7200",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4021,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						3,
+						1,
+						7,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4351,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						32,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						11,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1610,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						4
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure08",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3711,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "Treasure09",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "c1200",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4331,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "c1200",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "c1200",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						4
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "c1200",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1631,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7100",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4102,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7100",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						4
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7100",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1634,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7100",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3761,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7100",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						11,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7100",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7100",
+					"name": "Treasure06",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						32,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						4
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1604,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4250,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						11,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1625,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure06",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						3,
+						1,
+						7,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure07",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3811,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure08",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						32,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "Treasure09",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3760,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3101",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						3,
+						1,
+						7,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3101",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3101",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3851,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3101",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1622,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3101",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4212,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3862,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						5
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1611,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3815,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "Treasure06",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						12,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3762,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1614,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						4,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						35,
+						1,
+						36,
+						1,
+						37,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3915,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure06",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						8,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						5
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure08",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1641,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5210",
+					"name": "Treasure09",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						16,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4251,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1608,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						4,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						5
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3741,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3960,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						12,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						8,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4151,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1617,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						12,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						35,
+						1,
+						36,
+						1,
+						37,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4002,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4261,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7600",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						4,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4312,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						5
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1626,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4121,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4015,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						32,
+						2
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4115,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4361,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						8,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1605,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3962,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure07",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4260,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7900",
+					"name": "Treasure08",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						16,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3902,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1620,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						35,
+						1,
+						36,
+						1,
+						37,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4202,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						100,
+						5
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure06",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4360,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure07",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						8,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure08",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1623,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d7710",
+					"name": "Treasure09",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1110",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1110",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4161,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1110",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						12,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1110",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						4,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1110",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4215,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1110",
+					"name": "Treasure05",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4062,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1110",
+					"name": "Treasure06",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						16,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8000",
+					"name": "Treasure00",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1629,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8000",
+					"name": "Treasure01",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						400,
+						311,
+						400,
+						312,
+						400,
+						313,
+						400,
+						314,
+						400,
+						315,
+						400,
+						316,
+						400
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8000",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3961,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8000",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						8,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8000",
+					"name": "Treasure04",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4162,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8010",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						15,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8010",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1635,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8010",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						3861,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8010",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4262,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8010",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						4,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8020",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						12,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8020",
+					"name": "Treasure01",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4060,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8020",
+					"name": "Treasure02",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						1632,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8020",
+					"name": "Treasure03",
+					"flag": "R",
+					"hack_box_id": 0,
+					"item_list": [
+						4362,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d8020",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						16,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m2000",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 16,
+					"item_list": [
+						3336,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37133,
+					"hack_box_thing_2": [
+						310,
+						100,
+						311,
+						100,
+						312,
+						100,
+						313,
+						100,
+						314,
+						100,
+						315,
+						100,
+						316,
+						100
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "c1200",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 17,
+					"item_list": [
+						967,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "c2400",
+					"name": "Treasure00",
+					"flag": "",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4100",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 19,
+					"item_list": [
+						3641,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37193,
+					"hack_box_thing_2": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d7010",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 40,
+					"item_list": [
+						964,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m3200",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 20,
+					"item_list": [
+						1741,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m4000",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 43,
+					"item_list": [
+						3642,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37194,
+					"hack_box_thing_2": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "m7200",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 41,
+					"item_list": [
+						3424,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37160,
+					"hack_box_thing_2": [
+						310,
+						300,
+						311,
+						300,
+						312,
+						300,
+						313,
+						300,
+						314,
+						300,
+						315,
+						300,
+						316,
+						300
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d7500",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 42,
+					"item_list": [
+						3523,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37184,
+					"hack_box_thing_2": [
+						310,
+						400,
+						311,
+						400,
+						312,
+						400,
+						313,
+						400,
+						314,
+						400,
+						315,
+						400,
+						316,
+						400
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d7800",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 70,
+					"item_list": [
+						977,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m5100",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 73,
+					"item_list": [
+						3602,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37188,
+					"hack_box_thing_2": [
+						310,
+						500,
+						311,
+						500,
+						312,
+						500,
+						313,
+						500,
+						314,
+						500,
+						315,
+						500,
+						316,
+						500
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "t7400",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 71,
+					"item_list": [
+						3582,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37187,
+					"hack_box_thing_2": [
+						310,
+						500,
+						311,
+						500,
+						312,
+						500,
+						313,
+						500,
+						314,
+						500,
+						315,
+						500,
+						316,
+						500
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "m1210",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 74,
+					"item_list": [
+						3621,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 37190,
+					"hack_box_thing_2": [
+						310,
+						500,
+						311,
+						500,
+						312,
+						500,
+						313,
+						500,
+						314,
+						500,
+						315,
+						500,
+						316,
+						500
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d8020",
+					"name": "hack_box",
+					"flag": "",
+					"hack_box_id": 72,
+					"item_list": [
+						1743,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0309",
+					"name": "Treasure02",
+					"flag": "",
+					"hack_box_id": 120492850806784,
+					"item_list": [
+						390,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0309",
+					"name": "Treasure03",
+					"flag": "",
+					"hack_box_id": 120497145839616,
+					"item_list": [
+						100,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0309",
+					"name": "Treasure04",
+					"flag": "",
+					"hack_box_id": 120501440872448,
+					"item_list": [
+						396,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0309",
+					"name": "Treasure05",
+					"flag": "",
+					"hack_box_id": 120505735905280,
+					"item_list": [
+						10,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0100",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d0110",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5100",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5110",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5120",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5130",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5200",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5210",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5220",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5230",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5300",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						150,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5310",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						150,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5320",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						150,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5330",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						150,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						151,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5400",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						152,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						151,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5410",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						152,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						151,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5420",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						152,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						151,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5430",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						152,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5500",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						153,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5510",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						153,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5520",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						153,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5530",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						153,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						154,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5600",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						155,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						154,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5610",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						155,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						154,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5620",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						155,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						154,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5630",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						155,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5700",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						156,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5710",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						156,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5720",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						156,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5730",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						156,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						157,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5800",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						158,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						157,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5810",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						158,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						157,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5820",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						158,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure10",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						157,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5830",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						158,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5900",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						159,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5910",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						159,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5920",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						159,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5930",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 682,
+					"hack_box_thing_2": [
+						159,
+						1
+					],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure00",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure01",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure02",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure03",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure04",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure05",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure06",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure07",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure08",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure09",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure10",
+					"flag": "F",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "d5301",
+					"name": "Treasure11",
+					"flag": "FR",
+					"hack_box_id": 0,
+					"item_list": [],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "a0000",
+					"name": "Treasure00",
+					"flag": "D",
+					"hack_box_id": 0,
+					"item_list": [
+						319,
+						100,
+						3,
+						1,
+						4,
+						1,
+						5,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "a0000",
+					"name": "Treasure01",
+					"flag": "RD",
+					"hack_box_id": 0,
+					"item_list": [
+						31,
+						2,
+						30,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "a0000",
+					"name": "Treasure02",
+					"flag": "D",
+					"hack_box_id": 0,
+					"item_list": [
+						317,
+						150
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "a0000",
+					"name": "Treasure03",
+					"flag": "RD",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "a0000",
+					"name": "Treasure04",
+					"flag": "D",
+					"hack_box_id": 16,
+					"item_list": [
+						4,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1100",
+					"name": "Treasure00",
+					"flag": "D",
+					"hack_box_id": 0,
+					"item_list": [
+						2,
+						1,
+						3,
+						1,
+						4,
+						1,
+						5,
+						1
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1100",
+					"name": "Treasure01",
+					"flag": "RD",
+					"hack_box_id": 0,
+					"item_list": [
+						31,
+						2,
+						30,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1100",
+					"name": "Treasure02",
+					"flag": "D",
+					"hack_box_id": 0,
+					"item_list": [
+						317,
+						150
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1100",
+					"name": "Treasure03",
+					"flag": "RD",
+					"hack_box_id": 0,
+					"item_list": [
+						310,
+						200,
+						311,
+						200,
+						312,
+						200,
+						313,
+						200,
+						314,
+						200,
+						315,
+						200,
+						316,
+						200
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				},
+				{
+					"scena": "m1100",
+					"name": "Treasure04",
+					"flag": "D",
+					"hack_box_id": 0,
+					"item_list": [
+						4,
+						3
+					],
+					"empty1": 0,
+					"hack_box_thing_1": 0,
+					"hack_box_thing_2": [],
+					"empty2": 0
+				}
+			]
+		}
+	]
+}

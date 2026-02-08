@@ -1,0 +1,128 @@
+[
+	{
+		"offset": 3465,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 3473,
+		"max_len": 19,
+		"original": "OnGeneralEventBegin",
+		"translation": "OnGeneralEventBegin"
+	},
+	{
+		"offset": 3500,
+		"max_len": 17,
+		"original": "OnGeneralEventEnd",
+		"translation": "OnGeneralEventEnd"
+	},
+	{
+		"offset": 3518,
+		"max_len": 12,
+		"original": "Attach_Point",
+		"translation": "Attach_Point"
+	},
+	{
+		"offset": 3537,
+		"max_len": 16,
+		"original": "HiddenHealObjApp",
+		"translation": "HiddenHealObjApp"
+	},
+	{
+		"offset": 3573,
+		"max_len": 11,
+		"original": "PotalReward",
+		"translation": "PotalReward"
+	},
+	{
+		"offset": 3585,
+		"max_len": 11,
+		"original": "a1008です",
+		"translation": "a1008です"
+	},
+	{
+		"offset": 3604,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 3616,
+		"max_len": 9,
+		"original": "HealObj00",
+		"translation": "HealObj00"
+	},
+	{
+		"offset": 3626,
+		"max_len": 9,
+		"original": "HealObj01",
+		"translation": "HealObj01"
+	},
+	{
+		"offset": 3636,
+		"max_len": 9,
+		"original": "HealObj02",
+		"translation": "HealObj02"
+	},
+	{
+		"offset": 3646,
+		"max_len": 9,
+		"original": "HealObj02",
+		"translation": "HealObj02"
+	},
+	{
+		"offset": 3672,
+		"max_len": 9,
+		"original": "HealObj02",
+		"translation": "HealObj02"
+	},
+	{
+		"offset": 3682,
+		"max_len": 9,
+		"original": "HidePotal",
+		"translation": "HidePotal"
+	},
+	{
+		"offset": 3692,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 3911,
+		"max_len": 9,
+		"original": "HealObj02",
+		"translation": "HealObj02"
+	},
+	{
+		"offset": 3921,
+		"max_len": 12,
+		"original": "Attach_Point",
+		"translation": "Attach_Point"
+	},
+	{
+		"offset": 3934,
+		"max_len": 22,
+		"original": "sound.HiddenHealObjApp",
+		"translation": "sound.HiddenHealObjApp"
+	},
+	{
+		"offset": 4007,
+		"max_len": 9,
+		"original": "HealObj00",
+		"translation": "HealObj00"
+	},
+	{
+		"offset": 4017,
+		"max_len": 9,
+		"original": "HealObj01",
+		"translation": "HealObj01"
+	},
+	{
+		"offset": 4027,
+		"max_len": 9,
+		"original": "HealObj02",
+		"translation": "HealObj02"
+	}
+]

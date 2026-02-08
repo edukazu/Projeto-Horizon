@@ -1,0 +1,476 @@
+[
+	{
+		"offset": 464,
+		"max_len": 6,
+		"original": "pZH<+,",
+		"translation": "pZH<+,"
+	},
+	{
+		"offset": 1007,
+		"max_len": 3,
+		"original": "@D-",
+		"translation": "@D-"
+	},
+	{
+		"offset": 3140,
+		"max_len": 4,
+		"original": "^\nݰ",
+		"translation": "^\nݰ"
+	},
+	{
+		"offset": 4692,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 4908,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 10708,
+		"max_len": 28,
+		"original": "\rタイトルマップです",
+		"translation": "\rタイトルマップです"
+	},
+	{
+		"offset": 10744,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 10801,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 10812,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 10823,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 10834,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 10845,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 10856,
+		"max_len": 9,
+		"original": "#E[1]#M_2",
+		"translation": "#E[1]#M_2"
+	},
+	{
+		"offset": 10866,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 10888,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 10910,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 10932,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 10954,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 10962,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 10970,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 10978,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 10986,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 10995,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 11000,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11011,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11021,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11032,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 11041,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11051,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11062,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 11067,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11078,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 11089,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 11102,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11112,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 11121,
+		"max_len": 8,
+		"original": "#E_2#M_2",
+		"translation": "#E_2#M_2"
+	},
+	{
+		"offset": 11130,
+		"max_len": 8,
+		"original": "#E_2#M_0",
+		"translation": "#E_2#M_0"
+	},
+	{
+		"offset": 11139,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 11144,
+		"max_len": 11,
+		"original": "OnTitleLoad",
+		"translation": "OnTitleLoad"
+	},
+	{
+		"offset": 11156,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 11163,
+		"max_len": 10,
+		"original": "TitleEvent",
+		"translation": "TitleEvent"
+	},
+	{
+		"offset": 11634,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11645,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11656,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11667,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11678,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 11689,
+		"max_len": 9,
+		"original": "#E[1]#M_2",
+		"translation": "#E[1]#M_2"
+	},
+	{
+		"offset": 11699,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 11721,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 11743,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 11765,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 11787,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 11795,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 11803,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 11811,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 11819,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 11846,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 11851,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11862,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11872,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11883,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 11892,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11902,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11913,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 11918,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11929,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 11940,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 11953,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11963,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 11972,
+		"max_len": 8,
+		"original": "#E_2#M_2",
+		"translation": "#E_2#M_2"
+	},
+	{
+		"offset": 11981,
+		"max_len": 8,
+		"original": "#E_2#M_0",
+		"translation": "#E_2#M_0"
+	},
+	{
+		"offset": 11990,
+		"max_len": 7,
+		"original": "lastChr",
+		"translation": "lastChr"
+	},
+	{
+		"offset": 11998,
+		"max_len": 11,
+		"original": "lastMenuSel",
+		"translation": "lastMenuSel"
+	},
+	{
+		"offset": 12010,
+		"max_len": 6,
+		"original": "chrNum",
+		"translation": "chrNum"
+	},
+	{
+		"offset": 12017,
+		"max_len": 4,
+		"original": "chrX",
+		"translation": "chrX"
+	},
+	{
+		"offset": 12022,
+		"max_len": 4,
+		"original": "chrY",
+		"translation": "chrY"
+	},
+	{
+		"offset": 12027,
+		"max_len": 4,
+		"original": "chrZ",
+		"translation": "chrZ"
+	},
+	{
+		"offset": 12032,
+		"max_len": 9,
+		"original": "standardX",
+		"translation": "standardX"
+	},
+	{
+		"offset": 12042,
+		"max_len": 9,
+		"original": "standardZ",
+		"translation": "standardZ"
+	}
+]

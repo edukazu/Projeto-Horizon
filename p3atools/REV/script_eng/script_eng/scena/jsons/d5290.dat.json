@@ -1,0 +1,5390 @@
+[
+	{
+		"offset": 43424,
+		"max_len": 4,
+		"original": "?5ޯ",
+		"translation": "?5ޯ"
+	},
+	{
+		"offset": 45208,
+		"max_len": 4,
+		"original": "rhѯ",
+		"translation": "rhѯ"
+	},
+	{
+		"offset": 45720,
+		"max_len": 4,
+		"original": "C#ϐ",
+		"translation": "C#ϐ"
+	},
+	{
+		"offset": 50200,
+		"max_len": 4,
+		"original": "M:Ȑ",
+		"translation": "M:Ȑ"
+	},
+	{
+		"offset": 52232,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 52288,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 52720,
+		"max_len": 4,
+		"original": "d;ϯ",
+		"translation": "d;ϯ"
+	},
+	{
+		"offset": 53120,
+		"max_len": 4,
+		"original": "-Z̰",
+		"translation": "-Z̰"
+	},
+	{
+		"offset": 54120,
+		"max_len": 4,
+		"original": "p=¯",
+		"translation": "p=¯"
+	},
+	{
+		"offset": 54552,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 54600,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 55904,
+		"max_len": 4,
+		"original": "C#ϐ",
+		"translation": "C#ϐ"
+	},
+	{
+		"offset": 56376,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 56552,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 56624,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 56704,
+		"max_len": 4,
+		"original": "nrŐ",
+		"translation": "nrŐ"
+	},
+	{
+		"offset": 56752,
+		"max_len": 4,
+		"original": "MbЯ",
+		"translation": "MbЯ"
+	},
+	{
+		"offset": 57248,
+		"max_len": 4,
+		"original": "rhя",
+		"translation": "rhя"
+	},
+	{
+		"offset": 57488,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 59456,
+		"max_len": 4,
+		"original": "nrŐ",
+		"translation": "nrŐ"
+	},
+	{
+		"offset": 59736,
+		"max_len": 4,
+		"original": "v.ʐ",
+		"translation": "v.ʐ"
+	},
+	{
+		"offset": 60536,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 63024,
+		"max_len": 4,
+		"original": "Csǐ",
+		"translation": "Csǐ"
+	},
+	{
+		"offset": 67360,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 134754,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 134762,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 134782,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 134801,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 134820,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 134839,
+		"max_len": 21,
+		"original": "OnEventEndBattleStart",
+		"translation": "OnEventEndBattleStart"
+	},
+	{
+		"offset": 134868,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 134891,
+		"max_len": 11,
+		"original": "OnEventNext",
+		"translation": "OnEventNext"
+	},
+	{
+		"offset": 134903,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	},
+	{
+		"offset": 134952,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 134968,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 134979,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 134995,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135006,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135022,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135033,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135049,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135060,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135076,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135087,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135103,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135114,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135130,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135141,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135157,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135168,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135184,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135195,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135211,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135222,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135238,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135249,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135265,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135276,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135292,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135303,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135319,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135330,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135346,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135357,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135373,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135384,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135400,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135411,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135427,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135438,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135454,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135465,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135481,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135492,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135508,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135519,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135535,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135546,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135562,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135573,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135589,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135600,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135616,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135627,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135643,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135654,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135670,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135681,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135697,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135708,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135724,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135735,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135751,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135762,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135778,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135789,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135805,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135816,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 135832,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 135843,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135854,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135865,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135876,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135887,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135898,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135909,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135920,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135931,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135942,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135953,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135964,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135975,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135986,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 135997,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136008,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136019,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136030,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136041,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136052,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136063,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136074,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136085,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136096,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136107,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136118,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136129,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136140,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136151,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136162,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136173,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136184,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 136232,
+		"max_len": 44,
+		"original": "Floor１　エネミーセット：　Ａ　",
+		"translation": "Floor１　エネミーセット：　Ａ　"
+	},
+	{
+		"offset": 136284,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 136296,
+		"max_len": 9,
+		"original": "HealObj00",
+		"translation": "HealObj00"
+	},
+	{
+		"offset": 136306,
+		"max_len": 18,
+		"original": "event/ev3grim__001",
+		"translation": "event/ev3grim__001"
+	},
+	{
+		"offset": 136325,
+		"max_len": 18,
+		"original": "event/ev3grim__020",
+		"translation": "event/ev3grim__020"
+	},
+	{
+		"offset": 136344,
+		"max_len": 18,
+		"original": "event/ev3grim__021",
+		"translation": "event/ev3grim__021"
+	},
+	{
+		"offset": 136392,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136405,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136418,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136431,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136444,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136457,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136470,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136483,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136496,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136521,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136529,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136537,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136545,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136553,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136561,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136569,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136577,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136585,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 136599,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 136615,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 136628,
+		"max_len": 43,
+		"original": "É-É o mesmo que vocês enfrentaram antes?",
+		"translation": "É-É o mesmo que vocês enfrentaram antes?"
+	},
+	{
+		"offset": 136672,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 136687,
+		"max_len": 49,
+		"original": "Sim! Cada domínio tem um Guardião bem no final!",
+		"translation": "Sim! Cada domínio tem um Guardião bem no final!"
+	},
+	{
+		"offset": 136737,
+		"max_len": 18,
+		"original": "<#E_6#M_2#B_0><KR>",
+		"translation": "<#E_6#M_2#B_0><KR>"
+	},
+	{
+		"offset": 136756,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 136769,
+		"max_len": 10,
+		"original": "familiar?!",
+		"translation": "familiar?!"
+	},
+	{
+		"offset": 136780,
+		"max_len": 52,
+		"original": "Lá está ele. Mas, espera... Essa coisa não parece",
+		"translation": "Lá está ele. Mas, espera... Essa coisa não parece"
+	},
+	{
+		"offset": 136833,
+		"max_len": 17,
+		"original": "<#E_2#M_2#B_0><K>",
+		"translation": "<#E_2#M_2#B_0><K>"
+	},
+	{
+		"offset": 136851,
+		"max_len": 33,
+		"original": "subespécie do Cavaleiro Funesto!",
+		"translation": "subespécie do Cavaleiro Funesto!"
+	},
+	{
+		"offset": 136885,
+		"max_len": 53,
+		"original": "Parece ser um espírito hostil de alto nível — uma",
+		"translation": "Parece ser um espírito hostil de alto nível — uma"
+	},
+	{
+		"offset": 136939,
+		"max_len": 23,
+		"original": "<#L_0#G[3]#M_2#B_0><KR>",
+		"translation": "<#L_0#G[3]#M_2#B_0><KR>"
+	},
+	{
+		"offset": 136963,
+		"max_len": 47,
+		"original": "e durante o Pandemônio no ano passado, então!",
+		"translation": "e durante o Pandemônio no ano passado, então!"
+	},
+	{
+		"offset": 137011,
+		"max_len": 52,
+		"original": "Um parente do arquidemônio que apareceu em Oración",
+		"translation": "Um parente do arquidemônio que apareceu em Oración"
+	},
+	{
+		"offset": 137064,
+		"max_len": 17,
+		"original": "<#E_2#M_2#B_0><K>",
+		"translation": "<#E_2#M_2#B_0><K>"
+	},
+	{
+		"offset": 137082,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 137095,
+		"max_len": 29,
+		"original": "lembro de ser bem difícil...",
+		"translation": "lembro de ser bem difícil..."
+	},
+	{
+		"offset": 137125,
+		"max_len": 55,
+		"original": "Um desses não apareceu no Märchen Garten também?! Eu",
+		"translation": "Um desses não apareceu no Märchen Garten também?! Eu"
+	},
+	{
+		"offset": 137181,
+		"max_len": 17,
+		"original": "<#E_2#M_2#B_0><K>",
+		"translation": "<#E_2#M_2#B_0><K>"
+	},
+	{
+		"offset": 137199,
+		"max_len": 54,
+		"original": "força de combate deve ser mais do que páreo pra ele!",
+		"translation": "força de combate deve ser mais do que páreo pra ele!"
+	},
+	{
+		"offset": 137254,
+		"max_len": 57,
+		"original": "Mesmo assim, já temos os padrões dele analisados. Nossa",
+		"translation": "Mesmo assim, já temos os padrões dele analisados. Nossa"
+	},
+	{
+		"offset": 137312,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 137327,
+		"max_len": 3,
+		"original": "Voz",
+		"translation": "Voz"
+	},
+	{
+		"offset": 137331,
+		"max_len": 6,
+		"original": "chato.",
+		"translation": "chato."
+	},
+	{
+		"offset": 137338,
+		"max_len": 54,
+		"original": "<C1>Sério? Me diz que você é chato sem dizer que é",
+		"translation": "<C1>Sério? Me diz que você é chato sem dizer que é"
+	},
+	{
+		"offset": 137393,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 137408,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 137426,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 137439,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 137452,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 137470,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 137483,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 137496,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 137514,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 137527,
+		"max_len": 17,
+		"original": "#L_7#G[3]#M_2#B_0",
+		"translation": "#L_7#G[3]#M_2#B_0"
+	},
+	{
+		"offset": 137545,
+		"max_len": 18,
+		"original": "Q-Quem disse isso?",
+		"translation": "Q-Quem disse isso?"
+	},
+	{
+		"offset": 137564,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 137579,
+		"max_len": 22,
+		"original": "nós estamos agora...!",
+		"translation": "nós estamos agora...!"
+	},
+	{
+		"offset": 137602,
+		"max_len": 46,
+		"original": "Não reconheço a voz... Mas considerando onde",
+		"translation": "Não reconheço a voz... Mas considerando onde"
+	},
+	{
+		"offset": 137649,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 137664,
+		"max_len": 28,
+		"original": "parça Simu-lador me mandou.",
+		"translation": "parça Simu-lador me mandou."
+	},
+	{
+		"offset": 137693,
+		"max_len": 56,
+		"original": "<C1>Opa. Malz aê, gente. Isso foi só uma coisa que meu",
+		"translation": "<C1>Opa. Malz aê, gente. Isso foi só uma coisa que meu"
+	},
+	{
+		"offset": 137750,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 137765,
+		"max_len": 33,
+		"original": "vai arrancar pedaço. Heehee! ☆",
+		"translation": "vai arrancar pedaço. Heehee! ☆"
+	},
+	{
+		"offset": 137799,
+		"max_len": 52,
+		"original": "<C1>Tô sempre na correria, mas um \"oi\" rápido não",
+		"translation": "<C1>Tô sempre na correria, mas um \"oi\" rápido não"
+	},
+	{
+		"offset": 137852,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 137867,
+		"max_len": 44,
+		"original": "<C1>Peraí! Como vocês são tão fofinhos?!",
+		"translation": "<C1>Peraí! Como vocês são tão fofinhos?!"
+	},
+	{
+		"offset": 137912,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 137927,
+		"max_len": 37,
+		"original": "que é um neném? Ah, TEMOS que amar!",
+		"translation": "que é um neném? Ah, TEMOS que amar!"
+	},
+	{
+		"offset": 137965,
+		"max_len": 53,
+		"original": "<C1>Uma moleca quase adolescente e uma inteligentinha",
+		"translation": "<C1>Uma moleca quase adolescente e uma inteligentinha"
+	},
+	{
+		"offset": 138019,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 138034,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 138047,
+		"max_len": 17,
+		"original": "#L_7#G[4]#M_2#B_0",
+		"translation": "#L_7#G[4]#M_2#B_0"
+	},
+	{
+		"offset": 138065,
+		"max_len": 38,
+		"original": "Parece que tão TENTANDO me biscoitar!",
+		"translation": "Parece que tão TENTANDO me biscoitar!"
+	},
+	{
+		"offset": 138104,
+		"max_len": 49,
+		"original": "<C1>Mais uma maid super-suave e um punk atrevido?",
+		"translation": "<C1>Mais uma maid super-suave e um punk atrevido?"
+	},
+	{
+		"offset": 138154,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 138169,
+		"max_len": 12,
+		"original": "#E_A#M_2#B_0",
+		"translation": "#E_A#M_2#B_0"
+	},
+	{
+		"offset": 138182,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 138195,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 138208,
+		"max_len": 30,
+		"original": "as manas mais velhas animadas!",
+		"translation": "as manas mais velhas animadas!"
+	},
+	{
+		"offset": 138239,
+		"max_len": 50,
+		"original": "<C1>E eu tô VIVEN-DO pela heroína sonsa e fofa e",
+		"translation": "<C1>E eu tô VIVEN-DO pela heroína sonsa e fofa e"
+	},
+	{
+		"offset": 138290,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 138305,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 138318,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 138331,
+		"max_len": 29,
+		"original": "A virilidade saltou PRA FORA!",
+		"translation": "A virilidade saltou PRA FORA!"
+	},
+	{
+		"offset": 138361,
+		"max_len": 62,
+		"original": "<C1>*gasp* A Espada da Beleza e um DILF de tapa-olho também?!",
+		"translation": "<C1>*gasp* A Espada da Beleza e um DILF de tapa-olho também?!"
+	},
+	{
+		"offset": 138424,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 138439,
+		"max_len": 17,
+		"original": "REAL oficial! ❤",
+		"translation": "REAL oficial! ❤"
+	},
+	{
+		"offset": 138457,
+		"max_len": 57,
+		"original": "<C1>E por último, o \"Spriggum\", né? Você é um ícone,",
+		"translation": "<C1>E por último, o \"Spriggum\", né? Você é um ícone,"
+	},
+	{
+		"offset": 138515,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 138530,
+		"max_len": 12,
+		"original": "#E_N#M_2#B_0",
+		"translation": "#E_N#M_2#B_0"
+	},
+	{
+		"offset": 138543,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 138556,
+		"max_len": 25,
+		"original": "Hum... Obrigada, eu acho?",
+		"translation": "Hum... Obrigada, eu acho?"
+	},
+	{
+		"offset": 138582,
+		"max_len": 17,
+		"original": "<#E_8#M_2#B_0><K>",
+		"translation": "<#E_8#M_2#B_0><K>"
+	},
+	{
+		"offset": 138600,
+		"max_len": 32,
+		"original": "Hm. Seu elogio me deixa humilde.",
+		"translation": "Hm. Seu elogio me deixa humilde."
+	},
+	{
+		"offset": 138633,
+		"max_len": 18,
+		"original": "<#E_0#M_2#B_0><KR>",
+		"translation": "<#E_0#M_2#B_0><KR>"
+	},
+	{
+		"offset": 138652,
+		"max_len": 39,
+		"original": "Gah! Dá pra não entrar na onda dela?!",
+		"translation": "Gah! Dá pra não entrar na onda dela?!"
+	},
+	{
+		"offset": 138692,
+		"max_len": 23,
+		"original": "<#L_7#G[4]#M_2#B_0><KR>",
+		"translation": "<#L_7#G[4]#M_2#B_0><KR>"
+	},
+	{
+		"offset": 138716,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 138729,
+		"max_len": 52,
+		"original": "enquanto escondia completamente seu ponto de acesso!",
+		"translation": "enquanto escondia completamente seu ponto de acesso!"
+	},
+	{
+		"offset": 138782,
+		"max_len": 46,
+		"original": "Ela forçou a entrada nessa rede isolada, tudo",
+		"translation": "Ela forçou a entrada nessa rede isolada, tudo"
+	},
+	{
+		"offset": 138829,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 138844,
+		"max_len": 42,
+		"original": "sequestradores — um membro da Ouroboros!",
+		"translation": "sequestradores — um membro da Ouroboros!"
+	},
+	{
+		"offset": 138887,
+		"max_len": 54,
+		"original": "Só tem uma explicação, então... Você está com os",
+		"translation": "Só tem uma explicação, então... Você está com os"
+	},
+	{
+		"offset": 138942,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 138957,
+		"max_len": 40,
+		"original": "Bah. Já tava na hora de você aparecer.",
+		"translation": "Bah. Já tava na hora de você aparecer."
+	},
+	{
+		"offset": 138998,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 139014,
+		"max_len": 47,
+		"original": "chiclete doce pra ser mastigado e cuspido fora!",
+		"translation": "chiclete doce pra ser mastigado e cuspido fora!"
+	},
+	{
+		"offset": 139062,
+		"max_len": 40,
+		"original": "E é Spri-GGAN! Com \"N\"! Não sou nenhum",
+		"translation": "E é Spri-GGAN! Com \"N\"! Não sou nenhum"
+	},
+	{
+		"offset": 139103,
+		"max_len": 14,
+		"original": "<#E_M#M_2#B_0>",
+		"translation": "<#E_M#M_2#B_0>"
+	},
+	{
+		"offset": 139118,
+		"max_len": 23,
+		"original": "#E[998[autoE8]]#M_2#B_0",
+		"translation": "#E[998[autoE8]]#M_2#B_0"
+	},
+	{
+		"offset": 139142,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 139155,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 139168,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 139181,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 139194,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 139207,
+		"max_len": 23,
+		"original": "#E[998[autoE8]]#M_2#B_0",
+		"translation": "#E[998[autoE8]]#M_2#B_0"
+	},
+	{
+		"offset": 139231,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 139244,
+		"max_len": 26,
+		"original": "outro nível de adorável.",
+		"translation": "outro nível de adorável."
+	},
+	{
+		"offset": 139271,
+		"max_len": 50,
+		"original": "<C1>Queee? Fala SÉRIO, cara. \"Spriggum\" é, tipo,",
+		"translation": "<C1>Queee? Fala SÉRIO, cara. \"Spriggum\" é, tipo,"
+	},
+	{
+		"offset": 139322,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 139337,
+		"max_len": 10,
+		"original": "o que tem.",
+		"translation": "o que tem."
+	},
+	{
+		"offset": 139348,
+		"max_len": 58,
+		"original": "Bale-mano? Tipo, sim, ele é básico, mas tá tentando com",
+		"translation": "Bale-mano? Tipo, sim, ele é básico, mas tá tentando com"
+	},
+	{
+		"offset": 139407,
+		"max_len": 64,
+		"original": "<C1>Voltando ao assunto: por que vocês são tão tóxicos com o",
+		"translation": "<C1>Voltando ao assunto: por que vocês são tão tóxicos com o"
+	},
+	{
+		"offset": 139472,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 139487,
+		"max_len": 31,
+		"original": "começar esse trem do hype! ♪",
+		"translation": "começar esse trem do hype! ♪"
+	},
+	{
+		"offset": 139519,
+		"max_len": 49,
+		"original": "<C1>Bom, tanto faz! Acho que eu mesma vou ter que",
+		"translation": "<C1>Bom, tanto faz! Acho que eu mesma vou ter que"
+	},
+	{
+		"offset": 139569,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 139584,
+		"max_len": 43,
+		"original": "<C1><S4>BORAAA! <C6>Viés☆Confirmado</C>!",
+		"translation": "<C1><S4>BORAAA! <C6>Viés☆Confirmado</C>!"
+	},
+	{
+		"offset": 139628,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 139643,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 139656,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 139690,
+		"max_len": 27,
+		"original": "A-Algo parece diferente...!",
+		"translation": "A-Algo parece diferente...!"
+	},
+	{
+		"offset": 139718,
+		"max_len": 22,
+		"original": "<#L_7#G[4]#M_2#B_0><K>",
+		"translation": "<#L_7#G[4]#M_2#B_0><K>"
+	},
+	{
+		"offset": 139741,
+		"max_len": 50,
+		"original": "A pressão espiritual dele aumentou drasticamente!",
+		"translation": "A pressão espiritual dele aumentou drasticamente!"
+	},
+	{
+		"offset": 139792,
+		"max_len": 17,
+		"original": "<#E_6#M_2#B_0><K>",
+		"translation": "<#E_6#M_2#B_0><K>"
+	},
+	{
+		"offset": 139810,
+		"max_len": 27,
+		"original": "Hã?! Como isso aconteceu?!",
+		"translation": "Hã?! Como isso aconteceu?!"
+	},
+	{
+		"offset": 139838,
+		"max_len": 23,
+		"original": "<#L_7#G[4]#M_2#B_0><KR>",
+		"translation": "<#L_7#G[4]#M_2#B_0><KR>"
+	},
+	{
+		"offset": 139862,
+		"max_len": 23,
+		"original": "dela que fizeram isso?!",
+		"translation": "dela que fizeram isso?!"
+	},
+	{
+		"offset": 139886,
+		"max_len": 54,
+		"original": "O sistema não foi adulterado... Foram só as palavras",
+		"translation": "O sistema não foi adulterado... Foram só as palavras"
+	},
+	{
+		"offset": 139941,
+		"max_len": 22,
+		"original": "<#L_7#G[4]#M_2#B_0><K>",
+		"translation": "<#L_7#G[4]#M_2#B_0><K>"
+	},
+	{
+		"offset": 139964,
+		"max_len": 12,
+		"original": "#E_6#M_2#B_0",
+		"translation": "#E_6#M_2#B_0"
+	},
+	{
+		"offset": 139977,
+		"max_len": 52,
+		"original": "Não temos escolha. Cuidado com a voz dela, pessoal!",
+		"translation": "Não temos escolha. Cuidado com a voz dela, pessoal!"
+	},
+	{
+		"offset": 140030,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 140045,
+		"max_len": 42,
+		"original": "em vez de apenas um simples aprimoramento!",
+		"translation": "em vez de apenas um simples aprimoramento!"
+	},
+	{
+		"offset": 140088,
+		"max_len": 60,
+		"original": "É provável que seja algum tipo de habilidade sobrenatural,",
+		"translation": "É provável que seja algum tipo de habilidade sobrenatural,"
+	},
+	{
+		"offset": 140149,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 140164,
+		"max_len": 38,
+		"original": "Certo! Vou ficar segura e dar suporte!",
+		"translation": "Certo! Vou ficar segura e dar suporte!"
+	},
+	{
+		"offset": 140203,
+		"max_len": 18,
+		"original": "<#E_6#M_2#B_0><KR>",
+		"translation": "<#E_6#M_2#B_0><KR>"
+	},
+	{
+		"offset": 140222,
+		"max_len": 13,
+		"original": "pode, madame!",
+		"translation": "pode, madame!"
+	},
+	{
+		"offset": 140236,
+		"max_len": 44,
+		"original": "Tsc... Dê risada aí do alto enquanto ainda",
+		"translation": "Tsc... Dê risada aí do alto enquanto ainda"
+	},
+	{
+		"offset": 140281,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 140296,
+		"max_len": 57,
+		"original": "fazer você mostrar quem realmente é, garota misteriosa!",
+		"translation": "fazer você mostrar quem realmente é, garota misteriosa!"
+	},
+	{
+		"offset": 140354,
+		"max_len": 54,
+		"original": "Não sei onde você tá na cadeia alimentar, mas vamos",
+		"translation": "Não sei onde você tá na cadeia alimentar, mas vamos"
+	},
+	{
+		"offset": 140409,
+		"max_len": 19,
+		"original": "<#L_0#G[3]#M_2#B_0>",
+		"translation": "<#L_0#G[3]#M_2#B_0>"
+	},
+	{
+		"offset": 140429,
+		"max_len": 44,
+		"original": "Agora vamo que vamo, Bale-mano☆DaHora! ❤",
+		"translation": "Agora vamo que vamo, Bale-mano☆DaHora! ❤"
+	},
+	{
+		"offset": 140474,
+		"max_len": 34,
+		"original": "<C1>Snrk! Chora mais, Tiozão. ♪",
+		"translation": "<C1>Snrk! Chora mais, Tiozão. ♪"
+	},
+	{
+		"offset": 140509,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 140524,
+		"max_len": 15,
+		"original": "AniEvBtlAttack7",
+		"translation": "AniEvBtlAttack7"
+	},
+	{
+		"offset": 140540,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 140545,
+		"max_len": 16,
+		"original": "btl_SB_02G_01_00",
+		"translation": "btl_SB_02G_01_00"
+	},
+	{
+		"offset": 140595,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 140608,
+		"max_len": 5,
+		"original": "JawA2",
+		"translation": "JawA2"
+	},
+	{
+		"offset": 140614,
+		"max_len": 12,
+		"original": "LeftWeaponA1",
+		"translation": "LeftWeaponA1"
+	},
+	{
+		"offset": 140627,
+		"max_len": 13,
+		"original": "RightWeaponA1",
+		"translation": "RightWeaponA1"
+	},
+	{
+		"offset": 140641,
+		"max_len": 15,
+		"original": "RightArmorA_Top",
+		"translation": "RightArmorA_Top"
+	},
+	{
+		"offset": 140657,
+		"max_len": 6,
+		"original": "Spine4",
+		"translation": "Spine4"
+	},
+	{
+		"offset": 140664,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 140688,
+		"max_len": 18,
+		"original": "event/ev3grim__022",
+		"translation": "event/ev3grim__022"
+	},
+	{
+		"offset": 140707,
+		"max_len": 18,
+		"original": "battle/cr0000_30_3",
+		"translation": "battle/cr0000_30_3"
+	},
+	{
+		"offset": 140726,
+		"max_len": 16,
+		"original": "event/evcetc_044",
+		"translation": "event/evcetc_044"
+	},
+	{
+		"offset": 140743,
+		"max_len": 16,
+		"original": "event/evcetc_045",
+		"translation": "event/evcetc_045"
+	},
+	{
+		"offset": 140793,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 140809,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 140818,
+		"max_len": 14,
+		"original": "DroneEffectOff",
+		"translation": "DroneEffectOff"
+	},
+	{
+		"offset": 140833,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 140846,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 140859,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 140872,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 140885,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 140986,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 141087,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 141100,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 141114,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 141128,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 141148,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 141186,
+		"max_len": 28,
+		"original": "*uf* *uf* Alvo neutralizado!",
+		"translation": "*uf* *uf* Alvo neutralizado!"
+	},
+	{
+		"offset": 141215,
+		"max_len": 18,
+		"original": "<#E_6#M_2#B_0><KR>",
+		"translation": "<#E_6#M_2#B_0><KR>"
+	},
+	{
+		"offset": 141234,
+		"max_len": 31,
+		"original": "C-Como é que cê gosta disso?!",
+		"translation": "C-Como é que cê gosta disso?!"
+	},
+	{
+		"offset": 141266,
+		"max_len": 17,
+		"original": "<#E_6#M_2#B_0><K>",
+		"translation": "<#E_6#M_2#B_0><K>"
+	},
+	{
+		"offset": 141284,
+		"max_len": 23,
+		"original": "Peguei ela — bem ali!",
+		"translation": "Peguei ela — bem ali!"
+	},
+	{
+		"offset": 141308,
+		"max_len": 19,
+		"original": "<#L_0#G[3]#M_2#B_0>",
+		"translation": "<#L_0#G[3]#M_2#B_0>"
+	},
+	{
+		"offset": 141328,
+		"max_len": 15,
+		"original": "AniEvCraft03_04",
+		"translation": "AniEvCraft03_04"
+	},
+	{
+		"offset": 141345,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 141358,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141371,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141384,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141397,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141410,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141423,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141436,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141449,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141462,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 141476,
+		"max_len": 14,
+		"original": "#L[0,]#M_0#B_0",
+		"translation": "#L[0,]#M_0#B_0"
+	},
+	{
+		"offset": 141491,
+		"max_len": 12,
+		"original": "AniEvOdoroki",
+		"translation": "AniEvOdoroki"
+	},
+	{
+		"offset": 141504,
+		"max_len": 3,
+		"original": "Voz",
+		"translation": "Voz"
+	},
+	{
+		"offset": 141508,
+		"max_len": 17,
+		"original": "<C1>O-Opa! Tempo!",
+		"translation": "<C1>O-Opa! Tempo!"
+	},
+	{
+		"offset": 141526,
+		"max_len": 19,
+		"original": "<#L_7#G[4]#M_2#B_0>",
+		"translation": "<#L_7#G[4]#M_2#B_0>"
+	},
+	{
+		"offset": 141547,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_A",
+		"translation": "TestMonitorEffectMekakushi_A"
+	},
+	{
+		"offset": 141576,
+		"max_len": 13,
+		"original": "DroneEffectOn",
+		"translation": "DroneEffectOn"
+	},
+	{
+		"offset": 141590,
+		"max_len": 15,
+		"original": "AniEvOdorokiEnd",
+		"translation": "AniEvOdorokiEnd"
+	},
+	{
+		"offset": 141606,
+		"max_len": 51,
+		"original": "Isso é... um drone orbal com um monitor acoplado?!",
+		"translation": "Isso é... um drone orbal com um monitor acoplado?!"
+	},
+	{
+		"offset": 141658,
+		"max_len": 17,
+		"original": "<#E_E#M_2#B_0><K>",
+		"translation": "<#E_E#M_2#B_0><K>"
+	},
+	{
+		"offset": 141676,
+		"max_len": 38,
+		"original": "funções especiais de amplificação!",
+		"translation": "funções especiais de amplificação!"
+	},
+	{
+		"offset": 141715,
+		"max_len": 52,
+		"original": "Um modelo de combate, provavelmente — equipado com",
+		"translation": "Um modelo de combate, provavelmente — equipado com"
+	},
+	{
+		"offset": 141768,
+		"max_len": 18,
+		"original": "<#E_2#M_2#B_0><KR>",
+		"translation": "<#E_2#M_2#B_0><KR>"
+	},
+	{
+		"offset": 141787,
+		"max_len": 14,
+		"original": "#L[1,]#M_0#B_0",
+		"translation": "#L[1,]#M_0#B_0"
+	},
+	{
+		"offset": 141802,
+		"max_len": 13,
+		"original": "AniEvYareyare",
+		"translation": "AniEvYareyare"
+	},
+	{
+		"offset": 141816,
+		"max_len": 17,
+		"original": "Garota Misteriosa",
+		"translation": "Garota Misteriosa"
+	},
+	{
+		"offset": 141834,
+		"max_len": 34,
+		"original": "pouquinho de violência como mimo?",
+		"translation": "pouquinho de violência como mimo?"
+	},
+	{
+		"offset": 141869,
+		"max_len": 53,
+		"original": "<C1>Aff, qual é a tua? Uma garota não pode fazer um",
+		"translation": "<C1>Aff, qual é a tua? Uma garota não pode fazer um"
+	},
+	{
+		"offset": 141923,
+		"max_len": 29,
+		"original": "<#E[9#180w8[autoE8]]#M_2#B_0>",
+		"translation": "<#E[9#180w8[autoE8]]#M_2#B_0>"
+	},
+	{
+		"offset": 141953,
+		"max_len": 60,
+		"original": "gravação de vídeo! Tipo, desafio dos inimigos se tocarem.",
+		"translation": "gravação de vídeo! Tipo, desafio dos inimigos se tocarem."
+	},
+	{
+		"offset": 142014,
+		"max_len": 61,
+		"original": "<C1>Eu só tava tentando dar uma maximizada na vibe pra minha",
+		"translation": "<C1>Eu só tava tentando dar uma maximizada na vibe pra minha"
+	},
+	{
+		"offset": 142076,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 142092,
+		"max_len": 12,
+		"original": "#E_M#M_2#B_0",
+		"translation": "#E_M#M_2#B_0"
+	},
+	{
+		"offset": 142105,
+		"max_len": 14,
+		"original": "AniEvMaenomeri",
+		"translation": "AniEvMaenomeri"
+	},
+	{
+		"offset": 142120,
+		"max_len": 14,
+		"original": "#L[6,]#M_0#B_0",
+		"translation": "#L[6,]#M_0#B_0"
+	},
+	{
+		"offset": 142135,
+		"max_len": 17,
+		"original": "AniEvMaenomeriEnd",
+		"translation": "AniEvMaenomeriEnd"
+	},
+	{
+		"offset": 142153,
+		"max_len": 13,
+		"original": "T I O Z Ã O?",
+		"translation": "T I O Z Ã O?"
+	},
+	{
+		"offset": 142167,
+		"max_len": 39,
+		"original": "O quê, seu bom senso já te abandonou,",
+		"translation": "O quê, seu bom senso já te abandonou,"
+	},
+	{
+		"offset": 142207,
+		"max_len": 56,
+		"original": "<C1>E outra? Tocar numa streamer é TOTALMENTE proibido!",
+		"translation": "<C1>E outra? Tocar numa streamer é TOTALMENTE proibido!"
+	},
+	{
+		"offset": 142264,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 142280,
+		"max_len": 12,
+		"original": "#E_K#M_2#B_0",
+		"translation": "#E_K#M_2#B_0"
+	},
+	{
+		"offset": 142293,
+		"max_len": 10,
+		"original": "AniEv00400",
+		"translation": "AniEv00400"
+	},
+	{
+		"offset": 142304,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 142405,
+		"max_len": 12,
+		"original": "#E_K#M_2#B_0",
+		"translation": "#E_K#M_2#B_0"
+	},
+	{
+		"offset": 142418,
+		"max_len": 12,
+		"original": "#E_N#M_2#B_0",
+		"translation": "#E_N#M_2#B_0"
+	},
+	{
+		"offset": 142431,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142444,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142457,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142470,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142483,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142496,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142509,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142522,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 142535,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 142543,
+		"max_len": 30,
+		"original": "que isso virou culpa minha...?",
+		"translation": "que isso virou culpa minha...?"
+	},
+	{
+		"offset": 142574,
+		"max_len": 50,
+		"original": "Dá pra parar com essa palavra, já?! E quando foi",
+		"translation": "Dá pra parar com essa palavra, já?! E quando foi"
+	},
+	{
+		"offset": 142625,
+		"max_len": 19,
+		"original": "<#L_7#G[4]#M_2#B_0>",
+		"translation": "<#L_7#G[4]#M_2#B_0>"
+	},
+	{
+		"offset": 142645,
+		"max_len": 26,
+		"original": "N-Não liga pra isso, Van!",
+		"translation": "N-Não liga pra isso, Van!"
+	},
+	{
+		"offset": 142672,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 142687,
+		"max_len": 30,
+		"original": "o papo reto com a gente aqui.)",
+		"translation": "o papo reto com a gente aqui.)"
+	},
+	{
+		"offset": 142718,
+		"max_len": 54,
+		"original": "(Piadas de velho à parte, parece que ela tá mandando",
+		"translation": "(Piadas de velho à parte, parece que ela tá mandando"
+	},
+	{
+		"offset": 142773,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 142788,
+		"max_len": 40,
+		"original": "Será que ela é mesmo igual a eles...?)",
+		"translation": "Será que ela é mesmo igual a eles...?)"
+	},
+	{
+		"offset": 142829,
+		"max_len": 52,
+		"original": "(Ela fala igual a uma adolescente típica modinha...",
+		"translation": "(Ela fala igual a uma adolescente típica modinha..."
+	},
+	{
+		"offset": 142882,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 142903,
+		"max_len": 13,
+		"original": "PortraitSound",
+		"translation": "PortraitSound"
+	},
+	{
+		"offset": 142917,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 142930,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 142943,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 142956,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 142975,
+		"max_len": 13,
+		"original": "PortraitSound",
+		"translation": "PortraitSound"
+	},
+	{
+		"offset": 142989,
+		"max_len": 18,
+		"original": "AniEvCraft02_2Loop",
+		"translation": "AniEvCraft02_2Loop"
+	},
+	{
+		"offset": 143008,
+		"max_len": 26,
+		"original": "que começamos essa briga!",
+		"translation": "que começamos essa briga!"
+	},
+	{
+		"offset": 143035,
+		"max_len": 52,
+		"original": "Já chega, quem quer que seja você! Não fomos nós",
+		"translation": "Já chega, quem quer que seja você! Não fomos nós"
+	},
+	{
+		"offset": 143088,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 143103,
+		"max_len": 10,
+		"original": "AniEv31000",
+		"translation": "AniEv31000"
+	},
+	{
+		"offset": 143114,
+		"max_len": 27,
+		"original": "com nossos corpos físicos.",
+		"translation": "com nossos corpos físicos."
+	},
+	{
+		"offset": 143142,
+		"max_len": 53,
+		"original": "Isso pode ser realidade virtual, mas ainda sincroniza",
+		"translation": "Isso pode ser realidade virtual, mas ainda sincroniza"
+	},
+	{
+		"offset": 143196,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 143212,
+		"max_len": 47,
+		"original": "apenas um jogo é bastante inescrupuloso, não?",
+		"translation": "apenas um jogo é bastante inescrupuloso, não?"
+	},
+	{
+		"offset": 143260,
+		"max_len": 58,
+		"original": "Nesse contexto, lançar um ataque unilateral como se fosse",
+		"translation": "Nesse contexto, lançar um ataque unilateral como se fosse"
+	},
+	{
+		"offset": 143319,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 143334,
+		"max_len": 14,
+		"original": "#L[1,]#M_0#B_0",
+		"translation": "#L[1,]#M_0#B_0"
+	},
+	{
+		"offset": 143349,
+		"max_len": 10,
+		"original": "AniEvSianF",
+		"translation": "AniEvSianF"
+	},
+	{
+		"offset": 143360,
+		"max_len": 31,
+		"original": "<C1>Hm, é, cê me pegou nessa.",
+		"translation": "<C1>Hm, é, cê me pegou nessa."
+	},
+	{
+		"offset": 143392,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 143408,
+		"max_len": 16,
+		"original": "AniEvSianFTeburi",
+		"translation": "AniEvSianFTeburi"
+	},
+	{
+		"offset": 143425,
+		"max_len": 14,
+		"original": "bico pro prof.",
+		"translation": "bico pro prof."
+	},
+	{
+		"offset": 143440,
+		"max_len": 54,
+		"original": "<C1>O lance é que eu também tô fazendo isso como um",
+		"translation": "<C1>O lance é que eu também tô fazendo isso como um"
+	},
+	{
+		"offset": 143495,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 143510,
+		"max_len": 42,
+		"original": "tipo o Bale-mano é meio que meu trabalho.",
+		"translation": "tipo o Bale-mano é meio que meu trabalho."
+	},
+	{
+		"offset": 143553,
+		"max_len": 54,
+		"original": "<C1>Então dar uns glow-ups de gigachad pra guardiões",
+		"translation": "<C1>Então dar uns glow-ups de gigachad pra guardiões"
+	},
+	{
+		"offset": 143608,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 143623,
+		"max_len": 13,
+		"original": "AniEvSianFEnd",
+		"translation": "AniEvSianFEnd"
+	},
+	{
+		"offset": 143637,
+		"max_len": 14,
+		"original": "#L[2,]#M_0#B_0",
+		"translation": "#L[2,]#M_0#B_0"
+	},
+	{
+		"offset": 143652,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 143665,
+		"max_len": 28,
+		"original": "todos ficar de boa, tá? ❤",
+		"translation": "todos ficar de boa, tá? ❤"
+	},
+	{
+		"offset": 143694,
+		"max_len": 58,
+		"original": "<C1>Enfim, eu só dei uma passada pra dar oi, então vamos",
+		"translation": "<C1>Enfim, eu só dei uma passada pra dar oi, então vamos"
+	},
+	{
+		"offset": 143753,
+		"max_len": 31,
+		"original": "<#E[111111110[autoE0]]#M_0#B_0>",
+		"translation": "<#E[111111110[autoE0]]#M_0#B_0>"
+	},
+	{
+		"offset": 143785,
+		"max_len": 45,
+		"original": "prof tá dando uma repaginada digna de festa.",
+		"translation": "prof tá dando uma repaginada digna de festa."
+	},
+	{
+		"offset": 143831,
+		"max_len": 51,
+		"original": "<C1>Esse Grim Garten aqui é um tabuleiro. Um que o",
+		"translation": "<C1>Esse Grim Garten aqui é um tabuleiro. Um que o"
+	},
+	{
+		"offset": 143883,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 143899,
+		"max_len": 16,
+		"original": "AniEvTekosiRyote",
+		"translation": "AniEvTekosiRyote"
+	},
+	{
+		"offset": 143916,
+		"max_len": 14,
+		"original": "#L[4,]#M_0#B_0",
+		"translation": "#L[4,]#M_0#B_0"
+	},
+	{
+		"offset": 143931,
+		"max_len": 51,
+		"original": "A equipe de bastidores da Ouroboros? Ou vocês? ♪",
+		"translation": "A equipe de bastidores da Ouroboros? Ou vocês? ♪"
+	},
+	{
+		"offset": 143983,
+		"max_len": 56,
+		"original": "<C1>A questão é: qual de nós vai levar essa vitória?",
+		"translation": "<C1>A questão é: qual de nós vai levar essa vitória?"
+	},
+	{
+		"offset": 144040,
+		"max_len": 20,
+		"original": "<#L[0]#G[3]#M_0#B_0>",
+		"translation": "<#L[0]#G[3]#M_0#B_0>"
+	},
+	{
+		"offset": 144061,
+		"max_len": 10,
+		"original": "AniEv00405",
+		"translation": "AniEv00405"
+	},
+	{
+		"offset": 144072,
+		"max_len": 80,
+		"original": "#E[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 144153,
+		"max_len": 24,
+		"original": "#L[0]#l[0]#G[3]#g[3]#B_0",
+		"translation": "#L[0]#l[0]#G[3]#g[3]#B_0"
+	},
+	{
+		"offset": 144178,
+		"max_len": 13,
+		"original": "AniEv00405End",
+		"translation": "AniEv00405End"
+	},
+	{
+		"offset": 144192,
+		"max_len": 19,
+		"original": "AniEvTekosiRyoteEnd",
+		"translation": "AniEvTekosiRyoteEnd"
+	},
+	{
+		"offset": 144212,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 144230,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 144243,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 144261,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 144279,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 144297,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 144310,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 144328,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 144341,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 144360,
+		"max_len": 16,
+		"original": "E-Espere, droga!",
+		"translation": "E-Espere, droga!"
+	},
+	{
+		"offset": 144377,
+		"max_len": 17,
+		"original": "<#E_6#M_2#B_0><K>",
+		"translation": "<#E_6#M_2#B_0><K>"
+	},
+	{
+		"offset": 144395,
+		"max_len": 10,
+		"original": "AniEv00415",
+		"translation": "AniEv00415"
+	},
+	{
+		"offset": 144406,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 144507,
+		"max_len": 20,
+		"original": "#L[2,]#G[2,]#M_0#B_0",
+		"translation": "#L[2,]#G[2,]#M_0#B_0"
+	},
+	{
+		"offset": 144528,
+		"max_len": 51,
+		"original": "<C1>Fui, família! Fiquem ligados pra próxima! ☆",
+		"translation": "<C1>Fui, família! Fiquem ligados pra próxima! ☆"
+	},
+	{
+		"offset": 144580,
+		"max_len": 15,
+		"original": "<#E[5]#M_0#B_0>",
+		"translation": "<#E[5]#M_0#B_0>"
+	},
+	{
+		"offset": 144597,
+		"max_len": 14,
+		"original": "Voz do Sistema",
+		"translation": "Voz do Sistema"
+	},
+	{
+		"offset": 144612,
+		"max_len": 10,
+		"original": "garantida.",
+		"translation": "garantida."
+	},
+	{
+		"offset": 144623,
+		"max_len": 55,
+		"original": "<C1>Grim Garten, Segundo Domínio: Liberação limitada",
+		"translation": "<C1>Grim Garten, Segundo Domínio: Liberação limitada"
+	},
+	{
+		"offset": 144679,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 144701,
+		"max_len": 9,
+		"original": "StopEnvSe",
+		"translation": "StopEnvSe"
+	},
+	{
+		"offset": 144717,
+		"max_len": 14,
+		"original": "EventSkipSound",
+		"translation": "EventSkipSound"
+	},
+	{
+		"offset": 144732,
+		"max_len": 15,
+		"original": "btl_FD_00_02_00",
+		"translation": "btl_FD_00_02_00"
+	},
+	{
+		"offset": 144770,
+		"max_len": 18,
+		"original": "SetFreeDungeonOpen",
+		"translation": "SetFreeDungeonOpen"
+	},
+	{
+		"offset": 145079,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 145185,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 146893,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 147122,
+		"max_len": 15,
+		"original": "btl_FD_00_02_00",
+		"translation": "btl_FD_00_02_00"
+	},
+	{
+		"offset": 147178,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147189,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147200,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147211,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147222,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147233,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147244,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147255,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147266,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147277,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147288,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147299,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147310,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147321,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147332,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147343,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147354,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147365,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147376,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147387,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147398,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147409,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147420,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147431,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147442,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147453,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147464,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147475,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147486,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147497,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147508,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147519,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 147530,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147546,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147557,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147573,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147584,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147600,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147611,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147627,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147638,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147654,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147665,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147681,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147692,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147708,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147719,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147735,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147746,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147762,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147773,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147789,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147800,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147816,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147827,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147843,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147854,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147870,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147881,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147897,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147908,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147924,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147935,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147951,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147962,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 147978,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 147989,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148005,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148016,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148032,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148043,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148059,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148070,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148086,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148097,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148113,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148124,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148140,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148151,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148167,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148178,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148194,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148205,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148221,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148232,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148248,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148259,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148275,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148286,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148302,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148313,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148329,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148340,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148356,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148367,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148383,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148394,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 148410,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 148440,
+		"max_len": 9,
+		"original": "HealObj00",
+		"translation": "HealObj00"
+	},
+	{
+		"offset": 148450,
+		"max_len": 18,
+		"original": "event/ev3grim__001",
+		"translation": "event/ev3grim__001"
+	},
+	{
+		"offset": 148469,
+		"max_len": 18,
+		"original": "event/ev3grim__020",
+		"translation": "event/ev3grim__020"
+	},
+	{
+		"offset": 148488,
+		"max_len": 18,
+		"original": "event/ev3grim__021",
+		"translation": "event/ev3grim__021"
+	},
+	{
+		"offset": 148516,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148529,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148542,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148555,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148568,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148581,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148594,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148607,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148620,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148645,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148653,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148661,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148669,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148677,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148685,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148693,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148701,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148709,
+		"max_len": 7,
+		"original": "AniWalk",
+		"translation": "AniWalk"
+	},
+	{
+		"offset": 148717,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 148738,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 148751,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 148766,
+		"max_len": 45,
+		"original": "I-Is this the same as what you fought before?",
+		"translation": "I-Is this the same as what you fought before?"
+	},
+	{
+		"offset": 148812,
+		"max_len": 18,
+		"original": "<#E_6#M_2#B_0><KR>",
+		"translation": "<#E_6#M_2#B_0><KR>"
+	},
+	{
+		"offset": 148831,
+		"max_len": 49,
+		"original": "Yeah! Each domain has a Guardian at the very end!",
+		"translation": "Yeah! Each domain has a Guardian at the very end!"
+	},
+	{
+		"offset": 148881,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 148894,
+		"max_len": 17,
+		"original": "<#E_2#M_2#B_0><K>",
+		"translation": "<#E_2#M_2#B_0><K>"
+	},
+	{
+		"offset": 148912,
+		"max_len": 53,
+		"original": "There it is now. But, wait... Doesn't this thing look",
+		"translation": "There it is now. But, wait... Doesn't this thing look"
+	},
+	{
+		"offset": 148966,
+		"max_len": 10,
+		"original": "familiar?!",
+		"translation": "familiar?!"
+	},
+	{
+		"offset": 148977,
+		"max_len": 23,
+		"original": "<#L_0#G[3]#M_2#B_0><KR>",
+		"translation": "<#L_0#G[3]#M_2#B_0><KR>"
+	},
+	{
+		"offset": 149001,
+		"max_len": 50,
+		"original": "It appears to be a high-ranking hostile spirit—a",
+		"translation": "It appears to be a high-ranking hostile spirit—a"
+	},
+	{
+		"offset": 149052,
+		"max_len": 32,
+		"original": "subspecies of the Baleful Rider!",
+		"translation": "subspecies of the Baleful Rider!"
+	},
+	{
+		"offset": 149085,
+		"max_len": 17,
+		"original": "<#E_2#M_2#B_0><K>",
+		"translation": "<#E_2#M_2#B_0><K>"
+	},
+	{
+		"offset": 149103,
+		"max_len": 52,
+		"original": "A kinsman of the archdevil that appeared in Oración",
+		"translation": "A kinsman of the archdevil that appeared in Oración"
+	},
+	{
+		"offset": 149156,
+		"max_len": 43,
+		"original": "and during the Pandemonium last year, then!",
+		"translation": "and during the Pandemonium last year, then!"
+	},
+	{
+		"offset": 149200,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 149213,
+		"max_len": 17,
+		"original": "<#E_2#M_2#B_0><K>",
+		"translation": "<#E_2#M_2#B_0><K>"
+	},
+	{
+		"offset": 149231,
+		"max_len": 50,
+		"original": "Didn't one show up in the Märchen Garten, too?! I",
+		"translation": "Didn't one show up in the Märchen Garten, too?! I"
+	},
+	{
+		"offset": 149282,
+		"max_len": 33,
+		"original": "remember it being pretty tough...",
+		"translation": "remember it being pretty tough..."
+	},
+	{
+		"offset": 149316,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 149331,
+		"max_len": 51,
+		"original": "Even so, we already have its patterns analyzed. Our",
+		"translation": "Even so, we already have its patterns analyzed. Our"
+	},
+	{
+		"offset": 149383,
+		"max_len": 51,
+		"original": "combat strength should be more than a match for it!",
+		"translation": "combat strength should be more than a match for it!"
+	},
+	{
+		"offset": 149435,
+		"max_len": 5,
+		"original": "Voice",
+		"translation": "Voice"
+	},
+	{
+		"offset": 149441,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 149456,
+		"max_len": 58,
+		"original": "<C1>Srsly? Tell me you're boring without telling me you're",
+		"translation": "<C1>Srsly? Tell me you're boring without telling me you're"
+	},
+	{
+		"offset": 149515,
+		"max_len": 7,
+		"original": "boring.",
+		"translation": "boring."
+	},
+	{
+		"offset": 149523,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 149541,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 149554,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 149567,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 149585,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 149598,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 149611,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 149629,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 149642,
+		"max_len": 17,
+		"original": "#L_7#G[3]#M_2#B_0",
+		"translation": "#L_7#G[3]#M_2#B_0"
+	},
+	{
+		"offset": 149660,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 149675,
+		"max_len": 17,
+		"original": "Wh-Who said that?",
+		"translation": "Wh-Who said that?"
+	},
+	{
+		"offset": 149693,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 149708,
+		"max_len": 52,
+		"original": "I don't recognize the voice... But considering where",
+		"translation": "I don't recognize the voice... But considering where"
+	},
+	{
+		"offset": 149761,
+		"max_len": 20,
+		"original": "we are right now...!",
+		"translation": "we are right now...!"
+	},
+	{
+		"offset": 149782,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 149797,
+		"max_len": 53,
+		"original": "<C1>Whoops. Soz, guys. This was just something my man",
+		"translation": "<C1>Whoops. Soz, guys. This was just something my man"
+	},
+	{
+		"offset": 149851,
+		"max_len": 23,
+		"original": "Simmie-lator HMU about.",
+		"translation": "Simmie-lator HMU about."
+	},
+	{
+		"offset": 149875,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 149890,
+		"max_len": 56,
+		"original": "<C1>I'm always on that grind, but a quick meet-'n'-greet",
+		"translation": "<C1>I'm always on that grind, but a quick meet-'n'-greet"
+	},
+	{
+		"offset": 149947,
+		"max_len": 26,
+		"original": "won't kill me. Heehee! ☆",
+		"translation": "won't kill me. Heehee! ☆"
+	},
+	{
+		"offset": 149974,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 149989,
+		"max_len": 45,
+		"original": "<C1>Hold up! How are you all so cutie-coded?!",
+		"translation": "<C1>Hold up! How are you all so cutie-coded?!"
+	},
+	{
+		"offset": 150035,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 150050,
+		"max_len": 52,
+		"original": "<C1>A barely-teen tomboy and smol-bean intellectual?",
+		"translation": "<C1>A barely-teen tomboy and smol-bean intellectual?"
+	},
+	{
+		"offset": 150103,
+		"max_len": 20,
+		"original": "Oh, we HAVE to stan!",
+		"translation": "Oh, we HAVE to stan!"
+	},
+	{
+		"offset": 150124,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 150137,
+		"max_len": 17,
+		"original": "#L_7#G[4]#M_2#B_0",
+		"translation": "#L_7#G[4]#M_2#B_0"
+	},
+	{
+		"offset": 150155,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 150170,
+		"max_len": 53,
+		"original": "<C1>Plus a super-suave maid and an in-your-face punk?",
+		"translation": "<C1>Plus a super-suave maid and an in-your-face punk?"
+	},
+	{
+		"offset": 150224,
+		"max_len": 42,
+		"original": "It's like you're TRYING to thirst-trap me!",
+		"translation": "It's like you're TRYING to thirst-trap me!"
+	},
+	{
+		"offset": 150267,
+		"max_len": 12,
+		"original": "#E_A#M_2#B_0",
+		"translation": "#E_A#M_2#B_0"
+	},
+	{
+		"offset": 150280,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 150293,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 150306,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 150321,
+		"max_len": 52,
+		"original": "<C1>And I am LIV-ING for the soft, ditzy heroine and",
+		"translation": "<C1>And I am LIV-ING for the soft, ditzy heroine and"
+	},
+	{
+		"offset": 150374,
+		"max_len": 23,
+		"original": "bubbly big sis girlies!",
+		"translation": "bubbly big sis girlies!"
+	},
+	{
+		"offset": 150398,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 150411,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 150424,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 150439,
+		"max_len": 55,
+		"original": "<C1>*gasp* Beauty's Blade and an eyepatched DILF, too?!",
+		"translation": "<C1>*gasp* Beauty's Blade and an eyepatched DILF, too?!"
+	},
+	{
+		"offset": 150495,
+		"max_len": 24,
+		"original": "The tuffness jumped OUT!",
+		"translation": "The tuffness jumped OUT!"
+	},
+	{
+		"offset": 150520,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 150535,
+		"max_len": 55,
+		"original": "<C1>And last, the 'Spriggum,' right? You're an icon, FR",
+		"translation": "<C1>And last, the 'Spriggum,' right? You're an icon, FR"
+	},
+	{
+		"offset": 150591,
+		"max_len": 7,
+		"original": "FR! ❤",
+		"translation": "FR! ❤"
+	},
+	{
+		"offset": 150599,
+		"max_len": 12,
+		"original": "#E_N#M_2#B_0",
+		"translation": "#E_N#M_2#B_0"
+	},
+	{
+		"offset": 150612,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 150625,
+		"max_len": 17,
+		"original": "<#E_8#M_2#B_0><K>",
+		"translation": "<#E_8#M_2#B_0><K>"
+	},
+	{
+		"offset": 150643,
+		"max_len": 23,
+		"original": "Umm... Thanks, I think?",
+		"translation": "Umm... Thanks, I think?"
+	},
+	{
+		"offset": 150667,
+		"max_len": 18,
+		"original": "<#E_0#M_2#B_0><KR>",
+		"translation": "<#E_0#M_2#B_0><KR>"
+	},
+	{
+		"offset": 150686,
+		"max_len": 27,
+		"original": "Hm. Your praise humbles me.",
+		"translation": "Hm. Your praise humbles me."
+	},
+	{
+		"offset": 150714,
+		"max_len": 23,
+		"original": "<#L_7#G[4]#M_2#B_0><KR>",
+		"translation": "<#L_7#G[4]#M_2#B_0><KR>"
+	},
+	{
+		"offset": 150738,
+		"max_len": 40,
+		"original": "Gah! Could you not play along with her?!",
+		"translation": "Gah! Could you not play along with her?!"
+	},
+	{
+		"offset": 150779,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 150792,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 150807,
+		"max_len": 50,
+		"original": "She forced her way into this secluded network, all",
+		"translation": "She forced her way into this secluded network, all"
+	},
+	{
+		"offset": 150858,
+		"max_len": 48,
+		"original": "while completely concealing her point of access!",
+		"translation": "while completely concealing her point of access!"
+	},
+	{
+		"offset": 150907,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 150922,
+		"max_len": 53,
+		"original": "There's only one explanation, then... You're with the",
+		"translation": "There's only one explanation, then... You're with the"
+	},
+	{
+		"offset": 150976,
+		"max_len": 34,
+		"original": "hijackers—a member of Ouroboros!",
+		"translation": "hijackers—a member of Ouroboros!"
+	},
+	{
+		"offset": 151011,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 151027,
+		"max_len": 30,
+		"original": "Bah. 'Bout time you showed up.",
+		"translation": "Bah. 'Bout time you showed up."
+	},
+	{
+		"offset": 151058,
+		"max_len": 14,
+		"original": "<#E_M#M_2#B_0>",
+		"translation": "<#E_M#M_2#B_0>"
+	},
+	{
+		"offset": 151073,
+		"max_len": 45,
+		"original": "And it's Spri-GGAN! With an 'N'! I'm not some",
+		"translation": "And it's Spri-GGAN! With an 'N'! I'm not some"
+	},
+	{
+		"offset": 151119,
+		"max_len": 46,
+		"original": "sugary stick that gets chewed up and spat out!",
+		"translation": "sugary stick that gets chewed up and spat out!"
+	},
+	{
+		"offset": 151166,
+		"max_len": 23,
+		"original": "#E[998[autoE8]]#M_2#B_0",
+		"translation": "#E[998[autoE8]]#M_2#B_0"
+	},
+	{
+		"offset": 151190,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 151203,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 151216,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 151229,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 151242,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 151255,
+		"max_len": 23,
+		"original": "#E[998[autoE8]]#M_2#B_0",
+		"translation": "#E[998[autoE8]]#M_2#B_0"
+	},
+	{
+		"offset": 151279,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 151292,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 151307,
+		"max_len": 54,
+		"original": "<C1>Whaaat? Be SO for real, dude. 'Spriggum' is, like,",
+		"translation": "<C1>Whaaat? Be SO for real, dude. 'Spriggum' is, like,"
+	},
+	{
+		"offset": 151362,
+		"max_len": 20,
+		"original": "next-level adorable.",
+		"translation": "next-level adorable."
+	},
+	{
+		"offset": 151383,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 151398,
+		"max_len": 57,
+		"original": "<C1>Circling back, though: why y'all gotta be so toxic to",
+		"translation": "<C1>Circling back, though: why y'all gotta be so toxic to"
+	},
+	{
+		"offset": 151456,
+		"max_len": 55,
+		"original": "Balebro? I mean, yeah, he's basic, but he's tryin' with",
+		"translation": "Balebro? I mean, yeah, he's basic, but he's tryin' with"
+	},
+	{
+		"offset": 151512,
+		"max_len": 14,
+		"original": "what he's got.",
+		"translation": "what he's got."
+	},
+	{
+		"offset": 151527,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 151542,
+		"max_len": 54,
+		"original": "<C1>Well, whatevs! Guess I've just gotta get this hype",
+		"translation": "<C1>Well, whatevs! Guess I've just gotta get this hype"
+	},
+	{
+		"offset": 151597,
+		"max_len": 25,
+		"original": "train started myself! ♪",
+		"translation": "train started myself! ♪"
+	},
+	{
+		"offset": 151623,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 151638,
+		"max_len": 45,
+		"original": "<C1><S4>LET'S GOOO! <C6>Bias☆Confirmed</C>!",
+		"translation": "<C1><S4>LET'S GOOO! <C6>Bias☆Confirmed</C>!"
+	},
+	{
+		"offset": 151684,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 151697,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 151731,
+		"max_len": 22,
+		"original": "<#L_7#G[4]#M_2#B_0><K>",
+		"translation": "<#L_7#G[4]#M_2#B_0><K>"
+	},
+	{
+		"offset": 151754,
+		"max_len": 31,
+		"original": "S-Something feels different...!",
+		"translation": "S-Something feels different...!"
+	},
+	{
+		"offset": 151786,
+		"max_len": 17,
+		"original": "<#E_6#M_2#B_0><K>",
+		"translation": "<#E_6#M_2#B_0><K>"
+	},
+	{
+		"offset": 151804,
+		"max_len": 45,
+		"original": "Its spiritual pressure has risen drastically!",
+		"translation": "Its spiritual pressure has risen drastically!"
+	},
+	{
+		"offset": 151850,
+		"max_len": 23,
+		"original": "<#L_7#G[4]#M_2#B_0><KR>",
+		"translation": "<#L_7#G[4]#M_2#B_0><KR>"
+	},
+	{
+		"offset": 151874,
+		"max_len": 25,
+		"original": "Huh?! How'd that happen?!",
+		"translation": "Huh?! How'd that happen?!"
+	},
+	{
+		"offset": 151900,
+		"max_len": 22,
+		"original": "<#L_7#G[4]#M_2#B_0><K>",
+		"translation": "<#L_7#G[4]#M_2#B_0><K>"
+	},
+	{
+		"offset": 151923,
+		"max_len": 51,
+		"original": "The system wasn't tampered with... Was it her words",
+		"translation": "The system wasn't tampered with... Was it her words"
+	},
+	{
+		"offset": 151975,
+		"max_len": 19,
+		"original": "alone that did it?!",
+		"translation": "alone that did it?!"
+	},
+	{
+		"offset": 151995,
+		"max_len": 12,
+		"original": "#E_6#M_2#B_0",
+		"translation": "#E_6#M_2#B_0"
+	},
+	{
+		"offset": 152008,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 152023,
+		"max_len": 51,
+		"original": "Our hand is forced. Be wary of her voice, everyone!",
+		"translation": "Our hand is forced. Be wary of her voice, everyone!"
+	},
+	{
+		"offset": 152075,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 152090,
+		"max_len": 53,
+		"original": "It's likely some form of supernatural ability, rather",
+		"translation": "It's likely some form of supernatural ability, rather"
+	},
+	{
+		"offset": 152144,
+		"max_len": 31,
+		"original": "than just a simple enhancement!",
+		"translation": "than just a simple enhancement!"
+	},
+	{
+		"offset": 152176,
+		"max_len": 18,
+		"original": "<#E_6#M_2#B_0><KR>",
+		"translation": "<#E_6#M_2#B_0><KR>"
+	},
+	{
+		"offset": 152195,
+		"max_len": 42,
+		"original": "Right! I'll keep safe and provide support!",
+		"translation": "Right! I'll keep safe and provide support!"
+	},
+	{
+		"offset": 152238,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 152253,
+		"max_len": 45,
+		"original": "Tch... Yuk it up from on high while you still",
+		"translation": "Tch... Yuk it up from on high while you still"
+	},
+	{
+		"offset": 152299,
+		"max_len": 10,
+		"original": "can, lady!",
+		"translation": "can, lady!"
+	},
+	{
+		"offset": 152310,
+		"max_len": 19,
+		"original": "<#L_0#G[3]#M_2#B_0>",
+		"translation": "<#L_0#G[3]#M_2#B_0>"
+	},
+	{
+		"offset": 152330,
+		"max_len": 50,
+		"original": "I dunno where you are in the food chain, but we're",
+		"translation": "I dunno where you are in the food chain, but we're"
+	},
+	{
+		"offset": 152381,
+		"max_len": 50,
+		"original": "gonna make you show your true colors, mystery gal!",
+		"translation": "gonna make you show your true colors, mystery gal!"
+	},
+	{
+		"offset": 152432,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 152447,
+		"max_len": 31,
+		"original": "<C1>Snrk! Cope harder, Unc. ♪",
+		"translation": "<C1>Snrk! Cope harder, Unc. ♪"
+	},
+	{
+		"offset": 152479,
+		"max_len": 48,
+		"original": "Now let's get this bread, Bangin'☆Balebro! ❤",
+		"translation": "Now let's get this bread, Bangin'☆Balebro! ❤"
+	},
+	{
+		"offset": 152528,
+		"max_len": 15,
+		"original": "AniEvBtlAttack7",
+		"translation": "AniEvBtlAttack7"
+	},
+	{
+		"offset": 152544,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 152570,
+		"max_len": 16,
+		"original": "btl_SB_02G_01_00",
+		"translation": "btl_SB_02G_01_00"
+	},
+	{
+		"offset": 152597,
+		"max_len": 18,
+		"original": "event/ev3grim__022",
+		"translation": "event/ev3grim__022"
+	},
+	{
+		"offset": 152616,
+		"max_len": 18,
+		"original": "battle/cr0000_30_3",
+		"translation": "battle/cr0000_30_3"
+	},
+	{
+		"offset": 152635,
+		"max_len": 16,
+		"original": "event/evcetc_044",
+		"translation": "event/evcetc_044"
+	},
+	{
+		"offset": 152652,
+		"max_len": 16,
+		"original": "event/evcetc_045",
+		"translation": "event/evcetc_045"
+	},
+	{
+		"offset": 152682,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 152698,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 152707,
+		"max_len": 14,
+		"original": "DroneEffectOff",
+		"translation": "DroneEffectOff"
+	},
+	{
+		"offset": 152722,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 152735,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 152748,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 152761,
+		"max_len": 12,
+		"original": "AniEvBtlWeak",
+		"translation": "AniEvBtlWeak"
+	},
+	{
+		"offset": 152774,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 152875,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 152976,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 152989,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 153003,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 153017,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 153031,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 153075,
+		"max_len": 18,
+		"original": "<#E_6#M_2#B_0><KR>",
+		"translation": "<#E_6#M_2#B_0><KR>"
+	},
+	{
+		"offset": 153094,
+		"max_len": 33,
+		"original": "*pant* *pant* Target neutralized!",
+		"translation": "*pant* *pant* Target neutralized!"
+	},
+	{
+		"offset": 153128,
+		"max_len": 17,
+		"original": "<#E_6#M_2#B_0><K>",
+		"translation": "<#E_6#M_2#B_0><K>"
+	},
+	{
+		"offset": 153146,
+		"max_len": 31,
+		"original": "H-How do you like them apples?!",
+		"translation": "H-How do you like them apples?!"
+	},
+	{
+		"offset": 153178,
+		"max_len": 19,
+		"original": "<#L_0#G[3]#M_2#B_0>",
+		"translation": "<#L_0#G[3]#M_2#B_0>"
+	},
+	{
+		"offset": 153198,
+		"max_len": 22,
+		"original": "Got her—right there!",
+		"translation": "Got her—right there!"
+	},
+	{
+		"offset": 153221,
+		"max_len": 15,
+		"original": "AniEvCraft03_04",
+		"translation": "AniEvCraft03_04"
+	},
+	{
+		"offset": 153237,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 153250,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153263,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153276,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153289,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153302,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153315,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153328,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153341,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153354,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 153367,
+		"max_len": 14,
+		"original": "#L[0,]#M_0#B_0",
+		"translation": "#L[0,]#M_0#B_0"
+	},
+	{
+		"offset": 153382,
+		"max_len": 12,
+		"original": "AniEvOdoroki",
+		"translation": "AniEvOdoroki"
+	},
+	{
+		"offset": 153395,
+		"max_len": 5,
+		"original": "Voice",
+		"translation": "Voice"
+	},
+	{
+		"offset": 153401,
+		"max_len": 19,
+		"original": "<#L_7#G[4]#M_2#B_0>",
+		"translation": "<#L_7#G[4]#M_2#B_0>"
+	},
+	{
+		"offset": 153421,
+		"max_len": 22,
+		"original": "<C1>Wh-Whoa! Time out!",
+		"translation": "<C1>Wh-Whoa! Time out!"
+	},
+	{
+		"offset": 153445,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_A",
+		"translation": "TestMonitorEffectMekakushi_A"
+	},
+	{
+		"offset": 153474,
+		"max_len": 13,
+		"original": "DroneEffectOn",
+		"translation": "DroneEffectOn"
+	},
+	{
+		"offset": 153488,
+		"max_len": 15,
+		"original": "AniEvOdorokiEnd",
+		"translation": "AniEvOdorokiEnd"
+	},
+	{
+		"offset": 153504,
+		"max_len": 17,
+		"original": "<#E_E#M_2#B_0><K>",
+		"translation": "<#E_E#M_2#B_0><K>"
+	},
+	{
+		"offset": 153522,
+		"max_len": 50,
+		"original": "Is that...an orbal drone with a monitor attached?!",
+		"translation": "Is that...an orbal drone with a monitor attached?!"
+	},
+	{
+		"offset": 153573,
+		"max_len": 18,
+		"original": "<#E_2#M_2#B_0><KR>",
+		"translation": "<#E_2#M_2#B_0><KR>"
+	},
+	{
+		"offset": 153592,
+		"max_len": 47,
+		"original": "A combat model, most likely—one equipped with",
+		"translation": "A combat model, most likely—one equipped with"
+	},
+	{
+		"offset": 153640,
+		"max_len": 32,
+		"original": "special amplification functions!",
+		"translation": "special amplification functions!"
+	},
+	{
+		"offset": 153673,
+		"max_len": 14,
+		"original": "#L[1,]#M_0#B_0",
+		"translation": "#L[1,]#M_0#B_0"
+	},
+	{
+		"offset": 153688,
+		"max_len": 13,
+		"original": "AniEvYareyare",
+		"translation": "AniEvYareyare"
+	},
+	{
+		"offset": 153702,
+		"max_len": 11,
+		"original": "Mystery Gal",
+		"translation": "Mystery Gal"
+	},
+	{
+		"offset": 153714,
+		"max_len": 29,
+		"original": "<#E[9#180w8[autoE8]]#M_2#B_0>",
+		"translation": "<#E[9#180w8[autoE8]]#M_2#B_0>"
+	},
+	{
+		"offset": 153744,
+		"max_len": 53,
+		"original": "<C1>Ugh, what's your damage? A girl can't do a little",
+		"translation": "<C1>Ugh, what's your damage? A girl can't do a little"
+	},
+	{
+		"offset": 153798,
+		"max_len": 20,
+		"original": "violence as a treat?",
+		"translation": "violence as a treat?"
+	},
+	{
+		"offset": 153819,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 153835,
+		"max_len": 57,
+		"original": "<C1>I was just trying to do some vibemaxxing for my video",
+		"translation": "<C1>I was just trying to do some vibemaxxing for my video"
+	},
+	{
+		"offset": 153893,
+		"max_len": 46,
+		"original": "recording! Like, opps read the room challenge.",
+		"translation": "recording! Like, opps read the room challenge."
+	},
+	{
+		"offset": 153940,
+		"max_len": 12,
+		"original": "#E_M#M_2#B_0",
+		"translation": "#E_M#M_2#B_0"
+	},
+	{
+		"offset": 153953,
+		"max_len": 14,
+		"original": "AniEvMaenomeri",
+		"translation": "AniEvMaenomeri"
+	},
+	{
+		"offset": 153968,
+		"max_len": 14,
+		"original": "#L[6,]#M_0#B_0",
+		"translation": "#L[6,]#M_0#B_0"
+	},
+	{
+		"offset": 153983,
+		"max_len": 17,
+		"original": "AniEvMaenomeriEnd",
+		"translation": "AniEvMaenomeriEnd"
+	},
+	{
+		"offset": 154001,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 154017,
+		"max_len": 47,
+		"original": "<C1>Also? Touching a streamer is a MAJOR no-go!",
+		"translation": "<C1>Also? Touching a streamer is a MAJOR no-go!"
+	},
+	{
+		"offset": 154065,
+		"max_len": 47,
+		"original": "What, your common sense dip out on you already,",
+		"translation": "What, your common sense dip out on you already,"
+	},
+	{
+		"offset": 154113,
+		"max_len": 6,
+		"original": "U N C?",
+		"translation": "U N C?"
+	},
+	{
+		"offset": 154120,
+		"max_len": 12,
+		"original": "#E_K#M_2#B_0",
+		"translation": "#E_K#M_2#B_0"
+	},
+	{
+		"offset": 154133,
+		"max_len": 10,
+		"original": "AniEv00400",
+		"translation": "AniEv00400"
+	},
+	{
+		"offset": 154144,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 154245,
+		"max_len": 12,
+		"original": "#E_K#M_2#B_0",
+		"translation": "#E_K#M_2#B_0"
+	},
+	{
+		"offset": 154258,
+		"max_len": 12,
+		"original": "#E_N#M_2#B_0",
+		"translation": "#E_N#M_2#B_0"
+	},
+	{
+		"offset": 154271,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154284,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154297,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154310,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154323,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154336,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154349,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154362,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 154375,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 154383,
+		"max_len": 19,
+		"original": "<#L_7#G[4]#M_2#B_0>",
+		"translation": "<#L_7#G[4]#M_2#B_0>"
+	},
+	{
+		"offset": 154403,
+		"max_len": 51,
+		"original": "Would you give that word a rest, already?! And just",
+		"translation": "Would you give that word a rest, already?! And just"
+	},
+	{
+		"offset": 154455,
+		"max_len": 36,
+		"original": "when did this turn into my fault...?",
+		"translation": "when did this turn into my fault...?"
+	},
+	{
+		"offset": 154492,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 154507,
+		"max_len": 25,
+		"original": "D-Don't dwell on it, Van!",
+		"translation": "D-Don't dwell on it, Van!"
+	},
+	{
+		"offset": 154533,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 154548,
+		"max_len": 49,
+		"original": "(Old fart jokes aside, it sounds like she's being",
+		"translation": "(Old fart jokes aside, it sounds like she's being"
+	},
+	{
+		"offset": 154598,
+		"max_len": 23,
+		"original": "straight with us here.)",
+		"translation": "straight with us here.)"
+	},
+	{
+		"offset": 154622,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 154637,
+		"max_len": 50,
+		"original": "(She talks like your typical trend-chasing teen...",
+		"translation": "(She talks like your typical trend-chasing teen..."
+	},
+	{
+		"offset": 154688,
+		"max_len": 41,
+		"original": "Could she really be the same as them...?)",
+		"translation": "Could she really be the same as them...?)"
+	},
+	{
+		"offset": 154730,
+		"max_len": 19,
+		"original": "sound.PortraitSound",
+		"translation": "sound.PortraitSound"
+	},
+	{
+		"offset": 154750,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 154763,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 154776,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 154789,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 154802,
+		"max_len": 19,
+		"original": "sound.PortraitSound",
+		"translation": "sound.PortraitSound"
+	},
+	{
+		"offset": 154822,
+		"max_len": 18,
+		"original": "AniEvCraft02_2Loop",
+		"translation": "AniEvCraft02_2Loop"
+	},
+	{
+		"offset": 154841,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 154856,
+		"max_len": 51,
+		"original": "That's enough, whoever you are! We weren't the ones",
+		"translation": "That's enough, whoever you are! We weren't the ones"
+	},
+	{
+		"offset": 154908,
+		"max_len": 22,
+		"original": "who picked this fight!",
+		"translation": "who picked this fight!"
+	},
+	{
+		"offset": 154931,
+		"max_len": 10,
+		"original": "AniEv31000",
+		"translation": "AniEv31000"
+	},
+	{
+		"offset": 154942,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 154958,
+		"max_len": 54,
+		"original": "This may be virtual reality, but it still synchronizes",
+		"translation": "This may be virtual reality, but it still synchronizes"
+	},
+	{
+		"offset": 155013,
+		"max_len": 25,
+		"original": "with our physical bodies.",
+		"translation": "with our physical bodies."
+	},
+	{
+		"offset": 155039,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 155054,
+		"max_len": 55,
+		"original": "In that context, launching a one-sided assault as if it",
+		"translation": "In that context, launching a one-sided assault as if it"
+	},
+	{
+		"offset": 155110,
+		"max_len": 44,
+		"original": "were only a game is rather unscrupulous, no?",
+		"translation": "were only a game is rather unscrupulous, no?"
+	},
+	{
+		"offset": 155155,
+		"max_len": 14,
+		"original": "#L[1,]#M_0#B_0",
+		"translation": "#L[1,]#M_0#B_0"
+	},
+	{
+		"offset": 155170,
+		"max_len": 10,
+		"original": "AniEvSianF",
+		"translation": "AniEvSianF"
+	},
+	{
+		"offset": 155181,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 155197,
+		"max_len": 30,
+		"original": "<C1>Mm, yeah, ya got me there.",
+		"translation": "<C1>Mm, yeah, ya got me there."
+	},
+	{
+		"offset": 155228,
+		"max_len": 16,
+		"original": "AniEvSianFTeburi",
+		"translation": "AniEvSianFTeburi"
+	},
+	{
+		"offset": 155245,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 155260,
+		"max_len": 50,
+		"original": "<C1>The thing is, though, I'm also doing this as a",
+		"translation": "<C1>The thing is, though, I'm also doing this as a"
+	},
+	{
+		"offset": 155311,
+		"max_len": 27,
+		"original": "part-time gig for the prof.",
+		"translation": "part-time gig for the prof."
+	},
+	{
+		"offset": 155339,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 155354,
+		"max_len": 57,
+		"original": "<C1>So giving guardians like Balebro gigachad glow-ups is",
+		"translation": "<C1>So giving guardians like Balebro gigachad glow-ups is"
+	},
+	{
+		"offset": 155412,
+		"max_len": 15,
+		"original": "kiiinda my job.",
+		"translation": "kiiinda my job."
+	},
+	{
+		"offset": 155428,
+		"max_len": 13,
+		"original": "AniEvSianFEnd",
+		"translation": "AniEvSianFEnd"
+	},
+	{
+		"offset": 155442,
+		"max_len": 14,
+		"original": "#L[2,]#M_0#B_0",
+		"translation": "#L[2,]#M_0#B_0"
+	},
+	{
+		"offset": 155457,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 155470,
+		"max_len": 31,
+		"original": "<#E[111111110[autoE0]]#M_0#B_0>",
+		"translation": "<#E[111111110[autoE0]]#M_0#B_0>"
+	},
+	{
+		"offset": 155502,
+		"max_len": 62,
+		"original": "<C1>Newayz, I was only sliding in to say hi, so let's all just",
+		"translation": "<C1>Newayz, I was only sliding in to say hi, so let's all just"
+	},
+	{
+		"offset": 155565,
+		"max_len": 28,
+		"original": "be chill about it, 'kay? ❤",
+		"translation": "be chill about it, 'kay? ❤"
+	},
+	{
+		"offset": 155594,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 155610,
+		"max_len": 50,
+		"original": "<C1>This Grim Garten here is a game board. One the",
+		"translation": "<C1>This Grim Garten here is a game board. One the"
+	},
+	{
+		"offset": 155661,
+		"max_len": 35,
+		"original": "prof's giving a rave-worthy revamp.",
+		"translation": "prof's giving a rave-worthy revamp."
+	},
+	{
+		"offset": 155697,
+		"max_len": 16,
+		"original": "AniEvTekosiRyote",
+		"translation": "AniEvTekosiRyote"
+	},
+	{
+		"offset": 155714,
+		"max_len": 14,
+		"original": "#L[4,]#M_0#B_0",
+		"translation": "#L[4,]#M_0#B_0"
+	},
+	{
+		"offset": 155729,
+		"max_len": 20,
+		"original": "<#L[0]#G[3]#M_0#B_0>",
+		"translation": "<#L[0]#G[3]#M_0#B_0>"
+	},
+	{
+		"offset": 155750,
+		"max_len": 57,
+		"original": "<C1>Question is: which one of us is gonna catch that dub?",
+		"translation": "<C1>Question is: which one of us is gonna catch that dub?"
+	},
+	{
+		"offset": 155808,
+		"max_len": 43,
+		"original": "Ouroboros' backstage crew? Or you guys? ♪",
+		"translation": "Ouroboros' backstage crew? Or you guys? ♪"
+	},
+	{
+		"offset": 155852,
+		"max_len": 10,
+		"original": "AniEv00405",
+		"translation": "AniEv00405"
+	},
+	{
+		"offset": 155863,
+		"max_len": 80,
+		"original": "#E[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 155944,
+		"max_len": 24,
+		"original": "#L[0]#l[0]#G[3]#g[3]#B_0",
+		"translation": "#L[0]#l[0]#G[3]#g[3]#B_0"
+	},
+	{
+		"offset": 155969,
+		"max_len": 13,
+		"original": "AniEv00405End",
+		"translation": "AniEv00405End"
+	},
+	{
+		"offset": 155983,
+		"max_len": 19,
+		"original": "AniEvTekosiRyoteEnd",
+		"translation": "AniEvTekosiRyoteEnd"
+	},
+	{
+		"offset": 156003,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 156021,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 156034,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 156052,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 156070,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 156088,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 156101,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 156119,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 156132,
+		"max_len": 17,
+		"original": "#L_7#G[1]#M_2#B_0",
+		"translation": "#L_7#G[1]#M_2#B_0"
+	},
+	{
+		"offset": 156150,
+		"max_len": 17,
+		"original": "<#E_6#M_2#B_0><K>",
+		"translation": "<#E_6#M_2#B_0><K>"
+	},
+	{
+		"offset": 156168,
+		"max_len": 16,
+		"original": "W-Wait, damn it!",
+		"translation": "W-Wait, damn it!"
+	},
+	{
+		"offset": 156185,
+		"max_len": 10,
+		"original": "AniEv00415",
+		"translation": "AniEv00415"
+	},
+	{
+		"offset": 156196,
+		"max_len": 100,
+		"original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+		"translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]"
+	},
+	{
+		"offset": 156297,
+		"max_len": 20,
+		"original": "#L[2,]#G[2,]#M_0#B_0",
+		"translation": "#L[2,]#G[2,]#M_0#B_0"
+	},
+	{
+		"offset": 156318,
+		"max_len": 15,
+		"original": "<#E[5]#M_0#B_0>",
+		"translation": "<#E[5]#M_0#B_0>"
+	},
+	{
+		"offset": 156334,
+		"max_len": 46,
+		"original": "<C1>Laters, fam! Stay tuned for next time! ☆",
+		"translation": "<C1>Laters, fam! Stay tuned for next time! ☆"
+	},
+	{
+		"offset": 156381,
+		"max_len": 12,
+		"original": "System Voice",
+		"translation": "System Voice"
+	},
+	{
+		"offset": 156394,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 156409,
+		"max_len": 50,
+		"original": "<C1>Grim Garten, Second Domain: Limited liberation",
+		"translation": "<C1>Grim Garten, Second Domain: Limited liberation"
+	},
+	{
+		"offset": 156460,
+		"max_len": 8,
+		"original": "secured.",
+		"translation": "secured."
+	},
+	{
+		"offset": 156470,
+		"max_len": 15,
+		"original": "sound.StopEnvSe",
+		"translation": "sound.StopEnvSe"
+	},
+	{
+		"offset": 156486,
+		"max_len": 20,
+		"original": "sound.EventSkipSound",
+		"translation": "sound.EventSkipSound"
+	},
+	{
+		"offset": 156519,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 156532,
+		"max_len": 5,
+		"original": "JawA2",
+		"translation": "JawA2"
+	},
+	{
+		"offset": 156538,
+		"max_len": 12,
+		"original": "LeftWeaponA1",
+		"translation": "LeftWeaponA1"
+	},
+	{
+		"offset": 156551,
+		"max_len": 13,
+		"original": "RightWeaponA1",
+		"translation": "RightWeaponA1"
+	},
+	{
+		"offset": 156565,
+		"max_len": 15,
+		"original": "RightArmorA_Top",
+		"translation": "RightArmorA_Top"
+	},
+	{
+		"offset": 156581,
+		"max_len": 6,
+		"original": "Spine4",
+		"translation": "Spine4"
+	},
+	{
+		"offset": 156588,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 156602,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	}
+]

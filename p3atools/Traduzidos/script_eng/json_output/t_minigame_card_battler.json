@@ -1,0 +1,2366 @@
+{
+	"headers": [
+		{
+			"name": "CardData",
+			"schema": "Kai"
+		},
+		{
+			"name": "CardEffectText",
+			"schema": "Kai"
+		},
+		{
+			"name": "CardAttributeData",
+			"schema": "Kai"
+		},
+		{
+			"name": "AITypeList"
+		},
+		{
+			"name": "CardBattlerMessage",
+			"schema": "Kai"
+		},
+		{
+			"name": "ScoreCoefficient"
+		},
+		{
+			"name": "LogText",
+			"schema": "Kai"
+		}
+	],
+	"data": [
+		{
+			"name": "CardData",
+			"data": [
+				{
+					"id": 0,
+					"text": "Quebra-Terra",
+					"short1": 6,
+					"short2": 0,
+					"short3": 0,
+					"short4": 0
+				},
+				{
+					"id": 1,
+					"text": "Guarda de Terra",
+					"short1": 4,
+					"short2": 0,
+					"short3": 1,
+					"short4": 1
+				},
+				{
+					"id": 2,
+					"text": "Hidrocanhão",
+					"short1": 6,
+					"short2": 1,
+					"short3": 0,
+					"short4": 0
+				},
+				{
+					"id": 3,
+					"text": "Tear",
+					"short1": 4,
+					"short2": 1,
+					"short3": 1,
+					"short4": 2
+				},
+				{
+					"id": 4,
+					"text": "Fire Bolt",
+					"short1": 6,
+					"short2": 2,
+					"short3": 0,
+					"short4": 0
+				},
+				{
+					"id": 5,
+					"text": "Forte",
+					"short1": 4,
+					"short2": 2,
+					"short3": 1,
+					"short4": 3
+				},
+				{
+					"id": 6,
+					"text": "Spark Edge",
+					"short1": 6,
+					"short2": 3,
+					"short3": 0,
+					"short4": 0
+				},
+				{
+					"id": 7,
+					"text": "Refreshing Veil",
+					"short1": 4,
+					"short2": 3,
+					"short3": 1,
+					"short4": 4
+				},
+				{
+					"id": 8,
+					"text": "Chrono Drive",
+					"short1": 2,
+					"short2": 4,
+					"short3": 1,
+					"short4": 5
+				},
+				{
+					"id": 9,
+					"text": "Lost Mobius",
+					"short1": 2,
+					"short2": 5,
+					"short3": 1,
+					"short4": 6
+				},
+				{
+					"id": 10,
+					"text": "Crescent Eye",
+					"short1": 2,
+					"short2": 6,
+					"short3": 1,
+					"short4": 7
+				}
+			]
+		},
+		{
+			"name": "CardEffectText",
+			"data": [
+				{
+					"id": 0,
+					"text1": "[Attack Card: %s]",
+					"text2": "Deals two damage to the next player in the turn order."
+				},
+				{
+					"id": 1,
+					"text1": "[Special Effect Card: <I42>]",
+					"text2": "Halves field damage. Functions as an attack card on the first turn."
+				},
+				{
+					"id": 2,
+					"text1": "[Special Effect Card: <I43>]",
+					"text2": "Restores two life."
+				},
+				{
+					"id": 3,
+					"text1": "[Special Effect Card: <I44>]",
+					"text2": "Doubles field damage."
+				},
+				{
+					"id": 4,
+					"text1": "[Special Effect Card: <I45>]",
+					"text2": "Reverses the order of play and wards off damage."
+				},
+				{
+					"id": 5,
+					"text1": "[Special Effect Card: <I46>]",
+					"text2": "Negates damage and allows you to draw two cards."
+				},
+				{
+					"id": 6,
+					"text1": "[Special Effect Card: <I47>]",
+					"text2": "Negates damage to self, but deals two damage to all other players."
+				},
+				{
+					"id": 7,
+					"text1": "[Special Effect Card: <I48>]",
+					"text2": "Negates damage and allows you to exchange hands with a player of your choice."
+				}
+			]
+		},
+		{
+			"name": "CardAttributeData",
+			"data": [
+				{
+					"id": 0,
+					"text": "<I42>"
+				},
+				{
+					"id": 1,
+					"text": "<I43>"
+				},
+				{
+					"id": 2,
+					"text": "<I44>"
+				},
+				{
+					"id": 3,
+					"text": "<I45>"
+				},
+				{
+					"id": 4,
+					"text": "<I46>"
+				},
+				{
+					"id": 5,
+					"text": "<I47>"
+				},
+				{
+					"id": 6,
+					"text": "<I48>"
+				}
+			]
+		},
+		{
+			"name": "AITypeList",
+			"data": [
+				{
+					"data": "00 00 01 00"
+				},
+				{
+					"data": "0B 00 01 00"
+				},
+				{
+					"data": "09 00 02 00"
+				},
+				{
+					"data": "01 00 00 00"
+				},
+				{
+					"data": "11 00 01 00"
+				},
+				{
+					"data": "12 00 02 00"
+				},
+				{
+					"data": "0A 00 00 00"
+				},
+				{
+					"data": "04 00 02 00"
+				},
+				{
+					"data": "02 00 00 00"
+				},
+				{
+					"data": "03 00 00 00"
+				},
+				{
+					"data": "06 00 02 00"
+				},
+				{
+					"data": "13 00 01 00"
+				},
+				{
+					"data": "08 00 00 00"
+				},
+				{
+					"data": "3F 00 01 00"
+				},
+				{
+					"data": "0C 00 02 00"
+				},
+				{
+					"data": "97 00 00 00"
+				},
+				{
+					"data": "98 00 02 00"
+				}
+			]
+		},
+		{
+			"name": "CardBattlerMessage",
+			"data": [
+				{
+					"uint1": 0,
+					"uint2": 0,
+					"text": "Certo. Que os jogos comecem.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 1,
+					"text": "Vamos, vamos acabar logo com isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 2,
+					"text": "Isso vai resolver!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 3,
+					"text": "Vou com esta aqui!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 4,
+					"text": "Que tal isto?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 5,
+					"text": "Prove da minha fúria!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 6,
+					"text": "Opa. Que pena pra você.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 8,
+					"text": "Ah, é assim que vai ser?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 9,
+					"text": "Que situação difícil...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 10,
+					"text": "Ora, seu...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 11,
+					"text": "Aaah! Você me pegou.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 13,
+					"text": "E é assim que se faz.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 0,
+					"uint2": 12,
+					"text": "Droga. Vamos de novo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 0,
+					"text": "Podemos começar?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 1,
+					"text": "Hmm... O que você está tramando?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 2,
+					"text": "Vou usar isto.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 3,
+					"text": "Esta aqui!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 4,
+					"text": "A vantagem é minha.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 5,
+					"text": "Vou te derrubar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 6,
+					"text": "Que tal uma troca?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 8,
+					"text": "Então essa é sua jogada?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 9,
+					"text": "Isto... pode ser difícil.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 10,
+					"text": "Como se atreve!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 11,
+					"text": "*suspiro* Lamentável.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 13,
+					"text": "Hehe. Uma vitória completa.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11,
+					"uint2": 12,
+					"text": "Se não se importa, vamos ter uma revanche.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 0,
+					"text": "Muito bem. Vamos começar.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 1,
+					"text": "Qual é a sua jogada...?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 2,
+					"text": "Aqui vou eu.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 3,
+					"text": "Isso deve servir.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 4,
+					"text": "Não ligue pra mim.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 5,
+					"text": "Isso pode doer um pouco.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 6,
+					"text": "Vamos dar uma olhada na sua mão.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 8,
+					"text": "Entendi qual é a sua.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 9,
+					"text": "Estou numa enrascada.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 10,
+					"text": "Bem jogado.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 11,
+					"text": "Bem, estou fora do jogo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 13,
+					"text": "Heh. Tenho certeza que você vencerá na próxima.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 9,
+					"uint2": 12,
+					"text": "*suspiro* Suponho que a sorte não estava do meu lado.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 0,
+					"text": "Hehe. Pegue leve comigo, por favor.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 1,
+					"text": "Leve o tempo que precisar.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 2,
+					"text": "Vamos tentar esta!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 3,
+					"text": "Vou usar isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 4,
+					"text": "E aqui está meu trunfo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 5,
+					"text": "Lá vou eu!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 6,
+					"text": "Desculpe pelo que vou fazer.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 8,
+					"text": "É assim que é?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 9,
+					"text": "Oh... Oh, não...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 10,
+					"text": "Ahh! Minhas cartas...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 11,
+					"text": "Não...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 13,
+					"text": "Hehe. Não sei como consegui essa.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 1,
+					"uint2": 12,
+					"text": "*suspiro* Acho que é isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 0,
+					"text": "Ok. Posso jogar uma ou duas partidas.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 1,
+					"text": "Tem algo em mente?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 2,
+					"text": "Minha vez.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 3,
+					"text": "Isso vai servir.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 4,
+					"text": "Acho que vou usar isto!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 5,
+					"text": "Reze bastante!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 6,
+					"text": "Desculpe por isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 8,
+					"text": "Então esse é seu jogo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 9,
+					"text": "Agora me dei mal.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 10,
+					"text": "Maravilha...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 11,
+					"text": "Acho que acabou.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 13,
+					"text": "Heh. Sem ressentimentos, certo?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 17,
+					"uint2": 12,
+					"text": "Bem, isso foi decepcionante.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 0,
+					"text": "Quer começar?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 1,
+					"text": "Mudou de ideia?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 2,
+					"text": "Acho que isso vai servir!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 3,
+					"text": "Vou jogar esta!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 4,
+					"text": "Prepare-se para comprar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 5,
+					"text": "Sinta o gosto disto!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 6,
+					"text": "Vou pegar isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 8,
+					"text": "Ah, não, você não fez isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 9,
+					"text": "Ai, ai!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 10,
+					"text": "Minhas cartaaas!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 11,
+					"text": "Sem chance! Eu calculei mal?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 13,
+					"text": "Aposto que se sente bem bobo por me desafiar agora.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 18,
+					"uint2": 12,
+					"text": "Aff. Esse jogo é roubado!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 0,
+					"text": "Hehe. Estou pronta!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 1,
+					"text": "Hã? O que há de errado?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 2,
+					"text": "Esta aqui!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 3,
+					"text": "Isso vai servir!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 4,
+					"text": "Vou com esta!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 5,
+					"text": "Prepare-se!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 6,
+					"text": "Vamos trocar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 8,
+					"text": "Aff!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 9,
+					"text": "Isso pode ser ruim.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 10,
+					"text": "Ah, eu estava guardando essas!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 11,
+					"text": "Mas como...?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 13,
+					"text": "Devo esta vitória a Arusha!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 2,
+					"uint2": 12,
+					"text": "M-Mais um jogo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 0,
+					"text": "Vou acabar com você!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 1,
+					"text": "A qualquer momento neste século.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 2,
+					"text": "Vamos tentar isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 3,
+					"text": "Isso vai servir.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 4,
+					"text": "Você tá tão ferrado!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 5,
+					"text": "Uma fatia de dor para você!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 6,
+					"text": "Hora de uma troca.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 8,
+					"text": "Ah, agora começou!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 9,
+					"text": "Filho da mãe...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 10,
+					"text": "Você vai pagar por isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 11,
+					"text": "Isso é besteira!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 13,
+					"text": "Hah. Estou num nível só meu.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 3,
+					"uint2": 12,
+					"text": "Droga! Revanche, AGORA!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 0,
+					"text": "Podemos começar?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 1,
+					"text": "Algum problema?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 2,
+					"text": "Jogarei esta a seguir.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 3,
+					"text": "Talvez isto seja útil.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 4,
+					"text": "Vou recomeçar estas cartas.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 5,
+					"text": "Isso doeu?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 6,
+					"text": "Vamos trocar de mãos.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 8,
+					"text": "Não tenho resposta para isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 9,
+					"text": "Bem, então...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 10,
+					"text": "Isso pode ser problemático.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 11,
+					"text": "Que infelicidade.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 13,
+					"text": "Hehe. Eu sou vitoriosa.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 6,
+					"uint2": 12,
+					"text": "Hehe. Por que não jogamos de novo?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 0,
+					"text": "Muito bem. Vamos começar.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 1,
+					"text": "Tem algo em mente?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 2,
+					"text": "Este será meu próximo movimento.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 3,
+					"text": "Suponho que isto sirva.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 4,
+					"text": "Deixe-me comprar mais algumas.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 5,
+					"text": "Atacar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 6,
+					"text": "Por que não trocamos as mãos?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 8,
+					"text": "Posso estar em desvantagem.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 9,
+					"text": "Isto... é muito ruim.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 10,
+					"text": "Ahh!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 11,
+					"text": "Urgh. Acho que é isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 13,
+					"text": "Não é muito surpreendente.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 4,
+					"uint2": 12,
+					"text": "Podemos jogar de novo?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 0,
+					"text": "Ok. Vamos começar a partida.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 1,
+					"text": "Pare de enrolar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 2,
+					"text": "Aqui está minha próxima jogada.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 3,
+					"text": "Hora de usar esta aqui!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 4,
+					"text": "Compre!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 5,
+					"text": "Experimente isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 6,
+					"text": "Vou levar isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 8,
+					"text": "Poderia não fazer isso, valeu?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 9,
+					"text": "Nossa, que maldade!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 10,
+					"text": "Muita coragem, roubar de um ladrão!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 11,
+					"text": "Eu perdi? Não pode ser!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 13,
+					"text": "Mais fácil que tirar doce de criança.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 10,
+					"uint2": 12,
+					"text": "Aff. Vamos jogar de novo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 0,
+					"text": "Vamos ter uma partida justa.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 1,
+					"text": "Por favor, sem pressa.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 2,
+					"text": "Que tal isto?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 3,
+					"text": "Isto servirá muito bem.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 4,
+					"text": "Eu tenho a vantagem.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 5,
+					"text": "Armar cerco!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 6,
+					"text": "Vamos fazer uma troca.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 8,
+					"text": "Impressionante.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 9,
+					"text": "Bela jogada.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 10,
+					"text": "Oh? Nada mal.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 11,
+					"text": "Bem jogado.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 13,
+					"text": "Hehe. Vamos jogar de novo qualquer hora.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 19,
+					"uint2": 12,
+					"text": "Ah, nossa. Que derrota esmagadora.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 0,
+					"text": "Claro. Eu jogo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 1,
+					"text": "O que você está aprontando?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 2,
+					"text": "Isso deve funcionar.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 3,
+					"text": "Ok, vou fazer isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 4,
+					"text": "Vou comprar.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 5,
+					"text": "'Té. Aí vem.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 6,
+					"text": "Hora de uma troca.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 8,
+					"text": "Isso meio que dói.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 9,
+					"text": "Não está parecendo muito bom pra mim.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 10,
+					"text": "Hmph.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 11,
+					"text": "Bom. Estou fora.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 13,
+					"text": "Hã. Realmente ganhei essa.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 63,
+					"uint2": 12,
+					"text": "Ungh. Vamos de novo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 0,
+					"text": "Hora de arregaçar as mangas.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 1,
+					"text": "Hmm... Então qual é minha estratégia...?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 2,
+					"text": "Próxima!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 3,
+					"text": "Vou com esta aqui.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 4,
+					"text": "Um trunfo literal.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 5,
+					"text": "Prepare-se para o impacto!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 6,
+					"text": "Desculpe, mas vou pegar essas cartas.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 8,
+					"text": "Interessante.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 9,
+					"text": "Não gosto do rumo que isso está tomando.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 10,
+					"text": "Você leva jeito pra isso, não é?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 11,
+					"text": "Bem, caramba. Acho que é isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 13,
+					"text": "Haha. As coisas têm um jeito de dar certo pra mim.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 8,
+					"uint2": 12,
+					"text": "*suspiro* Tá brincando comigo?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 0,
+					"text": "Claro, vou dar uma chance.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 1,
+					"text": "E aí?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 2,
+					"text": "Talvez isso seja bom agora.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 3,
+					"text": "Vou jogar esta, eu acho!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 4,
+					"text": "Gostaria de saber se é a melhor hora para comprar.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 5,
+					"text": "Vou te cortar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 6,
+					"text": "Que tal trocarmos as mãos?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 8,
+					"text": "Ah, então é assim que estamos jogando?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 9,
+					"text": "Uff... Isso não está indo muito bem.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 10,
+					"text": "Boa.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 11,
+					"text": "Ah. Que droga.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 13,
+					"text": "Hehe. Isso foi tão divertido!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 12,
+					"uint2": 12,
+					"text": "Quero ir de novo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 0,
+					"text": "É. Tanto faz.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 1,
+					"text": "Não tenho o dia todo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 2,
+					"text": "Vamos ver se você gosta disso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 3,
+					"text": "Próxima!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 4,
+					"text": "Estas são minhas agora!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 5,
+					"text": "Coma isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 6,
+					"text": "Certo. Passe pra cá.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 8,
+					"text": "Tsc! É assim que estamos jogando, hein?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 9,
+					"text": "Vou te dar o troco por isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 10,
+					"text": "Droga, minha mão.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 11,
+					"text": "Você tá de sacanagem comigo agora?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 13,
+					"text": "Heh. Claro que ganhei.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 151,
+					"uint2": 12,
+					"text": "Aff. Melhor arranjar tempo para outra rodada.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 0,
+					"text": "Muito bem. Vamos nessa?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 1,
+					"text": "Vamos ver do que você é feito.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 2,
+					"text": "Vamos tentar isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 3,
+					"text": "Usarei esta a seguir.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 4,
+					"text": "Agora, não ligue para mim!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 5,
+					"text": "Isso pode doer um pouco.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 6,
+					"text": "Vamos dar uma olhada na sua mão.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 8,
+					"text": "Fascinante.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 9,
+					"text": "Movimento esperto.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 10,
+					"text": "Isso certamente poderia estar melhor.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 11,
+					"text": "*suspiro* Suponho que seja isso, então.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 13,
+					"text": "Heheh. Suponho que existam formas piores de passar o tempo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 152,
+					"uint2": 12,
+					"text": "Ah, céus. Que reviravolta infeliz do destino.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 1,
+					"text": "E então? Qual seu movimento?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 2,
+					"text": "Acho que vou jogar esta a seguir!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 3,
+					"text": "Isso deve servir!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 4,
+					"text": "Dê uma olhada nisso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 5,
+					"text": "Dê uma olhada nisso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 6,
+					"text": "Dê uma olhada nisso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 8,
+					"text": "Mal senti isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 9,
+					"text": "Isso não parece bom.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 10,
+					"text": "Ah, cara!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 11,
+					"text": "Gah!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 13,
+					"text": "Isso é o melhor que pode fazer?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 11912,
+					"uint2": 12,
+					"text": "Espero que tenha se divertido.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 1,
+					"text": "Apenas relaxe e descanse.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 2,
+					"text": "Vamos ver como você lida com isso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 3,
+					"text": "Que tal isto a seguir?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 4,
+					"text": "Esta aqui é meu trunfo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 5,
+					"text": "Esta aqui é meu trunfo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 6,
+					"text": "Esta aqui é meu trunfo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 8,
+					"text": "Estou apenas começando!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 9,
+					"text": "Tsc! Estou ferrado.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 10,
+					"text": "Oh? Estamos jogando pra valer, hein?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 11,
+					"text": "Ah, cara. Sem sorte nenhuma.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 13,
+					"text": "Victory Jack marca mais uma vitória.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 134,
+					"uint2": 12,
+					"text": "Não acredito que você conseguiu uma vitória. Nada mal.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 1,
+					"text": "Consigo ver as engrenagens girando na sua cabeça.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 2,
+					"text": "Aqui está minha próxima jogada.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 3,
+					"text": "Vou com esta.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 4,
+					"text": "Isso deve resolver!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 5,
+					"text": "Isso deve resolver!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 6,
+					"text": "Isso deve resolver!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 8,
+					"text": "Então essa é sua jogada?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 9,
+					"text": "Pode ser difícil virar este jogo.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 10,
+					"text": "Logo agora!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 11,
+					"text": "Ufa... Você é muito bom.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 13,
+					"text": "Você está longe de ter esperança de me vencer.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 135,
+					"uint2": 12,
+					"text": "A vitória é sua. Bom trabalho.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 1,
+					"text": "E então? Qual seu movimento?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 2,
+					"text": "Aqui vai!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 3,
+					"text": "Já sei, vou jogar esta!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 4,
+					"text": "Dê uma olhada nisso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 5,
+					"text": "Dê uma olhada nisso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 6,
+					"text": "Dê uma olhada nisso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 8,
+					"text": "Ainda não terminei!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 9,
+					"text": "S-Sem chance!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 10,
+					"text": "Mas o quê—?!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 11,
+					"text": "Gah!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 13,
+					"text": "Parece que venci esta!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 550,
+					"uint2": 12,
+					"text": "Ugh... Mais um jogo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 1,
+					"text": "Hehe. O que há de errado?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 2,
+					"text": "Vou escolher esta a seguir.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 3,
+					"text": "Isso vai resolver!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 4,
+					"text": "Tome isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 5,
+					"text": "Tome isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 6,
+					"text": "Tome isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 8,
+					"text": "Ainda não estou em apuros.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 9,
+					"text": "Pode ser difícil me recuperar disso.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 10,
+					"text": "De jeito nenhum!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 11,
+					"text": "Meus preciosos pontos de vida...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 13,
+					"text": "A vitória é minha.",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 551,
+					"uint2": 12,
+					"text": "Eu te pego na próxima!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 0,
+					"text": "Ebaaa! Vamos jogar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 1,
+					"text": "O que cê tá fazendo?",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 2,
+					"text": "Ooh, vou jogar isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 3,
+					"text": "Esta aqui!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 4,
+					"text": "Espero pegar umas cartas boas!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 5,
+					"text": "Vou usar isso!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 6,
+					"text": "Vamos trocar!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 8,
+					"text": "Isso não doeu nem um pouquinho!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 9,
+					"text": "Ai...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 10,
+					"text": "Minhas cartas...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 11,
+					"text": "Não... Eu perdi...",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 13,
+					"text": "Sério? Eu ganhei? Eba!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				},
+				{
+					"uint1": 116,
+					"uint2": 12,
+					"text": "Hnng. Quero jogar de novo!",
+					"uint3": 0,
+					"float": 0.800000011920929
+				}
+			]
+		},
+		{
+			"name": "ScoreCoefficient",
+			"data": [
+				{
+					"data": "00 00 01 00"
+				},
+				{
+					"data": "01 00 01 00"
+				}
+			]
+		},
+		{
+			"name": "LogText",
+			"data": [
+				{
+					"id": 0,
+					"text": "%s usa %s! Dano em campo: <c900>%d</C>."
+				},
+				{
+					"id": 1,
+					"text": "%s recupera <c099>dois</C> de Vida. %s:<c990>%d</C>"
+				},
+				{
+					"id": 2,
+					"text": "Todos os jogadores sofrem dois de dano."
+				},
+				{
+					"id": 3,
+					"text": "%s: <c990>%d</C>　%s: <c990>%d</C>　%s: <c990>%d</C>"
+				},
+				{
+					"id": 4,
+					"text": "%s e %s trocam de mãos."
+				},
+				{
+					"id": 5,
+					"text": "%s compra 2 cartas."
+				},
+				{
+					"id": 6,
+					"text": "%s sofre <c900>%d</C> de dano. %s: <c990>%d</C>"
+				}
+			]
+		}
+	]
+}

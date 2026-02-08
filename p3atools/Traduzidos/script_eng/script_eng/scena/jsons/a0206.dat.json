@@ -1,0 +1,1088 @@
+[
+	{
+		"offset": 656,
+		"max_len": 6,
+		"original": "\\]R}yA",
+		"translation": "\\]R}yA"
+	},
+	{
+		"offset": 10659,
+		"max_len": 3,
+		"original": "\"@<",
+		"translation": "\"@<"
+	},
+	{
+		"offset": 15305,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 15324,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 15344,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 15354,
+		"max_len": 34,
+		"original": "e因子モンスター部屋です",
+		"translation": "e因子モンスター部屋です"
+	},
+	{
+		"offset": 15398,
+		"max_len": 13,
+		"original": "a0204.TKFront",
+		"translation": "a0204.TKFront"
+	},
+	{
+		"offset": 15412,
+		"max_len": 11,
+		"original": "PutMonsters",
+		"translation": "PutMonsters"
+	},
+	{
+		"offset": 15431,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 15744,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 15755,
+		"max_len": 17,
+		"original": "a0204.MotionFront",
+		"translation": "a0204.MotionFront"
+	},
+	{
+		"offset": 15773,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 15784,
+		"max_len": 18,
+		"original": "teste de movimento",
+		"translation": "teste de movimento"
+	},
+	{
+		"offset": 15803,
+		"max_len": 28,
+		"original": "Anexar eixo local para teste",
+		"translation": "Anexar eixo local para teste"
+	},
+	{
+		"offset": 15832,
+		"max_len": 8,
+		"original": "Congelar",
+		"translation": "Congelar"
+	},
+	{
+		"offset": 15841,
+		"max_len": 18,
+		"original": "camuflagem furtiva",
+		"translation": "camuflagem furtiva"
+	},
+	{
+		"offset": 15861,
+		"max_len": 17,
+		"original": "AniAttachAxisMons",
+		"translation": "AniAttachAxisMons"
+	},
+	{
+		"offset": 15879,
+		"max_len": 7,
+		"original": "Standby",
+		"translation": "Standby"
+	},
+	{
+		"offset": 15887,
+		"max_len": 17,
+		"original": "Ação de standby",
+		"translation": "Ação de standby"
+	},
+	{
+		"offset": 15905,
+		"max_len": 5,
+		"original": "Andar",
+		"translation": "Andar"
+	},
+	{
+		"offset": 15911,
+		"max_len": 5,
+		"original": "Rodar",
+		"translation": "Rodar"
+	},
+	{
+		"offset": 15917,
+		"max_len": 16,
+		"original": "Virar à direita",
+		"translation": "Virar à direita"
+	},
+	{
+		"offset": 15934,
+		"max_len": 17,
+		"original": "Virar à esquerda",
+		"translation": "Virar à esquerda"
+	},
+	{
+		"offset": 15952,
+		"max_len": 4,
+		"original": "Dano",
+		"translation": "Dano"
+	},
+	{
+		"offset": 15957,
+		"max_len": 17,
+		"original": "Sendo arremessado",
+		"translation": "Sendo arremessado"
+	},
+	{
+		"offset": 15975,
+		"max_len": 36,
+		"original": "Levantando depois de ser arremessado",
+		"translation": "Levantando depois de ser arremessado"
+	},
+	{
+		"offset": 16012,
+		"max_len": 8,
+		"original": "Morrendo",
+		"translation": "Morrendo"
+	},
+	{
+		"offset": 16021,
+		"max_len": 19,
+		"original": "Dano de quase morte",
+		"translation": "Dano de quase morte"
+	},
+	{
+		"offset": 16041,
+		"max_len": 12,
+		"original": "Fim da morte",
+		"translation": "Fim da morte"
+	},
+	{
+		"offset": 16054,
+		"max_len": 10,
+		"original": "Conjurando",
+		"translation": "Conjurando"
+	},
+	{
+		"offset": 16065,
+		"max_len": 15,
+		"original": "Dano conjurando",
+		"translation": "Dano conjurando"
+	},
+	{
+		"offset": 16081,
+		"max_len": 4,
+		"original": "Arts",
+		"translation": "Arts"
+	},
+	{
+		"offset": 16086,
+		"max_len": 8,
+		"original": "Ataque 1",
+		"translation": "Ataque 1"
+	},
+	{
+		"offset": 16095,
+		"max_len": 8,
+		"original": "Ataque 2",
+		"translation": "Ataque 2"
+	},
+	{
+		"offset": 16104,
+		"max_len": 8,
+		"original": "Ataque 3",
+		"translation": "Ataque 3"
+	},
+	{
+		"offset": 16113,
+		"max_len": 8,
+		"original": "Ataque 4",
+		"translation": "Ataque 4"
+	},
+	{
+		"offset": 16122,
+		"max_len": 8,
+		"original": "Ataque 5",
+		"translation": "Ataque 5"
+	},
+	{
+		"offset": 16131,
+		"max_len": 8,
+		"original": "Ataque 6",
+		"translation": "Ataque 6"
+	},
+	{
+		"offset": 16140,
+		"max_len": 8,
+		"original": "Ataque 7",
+		"translation": "Ataque 7"
+	},
+	{
+		"offset": 16149,
+		"max_len": 8,
+		"original": "Ataque 8",
+		"translation": "Ataque 8"
+	},
+	{
+		"offset": 16158,
+		"max_len": 8,
+		"original": "Ataque 9",
+		"translation": "Ataque 9"
+	},
+	{
+		"offset": 16167,
+		"max_len": 8,
+		"original": "Cancelar",
+		"translation": "Cancelar"
+	},
+	{
+		"offset": 16177,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 16190,
+		"max_len": 18,
+		"original": "AniEvBtlWaitAction",
+		"translation": "AniEvBtlWaitAction"
+	},
+	{
+		"offset": 16209,
+		"max_len": 12,
+		"original": "AniEvBtlWalk",
+		"translation": "AniEvBtlWalk"
+	},
+	{
+		"offset": 16222,
+		"max_len": 11,
+		"original": "AniEvBtlRun",
+		"translation": "AniEvBtlRun"
+	},
+	{
+		"offset": 16234,
+		"max_len": 14,
+		"original": "AniEvBtlDamage",
+		"translation": "AniEvBtlDamage"
+	},
+	{
+		"offset": 16249,
+		"max_len": 15,
+		"original": "AniBtlKnockDown",
+		"translation": "AniBtlKnockDown"
+	},
+	{
+		"offset": 16265,
+		"max_len": 20,
+		"original": "AniEvBtlKnockDownEnd",
+		"translation": "AniEvBtlKnockDownEnd"
+	},
+	{
+		"offset": 16286,
+		"max_len": 17,
+		"original": "AniEvBtlWeakStart",
+		"translation": "AniEvBtlWeakStart"
+	},
+	{
+		"offset": 16304,
+		"max_len": 18,
+		"original": "AniEvBtlWeakDamage",
+		"translation": "AniEvBtlWeakDamage"
+	},
+	{
+		"offset": 16323,
+		"max_len": 15,
+		"original": "AniEvBtlWeakEnd",
+		"translation": "AniEvBtlWeakEnd"
+	},
+	{
+		"offset": 16339,
+		"max_len": 12,
+		"original": "AniEvBtlAria",
+		"translation": "AniEvBtlAria"
+	},
+	{
+		"offset": 16352,
+		"max_len": 18,
+		"original": "AniEvBtlAriaDamage",
+		"translation": "AniEvBtlAriaDamage"
+	},
+	{
+		"offset": 16371,
+		"max_len": 12,
+		"original": "AniEvBtlArts",
+		"translation": "AniEvBtlArts"
+	},
+	{
+		"offset": 16384,
+		"max_len": 15,
+		"original": "AniEvBtlAttack1",
+		"translation": "AniEvBtlAttack1"
+	},
+	{
+		"offset": 16400,
+		"max_len": 15,
+		"original": "AniEvBtlAttack2",
+		"translation": "AniEvBtlAttack2"
+	},
+	{
+		"offset": 16416,
+		"max_len": 15,
+		"original": "AniEvBtlAttack3",
+		"translation": "AniEvBtlAttack3"
+	},
+	{
+		"offset": 16432,
+		"max_len": 15,
+		"original": "AniEvBtlAttack4",
+		"translation": "AniEvBtlAttack4"
+	},
+	{
+		"offset": 16448,
+		"max_len": 15,
+		"original": "AniEvBtlAttack5",
+		"translation": "AniEvBtlAttack5"
+	},
+	{
+		"offset": 16464,
+		"max_len": 15,
+		"original": "AniEvBtlAttack6",
+		"translation": "AniEvBtlAttack6"
+	},
+	{
+		"offset": 16480,
+		"max_len": 15,
+		"original": "AniEvBtlAttack7",
+		"translation": "AniEvBtlAttack7"
+	},
+	{
+		"offset": 16496,
+		"max_len": 15,
+		"original": "AniEvBtlAttack8",
+		"translation": "AniEvBtlAttack8"
+	},
+	{
+		"offset": 16512,
+		"max_len": 15,
+		"original": "AniEvBtlAttack9",
+		"translation": "AniEvBtlAttack9"
+	},
+	{
+		"offset": 16528,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 16533,
+		"max_len": 11,
+		"original": "MotionFront",
+		"translation": "MotionFront"
+	},
+	{
+		"offset": 16545,
+		"max_len": 14,
+		"original": "MotionTestMenu",
+		"translation": "MotionTestMenu"
+	},
+	{
+		"offset": 16560,
+		"max_len": 11,
+		"original": "PutMonsters",
+		"translation": "PutMonsters"
+	},
+	{
+		"offset": 16572,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 16599,
+		"max_len": 7,
+		"original": "TKFront",
+		"translation": "TKFront"
+	},
+	{
+		"offset": 16861,
+		"max_len": 10,
+		"original": "putMonster",
+		"translation": "putMonster"
+	},
+	{
+		"offset": 16875,
+		"max_len": 7,
+		"original": "Standby",
+		"translation": "Standby"
+	},
+	{
+		"offset": 16883,
+		"max_len": 14,
+		"original": "Standby action",
+		"translation": "Standby action"
+	},
+	{
+		"offset": 16898,
+		"max_len": 4,
+		"original": "Walk",
+		"translation": "Walk"
+	},
+	{
+		"offset": 16903,
+		"max_len": 3,
+		"original": "Run",
+		"translation": "Run"
+	},
+	{
+		"offset": 16907,
+		"max_len": 10,
+		"original": "Turn right",
+		"translation": "Turn right"
+	},
+	{
+		"offset": 16918,
+		"max_len": 9,
+		"original": "Turn left",
+		"translation": "Turn left"
+	},
+	{
+		"offset": 16928,
+		"max_len": 6,
+		"original": "Damage",
+		"translation": "Damage"
+	},
+	{
+		"offset": 16935,
+		"max_len": 16,
+		"original": "Being blown away",
+		"translation": "Being blown away"
+	},
+	{
+		"offset": 16952,
+		"max_len": 33,
+		"original": "Getting up after being blown away",
+		"translation": "Getting up after being blown away"
+	},
+	{
+		"offset": 16986,
+		"max_len": 5,
+		"original": "Dying",
+		"translation": "Dying"
+	},
+	{
+		"offset": 16992,
+		"max_len": 17,
+		"original": "Near-death damage",
+		"translation": "Near-death damage"
+	},
+	{
+		"offset": 17010,
+		"max_len": 12,
+		"original": "End of dying",
+		"translation": "End of dying"
+	},
+	{
+		"offset": 17023,
+		"max_len": 7,
+		"original": "Casting",
+		"translation": "Casting"
+	},
+	{
+		"offset": 17031,
+		"max_len": 14,
+		"original": "Casting damage",
+		"translation": "Casting damage"
+	},
+	{
+		"offset": 17046,
+		"max_len": 4,
+		"original": "Arts",
+		"translation": "Arts"
+	},
+	{
+		"offset": 17051,
+		"max_len": 8,
+		"original": "Attack 1",
+		"translation": "Attack 1"
+	},
+	{
+		"offset": 17060,
+		"max_len": 8,
+		"original": "Attack 2",
+		"translation": "Attack 2"
+	},
+	{
+		"offset": 17069,
+		"max_len": 8,
+		"original": "Attack 3",
+		"translation": "Attack 3"
+	},
+	{
+		"offset": 17078,
+		"max_len": 8,
+		"original": "Attack 4",
+		"translation": "Attack 4"
+	},
+	{
+		"offset": 17087,
+		"max_len": 8,
+		"original": "Attack 5",
+		"translation": "Attack 5"
+	},
+	{
+		"offset": 17096,
+		"max_len": 8,
+		"original": "Attack 6",
+		"translation": "Attack 6"
+	},
+	{
+		"offset": 17105,
+		"max_len": 8,
+		"original": "Attack 7",
+		"translation": "Attack 7"
+	},
+	{
+		"offset": 17114,
+		"max_len": 8,
+		"original": "Attack 8",
+		"translation": "Attack 8"
+	},
+	{
+		"offset": 17123,
+		"max_len": 8,
+		"original": "Attack 9",
+		"translation": "Attack 9"
+	},
+	{
+		"offset": 17132,
+		"max_len": 6,
+		"original": "Cancel",
+		"translation": "Cancel"
+	},
+	{
+		"offset": 17139,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 17152,
+		"max_len": 18,
+		"original": "AniEvBtlWaitAction",
+		"translation": "AniEvBtlWaitAction"
+	},
+	{
+		"offset": 17171,
+		"max_len": 12,
+		"original": "AniEvBtlWalk",
+		"translation": "AniEvBtlWalk"
+	},
+	{
+		"offset": 17184,
+		"max_len": 11,
+		"original": "AniEvBtlRun",
+		"translation": "AniEvBtlRun"
+	},
+	{
+		"offset": 17196,
+		"max_len": 14,
+		"original": "AniEvBtlDamage",
+		"translation": "AniEvBtlDamage"
+	},
+	{
+		"offset": 17211,
+		"max_len": 15,
+		"original": "AniBtlKnockDown",
+		"translation": "AniBtlKnockDown"
+	},
+	{
+		"offset": 17227,
+		"max_len": 20,
+		"original": "AniEvBtlKnockDownEnd",
+		"translation": "AniEvBtlKnockDownEnd"
+	},
+	{
+		"offset": 17248,
+		"max_len": 17,
+		"original": "AniEvBtlWeakStart",
+		"translation": "AniEvBtlWeakStart"
+	},
+	{
+		"offset": 17266,
+		"max_len": 18,
+		"original": "AniEvBtlWeakDamage",
+		"translation": "AniEvBtlWeakDamage"
+	},
+	{
+		"offset": 17285,
+		"max_len": 15,
+		"original": "AniEvBtlWeakEnd",
+		"translation": "AniEvBtlWeakEnd"
+	},
+	{
+		"offset": 17301,
+		"max_len": 12,
+		"original": "AniEvBtlAria",
+		"translation": "AniEvBtlAria"
+	},
+	{
+		"offset": 17314,
+		"max_len": 18,
+		"original": "AniEvBtlAriaDamage",
+		"translation": "AniEvBtlAriaDamage"
+	},
+	{
+		"offset": 17333,
+		"max_len": 12,
+		"original": "AniEvBtlArts",
+		"translation": "AniEvBtlArts"
+	},
+	{
+		"offset": 17346,
+		"max_len": 15,
+		"original": "AniEvBtlAttack1",
+		"translation": "AniEvBtlAttack1"
+	},
+	{
+		"offset": 17362,
+		"max_len": 15,
+		"original": "AniEvBtlAttack2",
+		"translation": "AniEvBtlAttack2"
+	},
+	{
+		"offset": 17378,
+		"max_len": 15,
+		"original": "AniEvBtlAttack3",
+		"translation": "AniEvBtlAttack3"
+	},
+	{
+		"offset": 17394,
+		"max_len": 15,
+		"original": "AniEvBtlAttack4",
+		"translation": "AniEvBtlAttack4"
+	},
+	{
+		"offset": 17410,
+		"max_len": 15,
+		"original": "AniEvBtlAttack5",
+		"translation": "AniEvBtlAttack5"
+	},
+	{
+		"offset": 17426,
+		"max_len": 15,
+		"original": "AniEvBtlAttack6",
+		"translation": "AniEvBtlAttack6"
+	},
+	{
+		"offset": 17442,
+		"max_len": 15,
+		"original": "AniEvBtlAttack7",
+		"translation": "AniEvBtlAttack7"
+	},
+	{
+		"offset": 17458,
+		"max_len": 15,
+		"original": "AniEvBtlAttack8",
+		"translation": "AniEvBtlAttack8"
+	},
+	{
+		"offset": 17474,
+		"max_len": 15,
+		"original": "AniEvBtlAttack9",
+		"translation": "AniEvBtlAttack9"
+	},
+	{
+		"offset": 17490,
+		"max_len": 7,
+		"original": "Standby",
+		"translation": "Standby"
+	},
+	{
+		"offset": 17498,
+		"max_len": 14,
+		"original": "Standby action",
+		"translation": "Standby action"
+	},
+	{
+		"offset": 17513,
+		"max_len": 4,
+		"original": "Walk",
+		"translation": "Walk"
+	},
+	{
+		"offset": 17518,
+		"max_len": 3,
+		"original": "Run",
+		"translation": "Run"
+	},
+	{
+		"offset": 17522,
+		"max_len": 10,
+		"original": "Turn right",
+		"translation": "Turn right"
+	},
+	{
+		"offset": 17533,
+		"max_len": 9,
+		"original": "Turn left",
+		"translation": "Turn left"
+	},
+	{
+		"offset": 17543,
+		"max_len": 6,
+		"original": "Damage",
+		"translation": "Damage"
+	},
+	{
+		"offset": 17550,
+		"max_len": 16,
+		"original": "Being blown away",
+		"translation": "Being blown away"
+	},
+	{
+		"offset": 17567,
+		"max_len": 33,
+		"original": "Getting up after being blown away",
+		"translation": "Getting up after being blown away"
+	},
+	{
+		"offset": 17601,
+		"max_len": 5,
+		"original": "Dying",
+		"translation": "Dying"
+	},
+	{
+		"offset": 17607,
+		"max_len": 17,
+		"original": "Near-death damage",
+		"translation": "Near-death damage"
+	},
+	{
+		"offset": 17625,
+		"max_len": 12,
+		"original": "End of dying",
+		"translation": "End of dying"
+	},
+	{
+		"offset": 17638,
+		"max_len": 7,
+		"original": "Casting",
+		"translation": "Casting"
+	},
+	{
+		"offset": 17646,
+		"max_len": 14,
+		"original": "Casting damage",
+		"translation": "Casting damage"
+	},
+	{
+		"offset": 17661,
+		"max_len": 4,
+		"original": "Arts",
+		"translation": "Arts"
+	},
+	{
+		"offset": 17666,
+		"max_len": 8,
+		"original": "Attack 1",
+		"translation": "Attack 1"
+	},
+	{
+		"offset": 17675,
+		"max_len": 8,
+		"original": "Attack 2",
+		"translation": "Attack 2"
+	},
+	{
+		"offset": 17684,
+		"max_len": 8,
+		"original": "Attack 3",
+		"translation": "Attack 3"
+	},
+	{
+		"offset": 17693,
+		"max_len": 8,
+		"original": "Attack 4",
+		"translation": "Attack 4"
+	},
+	{
+		"offset": 17702,
+		"max_len": 8,
+		"original": "Attack 5",
+		"translation": "Attack 5"
+	},
+	{
+		"offset": 17711,
+		"max_len": 8,
+		"original": "Attack 6",
+		"translation": "Attack 6"
+	},
+	{
+		"offset": 17720,
+		"max_len": 8,
+		"original": "Attack 7",
+		"translation": "Attack 7"
+	},
+	{
+		"offset": 17729,
+		"max_len": 8,
+		"original": "Attack 8",
+		"translation": "Attack 8"
+	},
+	{
+		"offset": 17738,
+		"max_len": 8,
+		"original": "Attack 9",
+		"translation": "Attack 9"
+	},
+	{
+		"offset": 17747,
+		"max_len": 6,
+		"original": "Cancel",
+		"translation": "Cancel"
+	},
+	{
+		"offset": 17754,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 17767,
+		"max_len": 18,
+		"original": "AniEvBtlWaitAction",
+		"translation": "AniEvBtlWaitAction"
+	},
+	{
+		"offset": 17786,
+		"max_len": 12,
+		"original": "AniEvBtlWalk",
+		"translation": "AniEvBtlWalk"
+	},
+	{
+		"offset": 17799,
+		"max_len": 11,
+		"original": "AniEvBtlRun",
+		"translation": "AniEvBtlRun"
+	},
+	{
+		"offset": 17811,
+		"max_len": 14,
+		"original": "AniEvBtlDamage",
+		"translation": "AniEvBtlDamage"
+	},
+	{
+		"offset": 17826,
+		"max_len": 15,
+		"original": "AniBtlKnockDown",
+		"translation": "AniBtlKnockDown"
+	},
+	{
+		"offset": 17842,
+		"max_len": 20,
+		"original": "AniEvBtlKnockDownEnd",
+		"translation": "AniEvBtlKnockDownEnd"
+	},
+	{
+		"offset": 17863,
+		"max_len": 17,
+		"original": "AniEvBtlWeakStart",
+		"translation": "AniEvBtlWeakStart"
+	},
+	{
+		"offset": 17881,
+		"max_len": 18,
+		"original": "AniEvBtlWeakDamage",
+		"translation": "AniEvBtlWeakDamage"
+	},
+	{
+		"offset": 17900,
+		"max_len": 15,
+		"original": "AniEvBtlWeakEnd",
+		"translation": "AniEvBtlWeakEnd"
+	},
+	{
+		"offset": 17916,
+		"max_len": 12,
+		"original": "AniEvBtlAria",
+		"translation": "AniEvBtlAria"
+	},
+	{
+		"offset": 17929,
+		"max_len": 18,
+		"original": "AniEvBtlAriaDamage",
+		"translation": "AniEvBtlAriaDamage"
+	},
+	{
+		"offset": 17948,
+		"max_len": 12,
+		"original": "AniEvBtlArts",
+		"translation": "AniEvBtlArts"
+	},
+	{
+		"offset": 17961,
+		"max_len": 15,
+		"original": "AniEvBtlAttack1",
+		"translation": "AniEvBtlAttack1"
+	},
+	{
+		"offset": 17977,
+		"max_len": 15,
+		"original": "AniEvBtlAttack2",
+		"translation": "AniEvBtlAttack2"
+	},
+	{
+		"offset": 17993,
+		"max_len": 15,
+		"original": "AniEvBtlAttack3",
+		"translation": "AniEvBtlAttack3"
+	},
+	{
+		"offset": 18009,
+		"max_len": 15,
+		"original": "AniEvBtlAttack4",
+		"translation": "AniEvBtlAttack4"
+	},
+	{
+		"offset": 18025,
+		"max_len": 15,
+		"original": "AniEvBtlAttack5",
+		"translation": "AniEvBtlAttack5"
+	},
+	{
+		"offset": 18041,
+		"max_len": 15,
+		"original": "AniEvBtlAttack6",
+		"translation": "AniEvBtlAttack6"
+	},
+	{
+		"offset": 18057,
+		"max_len": 15,
+		"original": "AniEvBtlAttack7",
+		"translation": "AniEvBtlAttack7"
+	},
+	{
+		"offset": 18073,
+		"max_len": 15,
+		"original": "AniEvBtlAttack8",
+		"translation": "AniEvBtlAttack8"
+	},
+	{
+		"offset": 18089,
+		"max_len": 15,
+		"original": "AniEvBtlAttack9",
+		"translation": "AniEvBtlAttack9"
+	},
+	{
+		"offset": 18414,
+		"max_len": 13,
+		"original": "a0204.TKFront",
+		"translation": "a0204.TKFront"
+	},
+	{
+		"offset": 18428,
+		"max_len": 11,
+		"original": "PutMonsters",
+		"translation": "PutMonsters"
+	},
+	{
+		"offset": 18515,
+		"max_len": 11,
+		"original": "motion test",
+		"translation": "motion test"
+	},
+	{
+		"offset": 18527,
+		"max_len": 29,
+		"original": "Attach local axis for testing",
+		"translation": "Attach local axis for testing"
+	},
+	{
+		"offset": 18557,
+		"max_len": 6,
+		"original": "Freeze",
+		"translation": "Freeze"
+	},
+	{
+		"offset": 18564,
+		"max_len": 18,
+		"original": "stealth camouflage",
+		"translation": "stealth camouflage"
+	},
+	{
+		"offset": 18583,
+		"max_len": 17,
+		"original": "AniAttachAxisMons",
+		"translation": "AniAttachAxisMons"
+	},
+	{
+		"offset": 18602,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 18613,
+		"max_len": 17,
+		"original": "a0204.MotionFront",
+		"translation": "a0204.MotionFront"
+	},
+	{
+		"offset": 18631,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 18643,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 18654,
+		"max_len": 17,
+		"original": "a0204.MotionFront",
+		"translation": "a0204.MotionFront"
+	},
+	{
+		"offset": 18672,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 18683,
+		"max_len": 11,
+		"original": "lastMenuSel",
+		"translation": "lastMenuSel"
+	},
+	{
+		"offset": 18695,
+		"max_len": 10,
+		"original": "lastMotSel",
+		"translation": "lastMotSel"
+	},
+	{
+		"offset": 18706,
+		"max_len": 13,
+		"original": "lastBtlMotSel",
+		"translation": "lastBtlMotSel"
+	}
+]

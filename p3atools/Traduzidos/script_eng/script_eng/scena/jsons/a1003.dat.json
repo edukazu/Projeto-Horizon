@@ -1,0 +1,86 @@
+[
+	{
+		"offset": 2356,
+		"max_len": 4,
+		"original": "\r%P\t",
+		"translation": "\r%P\t"
+	},
+	{
+		"offset": 3001,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 3009,
+		"max_len": 19,
+		"original": "OnGeneralEventBegin",
+		"translation": "OnGeneralEventBegin"
+	},
+	{
+		"offset": 3036,
+		"max_len": 17,
+		"original": "OnGeneralEventEnd",
+		"translation": "OnGeneralEventEnd"
+	},
+	{
+		"offset": 3054,
+		"max_len": 11,
+		"original": "a1003です",
+		"translation": "a1003です"
+	},
+	{
+		"offset": 3066,
+		"max_len": 9,
+		"original": "LookPoint",
+		"translation": "LookPoint"
+	},
+	{
+		"offset": 3118,
+		"max_len": 16,
+		"original": "HiddenHealObjApp",
+		"translation": "HiddenHealObjApp"
+	},
+	{
+		"offset": 3175,
+		"max_len": 11,
+		"original": "PotalReward",
+		"translation": "PotalReward"
+	},
+	{
+		"offset": 3187,
+		"max_len": 11,
+		"original": "CreateChara",
+		"translation": "CreateChara"
+	},
+	{
+		"offset": 3215,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 3220,
+		"max_len": 9,
+		"original": "LookPoint",
+		"translation": "LookPoint"
+	},
+	{
+		"offset": 3230,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 3522,
+		"max_len": 22,
+		"original": "sound.HiddenHealObjApp",
+		"translation": "sound.HiddenHealObjApp"
+	},
+	{
+		"offset": 3597,
+		"max_len": 9,
+		"original": "LookPoint",
+		"translation": "LookPoint"
+	}
+]

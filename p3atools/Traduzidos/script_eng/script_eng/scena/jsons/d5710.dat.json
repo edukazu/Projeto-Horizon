@@ -1,0 +1,578 @@
+[
+	{
+		"offset": 624,
+		"max_len": 6,
+		"original": "΁rvxB",
+		"translation": "΁rvxB"
+	},
+	{
+		"offset": 1008,
+		"max_len": 6,
+		"original": "MΗF+C",
+		"translation": "MΗF+C"
+	},
+	{
+		"offset": 1104,
+		"max_len": 6,
+		"original": "롂kLC",
+		"translation": "롂kLC"
+	},
+	{
+		"offset": 8772,
+		"max_len": 3,
+		"original": "\"c9",
+		"translation": "\"c9"
+	},
+	{
+		"offset": 8790,
+		"max_len": 4,
+		"original": "\r%f\"",
+		"translation": "\r%f\""
+	},
+	{
+		"offset": 8796,
+		"max_len": 3,
+		"original": "\"y9",
+		"translation": "\"y9"
+	},
+	{
+		"offset": 13749,
+		"max_len": 3,
+		"original": "\"E@",
+		"translation": "\"E@"
+	},
+	{
+		"offset": 14536,
+		"max_len": 3,
+		"original": "\"4A",
+		"translation": "\"4A"
+	},
+	{
+		"offset": 14560,
+		"max_len": 3,
+		"original": "\"UA",
+		"translation": "\"UA"
+	},
+	{
+		"offset": 14584,
+		"max_len": 3,
+		"original": "\"vA",
+		"translation": "\"vA"
+	},
+	{
+		"offset": 14698,
+		"max_len": 14,
+		"original": "OnStopperBegin",
+		"translation": "OnStopperBegin"
+	},
+	{
+		"offset": 14720,
+		"max_len": 12,
+		"original": "OnStopperEnd",
+		"translation": "OnStopperEnd"
+	},
+	{
+		"offset": 14805,
+		"max_len": 44,
+		"original": "Floor１　エネミーセット：　Ａ　",
+		"translation": "Floor１　エネミーセット：　Ａ　"
+	},
+	{
+		"offset": 14864,
+		"max_len": 44,
+		"original": "Floor１　エネミーセット：　Ｂ　",
+		"translation": "Floor１　エネミーセット：　Ｂ　"
+	},
+	{
+		"offset": 14923,
+		"max_len": 44,
+		"original": "Floor１　エネミーセット：　Ｃ　",
+		"translation": "Floor１　エネミーセット：　Ｃ　"
+	},
+	{
+		"offset": 14982,
+		"max_len": 44,
+		"original": "Floor２　エネミーセット：　Ａ　",
+		"translation": "Floor２　エネミーセット：　Ａ　"
+	},
+	{
+		"offset": 15041,
+		"max_len": 44,
+		"original": "Floor２　エネミーセット：　Ｂ　",
+		"translation": "Floor２　エネミーセット：　Ｂ　"
+	},
+	{
+		"offset": 15100,
+		"max_len": 44,
+		"original": "Floor２　エネミーセット：　Ｃ　",
+		"translation": "Floor２　エネミーセット：　Ｃ　"
+	},
+	{
+		"offset": 15159,
+		"max_len": 52,
+		"original": "XXXXXXX　エネミーセット：　選出エラー",
+		"translation": "XXXXXXX　エネミーセット：　選出エラー"
+	},
+	{
+		"offset": 15278,
+		"max_len": 14,
+		"original": "EV_gate_eff_00",
+		"translation": "EV_gate_eff_00"
+	},
+	{
+		"offset": 15312,
+		"max_len": 14,
+		"original": "EV_gate_eff_01",
+		"translation": "EV_gate_eff_01"
+	},
+	{
+		"offset": 15346,
+		"max_len": 14,
+		"original": "EV_gate_eff_02",
+		"translation": "EV_gate_eff_02"
+	},
+	{
+		"offset": 15380,
+		"max_len": 14,
+		"original": "EV_gate_eff_03",
+		"translation": "EV_gate_eff_03"
+	},
+	{
+		"offset": 15414,
+		"max_len": 14,
+		"original": "EV_gate_eff_04",
+		"translation": "EV_gate_eff_04"
+	},
+	{
+		"offset": 15477,
+		"max_len": 30,
+		"original": "スタート地点：　０　",
+		"translation": "スタート地点：　０　"
+	},
+	{
+		"offset": 15516,
+		"max_len": 30,
+		"original": "スタート地点：　１　",
+		"translation": "スタート地点：　１　"
+	},
+	{
+		"offset": 15555,
+		"max_len": 30,
+		"original": "スタート地点：　２　",
+		"translation": "スタート地点：　２　"
+	},
+	{
+		"offset": 15594,
+		"max_len": 30,
+		"original": "スタート地点：　３　",
+		"translation": "スタート地点：　３　"
+	},
+	{
+		"offset": 15633,
+		"max_len": 30,
+		"original": "スタート地点：　４　",
+		"translation": "スタート地点：　４　"
+	},
+	{
+		"offset": 15664,
+		"max_len": 30,
+		"original": "スタート地点：エラー",
+		"translation": "スタート地点：エラー"
+	},
+	{
+		"offset": 15761,
+		"max_len": 27,
+		"original": "ゴール地点：　０　",
+		"translation": "ゴール地点：　０　"
+	},
+	{
+		"offset": 15797,
+		"max_len": 27,
+		"original": "ゴール地点：　１　",
+		"translation": "ゴール地点：　１　"
+	},
+	{
+		"offset": 15833,
+		"max_len": 27,
+		"original": "ゴール地点：　２　",
+		"translation": "ゴール地点：　２　"
+	},
+	{
+		"offset": 15869,
+		"max_len": 27,
+		"original": "ゴール地点：　３　",
+		"translation": "ゴール地点：　３　"
+	},
+	{
+		"offset": 15905,
+		"max_len": 27,
+		"original": "ゴール地点：　４　",
+		"translation": "ゴール地点：　４　"
+	},
+	{
+		"offset": 15933,
+		"max_len": 27,
+		"original": "ゴール地点：エラー",
+		"translation": "ゴール地点：エラー"
+	},
+	{
+		"offset": 15998,
+		"max_len": 14,
+		"original": "EV_gate_eff_00",
+		"translation": "EV_gate_eff_00"
+	},
+	{
+		"offset": 16032,
+		"max_len": 14,
+		"original": "EV_gate_eff_01",
+		"translation": "EV_gate_eff_01"
+	},
+	{
+		"offset": 16066,
+		"max_len": 14,
+		"original": "EV_gate_eff_02",
+		"translation": "EV_gate_eff_02"
+	},
+	{
+		"offset": 16100,
+		"max_len": 14,
+		"original": "EV_gate_eff_03",
+		"translation": "EV_gate_eff_03"
+	},
+	{
+		"offset": 16134,
+		"max_len": 14,
+		"original": "EV_gate_eff_04",
+		"translation": "EV_gate_eff_04"
+	},
+	{
+		"offset": 16160,
+		"max_len": 10,
+		"original": "Treasure00",
+		"translation": "Treasure00"
+	},
+	{
+		"offset": 16171,
+		"max_len": 10,
+		"original": "Treasure01",
+		"translation": "Treasure01"
+	},
+	{
+		"offset": 16196,
+		"max_len": 10,
+		"original": "Treasure02",
+		"translation": "Treasure02"
+	},
+	{
+		"offset": 16207,
+		"max_len": 10,
+		"original": "Treasure03",
+		"translation": "Treasure03"
+	},
+	{
+		"offset": 16232,
+		"max_len": 10,
+		"original": "Treasure04",
+		"translation": "Treasure04"
+	},
+	{
+		"offset": 16243,
+		"max_len": 10,
+		"original": "Treasure05",
+		"translation": "Treasure05"
+	},
+	{
+		"offset": 16268,
+		"max_len": 10,
+		"original": "Treasure06",
+		"translation": "Treasure06"
+	},
+	{
+		"offset": 16279,
+		"max_len": 10,
+		"original": "Treasure07",
+		"translation": "Treasure07"
+	},
+	{
+		"offset": 16304,
+		"max_len": 10,
+		"original": "Treasure08",
+		"translation": "Treasure08"
+	},
+	{
+		"offset": 16315,
+		"max_len": 10,
+		"original": "Treasure09",
+		"translation": "Treasure09"
+	},
+	{
+		"offset": 16347,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 16366,
+		"max_len": 22,
+		"original": "FdungeonStartVoicePlay",
+		"translation": "FdungeonStartVoicePlay"
+	},
+	{
+		"offset": 16398,
+		"max_len": 13,
+		"original": "map/d0100_00b",
+		"translation": "map/d0100_00b"
+	},
+	{
+		"offset": 16459,
+		"max_len": 11,
+		"original": "ShowDoor_SE",
+		"translation": "ShowDoor_SE"
+	},
+	{
+		"offset": 16487,
+		"max_len": 14,
+		"original": "EV_gate_eff_00",
+		"translation": "EV_gate_eff_00"
+	},
+	{
+		"offset": 16518,
+		"max_len": 14,
+		"original": "EV_gate_eff_01",
+		"translation": "EV_gate_eff_01"
+	},
+	{
+		"offset": 16549,
+		"max_len": 14,
+		"original": "EV_gate_eff_02",
+		"translation": "EV_gate_eff_02"
+	},
+	{
+		"offset": 16580,
+		"max_len": 14,
+		"original": "EV_gate_eff_03",
+		"translation": "EV_gate_eff_03"
+	},
+	{
+		"offset": 16611,
+		"max_len": 14,
+		"original": "EV_gate_eff_04",
+		"translation": "EV_gate_eff_04"
+	},
+	{
+		"offset": 16636,
+		"max_len": 22,
+		"original": "FreeDungeonRuleClearLP",
+		"translation": "FreeDungeonRuleClearLP"
+	},
+	{
+		"offset": 16669,
+		"max_len": 22,
+		"original": "FreeDungeonRuleClearLP",
+		"translation": "FreeDungeonRuleClearLP"
+	},
+	{
+		"offset": 16702,
+		"max_len": 22,
+		"original": "FreeDungeonRuleClearLP",
+		"translation": "FreeDungeonRuleClearLP"
+	},
+	{
+		"offset": 16735,
+		"max_len": 22,
+		"original": "FreeDungeonRuleClearLP",
+		"translation": "FreeDungeonRuleClearLP"
+	},
+	{
+		"offset": 16768,
+		"max_len": 22,
+		"original": "FreeDungeonRuleClearLP",
+		"translation": "FreeDungeonRuleClearLP"
+	},
+	{
+		"offset": 16791,
+		"max_len": 12,
+		"original": "EnterNextMap",
+		"translation": "EnterNextMap"
+	},
+	{
+		"offset": 16804,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 16809,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 16842,
+		"max_len": 8,
+		"original": "ShowDoor",
+		"translation": "ShowDoor"
+	},
+	{
+		"offset": 17491,
+		"max_len": 14,
+		"original": "EV_gate_eff_00",
+		"translation": "EV_gate_eff_00"
+	},
+	{
+		"offset": 17525,
+		"max_len": 14,
+		"original": "EV_gate_eff_01",
+		"translation": "EV_gate_eff_01"
+	},
+	{
+		"offset": 17559,
+		"max_len": 14,
+		"original": "EV_gate_eff_02",
+		"translation": "EV_gate_eff_02"
+	},
+	{
+		"offset": 17593,
+		"max_len": 14,
+		"original": "EV_gate_eff_03",
+		"translation": "EV_gate_eff_03"
+	},
+	{
+		"offset": 17627,
+		"max_len": 14,
+		"original": "EV_gate_eff_04",
+		"translation": "EV_gate_eff_04"
+	},
+	{
+		"offset": 17741,
+		"max_len": 14,
+		"original": "EV_gate_eff_00",
+		"translation": "EV_gate_eff_00"
+	},
+	{
+		"offset": 17775,
+		"max_len": 14,
+		"original": "EV_gate_eff_01",
+		"translation": "EV_gate_eff_01"
+	},
+	{
+		"offset": 17809,
+		"max_len": 14,
+		"original": "EV_gate_eff_02",
+		"translation": "EV_gate_eff_02"
+	},
+	{
+		"offset": 17843,
+		"max_len": 14,
+		"original": "EV_gate_eff_03",
+		"translation": "EV_gate_eff_03"
+	},
+	{
+		"offset": 17877,
+		"max_len": 14,
+		"original": "EV_gate_eff_04",
+		"translation": "EV_gate_eff_04"
+	},
+	{
+		"offset": 17903,
+		"max_len": 10,
+		"original": "Treasure00",
+		"translation": "Treasure00"
+	},
+	{
+		"offset": 17914,
+		"max_len": 10,
+		"original": "Treasure01",
+		"translation": "Treasure01"
+	},
+	{
+		"offset": 17939,
+		"max_len": 10,
+		"original": "Treasure02",
+		"translation": "Treasure02"
+	},
+	{
+		"offset": 17950,
+		"max_len": 10,
+		"original": "Treasure03",
+		"translation": "Treasure03"
+	},
+	{
+		"offset": 17975,
+		"max_len": 10,
+		"original": "Treasure04",
+		"translation": "Treasure04"
+	},
+	{
+		"offset": 17986,
+		"max_len": 10,
+		"original": "Treasure05",
+		"translation": "Treasure05"
+	},
+	{
+		"offset": 18011,
+		"max_len": 10,
+		"original": "Treasure06",
+		"translation": "Treasure06"
+	},
+	{
+		"offset": 18022,
+		"max_len": 10,
+		"original": "Treasure07",
+		"translation": "Treasure07"
+	},
+	{
+		"offset": 18047,
+		"max_len": 10,
+		"original": "Treasure08",
+		"translation": "Treasure08"
+	},
+	{
+		"offset": 18058,
+		"max_len": 10,
+		"original": "Treasure09",
+		"translation": "Treasure09"
+	},
+	{
+		"offset": 18183,
+		"max_len": 13,
+		"original": "map/d0100_00b",
+		"translation": "map/d0100_00b"
+	},
+	{
+		"offset": 18238,
+		"max_len": 17,
+		"original": "sound.ShowDoor_SE",
+		"translation": "sound.ShowDoor_SE"
+	},
+	{
+		"offset": 18272,
+		"max_len": 14,
+		"original": "EV_gate_eff_00",
+		"translation": "EV_gate_eff_00"
+	},
+	{
+		"offset": 18303,
+		"max_len": 14,
+		"original": "EV_gate_eff_01",
+		"translation": "EV_gate_eff_01"
+	},
+	{
+		"offset": 18334,
+		"max_len": 14,
+		"original": "EV_gate_eff_02",
+		"translation": "EV_gate_eff_02"
+	},
+	{
+		"offset": 18365,
+		"max_len": 14,
+		"original": "EV_gate_eff_03",
+		"translation": "EV_gate_eff_03"
+	},
+	{
+		"offset": 18396,
+		"max_len": 14,
+		"original": "EV_gate_eff_04",
+		"translation": "EV_gate_eff_04"
+	}
+]

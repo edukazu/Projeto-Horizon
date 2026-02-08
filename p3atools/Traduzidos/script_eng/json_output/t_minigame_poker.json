@@ -1,0 +1,934 @@
+{
+	"headers": [
+		{
+			"name": "PokerMessage",
+			"schema": "Kai"
+		},
+		{
+			"name": "PokerMedal"
+		},
+		{
+			"name": "PokerHelp",
+			"schema": "Kai"
+		},
+		{
+			"name": "PokerTrickLevel"
+		}
+	],
+	"data": [
+		{
+			"name": "PokerMessage",
+			"data": [
+				{
+					"uint1": 65535,
+					"uint2": 0,
+					"text": "Seja bem-vindo.\nVocê se encontra na mesa de pôquer.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 1,
+					"text": "Aumentar... Vamos subir a aposta.\nEu também vou jogar sério.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 2,
+					"text": "Não quer aumentar afinal?\nComo desejar.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 3,
+					"text": "Vou te dar uma nova mão.\nNão esqueça, isso é apenas uma vez por jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 4,
+					"text": "Oh, você quer desistir?\nNão receberá sua aposta de volta.\nTudo bem para você?",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 5,
+					"text": "Muito bem, vamos voltar ao jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 6,
+					"text": "Recebeu uma boa mão?\nHihi. Mal posso esperar para ver.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 7,
+					"text": "Um Royal Flush!\nSimplesmente espetacular.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 8,
+					"text": "Um Straight Flush!\nEssa é uma mão maravilhosa.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 9,
+					"text": "Uma Quadra.\n...Nada mal.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 10,
+					"text": "Ora, ora.\nAcredito que tenho um perito em cartas aqui.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 11,
+					"text": "Hihi. Parece que a Deusa\nestava do meu lado.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 12,
+					"text": "Parece que ambos recebemos mãos ruins.\nUma dupla sem sorte.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 13,
+					"text": "Oh, parece que é um empate.\nVamos tentar outra vez.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 14,
+					"text": "Ah, puxa. Eu perdi.\nAqui, pegue seu prêmio em dinheiro.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 15,
+					"text": "Agora, vamos começar.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 16,
+					"text": "Bem jogado.\nVamos fazer isso de novo em breve.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 17,
+					"text": "Ok, hora de fazer sua aposta.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 18,
+					"text": "Aqui está seu prêmio em dinheiro.\nVocê merece.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 19,
+					"text": "Oh, você vai precisar de mais fichas.\nPor favor, troque-as na recepção primeiro.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 20,
+					"text": "O próximo jogo terá apostas mais altas.\nVocê quer tentar mais uma vez?",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 21,
+					"text": "Espero jogar com você novamente.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 22,
+					"text": "Parece que você não tem fichas suficientes.\nVocê vai precisar de 10.",
+					"empty": 0
+				},
+				{
+					"uint1": 65535,
+					"uint2": 23,
+					"text": "Espero jogar com você novamente.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 0,
+					"text": "Seja bem-vindo.\nVocê se encontra na mesa de pôquer.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 1,
+					"text": "Aumentar... Vamos subir a aposta.\nEu também vou jogar sério.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 2,
+					"text": "Não quer aumentar afinal?\nComo desejar.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 3,
+					"text": "Vou te dar uma nova mão.\nNão esqueça, isso é apenas uma vez por jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 4,
+					"text": "Oh, você quer desistir?\nNão receberá sua aposta de volta.\nTudo bem para você?",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 5,
+					"text": "Muito bem, vamos voltar ao jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 6,
+					"text": "Recebeu uma boa mão?\nHihi. Mal posso esperar para ver.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 7,
+					"text": "Um Royal Flush!\nSimplesmente espetacular.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 8,
+					"text": "Um Straight Flush!\nEssa é uma mão maravilhosa.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 9,
+					"text": "Uma Quadra.\n...Nada mal.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 10,
+					"text": "Ora, ora.\nAcredito que tenho um perito em cartas aqui.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 11,
+					"text": "Hihi. Parece que a Deusa\nestava do meu lado.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 12,
+					"text": "Parece que ambos recebemos mãos ruins.\nUma dupla sem sorte.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 13,
+					"text": "Oh, parece que é um empate.\nVamos tentar outra vez.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 14,
+					"text": "Ah, puxa. Eu perdi.\nAqui, pegue seu prêmio em dinheiro.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 15,
+					"text": "Agora, vamos começar.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 16,
+					"text": "Bem jogado.\nVamos fazer isso de novo em breve.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 17,
+					"text": "Ok, hora de fazer sua aposta.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 18,
+					"text": "Aqui está seu prêmio em dinheiro.\nVocê merece.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 19,
+					"text": "Oh, você vai precisar de mais fichas.\nPor favor, troque-as na recepção primeiro.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 20,
+					"text": "O próximo jogo terá apostas mais altas.\nVocê quer tentar mais uma vez?",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 21,
+					"text": "Espero jogar com você novamente.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 22,
+					"text": "Parece que você não tem fichas suficientes.\nVocê vai precisar de 10.",
+					"empty": 0
+				},
+				{
+					"uint1": 900,
+					"uint2": 23,
+					"text": "Espero jogar com você novamente.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 0,
+					"text": "Seja bem-vindo.\nVocê se encontra na mesa de pôquer.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 1,
+					"text": "Aumentar... Vamos subir a aposta.\nEu também vou jogar sério.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 2,
+					"text": "Não quer aumentar afinal?\nComo desejar.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 3,
+					"text": "Vou te dar uma nova mão.\nNão esqueça, isso é apenas uma vez por jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 4,
+					"text": "Oh, você quer desistir?\nNão receberá sua aposta de volta.\nTudo bem para você?",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 5,
+					"text": "Muito bem, vamos voltar ao jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 6,
+					"text": "Recebeu uma boa mão?\nHihi. Mal posso esperar para ver.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 7,
+					"text": "Um Royal Flush!\nSimplesmente espetacular.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 8,
+					"text": "Um Straight Flush!\nEssa é uma mão maravilhosa.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 9,
+					"text": "Uma Quadra.\n...Nada mal.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 10,
+					"text": "Ora, ora.\nAcredito que tenho um perito em cartas aqui.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 11,
+					"text": "Hihi. Parece que a Deusa\nestava do meu lado.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 12,
+					"text": "Parece que ambos recebemos mãos ruins.\nUma dupla sem sorte.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 13,
+					"text": "Oh, parece que é um empate.\nVamos tentar outra vez.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 14,
+					"text": "Ah, puxa. Eu perdi.\nAqui, pegue seu prêmio em dinheiro.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 15,
+					"text": "Agora, vamos começar.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 16,
+					"text": "Bem jogado.\nVamos fazer isso de novo em breve.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 17,
+					"text": "Ok, hora de fazer sua aposta.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 18,
+					"text": "Aqui está seu prêmio em dinheiro.\nVocê merece.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 19,
+					"text": "Oh, você vai precisar de mais fichas.\nPor favor, troque-as na recepção primeiro.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 20,
+					"text": "O próximo jogo terá apostas mais altas.\nVocê quer tentar mais uma vez?",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 21,
+					"text": "Espero jogar com você novamente.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 22,
+					"text": "Parece que você não tem fichas suficientes.\nVocê vai precisar de 10.",
+					"empty": 0
+				},
+				{
+					"uint1": 901,
+					"uint2": 23,
+					"text": "Espero jogar com você novamente.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 0,
+					"text": "Você tem coragem de me desafiar.",
+					"empty": 26341
+				},
+				{
+					"uint1": 881,
+					"uint2": 1,
+					"text": "Aumentar... Hora de subir a aposta.\nEu entrei para ganhar.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 2,
+					"text": "Não vai aumentar, hã?\nÉ justo.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 3,
+					"text": "Ok, então, vou te dar uma nova mão.\nLembre-se, você só pode fazer isso\numa vez por jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 4,
+					"text": "Já vai desistir? Você sabe que não\nvai receber de volta nenhuma das\nfichas que apostou, certo?",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 5,
+					"text": "Muito bem, então. De volta ao jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 6,
+					"text": "Como está a sua mão? Hah.\nParece que isso pode ficar interessante.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 7,
+					"text": "Um Royal Flush?! Nada mal, nada mal.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 8,
+					"text": "Um Straight Flush!\nEssa é uma mão muito boa.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 9,
+					"text": "Uma Quadra.\nEntão é assim que você vai jogar.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 10,
+					"text": "Haha. Você se saiu muito bem.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 11,
+					"text": "Não se sinta mal. Apostar é o meu\nganha-pão, afinal de contas.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 12,
+					"text": "Mãos ruins para nós dois.\nEssa não é a nossa noite, é?",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 13,
+					"text": "Um empate. Quer ir de novo?",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 14,
+					"text": "Heh. Acho que é isso.\nVá em frente e pegue seus ganhos.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 15,
+					"text": "Ok, então. Vamos de novo.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 16,
+					"text": "Aquele foi um jogo infernal.\nQue tal outro?",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 17,
+					"text": "Vamos fazer deste um jogo para recordar.",
+					"empty": 26340
+				},
+				{
+					"uint1": 881,
+					"uint2": 18,
+					"text": "Aqui está sua parte do pote.\nVá em frente. Pegue.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 19,
+					"text": "Não tem fichas suficientes.\nVá comprar algumas e volte aqui.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 20,
+					"text": "Se jogarmos de novo, seus ganhos anteriores\nserão adicionados ao pote. Então, o que\nvai ser? Topa outro jogo?",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 21,
+					"text": "Se você quiser uma revanche,\nsabe onde me encontrar.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 22,
+					"text": "Desculpe, você não tem fichas suficientes.\nPrecisa de pelo menos 10 para começar.",
+					"empty": 0
+				},
+				{
+					"uint1": 881,
+					"uint2": 23,
+					"text": "Até mais. Foi divertido.",
+					"empty": 26342
+				},
+				{
+					"uint1": 883,
+					"uint2": 0,
+					"text": "Posso lhe interessar em um jogo?",
+					"empty": 27056
+				},
+				{
+					"uint1": 883,
+					"uint2": 1,
+					"text": "Aumentar... Vamos subir a aposta.\nEstou neste jogo para ganhar.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 2,
+					"text": "Você não quer aumentar?\nMuito bem. A decisão é sua.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 3,
+					"text": "Certo, então. Deixe-me dar-lhe uma nova\nmão. Tenha em mente que só pode\nfazer isso uma vez por jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 4,
+					"text": "Oh, você quer desistir? Tem certeza?\nVocê não receberá suas fichas de volta.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 5,
+					"text": "Ok, então, vamos voltar ao jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 6,
+					"text": "Recebeu uma boa mão? Heh.\nEstou ansioso para ver o que você tem.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 7,
+					"text": "Um Royal Flush?! Isso é espetacular!",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 8,
+					"text": "Um Straight Flush?!\nQue mão incrível.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 9,
+					"text": "Uma Quadra. Nada mal mesmo.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 10,
+					"text": "Ora, ora. Você joga cartas muito bem.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 11,
+					"text": "Heheh. Acho que a Deusa estava do meu lado.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 12,
+					"text": "Hmm. Parece que a Senhora Sorte não estava\nsorrindo para nenhum de nós.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 13,
+					"text": "Isso é um empate. Vamos de novo.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 14,
+					"text": "Bem, eu perdi. Aqui, pegue seus ganhos.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 15,
+					"text": "Agora, então. Vamos começar.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 16,
+					"text": "Obrigado por jogar.\nEstarei ansioso pela próxima vez.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 17,
+					"text": "Muito bem, então. Vou pegar suas fichas.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 18,
+					"text": "Aqui está seu pagamento. Por favor, pegue.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 19,
+					"text": "Opa. Receio que você não tenha\nfichas suficientes. Terá que comprar\nalgumas no balcão.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 20,
+					"text": "As apostas serão mais altas no próximo jogo.\nVocê está pronto para o desafio?",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 21,
+					"text": "Estarei aguardando ansiosamente sua\npróxima tentativa.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 22,
+					"text": "Você não tem fichas suficientes, receio.\nPrecisará de pelo menos 10 para jogar.",
+					"empty": 0
+				},
+				{
+					"uint1": 883,
+					"uint2": 23,
+					"text": "Espero que tenha se divertido.",
+					"empty": 27057
+				},
+				{
+					"uint1": 885,
+					"uint2": 0,
+					"text": "Serei sua oponente.",
+					"empty": 26960
+				},
+				{
+					"uint1": 885,
+					"uint2": 1,
+					"text": "Aumentar... Vamos subir a aposta. Acho que\né hora de mostrar o que posso fazer.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 2,
+					"text": "Decidiu não aumentar, hmm? Hihi.\nÀs vezes essa é a opção mais inteligente.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 3,
+					"text": "Vou redistribuir as cartas. Lembre-se que\nvocê só pode fazer isso uma vez por jogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 4,
+					"text": "Oh? Desistindo? Tem certeza? Você não vai\nreceber suas fichas de volta, sabe.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 5,
+					"text": "Hihi. Bem, então. Vamos voltar ao\njogo.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 6,
+					"text": "Como está sua mão? Hihi. Estou ansiosa\npara ver o que você vai jogar.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 7,
+					"text": "Um Royal Flush?! Mal posso acreditar!",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 8,
+					"text": "Um Straight Flush! Muito impressionante!",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 9,
+					"text": "Uma Quadra. Ora, ora. Nada mal.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 10,
+					"text": "Hihi. Você é muito melhor nisso\ndo que deixa transparecer.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 11,
+					"text": "Parece que eu ganhei desta vez.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 12,
+					"text": "Mãos ruins para nós dois.\nIsso pode acontecer às vezes.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 13,
+					"text": "Parece que é um empate. Hihi.\nIsso está ficando interessante.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 14,
+					"text": "Você é muito bom. Admito a derrota.\nVá em frente e pegue seus ganhos.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 15,
+					"text": "Bem, então, vamos passar para a\npróxima partida.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 16,
+					"text": "Hihi. Obrigada por jogar. Estarei\nansiosa pela próxima vez.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 17,
+					"text": "Eu posso ficar com essas fichas.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 18,
+					"text": "Aqui estão seus ganhos. Por favor, pegue-os.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 19,
+					"text": "Você não tem fichas suficientes.\nVá comprar algumas primeiro.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 20,
+					"text": "Se jogarmos de novo, seus ganhos anteriores\nserão adicionados ao pote. Quer tentar\nsua sorte?",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 21,
+					"text": "Hihi. Ficarei feliz em jogar\nnovamente a qualquer hora.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 22,
+					"text": "Sem fichas suficientes, receio.\nVocê vai precisar de 10.",
+					"empty": 0
+				},
+				{
+					"uint1": 885,
+					"uint2": 23,
+					"text": "Venha jogar de novo, sim?",
+					"empty": 26961
+				}
+			]
+		},
+		{
+			"name": "PokerMedal",
+			"data": [
+				{
+					"data": "05 00 00 00 14 00 00 00 32 00 00 00 C8 00 00 00 90 01 00 00 20 03 00 00 40 06 00 00 88 13 00 00 0A 00 00 00 0A 00 00 00"
+				}
+			]
+		},
+		{
+			"name": "PokerHelp",
+			"data": [
+				{
+					"uint1": 0,
+					"text": "Trocar cartas que não estão na mão."
+				},
+				{
+					"uint1": 1,
+					"text": "Manter todas as cartas na sua mão."
+				},
+				{
+					"uint1": 2,
+					"text": "Gaste 10 fichas para adicionar uma estrela\nquando você ganhar."
+				},
+				{
+					"uint1": 3,
+					"text": "Gaste 10 fichas para redistribuir todas\nas suas cartas uma vez."
+				},
+				{
+					"uint1": 4,
+					"text": "Selecione as cartas para manter."
+				},
+				{
+					"uint1": 5,
+					"text": "Selecione cinco cartas para usar."
+				}
+			]
+		},
+		{
+			"name": "PokerTrickLevel",
+			"data": [
+				{
+					"data": "FC FF FF FF"
+				}
+			]
+		}
+	]
+}

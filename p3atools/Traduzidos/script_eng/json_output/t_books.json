@@ -1,0 +1,719 @@
+{
+	"headers": [
+		{
+			"name": "BooksTitle",
+			"schema": "Kuro1"
+		},
+		{
+			"name": "BooksText",
+			"schema": "Kuro2"
+		},
+		{
+			"name": "BooksTitleReplace",
+			"schema": "Kuro2"
+		}
+	],
+	"data": [
+		{
+			"name": "BooksTitle",
+			"data": [
+				{
+					"id": 100,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Tyrell Times Edição 1",
+					"file_name": "newspaper01",
+					"long2": 320
+				},
+				{
+					"id": 101,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Tyrell Times Edição 2",
+					"file_name": "newspaper02",
+					"long2": 321
+				},
+				{
+					"id": 102,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Tyrell Times Edição Extra",
+					"file_name": "newspaper03",
+					"long2": 322
+				},
+				{
+					"id": 103,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Basel Tech Review Edição de Julho",
+					"file_name": "newspaper06",
+					"long2": 131395
+				},
+				{
+					"id": 104,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Tyrell Times Edição 3",
+					"file_name": "newspaper04",
+					"long2": 324
+				},
+				{
+					"id": 105,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Diário Tharbad 1",
+					"file_name": "newspaper05",
+					"long2": 65861
+				},
+				{
+					"id": 106,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Boletim de Eaton Edição 1",
+					"file_name": "newspaper07",
+					"long2": 196934
+				},
+				{
+					"id": 107,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Diário Tharbad 2",
+					"file_name": "newspaper08",
+					"long2": 65863
+				},
+				{
+					"id": 108,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Boletim de Eaton Edição 2",
+					"file_name": "newspaper09",
+					"long2": 196936
+				},
+				{
+					"id": 109,
+					"int1": 1,
+					"empty1": 0,
+					"title": "Tyrell Times Edição Especial",
+					"file_name": "newspaper10",
+					"long2": 329
+				},
+				{
+					"id": 200,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Shinobi Punk: Izayoi",
+					"file_name": "movie01",
+					"long2": 334
+				},
+				{
+					"id": 201,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Jornada Sagrada",
+					"file_name": "movie02",
+					"long2": 330
+				},
+				{
+					"id": 202,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Cheer Star",
+					"file_name": "movie03",
+					"long2": 336
+				},
+				{
+					"id": 203,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Lendas de Bravura",
+					"file_name": "movie04",
+					"long2": 332
+				},
+				{
+					"id": 204,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Punho Carmesim",
+					"file_name": "movie05",
+					"long2": 333
+				},
+				{
+					"id": 205,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Detetive Scoirot",
+					"file_name": "movie06",
+					"long2": 331
+				},
+				{
+					"id": 206,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Jogo Humano",
+					"file_name": "movie07",
+					"long2": 335
+				},
+				{
+					"id": 207,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Mishy de Botas",
+					"file_name": "movie08",
+					"long2": 337
+				},
+				{
+					"id": 208,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Sangue Dourado R-15",
+					"file_name": "movie09",
+					"long2": 338
+				},
+				{
+					"id": 209,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Motorista Perfeito 2",
+					"file_name": "movie10",
+					"long2": 339
+				},
+				{
+					"id": 210,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Gloria",
+					"file_name": "movie11",
+					"long2": 340
+				},
+				{
+					"id": 211,
+					"int1": 2,
+					"empty1": 0,
+					"title": "Réquiem dos Lobos",
+					"file_name": "movie12",
+					"long2": 341
+				}
+			]
+		},
+		{
+			"name": "BooksText",
+			"data": [
+				{
+					"book_id": 100,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Tecnologia] A Visão por trás do Programa Espacial\n　O Projeto Startaker iniciou oficialmente sua primeira fase\ncom o lançamento bem-sucedido de seu satélite, com os preparativos\npara a fase dois já em andamento. Falando como um cidadão orgulhoso\nda República, não consigo conter minha emoção palpável\ncom essa conquista monumental. Para aqueles que desconhecem\no conceito geral do espaço, permita-nos elucidá-lo sobre\no assunto, caro leitor.\n\n◆Afinal, o que É o Espaço?◆\n　O espaço é hipotetizado como um reino misterioso deixado para trás\npela Deusa, estendendo-se muito acima da atmosfera\ndo mundo. Embora a questão de onde fica seu ponto final\npermaneça um mistério, sabemos que ele cobre a extensão da\nabóbada do continente — seu espaço ilimitado embelezado\ncom incontáveis estrelas, luas e sóis. Em teoria, com\nvelocidade suficiente, poder-se-ia escapar da gravidade e romper\na atmosfera para alcançar o espaço que existe além.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 100,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "◆A Importância do Programa◆\n　Um dos principais objetivos do programa é lançar um\nsatélite de comunicação e observação em órbita,\npermitindo a observação de ampla área acima do solo, bem como\ntransmissões de ondas orbais de transmissão. Espera-se que o primeiro\najude os pesquisadores a realizar uma vigilância detalhada das\nquestões ambientais que impactam o leste de Zemuria. O\núltimo proporcionará maior otimização da rede orbal\ne ajudará a levar infraestrutura de comunicação para\náreas remotas.\n\n◆O Objetivo Final◆\n　O outro objetivo principal é a realização de voos espaciais\ntripulados, permitindo que a humanidade dê seu primeiro passo no\nespaço sideral. Se for bem-sucedido, será um ponto de virada histórico,\nabrindo inúmeras possibilidades para a humanidade.\nAtravés do programa, a República de Calvard abrirá um\ncaminho para uma nova era.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 100,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "[Economy] Indústrias Inesperadas Prosperam com o Programa\nEspacial\n　A economia da República, reforçada por uma era de estabilidade,\natingiu um recorde histórico após o anúncio do programa\nespacial. O momento não poderia ter sido\nmais perfeito, em retrospecto, particularmente com os\ninvestimentos substanciais da Companhia Verne em tecnologia\nadjacente ao programa espacial e a expansão de negócios\nrelacionados à rede orbal—onde a comunicação via satélite\né o foco. Além disso, outras indústrias\nque, à primeira vista, têm pouca relação com o programa espacial\ntambém estão vendo um ganho inesperado nos lucros.\n\n◆Temas Espaciais Dominam o Mundo do Entretenimento◆\n　Dentro da indústria cinematográfica, vários projetos com tema\nde astronautas inspirados pelo programa espacial estão entrando em\nprodução. No entanto, tais produções estão supostamente sendo\nprejudicadas pela falta de informações disponíveis sobre o\n",
+					"long1": 0
+				},
+				{
+					"book_id": 100,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "assunto. Além disso, várias empresas estão organizando muitos\neventos com tema do programa espacial, e mercadorias espaciais\npodem ser encontradas à venda por toda a cidade. Até em livrarias,\nlivros sobre astronomia e assuntos similares estão sumindo das\nprateleiras, levando editoras a emitir reimpressões às pressas.\nEssas tendências sem dúvida produzirão efeitos positivos na\neconomia da nossa nação.\n\n◆Aumenta a Competição na Indústria Alimentícia◆\n　Os setores da indústria alimentícia que fabricam\nprodutos em conserva estão se preparando para competir pelo domínio\nna arena do programa espacial. O Professor Cronkite comentou\nque, caso as viagens espaciais tripuladas continuem no futuro,\n'comida espacial' será uma necessidade para suplementação\nnutricional durante voos prolongados. Diante disso,\nempresas estão batalhando para garantir fundos de investimento e a\nseleção pela Força Aeroespacial, apresentando\npropostas como alimentos em tubo feitos para fácil\n",
+					"long1": 0
+				},
+				{
+					"book_id": 100,
+					"line_id": 5,
+					"empty1": 0,
+					"book_text": "consumo em gravidade zero ou alimentos enlatados que podem\nsuportar mudanças na pressão atmosférica.\n\n[Opinion] Rankings deste Ano dos 'Melhores Lugares para Viver'\n　A lista anual dos 'Dez Lugares Mais Desejados para Viver na\nRepública' foi publicada! Para este artigo, nós\nescolhemos três entradas que, embora não estejam no topo da lista,\ntêm ganhado destaque nos últimos anos. São todas\ncidades suburbanas com excelente qualidade de vida e características\núnicas que achamos que os leitores acharão encantadoras por\nsi sós.\n\n◆Anchorville◆\n　Situada entre a capital e Oración, Anchorville se\ndesenvolveu como uma cidade de escala com seu acesso conveniente ao\ntransporte público, e muitas grandes empresas e\nfiliais criaram raízes lá, tornando-a um\nlugar excepcionalmente confortável para viver. Além disso, é\n",
+					"long1": 0
+				},
+				{
+					"book_id": 100,
+					"line_id": 6,
+					"empty1": 0,
+					"book_text": "cercada por paisagens relaxantes e exuberantes, como florestas nos\narredores e rios com ecossistemas abundantes. Outra\nvantagem é que abriga o principal hospital da República, então se\nalguma crise surgir, os residentes podem se consolar sabendo que\numa instalação médica da melhor reputação está a apenas um\npasso de distância.\n\n◆Dijon◆\n　Uma cidade de médio porte ao sul de Edith e cidade natal do\nPresidente Gramheart. Fica em uma localização conveniente, com\nlinhas ferroviárias para Langport e Tharbad. Nos últimos anos,\nhouve um aumento no fluxo de capital do Leste e do Centro-Leste\npara a cidade, financiando várias lojas e\ncontribuindo assim para a economia florescente de Dijon. Como\ntal, atraiu os olhos de muitos proprietários de casas. Apesar das\npreocupações com a segurança pública em certo momento, a estabilidade\nfoi restaurada desde então, permitindo que seus cidadãos vivam com\numa relativa paz de espírito. Tudo considerado, o futuro de\n",
+					"long1": 0
+				},
+				{
+					"book_id": 100,
+					"line_id": 7,
+					"empty1": 0,
+					"book_text": "Dijon é de fato muito brilhante.\n\n◆Altair◆\n　Uma cidade fronteiriça adjacente a Crossbell no extremo oeste da\nRepública. De lá, Crossbell fica a apenas trinta minutos de\ntrem na Ferrovia Transcontinental. Como\nresultado, você pode visitar os pontos turísticos de Crossbell, como o\ninimitável Mishelam Wonderland, praticamente toda semana.\nAlém disso, como se esperaria de uma cidade fronteiriça, dinheiro e\ntendências culturais do Império e de outros lugares\nfluíram, tornando-a um destino imperdível para\nentusiastas de marcas ocidentais e comida gourmet.\n\n[Advertisement] Scooters Orbais da Leno Já à Venda\n　A Leno lançou uma versão nova e mais leve de motos orbais\nchamadas 'scooters orbais'—feitas sob medida para saídas rápidas. Qualquer um\ncom dezesseis anos ou mais pode obter uma licença após fazer um\nteste escrito e um teste de direção. Estudantes, por que não comprar uma\n",
+					"long1": 0
+				},
+				{
+					"book_id": 100,
+					"line_id": 8,
+					"empty1": 0,
+					"book_text": "para o trajeto escolar ou para andar pelas ruas com\namigos?\n",
+					"long1": 0
+				},
+				{
+					"book_id": 101,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Feature] O Dia do Lançamento se Aproxima! Entrevista Exclusiva\ncom a Major Emilia\n　A Major Emilia, que tem estado atarefada preparando-se para o\ndia do lançamento, reservou um tempo para uma entrevista com nossa\npublicação. Para este artigo, selecionamos algumas das\nperguntas que ela respondeu.\n　P: Qual é o significado do voo espacial tripulado?\n　'Então, digamos que tenhamos sucesso e provemos que humanos podem\nsobreviver no espaço sideral. Se isso acontecer, então no futuro,\nas pessoas poderão conduzir todo tipo de experimento e estabelecer\nbases lá. Sabe, pode até chegar um momento, um dia,\nem que o cidadão comum poderá viajar para o espaço se quiser.\nHonestamente, me sinto muito sortuda por ser encarregada de liderar\na frente para esse tipo de futuro. É uma responsabilidade tão\nlegal, e é uma importante também.'\n　P: Que tipo de treinamento um astronauta realiza?\n　'De todos os tipos, como treino de equilíbrio—para ajudar a suportar as\nforças G criadas pela aceleração repentina e para locomoção\n",
+					"long1": 0
+				},
+				{
+					"book_id": 101,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "controlada em gravidade zero. Por exemplo, eu girei e\ngirei dentro de uma centrífuga, e me fizeram passar por\nquedas e subidas repentinas a bordo de uma aeronave de alta velocidade. Eu também\npassei por simulações para praticar a tomada de\ndecisões em diferentes cenários. Quanto ao que eram esses\ncenários, bem, terei que deixar isso para a sua\nimaginação.'\n　P: Quão animada você está por fazer parte desta\nconquista histórica inédita?\n　'Muito empolgada, visto que esta será a minha maior e\nmelhor aventura até agora. Tenho certeza que estarei flertando com o\nperigo ao longo do caminho, mas quando se tem a chance de pôr os\npés onde ninguém mais pôs antes, um pouco de perigo não é\nnada. O simples pensamento de ser a primeira a ver o que existe\nalém dos céus faz meu coração bater a cem selges por\nminuto. Mas enfim, isso não é só sobre mim. Isso tudo está\nsendo feito pelo bem do futuro da humanidade, então farei o meu\nmáximo para desempenhar meu papel como a primeira astronauta e tornar\n",
+					"long1": 0
+				},
+				{
+					"book_id": 101,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "este voo espacial tripulado um sucesso. Dessa forma, podemos pavimentar\no caminho para o futuro desenvolvimento e exploração espacial.'\n\n[Economy] Vice-Secretário Valentino Anuncia Novo\nPlano de Desenvolvimento Urbano\n　O Vice-Secretário Anri Valentino, do Departamento de\nComércio, anunciou que seu plano de desenvolvimento dos\narredores de Edith recebeu oficialmente a aprovação do\npresidente. Seu objetivo é desenvolver novas áreas de terra,\nconstruir rodovias e melhorar a infraestrutura dos\narredores para preparar o futuro para a crescente população na\ncapital e para honrar os pedidos por um centro de transporte.\n　Este plano está em andamento desde a administração\nanterior, com muitas empresas e organizações\nrelacionadas envolvidas e coordenadas sob a liderança\ndo Vice-Secretário Valentino. Atrair empresas para\nnovos quarteirões da cidade e fortalecer as relações com áreas rurais\nao expandir os trevos rodoviários deve trazer\n",
+					"long1": 0
+				},
+				{
+					"book_id": 101,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "bilhões de mira por ano.\n　Caso o orçamento seja aprovado na próxima sessão do\nParlamento Republicano, o Departamento de Comércio\niniciará a fase de implementação no próximo ano fiscal.\n\n[Entretenimento] Uma Estreia Estelar! Quem é o Grupo\nIdol 'Vega'?\n　Muitos de nossos leitores provavelmente já ouviram falar\ndo recém-formado grupo idol, Vega. Pertencente à M's\nProduction, as idols da Vega estrearam em maio deste ano.\nPorém, não as confunda com novatas sonhadoras. As\nintegrantes da Vega, Rachel e Yulia, são ambas profissionais\nconsumadas cujos talentos foram descobertos pela empresa\nde produção e posteriormente treinados à perfeição, graças\nem parte ao orçamento altíssimo alocado. Suas habilidades\nexcepcionais em canto e performance são algo raramente\nvisto na maioria dos grupos idol underground.\n　No mês passado, o grupo foi escolhido para ser embaixador\n",
+					"long1": 0
+				},
+				{
+					"book_id": 101,
+					"line_id": 5,
+					"empty1": 0,
+					"book_text": "da boa vontade do Projeto Startaker, o que lhes deu um\nholofote massivo, reforçando sua exposição na mídia e em\neventos. Evidentemente, elas têm atraído a atenção daqueles\nque não conheciam idols até este momento. Este grupo idol\ntem um futuro mais promissor que qualquer outro, e estamos\nsinceramente ansiosos para ver o que elas têm reservado,\nmesmo depois que o Projeto Startaker terminar.\n\n[Exploração Histórica] O Passado Marcante do Parque\nMemorial Dirke e Sua Área de Conservação Histórica\n　Você sabe sobre a história sombria da área de conservação\nhistórica do Parque Memorial Dirke—um lugar normalmente\nfechado ao público em geral?\n　A área de conservação histórica já abrigou muitos\nvestígios arqueológicos do animismo pré-histórico—uma\nvisão rara em Edith. Por essa razão, foi deixada intocada,\nsem esforços de desenvolvimento desde os dias do antigo\nreino. Mesmo após o parque memorial abrir seus\n",
+					"long1": 0
+				},
+				{
+					"book_id": 101,
+					"line_id": 6,
+					"empty1": 0,
+					"book_text": "portões, pesquisas arqueológicas continuaram ao lado de\nesforços de conservação, permitindo que o local mantivesse\nseu cenário de tirar o fôlego até hoje.\n　No entanto, por estar localizado em uma área suburbana\nfora de vista, o parque também é o local de uma tragédia\nhistórica. Durante os tempos turbulentos do antigo reino—\nbem como a Primeira República de Auguste que seguiu a\nrevolução—era um local de execução para o expurgo de\ndissidentes. Os esforços de conservação atuais buscam\npreservar até os lados negativos de nossa história para que\npossamos refletir sobre as feridas infligidas por ela—e\nlembrar das vidas que foram perdidas.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 102,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Tecnologia] Estrutura de Voo Simulada Recuperada, Dia\nOficial de Lançamento Determinado\n　Esta tarde, a estrutura de voo simulada—comumente\nconhecida como unidade manequim—que foi lançada\ndurante a segunda fase do Projeto Startaker foi recuperada\ndos oceanos ao sul da República. Com isso, a Força\nAeroespacial declarou o teste final antes do voo espacial\ntripulado um sucesso. Além disso, anunciaram que a fase\nfinal do Projeto Startaker, o lançamento oficial, começará\nem 12 de julho.\n　A estrutura de voo simulada recuperada veio equipada com\num bloco de cabine manequim e vários aparelhos de\nmedição. Durante este experimento, a estrutura de voo\npermaneceu no espaço sideral por vinte e quatro horas, mas\na temperatura, pressão atmosférica, concentração de\noxigênio e níveis de radiação dentro da cabine estavam\ndentro dos limites aceitáveis durante toda a duração do\nteste—confirmando que humanos podem sobreviver dentro\ndela por períodos prolongados de tempo. Espera-se\n",
+					"long1": 0
+				},
+				{
+					"book_id": 102,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "que uma unidade com o mesmo tipo de equipamento de\nsuporte de vida seja usada para o lançamento no dia 12.\n　Este experimento também provou que uma nave espacial\ntripulada pode retornar com segurança a Zemuria. Ao\nreentrar na atmosfera, a intensa pressão do vento sobre a\nnave espacial cria 'compressão adiabática,' que produz\nenergia térmica e, assim, eleva as temperaturas a níveis\nincandescentes. Apesar disso, a estrutura de voo simulada\nconseguiu resistir ao calor com a carenagem que foi\nreutilizada do lançamento como um escudo protetor durante\nsua descida. O choque e as forças g foram mantidos em\nníveis controláveis quando reentrou na atmosfera e pousou\nna superfície do oceano. Se a unidade de lançamento oficial\nusar um sistema similar, o passageiro será capaz de retornar\nà superfície sem problemas.\n　Com os testes transcorrendo sem contratempos, o primeiro\nvoo espacial tripulado da história está pronto para alçar voo\naos céus e além em 12 de julho. Só podemos rezar à Deusa\npara que a Major Emilia seja bem-sucedida durante este\n",
+					"long1": 0
+				},
+				{
+					"book_id": 102,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "feito do século, e que ela retorne para casa sã e salva, assim\ncomo a estrutura de voo simulada retornou.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 103,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Engenharia] Características Técnicas do Foguete Orbital\nIndependence II\n　Gostaríamos de discutir algumas das características\nfascinantes e a história de desenvolvimento do Independence\nII, reveladas em um relatório da Força Aeroespacial e do\nInstituto de Ciência.\n◆Princípios Básicos de um Foguete Orbital◆\n　Um 'foguete' é um sistema impulsionado por uma força\nreativa criada por uma poderosa propulsão a jato. Esta ideia\nremonta à Idade Média, quando os orientais usavam armas\nde pólvora com flechas de fogo. Em foguetes orbitais, a\npotência propulsiva é gerada por um motor orbital especial\nliberando energia sob altas temperaturas e pressão.\nTeoricamente falando, tem o potencial de atingir níveis de\naceleração e altitude inalcançáveis com motores\nantigravitacionais, mas o lançamento do Projeto Startaker é\na primeira vez na história que esta tecnologia está sendo\ntestada na prática.\n◆O Design do Independence II◆\n",
+					"long1": 0
+				},
+				{
+					"book_id": 103,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "　O protótipo do Independence II foi o Independence I,\nconcebido pelo falecido Professor Callaghan como um\nmíssil balístico e sonda de observação atmosférica de alta\naltitude feito para combater os canhões ferroviários do\nImpério. O Professor Cronkite fez inúmeras mudanças e\nrevisões ao projetar o Independence II.\n　Por exemplo, para aumentar a propulsão, ele melhorou sua\neficiência energética agrupando motores e adicionando\npropelentes líquidos.\n　Embora para criar a quantidade massiva de calor e\npropulsão necessária para empurrá-lo ao espaço, o foguete\nconsome energia orbital mais rápido do que pode se\nrecuperar naturalmente. Além disso, a parte da nave espacial\nque abriga o gerador sofre desgaste pela pressão interna e\ncalor. Embora a taxa de erosão seja reduzida pelo líquido\nrefrigerante, isso por si só não é suficiente. O dispositivo que\nresolve o problema é o sistema multiestágio que desconecta\nos estágios de propulsão desgastados que usaram toda\n",
+					"long1": 0
+				},
+				{
+					"book_id": 103,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "sua energia.\n　Graças a invenções como essas, o espaço está finalmente ao\nalcance da humanidade.\n\n[Relações Internacionais] Dois Meses Desde que a Verne\nIngressou na União Tecnológica\n　Já se passaram dois meses desde que a Companhia Verne\ningressou na União Tecnológica do Oeste de Zemuria em\nmaio. Embora muitos tenham expressado suas preocupações\nna época, a empresa já está construindo relacionamentos\nfrutíferos com as outras organizações membros.\n　Antes de mais nada, eles uniram forças com a Fundação\nEpstein para a internacionalização do padrão Xipha. A\ncolaboração será fundamental no desenvolvimento da futura\ntecnologia de comunicações, incluindo comunicação via\nsatélite, e a fundação assumiu seu compromisso nesse\nsentido. A Verne assinou vários acordos com a Companhia\nReinford, principalmente\n",
+					"long1": 0
+				},
+				{
+					"book_id": 103,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "em relação ao desenvolvimento conjunto e produção licenciada no\nsetor da indústria pesada, e como resultado, esses outrora ferozes\nrivais estão agora se engajando em uma \"coopetição\" amigável.\n　Com a Companhia Verne assinando contratos com outras\norganizações em seu setor também, eles não perderam\ntempo fazendo grandes ondas dentro da união. Como a Companhia\nVerne está entre as maiores da união em termos de\npoder financeiro, participação de mercado e número de patentes, é\nfácil imaginar sua influência crescendo a novos patamares.\nSeguindo em frente, a Companhia Verne e a República podem\nmuito bem estar liderando a investida dentro do mundo da\ntecnologia.\n\n[Medicina] Pesquisa sobre Membros Artificiais Progredindo\nBem. Poderiam Órgãos Artificiais se Tornar Realidade?\n　O Instituto de Ciências de Basel relatou resultados parcialmente\nbem-sucedidos em seus ensaios clínicos de membros biológicos\nartificiais, ficando um passo mais perto do uso prático.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 103,
+					"line_id": 5,
+					"empty1": 0,
+					"book_text": "　Membros artificiais são um desenvolvimento posterior de\nmembros mecânicos neuroconectados. Não apenas se movem\ncomo membros reais, mas incluem funções como feedback\nsensorial através de uma rede de nervos artificiais e\nregulação de temperatura via circulação sanguínea artificial. Se\neles se concretizarem, poderiam reproduzir sensações e movimentos\nmotores finos que são muito parecidos com o que membros\nreais podem fornecer.\n　As partes envolvidas expressaram seu desejo de levá-los\nàqueles que perderam membros por lesão ou doença assim\nque puderem. Além disso, aplicando o conhecimento\nobtido dos membros artificiais, que podem ser organicamente\nconectados ao corpo humano, pode ser possível criar\nórgãos artificiais no futuro também. Se isso acontecesse,\ninúmeras vidas poderiam ser salvas, incluindo aquelas com graves\ndoenças orgânicas. Por outro lado, muitas pessoas nutrem\nreceio sobre o contínuo embaçamento das fronteiras\nentre humanos e máquinas.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 103,
+					"line_id": 6,
+					"empty1": 0,
+					"book_text": "[Astronomia] 'A Grande Conjunção'—O Espetáculo\nCelestial do Século Acontecerá em Agosto\n　A Grande Conjunção será visível no céu no final de\nAgosto de 1209. A Grande Conjunção é um fenômeno\nonde a lua, o sol e os planetas Septianos se alinham\nem uma fila, e quando vistos do chão, parecem se\nsobrepor em um ponto. Como isso só ocorre uma vez a cada mil\nanos, é literalmente o espetáculo celestial do século.\n　Espero que todos os nossos leitores possam arranjar tempo para ver\neste evento cósmico único na vida.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 104,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Sociedade] O Fundo de Reconstrução de Creil Dá seu Próximo\nPasso na Reconstrução do Vilarejo\n　Murton, um representante do Fundo de Reconstrução de Creil\n(FRC), anunciou recentemente que um acordo foi\nnegociado com o governo sobre a reconstrução\ne a criação de um memorial para o vilarejo.\n　O que restou do Vilarejo de Creil, aniquilado por uma\narma nuclear usada por terroristas, está isolado e está\nsendo guardado pelos militares, mas devido às negociações\nentre o FRC e o governo, o local estará novamente\nacessível ao público antes que o ano acabe.\nQuando isso acontecer, Murton diz que quer visitar Creil para\nprestar suas homenagens.\n　O FRC está atualmente coordenando uma proposta para depois que o\nbloqueio for levantado: construir um memorial, redesenvolver a\nterra e reassentar seus residentes em conjunto com outras\ncomunidades agrícolas no Condado de Vichy. Até o momento,\nas famílias sobreviventes dos moradores do vilarejo concordaram\n",
+					"long1": 0
+				},
+				{
+					"book_id": 104,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "com esses planos, e esperam prosseguir com as\nnegociações com as organizações relevantes e os\nmunicípios vizinhos a fim de implementar os planos\njá no próximo ano.\n　Além disso, a indústria de cinema e artes cênicas fez uma\ncontribuição substancial ao FRC, permitindo-lhes atingir\nsua meta de apoio em pouco tempo. Uma pessoa envolvida com a\nindústria cinematográfica afirmou que quer alavancar o poder dos\nfilmes não apenas para fornecer apoio monetário, mas para ajudar\na passar a memória de Creil para as futuras gerações,\nevitando assim que a tragédia desapareça da\nconsciência coletiva. O Tyrell Times compartilha seu\nsentimento em querer manter a memória do Vilarejo de Creil\nviva.\n\n[Entretenimento] Adaptação Teatral de Gloria Anunciada,\nFilme Retornará aos Cinemas\n　Gloria: Alvorecer da Revolução, um sucesso de bilheteria ano passado,\n",
+					"long1": 0
+				},
+				{
+					"book_id": 104,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "ganhará uma adaptação para o palco, chamada Gloria: La Revue.\n　A estreia está agendada para 19 de julho, e os ensaios estão\natualmente em andamento.\n　Assim como no filme, o papel de Sheena Dirke será\ninterpretado por Nina Fenly. Em entrevista à nossa revista, ela\ndisse o seguinte: 'Atuar em uma peça exige presença de palco, bem\ncomo a capacidade de ressoar com os corações da plateia\nà sua frente. Não vou me acomodar e simplesmente entregar\nminha atuação do filme de novo; vou voltar direto para o\nbásico com a Sheena.'\n　A versão cinematográfica de Gloria foi um fenômeno cultural,\ndespertando um interesse renovado na Revolução Calvardiana\nentre a geração mais jovem. Como essa adaptação\nretratará essa história, e que emoções e lições ela\ninstilará em nós? Seja como for, este é um show que você não\nvai querer perder.\n　Além disso, Gloria será relançado nos cinemas locais para\ncoincidir com a peça de teatro. Se alguém perdeu sua exibição\n",
+					"long1": 0
+				},
+				{
+					"book_id": 104,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "original ou quer vê-lo novamente na grande tela\nprateada, agora é sua chance.\n\n[Cultura] O Campeonato GR Começa Hoje!\n　Fãs de corrida alegrem-se, pois a série do Campeonato GR\ncomeça hoje no Grande Circuito! Embora menos popular\nque a Z1, a GR vem ganhando tração rapidamente entre\nfãs de corrida nos últimos anos. Em vez de usar carros de corrida\ndedicados, os pilotos competem com carros comerciais customizados.\n　Assim como na Z1, a lista consiste em equipes das quatro grandes\nfabricantes, mas com a baixa barreira de entrada, muitas\nequipes amadoras e de pequenas e médias empresas estão\nentrando na disputa. A diversidade da\nlista de participantes é grande parte do que difere a GR da\nZ1.\n　Por essas e outras razões, a popularidade da GR está criando\nraízes, principalmente entre aficionados por veículos orbais que mexem\nem suas amadas máquinas diariamente. Os fãs gostam de\n",
+					"long1": 0
+				},
+				{
+					"book_id": 104,
+					"line_id": 5,
+					"empty1": 0,
+					"book_text": "torcer pelas equipes que usam seus modelos de carro favoritos,\ncriando um senso de parentesco entre espectadores e\nparticipantes igualmente.\n　O Campeonato GR desta noite está programado para ocorrer\napós a corrida de exibição da Z1. Se estiver interessado, por que não\nassistir a ambas?\n\n[Propaganda] EXPLOSÃO de Energia! Refresque-se\ncom Maximum Energy! O novo e poderoso energético da\nDreadpower, Maximum Energy, está aqui para te dar a injeção\nde ânimo que você precisa, com o dobro de arginina e o dobro de\nFORÇA! Misturamos remédios orientais para lançar seus\nsentidos à euforia máxima!\n　Precisa de um impulso para aguentar os estudos, esportes ou\ntrabalho tarde da noite? Nós cuidamos disso! Apenas um gole, e\nvocê terá mais energia que um Pom com esteroides!\n　Fique Ativo. Vá de Máximo. Eleve o seu nível com\nMaximum Energy da Dreadpower!\n",
+					"long1": 0
+				},
+				{
+					"book_id": 105,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Turismo] Tharbad Registra Aumento de 20% em Visitantes\nem Relação ao Ano Anterior\n◆A Eficácia do Programa Espacial em Atrair Multidões◆\n　Apesar da tendência de queda de visitantes em Tharbad\ndurante a temporada de verão, o número no início de julho\ndisparou 20% em comparação com esta época do ano\npassado. Pode não estar alcançando os altos patamares do\nfestival de cinema do ano passado, mas o pico de público\nainda não é nada desprezível. Como você deve esperar, o\nprograma espacial é um fator importante que contribui para\no recente aumento no fluxo de pessoas. Dezenas de pessoas\ndo Leste Central estão fazendo viagens à República, e estão\nsubsequentemente usando Tharbad como parada. Além\ndisso, novos negócios relacionados ao programa espacial\nchamaram a atenção de muitos investidores do Leste\nCentral, e um bom número de indivíduos abastados vieram\npara avaliá-los.\n◆Hotel Al-Jumeirah Lotado◆\n　Com o enxame de indivíduos ricos e investidores de todo\n",
+					"long1": 0
+				},
+				{
+					"book_id": 105,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "o mundo—embora principalmente do Leste Central—\nchegando a Tharbad, o Hotel Al-Jumeirah está\ncompletamente lotado. Muitos estão na lista de espera\ntambém, então aqueles que procuram se hospedar no\nAl-Jumeirah podem ter que procurar em outro lugar. Da\nmesma forma, todos os quartos nas pousadas do Distrito\nCultural também estão reservados, então aqueles sem\nreservas podem ter dificuldade em encontrar acomodações\nem Tharbad.\n\n[Economia] Receita da Vegas Films Atingindo Novos\nPatamares\n　Já faz algum tempo desde que a Vegas Films passou para\numa nova gestão após a morte súbita de seu ex-presidente,\nGaspard Dillon, mas a liderança atual parece estar fazendo\num bom trabalho ao comandar o navio. Somando-se à sua\nsequência de sucessos de bilheteria, que inclui as\ncoproduções 'A Saga de Ravana' e 'Réquiem Dourado,' seu\nnovo sucesso estrondoso 'Jornada Sagrada' estreou esta\nsemana com cinemas lotados. Devido à popularidade desses\n",
+					"long1": 0
+				},
+				{
+					"book_id": 105,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "filmes, as vendas de ingressos da Vegas durante o primeiro\nsemestre deste ano já superaram os números do mesmo\nperíodo do ano passado.\n　Além disso, segundo funcionários da Vegas Films, a\ncultura está mais aberta do que antes, e as pessoas se sentem\nconfortáveis compartilhando feedback honesto com seus\nchefes. A Vegas Films parece estar fazendo um esforço\nconcentrado para mudar para melhor.\n　Adicionalmente, a empresa decidiu realizar seu festival de\ncinema novamente este ano, com o Diretor Gotti\nsupervisionando. Estamos animados para ver como o\nfestival se sairá sob a nova estrutura corporativa.\n\n[Clima] Tempestades de Areia Furiosas Estão de Volta\ncom Força Total\n　Tempestades de areia são uma ocorrência comum nas\nperiferias de Tharbad em julho, mas este ano, a frequência\ndeve aumentar. As tempestades de grande escala estarão\nconcentradas principalmente nas áreas fora da região\nmetropolitana, então aqueles dentro da cidade estarão\nseguros, desde que não se aventurem em direção ao Mar de\n",
+					"long1": 0
+				},
+				{
+					"book_id": 105,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "Areia. No entanto, há uma chance de que uma pequena\nquantidade de areia venha voando para a cidade, então\nrecolha sua roupa no varal com antecedência e certifique-se\nde que todos os equipamentos orbitais de precisão estejam\ndevidamente cobertos.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 106,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Local] Cerimônia Será Realizada na Prefeitura em 12 de\nJulho\n　A Prefeitura de Anchorville anunciou que sua cerimônia\nde 70º aniversário foi antecipada de 16 de julho para o dia\n12. Embora nenhuma razão para a mudança de agenda\ntenha sido dada, suspeitamos que querem que coincida com\no dia do lançamento do foguete (cerimônias de lançamento\ntambém serão realizadas na capital e em outras áreas).\n　A cerimônia de aniversário incluirá uma recepção pós-\nfesta para convidados, um discurso do Prefeito Mason e um\nconcerto, e o evento principal será transmitido ao vivo para\no público. Naturalmente, a transmissão do lançamento será\nexibida no local também, e o Prefeito Mason dará um\ndiscurso de congratulações após seu sucesso.\n　Por outro lado, a decisão da Prefeitura enviou seus\nfuncionários e empresários relacionados em uma correria\npara cumprir a nova data. Com o dia 12 sendo o dia do\nlançamento, engarrafamentos e congestionamentos são uma\n",
+					"long1": 0
+				},
+				{
+					"book_id": 106,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "certeza, o que pode muito bem criar interrupções na\norganização e coordenação entre os envolvidos no\nplanejamento da cerimônia.\n　Um representante da Prefeitura teve isso a dizer em uma\nentrevista com a Eaton Newsletter: 'Isso é apenas a tentativa\npatética do Prefeito Mason de um golpe publicitário, e,\nclaro, os que têm que sofrer por isso são os funcionários\ntrabalhadores.' Muitos residentes estão similarmente\nperplexos pela repentinidade da mudança, e no geral, o\nevento parece estar a caminho de receber uma resposta\nmorna.\n\n[Cultura] A História Cultural do Rio Merceuil, um\nSímbolo de Anchorville\n　O Rio Merceuil, uma visão familiar para os residentes de\nAnchorville, deixou uma marca na história desde os tempos\nantigos de várias maneiras. Neste artigo, discutiremos a\nhistória cultural por trás deste rio.\n　Primeiro, a utilidade do Rio Merceuil no transporte de\nágua tem sido valorizada há muito tempo. Antes da\nRevolução Orbital, ele foi usado como uma rota conectando\n",
+					"long1": 0
+				},
+				{
+					"book_id": 106,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "Oración a Edith, e então a Basel. Desde então, Anchorville\nprosperou como um centro de transporte e logística.\n　O rio também possui considerável valor de uma\nperspectiva estratégica. Durante a revolução, o Exército\nRevolucionário e as forças do antigo reino entraram em\nconfronto através do rio, e a batalha resultante seria mais\ntarde conhecida como o ponto de virada do conflito. Eles\nnão estavam apenas lutando para capturar esta cidade de\nparada; queriam garantir uma vantagem de suprimentos na\nforma de uma rota aquática.\n　Hoje, o valor logístico do Rio Merceuil declinou, mas ele\npossui significado como um símbolo cultural enraizado nas\nvidas dos habitantes locais de Anchorville. Por exemplo, a\nindústria pesqueira ainda faz uso do rio, embora em\npequena escala. Outra característica deste rio é seu rico\necossistema, e mexilhões podem ser encontrados lá, entre\noutras criaturas de água doce. Esperamos poder continuar a\ntransmitir a cultura e história deste rio e preservar sua\npaisagem e natureza para as gerações futuras.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 106,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "[Gourmet] O Charme do La Nuit de Chat Noir,\nConhecido Apenas pelos Locais!\n\nDentro de Anchorville existe um café brasserie—conhecido\napenas entre os locais—chamado 'La Nuit de Chat Noir.'\n　A loja principal, com sua placa estilosa projetada pelo\nfundador e proprietário, é imediatamente visível da entrada\nsul da cidade. Tanto o interior quanto o exterior têm uma\nvibração chique e madura, e as performances de piano e\nchanson feitas ocasionalmente melhoram ainda mais a\natmosfera. A comida é, em uma palavra, requintada—os\npratos saborosos e sobremesas herdados da geração anterior\nsão todos feitos com amor e cuidado. Seus coquetéis são de\nprimeira linha, também.\n　A adorável proprietária é uma conversadora nata, e ela\nsempre garante que você saia da loja mais feliz do que\nquando entrou. Pode haver alguns que a reconheçam de\noutro lugar—mas isso é, talvez, um artigo para outra\nocasião.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 107,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[International] Relationship Between the Republic and\nElsaim Holds Strong in the New Era\n　O Principado de Elsaim tem acatado os pedidos da\nRepública para o Projeto Startaker, incluindo impor\nrestrições de voo ao sul das Montanhas Ishgal. De fato, o\nprogresso constante do projeto pode muito bem se dever\nàs estreitas relações com Elsaim. O Príncipe Sherid e a\nPrincesa Zita estão programados para aparecer como\nrepresentantes de Elsaim em uma cerimônia em Edith amanhã.\n　A República recebeu muitas benesses de seu relacionamento\nduradouro com Elsaim — sendo a cooperação com o\nprograma espacial uma delas. Da mesma forma, eles nos\nderam inúmeras importações culturais e inteligência\natravés do comércio no passado. Após a Revolução Orbal, o\nseptium de primeira linha produzido em Elsaim foi de valor\nconsiderável, e eles sempre realizaram trocas comerciais\ncom países das partes Leste e Centro-Leste do\ncontinente.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 107,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "　Esta amizade entre o Principado de Elsaim e\nCalvard remonta ao tempo do antigo reino. Naquela\népoca, as famílias reais dos dois países realizavam\ncomércio e, ainda hoje, há uma profusão de transações\ncomerciais e outros negócios entre seus cidadãos.\nE após o estabelecimento de um governo democrático pós-\nrevolução, Elsaim reconheceu a nova administração,\ncultivando um relacionamento promissor que permanece forte\naté hoje. Nesta nova era onde as estrelas estão ao\nalcance da humanidade, esperamos que ambos os países\ncontinuem a trabalhar de mãos dadas por um amanhã melhor.\n\n[Entertainment] Z1 Stars and Central Eastern Dancer Duo\nArrive in Tharbad\n　Caso você não saiba, várias celebridades vieram a\nTharbad. Primeiramente, os astros das corridas Z1, Maxim e\nAslan, estão aqui para um evento promovendo a nova produção\nda Vegas Films, 'Perfect Driver 0', e a bebida energética\n",
+					"long1": 0
+				},
+				{
+					"book_id": 107,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "'Maximum Energy'. Como resultado, fãs da Z1 migraram para\nTharbad, e a emoção no ar é palpavelmente elétrica.\nAslan, em particular, é muito popular entre o povo de\nTharbad devido à sua herança do Centro-Leste, e os\ncidadãos o receberam de braços abertos e com grande\nalegria.\n　Ambos os pilotos competiram em uma corrida de exibição na\ncapital ontem à noite, e o fato de Aslan ter finalmente\nvencido o tetracampeão fez todos comentarem. Esta\né apenas mais uma razão pela qual o mais novo astro das\ncorridas tem atraído tanta atenção ultimamente.\n　Falando em superestrelas, as nossas próprias Saara Ertur e\nShaheena Ertur, que frequentemente se apresentavam no\nDistrito Cultural, retornaram a Tharbad. Desde que\nse firmaram na indústria do entretenimento através do\nfestival de cinema do ano passado, as irmãs Ertur estiveram\nexcepcionalmente ocupadas, com aparições em filmes, várias\nturnês e uma apresentação de retorno em sua cidade natal\n",
+					"long1": 0
+				},
+				{
+					"book_id": 107,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "no Centro-Leste tomando muito de seu tempo. Mas agora,\nelas encontraram o caminho de volta a Tharbad e estão\nfazendo shows no Distrito Cultural como no passado. Que tal\nvir ao local onde tudo começou para a lendária dupla\ne vê-las apresentar uma dança inesquecível?\n\n[Local] City Council Conflicted Over Optimal Utilization\nof Oasis\n　Em relação à abundante fonte de água de nossa cidade —\nrestaurada por obras de irrigação há 20 anos — os membros\nda dieta de Tharbad discutem potenciais aplicações mais\namplas para o futuro, mas as opiniões estão divididas.\n　Membros da dieta que enfatizam a importância do\ndesenvolvimento de Tharbad como cidade turística propuseram\nabrir o oásis ao público para atividades de lazer, como\nesportes aquáticos, e outros fazem lobby para o\ndesenvolvimento de fazendas de frutas em larga escala usando\na água para irrigação. Por outro lado, conservadores com\n",
+					"long1": 0
+				},
+				{
+					"book_id": 107,
+					"line_id": 5,
+					"empty1": 0,
+					"book_text": "base de apoio no Distrito Cultural se opõem a tais usos\ncomerciais, favorecendo a preservação do meio ambiente\ne a conservação dos recursos hídricos para o\nfuturo.\n　Até o momento, nenhum acordo ou compromisso foi\nalcançado, mas a câmara municipal considera realizar uma\nvotação pública, caso o tempo e as circunstâncias permitam.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 108,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Local] Recent Distrust of Hospital. And Commotion at\nNight?\n　Em relação aos tumultos ocorridos ontem no Hospital Geral\nde Anchorville, uma instalação ilegal de fabricação de\ndrogas foi encontrada sob o local. Segundo a polícia, foi\nconstruída pelo antigo diretor médico — que foi preso\nno ano passado — em conluio com a máfia. Não está claro\npor que permaneceu desconhecida até agora, mas, de qualquer\nmodo, é difícil não pensar na equipe de gestão do hospital,\nincluindo o atual diretor médico, como nada menos que\nsuspeita.\n　A propósito, como todos sabem, um denso nevoeiro\nmaterializou-se repentinamente em Anchorville na mesma noite.\nNenhum incidente grave foi relatado até agora, mas há\nsussurros de confusão no ar entre cidadãos nervosos e\nturistas. Um pequeno número de marcas semelhantes a buracos\nde bala e vestígios do que parecem ser pegadas de monstros\nforam encontrados espalhados em uma seção da\n",
+					"long1": 0
+				},
+				{
+					"book_id": 108,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "cidade. Embora os detalhes permaneçam incertos, não parece\nque isso possa ser descartado como um simples caso de falsas\nmemórias ou histeria em massa.\n　Além disso, ocorreu uma escaramuça no Centro Logístico\nde Anchorville, e a polícia e os bracers ainda estão\ninvestigando a cena. Não está fora do reino das\npossibilidades que isso tenha relação com a comoção dentro\nda cidade. Continuaremos nossa cobertura desta história à\nmedida que se desenrola e, se recebermos mais atualizações,\nvocê será o primeiro a saber.\n\n[Society] It's Rocket Launch Day! Joint Military Exercise to\nCoincide\n　A fase final do Projeto Startaker chegou, enfim.\nMuitos turistas viajaram para Longlai, que fica perto\nda base espacial, para assistir ao lançamento, e multidões\nse reuniram em frente aos caminhões de transmissão em\nAnchorville e outras áreas. Tudo o que podemos fazer agora é\n",
+					"long1": 0
+				},
+				{
+					"book_id": 108,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "assistir a este momento histórico, com fé em nossos corações\nde que este grande empreendimento — o primeiro da humanidade —\nterá sucesso e que a Major Emilia voltará para casa a salvo.\n　Além disso, exercícios conjuntos do Exército Republicano\nserão realizados em toda Calvard para coincidir com o\nlançamento. Tenho certeza que nossos leitores já avistaram\ncruzadores voadores ou veículos militares movendo-se\nnos céus e nas estradas. Os exercícios são uma medida de\nprecaução para garantir uma resposta rápida a objetos caindo\ndo alto no improvável caso de o lançamento falhar,\ne para testar links de dados entre o espaço e a superfície.\n　Alguns desses exercícios usarão munição real também e,\ncomo resultado, certas áreas ao redor da República foram\ndesignadas como proibidas. No interesse da segurança,\nesperamos que nossos leitores sigam as instruções do\ngoverno local e da polícia ao viajarem para os arredores.\n\n[Tourism] City Revitalization with a Focus on\n",
+					"long1": 0
+				},
+				{
+					"book_id": 108,
+					"line_id": 4,
+					"empty1": 0,
+					"book_text": "Microturismo\n　Você já ouviu falar do termo 'microturismo'? Para os\nnão iniciados, refere-se a viagens curtas para lugares relativamente próximos\nde onde você mora. Viagens fáceis, em outras palavras. Tornou-se uma\ntendência nos últimos anos, especialmente entre a geração\nmais jovem devido aos benefícios de economia de custos, e Anchorville,\ntanto no setor público quanto no privado, está preparada para\naproveitar isso para revitalizar a cidade.\n　Embora Anchorville não seja um ponto turístico impopular, ela\nempalidece em comparação com Oración e Langport, com suas\nporções de características únicas. No entanto, sua força\nestá na proximidade com a capital e Oración, que a\ncidade e o departamento de turismo estão aproveitando.\n　Atualmente, Anchorville está moldando fervorosamente um\nambiente para facilitar visitas casuais entre a geração\nmais jovem, desenvolvendo um sistema de hospedagem privada\ne oferecendo apoio da cidade para acomodações. Ao\nmesmo tempo, Anchorville estará promovendo\n",
+					"long1": 0
+				},
+				{
+					"book_id": 108,
+					"line_id": 5,
+					"empty1": 0,
+					"book_text": "especialidades locais amplamente conhecidas e exibindo sua história e\ncultura para transmitir os encantos da cidade para o maior número\npossível de pessoas. Como uma agência de notícias enraizada em Anchorville,\nestamos mais do que felizes em apoiar esta iniciativa de todas as\nmaneiras que pudermos.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 109,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "[Destaque] O Momento Que Todos Estávamos Esperando—o\nLançamento do Foguete!\n\n◆Projeto Startaker Entra em Sua Fase Final◆\n　Às 13h de hoje, o primeiro foguete tripulado da humanidade será\nlançado, enviando a Major Emilia aonde nenhum homem ou mulher\njamais foi. Este pequeno passo que ela dá no desconhecido\nserá, sem dúvida, um salto gigante para a humanidade.\n　O tempo sobre a Base Espacial Zeku está claro, com poucos\nsinais de precipitação ou ventos cruzados. Os preparativos finais\nestão prosseguindo sem problemas e, salvo qualquer circunstância\nimprevista, o lançamento ocorrerá conforme o cronograma.\n◆Gravando Esta Grande Empreitada na Memória◆\n　Multidões estão se formando em Longlai, que fica perto da base\nespacial, para assistir a este momento histórico de perto. Embora\nesta cidade seja renomada como um destino turístico ideal, ela\nnunca foi tão inundada de visitantes antes, e\nconsequentemente, os locais parecem um pouco desconcertados.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 109,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Dito isto, como policiais foram despachados para lá\nde toda parte, nenhum problema imediato surgiu.\n　Caminhões de transmissão estarão estacionados nas ruas de cada\ncidade, incluindo Edith, para televisionar o lançamento e o\nvoo espacial. Multidões de pessoas afluíram para cá também,\nilustrando quão fervorosa é a antecipação por esta\nempreitada histórica.\n◆O Amanhecer de uma Nova Era◆\n　Caso o lançamento de hoje seja considerado um sucesso, o objetivo\nfinal do Projeto Startaker—'Humanos pisando no\nespaço, a maior e última fronteira'—será cumprido,\ne teremos garantido um domínio de atividade totalmente novo.\n　A Major Emilia pilotará uma unidade altamente manobrável\nque voará a velocidades estonteantes através do vácuo\nde gravidade zero do espaço. Isso demonstrará até que ponto\nos humanos podem se mover e operar no espaço. Dependendo do\nresultado, pode ser possível que pessoas realizem\nmanutenção em satélites diretamente, e as oportunidades para\n",
+					"long1": 0
+				},
+				{
+					"book_id": 109,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "experimentos no espaço serão tão ilimitadas quanto as estrelas que\no habitam.\n　Se um novo programa espacial será realizado após a\nconclusão do Projeto Startaker ainda está para ser determinado.\nNo entanto, o conhecimento adquirido neste voo abrirá\no caminho para maiores avanços científicos e\ntecnológicos.\n　A humanidade entrará em uma nova era, com a\nRepública de Calvard no comando.\n　Agora, com corações cheios de esperança e orgulho, vamos assistir a este\ngrande passo em direção ao futuro juntos.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 200,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Shinobi Punk: Izayoi (1209) - Ficção Científica/Ação\n\nElenco: Nike Marceau, et al.\nProdução: Orion Films\n\nSinopse: Ambientado em Onigawara Lot, uma moderna cidade do\nExtremo Oriente desenvolvida de forma única. Sob o controle de\numa megacorporação conhecida como a Maligna Magis-C-Suite, Onigawara\nLot é onde ninjas sobre-humanos operam nas sombras. O\nmais forte entre eles—o mestre ninja—é IZAYOI.\nDurante uma missão, Izayoi tem um encontro casual com\nKANATA (Nike Marceau), o líder de um grupo de resistência\nque ousa se opor aos seus senhores corporativos. Este encontro\nmuda o curso de seu destino.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 200,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-coluna: Um novo blockbuster de ação e ficção científica que\nentrelaça imagens de uma cultura misteriosa e enigmática do\nExtremo Oriente no cenário de uma cidade contemporânea com um\nambiente distinto. Essa visão, que alguns poderiam descartar\ncomo excêntrica e bizarra, enfrentou resistência significativa no\ninício da produção, mas agora que foi finalmente lançada,\né evidente para todos verem que peça de entretenimento fascinante e\nestelar é Izayoi. A equipe de produção disse o seguinte: 'Quando\nsoubemos das lendas dos ninjas no Extremo Oriente, simplesmente\nsabíamos que eles e o cenário—uma deslumbrante cidade moderna\nmanchada pela corrupção—seriam uma combinação feita no\ncéu.' Da minha perspectiva, as cenas chamativas de ninjutsu\nforam ainda mais impactantes contra o pano de fundo da paisagem\nneon futurista da cidade. Acho que este filme pode muito bem\npioneirar um gênero totalmente novo de filme e narrativa, devido em\ngrande parte ao seu cenário único. Como observação, os orientais\n",
+					"long1": 0
+				},
+				{
+					"book_id": 200,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "acharam a representação de sua cultura no filme divertida,\ne ele se tornou popular em um contexto cômico também.\n　　　　　　　　　　　　　　　　　　　　(Redator da Equipe de Cinema)\n",
+					"long1": 0
+				},
+				{
+					"book_id": 201,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Jornada Sagrada (1209) - Road Movie\n\nElenco: Judith Lanster, et al.\nProdução: Vegas Films\n\nSinopse: Este filme é sobre uma freira de vontade de ferro chamada\nBARBARA (Judith Lanster) que viaja para regiões remotas\npregando os ensinamentos da Igreja Septiana. Em uma\nreviravolta inesperada, ela se vê viajando com um\njovem órfão chamado VINCE, que tem uma história semelhante à\ndela, e os dois acabam em uma aldeia sob o domínio de\nbandidos tiranos. Movidos pela justa indignação,\nBarbara e Vince se levantam contra esses malfeitores maliciosos\npara salvar o povo da aldeia.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 201,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-coluna: Este emocionante thriller de road movie\né sobre uma freira com uma cicatriz no rosto e um temperamento\nerrático que faz amizade com um menino e resolve os problemas\ndos outros onde quer que vá. Não é sempre que vemos Judith\nLanster interpretando uma personagem desse arquétipo, mas isso apenas\nmostra quanto alcance ela tem como atriz. Ela\ninterpreta o papel da freira durona e sem rodeios com\nperfeição. Sua atuação como uma dama do clero com cicatriz\nfoi cheia de intensidade, mas também foi fresca ao mesmo\ntempo. Entre suas exibições fortes, porém decisivas, de força\nusadas em nome da justiça e seu semblante piedoso\ndurante a oração, a personagem é surpreendentemente complexa, e se\ntornou extremamente popular como resultado. Aparentemente, Judith\natraiu um bom número de fãs femininas com o lançamento\ndeste filme.\n　　　　　　　　　　　　　　　　　　　　(Redator da Equipe de Cinema)\n",
+					"long1": 0
+				},
+				{
+					"book_id": 202,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Cheer Star (1203) - Amadurecimento/Líder de Torcida\n\nElenco: Judith Lanster, et al.\nProdução: United Star\n\nResumo: Inspirada pela incrível torcida que viu\nem um torneio esportivo escolar, RACHEL (Judith\nLanster) cria um grupo de torcida em sua própria escola. Apesar\ndos muitos obstáculos em seu caminho, ela\nse dedica intensamente ao trabalho duro, fazendo\namigos ao longo do caminho. Ela foca em superar\nJENNIFER — uma líder de torcida de outra escola e alguém\nque já a cativou — na competição de torcida\nde outono.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 202,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-coluna: Este foi o sucesso que lançou Judith Lanster,\nque agora é um nome muito conhecido. A representação das\nlutas e frustrações de Rachel enquanto trabalha em prol do\nobjetivo de formar um grupo de torcida — e o senso de\nrealização que vem com seu sucesso — ressoou\ncom os corações dos adolescentes ao longo dos anos. Este\nfilme inspirou muitos jovens a praticar \"cheerleading\"\ne ajudou outros a ganhar um apreço maior por esportes\ntambém. Judith Lanster tinha 17 anos quando estrelou este filme,\ne ela estava entre os influenciados. Refletindo sobre o\nfilme, ela disse: \"Como uma atriz novata que passou por sua\nparcela de tentativas e erros, eu realmente me identifiquei com Rachel, e acho\nque é por isso que — pela primeira vez — consegui entregar uma\nperformance impecável. Foi essa experiência de me tornar\nRachel que ajudou a moldar a pessoa que sou hoje.\"\n　　　　　　　　　　　　　　　　　　　　(Redator da Equipe de Filmes)\n",
+					"long1": 0
+				},
+				{
+					"book_id": 203,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Lendas da Bravura: O Despertar da Chama (1209) -\nAnimação/Ação\n\nProdução: Comitê de Produção de\nLendas da Bravura: O Despertar da Chama\n\nResumo: O quadrinho ultra-popular foi finalmente adaptado\npara a tela grande! Um garoto chamado AKIRA é pego em um\nataque terrorista da Nebula, uma organização vilã focada em\nconquistar a humanidade. No entanto, sua vida é salva por um homem\nusando um poder misterioso e, além disso, seu próprio\ncorpo é infundido com uma aura flamejante! Akira desperta como uma\ndas Lendas — heróis escolhidos que usam o poder do fogo!\nEle então passa por um treinamento rigoroso ao lado de seus\namigos. Será que ele conseguirá derrotar as forças do mal e salvar\no mundo?!\n",
+					"long1": 0
+				},
+				{
+					"book_id": 203,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-coluna: Esta é uma adaptação cinematográfica da série de\nquadrinhos \"Lendas da Bravura\" do artista e escritor J. Segal,\ncobrindo os eventos dos três primeiros volumes. Baseado nos\ntemas de coragem e laços emocionais, a popularidade do\nquadrinho vem de seu enredo envolvente e cenas de batalha\nimpactantes, e este filme foi calorosamente recebido pelos\nfãs hardcore devido à sua fidelidade ao material original.\nO público de Lendas da Bravura cresceu consideravelmente\ncom o lançamento da adaptação, e a expectativa para\na sequência já é febril. A mais recente tecnologia de CG é\napropriadamente entrelaçada nas cenas de ação, infundindo-as\ncom profundidade e velocidade, dando a essas sequências uma\nsensação realista no nível de um filme \"live-action\". Os dubladores\nderam 110% em suas atuações, fazendo as\npáginas do quadrinho realmente ganharem vida. Como nota, o\ntrabalho original ainda está em serialização e entrou em um novo\n",
+					"long1": 0
+				},
+				{
+					"book_id": 203,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "arco este ano, fornecendo à história vários novos desenvolvimentos\nde enredo. Este é o tipo de franquia de mídia na qual eu\nabsolutamente quero apostar todas as minhas fichas.\n　　　　　　　　　　　　　　　　　　　　(Redator da Equipe de Filmes)\n",
+					"long1": 0
+				},
+				{
+					"book_id": 204,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Punho Carmesim (1209) - Boxe/Drama\n\nElenco: Nina Fenly, et al.\nProdução: Kowloon Pictures\n\nResumo: BETH (Nina Fenly) é uma garota delinquente que está\ntotalmente sozinha no mundo. Após entrar para a vida do crime e\nacabar na cadeia, ela tem um encontro fatídico com um homem\nchamado MIKEY — um treinador de boxe outrora renomado. Ele\na coloca no caminho para se tornar uma boxeadora, e embora não fosse\numa estrada fácil de trilhar, gradualmente, Beth passa a reconhecer\no valor de seus próprios punhos. E então, o verdadeiro teste de sua\nbravura chega.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 204,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-coluna: A história central de uma delinquente encontrando\nseu valor, uma razão para viver e um amigo querido em seu\nmentor — tudo através do boxe — é o que torna este drama\napaixonante tão notável. Claro, também há as lendárias\ncenas de boxe, que são tão realistas que você quase consegue\nsentir o cheiro do sangue e suor na pele dos personagens.\nA atriz de Beth é ninguém menos que Nina Fenly, e\nembora esse não seja o tipo de papel que ela normalmente faria, não é\nsurpresa nenhuma que ela tenha se saído incrivelmente bem.\nQuando perguntado por que Nina foi escalada para o papel, o diretor\ndisse o seguinte: \"A mente de Beth é um labirinto sinuoso de\ncomplexidades, e não havia ninguém mais apto para habitar o\npapel e descascar suas camadas do que Nina.\" A própria Nina\ndescreveu a experiência de atuar fora de seu padrão como\n\"refrescante\", e ela estava particularmente motivada a acertar em cheio.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 204,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "Este filme expandiu muito a percepção do alcance de atuação de\nNina, ampliando ainda mais suas futuras oportunidades de elenco.\n　　　　　　　　　　　　　　　　　　　　(Redator da Equipe de Filmes)\n",
+					"long1": 0
+				},
+				{
+					"book_id": 205,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Detetive Scoirot: Assassinato na\nFerrovia Transcontinental (1209) - Mistério\n\nResumo: SCOIROT é um detetive eminente que resolveu\nmais de dez casos em poucos dias. Por sugestão\nde seu assistente, WILSON, ele sai de férias a bordo de um\ntrem de longa distância na ferrovia transcontinental.\nNo entanto, um mistério de assassinato em quarto fechado se desenrola na\nlocomotiva enquanto ela está em movimento. Quanto mais informações ele\nreúne sobre o caso, mais confuso tudo se torna.\nConseguirá o Detetive Scoirot encontrar o caminho para a verdade?\n\n\n\n\n\n\n",
+					"long1": 0
+				},
+				{
+					"book_id": 206,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Jogo Humano (1209) - Suspense Distópico\n\nResumo: GILL foi enganado por um amigo para\nassumir uma dívida esmagadora como fiador. Ele recebe\num convite por escrito para participar de um \"gameshow\" perverso\nonde devedores jogam fora seu orgulho para competir por miras.\nGill relutantemente aceita, lançando-se nesta competição horrível\nrealizada para a diversão dos ricos. Ele aproveita esta chance\npara mudar sua vida, mas perder significa que ele ficará em uma\ndívida ainda maior do que antes.\n\n\n\n\n\n\n",
+					"long1": 0
+				},
+				{
+					"book_id": 207,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Mishy de Botas (1208) - Animação\n\nResumo: CONNOR é um menino de uma família pobre\ncujos pais economizam pelo bem do filho para levá-lo em uma\nviagem para Crossbell. Lá, no Resort Mishelam, os pais de\nConnor compram para ele um bicho de pelúcia do mascote, Mishy. Mas\neste Mishy de pelúcia esconde um segredo milagroso.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 208,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Sangue Dourado (Versão R-15) (1209) - Ação\n\nDiretor: Salvatore Gotti\nRoteiro: Salvatore Gotti\nElenco: Judith Lanster, et al.\nDistribuição: Vegas Films\n\nResumo: O filme mais recente do estimado Salvatore\nGotti. ZOE (Judith Lanster) é uma espiã da agência de\ninteligência Gambit. Durante uma missão com seu parceiro,\nRICK, ela ouve falar de um agente misterioso que atende pelo\ncodinome \"Sangue Dourado\". Dizem que eles possuem\nproezas físicas desumanas — mas sua verdadeira identidade está\nenvolta em mistério.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 208,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-column: Este é um corte novo e reeditado da aclamada\nversão R-17 de Golden Blood que saiu ano passado. No\ninteresse de atrair um público mais amplo, algumas de suas\ncenas mais picantes foram removidas, e a faixa etária alvo\nfoi reduzida. No entanto, ainda mantém muitas das cenas\nempolgantes encontradas na versão R-17. O Diretor\nGotti, que também participou da reedição, afirmou com orgulho:\n\"Tive muito cuidado ao escolher quais cenas deveriam ficar no\ncorte R-15. Para mim, a versão R-17 é a experiência essencial\ne completa de Golden Blood, mas consegui\ntrabalhar todas as partes que queria expressar neste corte\ntambém.\"\nEsta é uma excelente oportunidade para mergulhar de volta no\nmundo explosivamente popular de Golden Blood. Agora, mais pessoas\ndo que nunca poderão experimentar todas as cenas que o Diretor\nGotti colocou seu coração e alma para criar.\n　　　　　　　　　　　　　　　　　　　　(Redator de Cinema)\n",
+					"long1": 0
+				},
+				{
+					"book_id": 209,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Perfect Driver 2 (1208) - Drama Humano\n\nElenco: Albert Granger, et al., com participação especial de\nMaxim Lugan.\nResumo: Um drama humano que explora o amor e a\nluta entre um jovem piloto de Z1 e seu famoso pai.\nA rebeldia de PHILLIP causa um desentendimento entre ele\ne seu pai, um piloto lendário do passado chamado LEWIS\n(Albert Granger). Antes que possam fazer as pazes, Lewis\nmorre tragicamente em um acidente repentino. Phillip, agora lutando\ncom o arrependimento, acelera sempre em frente para sua próxima corrida.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 210,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Gloria: O Amanhecer da Revolução (1208) - Ficção Histórica\n\nElenco: Nina Fenly, et al.\nResumo: 108 anos atrás, SHEENA DIRKE (Nina Fenly)\nlançou as fundações da República na Revolução\nde Calvard. Embora fosse apenas uma estudante comum na\népoca, Sheena reuniu camaradas de todas as castas e\norigens que compartilhavam sua causa. Acompanhe suas viagens enquanto,\ncom amor à pátria em seus corações, eles abrem caminho\natravés de seu mundo turbulento até a Batalha de Edith,\nquando a Revolução de Calvard começou.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 210,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-coluna: Este filme é sobre os esforços de Sheena\nDirke, a mulher que liderou a Revolução de Calvard\nem dezembro de 1100. Embora retrate as\npartes dolorosas do conflito, como seu confinamento na\nPrisão de Baratier e a morte de um de seus camaradas, o\nsentimento trágico nesses momentos não permeia o filme, pois\né, em geral, uma obra otimista que mostra um momento\ndivisor de águas em nossa história que só pode ser descrito como\n\"glorioso\" — ou melhor, \"Gloria\".\n\nA estrela do filme é a promissora jovem atriz Nina\nFenly. Ela é de descendência oriental, e as opiniões ficaram\ndivididas quando sua escalação como Sheena, uma aristocrata branca, foi\nanunciada. No entanto, quando o filme foi lançado, sua atuação\nfoi tão excepcional que até seus críticos mais duros disseram:\n\"Não há ninguém que pudesse ter interpretado o papel melhor que\n",
+					"long1": 0
+				},
+				{
+					"book_id": 210,
+					"line_id": 3,
+					"empty1": 0,
+					"book_text": "ela.\" Nina esperava algum grau de reação negativa, mas isso\napenas a encorajou a entregar uma atuação memorável. Em\numa entrevista após o término das filmagens principais, havia\num olhar de determinação em seus olhos que contradizia seu comportamento\ngentil enquanto dizia: \"Acredito que atender às expectativas — e\ntambém ir além ou até contra elas — é o que significa\nser uma profissional.\"\n　　　　　　　　　　　　　　　　　　　　(Redator de Cinema)\n",
+					"long1": 0
+				},
+				{
+					"book_id": 211,
+					"line_id": 1,
+					"empty1": 0,
+					"book_text": "Réquiem dos Lobos (1208) - Ação/Suspense\n\nDiretor: Leslie Lam\nRoteiro: Leslie Lam\nElenco: Lapharl Aznavour, Nina Fenly, et al.\nDistribuição: Kowloon Pictures\nResumo: O filme mais recente do talentoso Leslie Lam.\nRON (Lapharl Aznavour) é um policial no rastro de uma\nsérie de crimes cometidos por uma gangue à qual ele tem laços antigos,\nquando encontra uma jovem chamada MICHELLE (Nina\nFenly). O relacionamento deles continua mesmo após o incidente,\naté que a memória de um certo jovem em quem Ron atirou uma vez\nressurge.\n",
+					"long1": 0
+				},
+				{
+					"book_id": 211,
+					"line_id": 2,
+					"empty1": 0,
+					"book_text": "Mini-coluna: O prestigioso diretor Leslie Lam nos traz\num filme que não é apenas uma aventura cheia de ação com tiroteios\nentre a polícia e gangues, mas também uma sátira social\ndivertida, porém sombria. Neste mundo machista, Michelle, uma garota com\na fragilidade efêmera de uma flor — mas também uma vontade forte —\né interpretada por Nina Fenly, de dezoito anos. Embora fique\ngravemente ferida após proteger Ron, o sorriso em seu rosto\nenquanto é segurada por quem ama tem um toque de loucura.\nNina, uma das atrizes jovens mais talentosas de sua\ngeração, disse: \"Eu estava particularmente imersa no papel\ndurante aquela cena, e senti que me tornei uma com\nMichelle. Tanto que mal me lembro de qualquer coisa\nantes do diretor gritar corta.\" Este filme é a prova concreta do\ntalento inato de Nina.\n　　　　　　　　　　　　　　　　　　　　(Redator de Cinema)\n",
+					"long1": 0
+				}
+			]
+		},
+		{
+			"name": "BooksTitleReplace",
+			"data": []
+		}
+	]
+}

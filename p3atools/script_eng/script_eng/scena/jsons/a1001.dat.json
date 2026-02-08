@@ -1,0 +1,44 @@
+[
+	{
+		"offset": 144,
+		"max_len": 6,
+		"original": "k̡{3,",
+		"translation": "k̡{3,"
+	},
+	{
+		"offset": 10587,
+		"max_len": 3,
+		"original": "%j)",
+		"translation": "%j)"
+	},
+	{
+		"offset": 10592,
+		"max_len": 3,
+		"original": "\"\t,",
+		"translation": "\"\t,"
+	},
+	{
+		"offset": 10610,
+		"max_len": 22,
+		"original": "\ra1001:配置実験場",
+		"translation": "\ra1001:配置実験場"
+	},
+	{
+		"offset": 11280,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 11292,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 11297,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	}
+]

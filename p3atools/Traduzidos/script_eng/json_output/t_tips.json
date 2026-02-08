@@ -1,0 +1,657 @@
+{
+	"headers": [
+		{
+			"name": "TipsTableData",
+			"schema": "Kuro1"
+		}
+	],
+	"data": [
+		{
+			"name": "TipsTableData",
+			"data": [
+				{
+					"long1": 36700,
+					"array": [
+						36705
+					],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "Recuperação ao Subir de Nível",
+					"text_2": "Ao subir de nível, HP e EP serão totalmente restaurados."
+				},
+				{
+					"long1": 36700,
+					"array": [
+						36705
+					],
+					"empty1": 0,
+					"id": 1,
+					"text_1": "Registrando Informações de Batalha do Inimigo",
+					"text_2": "Inimigos derrotados terão suas informações registradas\nautomaticamente na aba Batalha do caderno."
+				},
+				{
+					"long1": 36700,
+					"array": [
+						36705
+					],
+					"empty1": 0,
+					"id": 2,
+					"text_1": "Verificando Resultados Detalhados da Batalha",
+					"text_2": "Os resultados da batalha anterior estão disponíveis para visualização\nna aba Batalha do menu Registro."
+				},
+				{
+					"long1": 36700,
+					"array": [],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "Artes de Cura",
+					"text_2": "No campo, pressionar <s30><I1114><s24> + <s30><I1125><s24> abrirá a tela de Artes\nde Cura. Em uma situação difícil, é importante se recuperar o\nmais rápido possível."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 9,
+					"text_1": "Refeições e Lanches",
+					"text_2": "Comer uma refeição pode restaurar o HP de todo o grupo e conceder\npontos gourmet. No entanto, elas não podem ser comidas\ndurante a batalha. Lanches, por outro lado, podem ser comidos a qualquer\nmomento."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 3,
+					"text_1": "Comida e Pontos Gourmet",
+					"text_2": "Após comer um prato pela primeira vez, você adquirirá pontos\ngourmet. Ao acumular um certo número de pontos, seu\nrank gourmet subirá, permitindo ganhar aumentos de\nparâmetros para todos os membros do grupo."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 4,
+					"text_1": "Alterando a Dificuldade da Batalha de Campo",
+					"text_2": "Você pode alterar a dificuldade da batalha de campo no menu Opções.\nQuando a dificuldade é definida como fácil, a quantidade de dano que você\nrecebe em batalhas de campo diminui, tornando mais fácil atordoar\nos inimigos."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 5,
+					"text_1": "Recompensas de Conquistas",
+					"text_2": "Você pode obter recompensas especiais após selecionar uma conquista\nconcluída na lista de Conquistas."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 6,
+					"text_1": "Trocando por Quartz Avançado",
+					"text_2": "Em lojas onde a opção Troca está disponível, você pode trocar\nquartz e U-Material por quartz avançado."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 7,
+					"text_1": "Culinária",
+					"text_2": "Use ingredientes da aba Gourmet do caderno para cozinhar.\nAprenda a cozinhar mais pratos lendo receitas no\nmenu Itens."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 11,
+					"text_1": "Equipando Cosméticos",
+					"text_2": "Itens como trajes, acessórios e cores de cabelo podem ser\nequipados na aba Trajes no menu Equipamentos."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "ZOC (Batalhas de Campo)",
+					"text_2": "Pressione e segure <s30><I912><s24> durante batalhas de campo para ativar ZOC.\nIsso desacelerará seus inimigos para que você possa subjugá-los\nfacilmente sem medo de retaliação. Atacar inimigos reduzirá\no tempo necessário para reativar essa habilidade."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "ZOC (Batalhas por Comando)",
+					"text_2": "Pressione <s30><I1087><s24> duas vezes durante batalhas por comando para ativar ZOC.\nRealize duas ações seguidas, como\naplicar um buff e atacar, ou conjurar Artes instantaneamente."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "Comando de Shard",
+					"text_2": "Pressione <s30><I1091><s24> durante batalhas por comando para ativar um comando\nde fragmento. Isso consome a barra de boost, mas não usa um\nturno. Além de vários buffs, também fornece alguma\nrecuperação."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "Despertar",
+					"text_2": "Desperte durante batalhas de campo pressionando <s30><I1116><s24> + <s30><I1117><s24>.\nEmbora disponível apenas para certos personagens, o Despertar\npermite subjugar seus inimigos com habilidades poderosas."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "Artes (Véu Refrescante)",
+					"text_2": "A Arte de Suporte de vento Véu Refrescante remove\ndebuffs de aliados no alcance e lhes dá\n<s30><I330><s24> Imunidade a Debuff por 4 turnos."
+				},
+				{
+					"long1": 36700,
+					"array": [
+						36705
+					],
+					"empty1": 0,
+					"id": 21,
+					"text_1": "Tempo de Conjuração de Artes",
+					"text_2": "Após selecionar uma arte, levará algum tempo para conjurar. O tempo\nde conjuração é exibido através da barra AT."
+				},
+				{
+					"long1": 36700,
+					"array": [],
+					"empty1": 0,
+					"id": 22,
+					"text_1": "Cancelando Ações via Impedir",
+					"text_2": "Enquanto um inimigo está carregando ou conjurando uma arte, pare seu\nataque iminente usando crafts com o efeito Impedir."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 23,
+					"text_1": "Bônus Táticos",
+					"text_2": "Bônus táticos são gerados dependendo de como uma batalha\ntranscorre. Isso aumenta a quantidade de experiência ganha como\nresultado. Verifique os detalhes dos bônus na lista na seção\nAjuda no caderno."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 24,
+					"text_1": "Overkill",
+					"text_2": "Em uma batalha por comando, se você derrotar um inimigo com dano\nsignificativamente maior que seu HP restante, você receberá um\nbônus de Overkill, aumentando a quantidade de sepith\nadquirido pós-batalha."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 25,
+					"text_1": "Bônus de Corrente",
+					"text_2": "Dependendo da quantidade de vezes que você atingir um\ninimigo na batalha por comando, um Efeito de Corrente ocorrerá,\naumentando a quantidade de dano causado a eles. Acertos\ncontinuarão a acumular enquanto os aliados continuarem a atacar."
+				},
+				{
+					"long1": 36700,
+					"array": [],
+					"empty1": 0,
+					"id": 26,
+					"text_1": "Ícone de Atributo de Comando",
+					"text_2": "O ícone exibido à esquerda de um comando mostra o\natributo do ataque. <s32><I290><s24> representa dano físico, <s32><I291><s24>\nrepresenta dano de artes. Isso permite verificar os atributos\nde ataques normais e de crafts."
+				},
+				{
+					"long1": 36700,
+					"array": [],
+					"empty1": 0,
+					"id": 27,
+					"text_1": "Crafts (Coin Bullets)",
+					"text_2": "O craft 'Coin Bullets' de Van tem um efeito de <s30><I361><s24> Aumento de Ódio, que\nserve para chamar a atenção do inimigo. Também existem vários\nquartz que podem manipular o Ódio."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 28,
+					"text_1": "S-Crafts",
+					"text_2": "Ao gastar 100 CP durante um Boost, você pode ativar o\nS-Craft de um personagem. Ative um S-Break com <s30><I1086><s24> quando sua\nbarra de boost estiver em dois ou mais."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 29,
+					"text_1": "Barra de Boost",
+					"text_2": "A barra de boost enche ao atacar inimigos ou receber\ndano. Quebrar objetos no campo também encherá\na barra."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 30,
+					"text_1": "Bônus AT (Zero Arts)",
+					"text_2": "Quando você adquire o Bônus AT Zero Arts, pode conjurar\nartes instantaneamente sem gastar EP. É a chance perfeita para\ndisparar artes caras e poderosas!"
+				},
+				{
+					"long1": 36700,
+					"array": [],
+					"empty1": 0,
+					"id": 31,
+					"text_1": "Roubando Bônus AT do Inimigo",
+					"text_2": "Ao derrotar ou atordoar um inimigo com um Bônus AT, você\npode roubá-lo dele. Você pode ter até três Bônus AT."
+				},
+				{
+					"long1": 36700,
+					"array": [],
+					"empty1": 0,
+					"id": 0,
+					"text_1": "Atraso e Bônus AT",
+					"text_2": "Quando um personagem do jogador sofre <s30><I359><s24> Atraso, há 50% de\nchance de que seu bônus AT seja perdido. No entanto, um personagem\nque causa Atraso ganha bônus AT durante seu próximo turno."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 32,
+					"text_1": "Retirando-se da Vantagem Inimiga",
+					"text_2": "Se uma batalha por comando começar com o inimigo tendo a\nvantagem, você não poderá desengajar fragmentos ou recuar por\num certo número de turnos. Você pode verificar quantos turnos\nrestam através do ícone de Recuar."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 33,
+					"text_1": "Esquiva Perfeita",
+					"text_2": "Ao desviar de um ataque inimigo no último momento possível, você\npode acionar uma Esquiva Perfeita. Isso aumentará muito sua\nbarra de carga, necessária para ataques de carga."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 34,
+					"text_1": "Ações Canceladas via Status Negativos",
+					"text_2": "Quando afligido por <s30><I316><s24> Congelamento, <s30><I317><s24> Selamento, <s30><I318><s24> Mudez ou\n<s30><I321><s24> Medo, sua ação após selecionar um comando tem uma certa\nchance de ser cancelada. Comandos que podem ser cancelados\nsão exibidos em vermelho."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 35,
+					"text_1": "Podridão",
+					"text_2": "Ao ser afligido por <s30><I322><s24> Podridão, além de sofrer\ndano após cada turno, o personagem causará menos dano\naos inimigos."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 36,
+					"text_1": "Golpe Mortal de um Inimigo",
+					"text_2": "Durante uma batalha de campo, os inimigos investirão periodicamente\ncontra os personagens usando Golpe Mortal, um ataque que\nnão pode ser esquivado. Coloque distância entre você e\no inimigo ou ative os fragmentos!"
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 37,
+					"text_1": "Extensão da Barra de Impulso",
+					"text_2": "Ao ativar seu S-Craft, o limite da barra de boost\naumentará em um. Você pode continuar aumentando o limite até\nnove. No entanto, ela voltará ao normal após o fim da\nbatalha."
+				},
+				{
+					"long1": 36700,
+					"array": [],
+					"empty1": 0,
+					"id": 38,
+					"text_1": "Ataques Laterais e Ataques pelas Costas",
+					"text_2": "Ao atacar de lado ou por trás com um craft que tenha um\nbônus de ataque lateral ou pelas costas, o craft receberá um\naumento de 30% no poder. A direção mais eficaz será\nexibida como um ícone no inimigo."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 50,
+					"text_1": "Slots Exclusivos de Atributo e Valores",
+					"text_2": "Em troca de só poder colocar quartz de atributos\nespecíficos no slot exclusivo de atributo de um orbment, o\nvalor de atributo do quartz colocado será multiplicado por dois."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 51,
+					"text_1": "Efeitos de Boost de Fragmento",
+					"text_2": "Ao ativar o shard boost, a habilidade do seu holo core é\nativada. Os efeitos das habilidades variam por holo core. Você pode\nvê-los segurando <s30><I1088><s24> ao selecionar um comando."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 52,
+					"text_1": "Quartzo Exclusivo de Linha",
+					"text_2": "Existem certos quartzos que só podem ser colocados nas linhas\nde Arma, Escudo e Drive, respectivamente. Porém, todos os quartzos\npodem ser colocados na linha Extra."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 53,
+					"text_1": "Arts Drivers e Plugins",
+					"text_2": "Plugins de artes comprados podem ser colocados livremente no slot\npersonalizado de um arts driver. Isso pode ser feito a qualquer\nmomento na aba de Artes no Menu do Orbment."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 54,
+					"text_1": "Alterando Arts Drivers",
+					"text_2": "As artes que um personagem pode usar dependem de qual arts driver\nestá equipado. O driver pode ser trocado na aba de Artes do\nmenu do Orbment. Mesmo se você trocar seu driver, os plugins\ncolocados em cada driver permanecem salvos."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 55,
+					"text_1": "Definindo Plugins de Artes",
+					"text_2": "Um único plugin pode ser colocado em múltiplos arts drivers.\nNo entanto, você não pode colocar um plugin em um driver que já\npossua aquela arte equipada."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 56,
+					"text_1": "Evoluindo Holo Cores",
+					"text_2": "Batalhar com um holo core equipado fará com que ele suba de nível.\nAo subir de nível, os efeitos da habilidade durante o período de\nboost são fortalecidos e as artes definidas no arts driver\nsão desbloqueadas."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 57,
+					"text_1": "Abrindo Slots do Orbment",
+					"text_2": "Você pode gastar sepith para abrir slots no menu Personalizar de uma\noficina. Ao abrir um slot, seu EP máximo também\nserá aumentado."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 58,
+					"text_1": "Trocando Holo Cores",
+					"text_2": "Na tela de Quartzo, você pode trocar holo cores com <s30><I1011><s24>.\nO desempenho deles durante um Shard Boost varia de core para\ncore e cada um deles tem sua própria voz de navegação única!"
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 59,
+					"text_1": "Vozes de Holo Core",
+					"text_2": "Cada holo core tem sua própria IA; suas personalidades variadas\ncontribuem para seus estilos de navegação. Ao trocar\num holo core, suas vozes podem ser desativadas pressionando <s30><I1010><s24>."
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 60,
+					"text_1": "Modificação de Orbment",
+					"text_2": "Pressione <s30><I1010><s24> para abrir a tela de personalização no menu\ndo Orbment, onde você pode abrir slots livremente e\ntrocar as capas do Xipha quando quiser."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 80,
+					"text_1": "Dano Adicional de Atributo",
+					"text_2": "O dano adicional de atributo causado por shard skills varia\ndependendo da eficácia do atributo contra o inimigo.\nSe você tiver vários conjuntos, apenas o mais eficaz\nserá ativado."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 81,
+					"text_1": "Taxa de Ativação de Shard Skill",
+					"text_2": "Shard skills têm uma chance percentual de ativar.\nQuando um S-Boost é ativado, essa porcentagem pode\nchegar a até 100%."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 82,
+					"text_1": "Habilidades Defensivas",
+					"text_2": "Existem certas shard skills que ativam ao defender,\ncomo Impassion Guard, que restaura um pouco de CP, e Forte\nGuard, que aumenta seu poder de ataque."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 120,
+					"text_1": "Shard Skill (Guardian)",
+					"text_2": "Guardian ativa na linha de Escudo. Quando um aliado é\natacado, há uma chance de erguer um escudo que reduz o\ndano. Aliados com SCLM ativado têm uma chance muito\nmaior do escudo ser ativado."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 140,
+					"text_1": "Shard Skill (Golden Eye)",
+					"text_2": "Golden Eye ativa na linha Extra. Ela exibe a localização\nde baús de tesouro e inimigos da área no minimapa.\nEnquanto estiver ativa em um único membro do grupo,\nela permanecerá sendo exibida."
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 83,
+					"text_1": "Habilidades Pós-Batalha",
+					"text_2": "Entre as várias habilidades que ativam na linha Extra, existem\nalgumas que podem recuperar HP, EP e CP após a\nconclusão de uma batalha de comando."
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 100,
+					"text_1": "Shard Skill (Fatal Lance)",
+					"text_2": "Fatal Lance ativa na linha de Arma. Após um ataque, se\nrestar pouco HP ao inimigo, você sempre\nseguirá com um ataque finalizador. Este ataque\nadicional também causará dano aos inimigos ao redor do alvo."
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 101,
+					"text_1": "Shard Skill (Executioner)",
+					"text_2": "Executioner ativa na linha de Arma. Quando um inimigo\nfica atordoado ou é atacado enquanto atordoado, ativa um\npoderoso ataque adicional no referido inimigo."
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 121,
+					"text_1": "Shard Skill (Avenging Arrow)",
+					"text_2": "Avenging Arrow ativa na linha de Escudo. Ela responde\nquando um aliado é atacado e dispara um contra-ataque poderoso!"
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 130,
+					"text_1": "Shard Skill (Ark Feather)",
+					"text_2": "Ark Feather ativa na linha de Drive. Após um ataque de artes, pode\nativar um ataque adicional que causa certo atraso.\nJudgment Feather causa atraso adicional."
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 142,
+					"text_1": "Shard Skill (SCLM Boost)",
+					"text_2": "SCLM Boost ativa na linha Extra. O alcance para\nformar SCLMs aumenta muito, tornando mais fácil de\nativar com aliados."
+				},
+				{
+					"long1": 36705,
+					"array": [],
+					"empty1": 0,
+					"id": 122,
+					"text_1": "Shard Skill (Seraphic Force)",
+					"text_2": "Seraphic Force ativa na linha de Escudo. Ao receber\ndano fatal, previne um KO, restaurando uma quantidade\nmédia de HP, EP e CP. Porém, só pode ativar\numa vez por batalha."
+				},
+				{
+					"long1": 36705,
+					"array": [],
+					"empty1": 0,
+					"id": 131,
+					"text_1": "Shard Skill (Avenging Arts)",
+					"text_2": "Avenging Arts ativa na linha de Drive. Ativa ao\nesquivar de um ataque de arte inimigo ou por chance. Então causa\num contra-ataque com uma arte ofensiva sem gastar EP."
+				},
+				{
+					"long1": 36705,
+					"array": [],
+					"empty1": 0,
+					"id": 143,
+					"text_1": "Shard Skill (Heavenly Luck)",
+					"text_2": "Heavenly Luck ativa na linha EXTRA. Ela tem\numa chance de fornecer um Bônus de AT após suas\nações."
+				},
+				{
+					"long1": 36700,
+					"array": [
+						36705
+					],
+					"empty1": 0,
+					"id": 200,
+					"text_1": "Alterando Comportamento do Botão de Correr",
+					"text_2": "Você pode mudar como o botão de correr age através do menu\nOpções. Alternar permite apertar o botão uma vez e\nseguir correndo até parar de mover. Travar Corrida\npermite continuar correndo ao mover até você apertar\no botão de novo."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 202,
+					"text_1": "Pular Animação de Batalha",
+					"text_2": "Pressionar <s30><I1090><s24> durante o S-Craft de um aliado ou certas artes permite\nque você pule a animação inteira."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 203,
+					"text_1": "Auto-Equipar Quartzo Avançado",
+					"text_2": "Selecionar 'Auto-Equipar Quartzo Avançado' na\nopção Auto-Equipar da tela de Quartzo do menu\ndo Orbment permite substituir automaticamente seus\nquartzos equipados por seus quartzos de nível maior."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 204,
+					"text_1": "Lista de Habilidades Shard",
+					"text_2": "Pressionar <s30><I1020><s24> ao equipar quartzo na tela de Quartzo\ndo menu Orbment permite ver a Lista de Shard Skills,\nque mostra as shard skills que podem ser obtidas na\nlinha atual."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 205,
+					"text_1": "Verificando Histórico de Mensagens na Decisão",
+					"text_2": "Segurar <s30><I1018><s24> esconde a janela de mensagem e decisão.\nPressionar <s30><I1052><s24> depois permite verificar o histórico de mensagens."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 40,
+					"text_1": "Arte Rápida",
+					"text_2": "Segurar <s30><I1113><s24> durante uma batalha de campo consome EP para conjurar\numa arte baseada no seu arts driver equipado atual.\nIsso permite que você troque artes simplesmente usando um\ndriver diferente."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 41,
+					"text_1": "Carga SCLM",
+					"text_2": "Pressione <s30><I902><s24> após realizar uma esquiva perfeita para\nfazer um companheiro realizar um ataque de carga poderoso."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 42,
+					"text_1": "Corrente EX",
+					"text_2": "Se você estiver com boost numa batalha de comando e formar um\nSCLM com um aliado ao realizar um ataque normal ou craft\nnum inimigo atordoado, iniciará um movimento colaborativo\nde alta potência chamado EX Chain."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 43,
+					"text_1": "Limites de Uso de S-Craft",
+					"text_2": "Apenas um único S-Craft pode ser realizado com um boost\ncompleto. Para executar outro, você deve acumular até\no boost completo novamente após ele acabar."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 211,
+					"text_1": "Trocando Equipamento de Membros na Reserva",
+					"text_2": "Pressionar <s30><I1114><s24> e <s30><I1121><s24> abrirá o menu de Formação do Grupo.\nDaqui, você pode modificar o equipamento e o layout de quartzo\nde membros da equipe que estão atualmente em outras rotas ou longe\nno momento. Use isso quando quiser trocar\nequipamento com outros membros do grupo."
+				},
+				{
+					"long1": 36701,
+					"array": [],
+					"empty1": 0,
+					"id": 212,
+					"text_1": "Hackeando",
+					"text_2": "Baús de tesouro selados com travas orbais exibirão um nível de\nsegurança antes de destravá-los que indica quão difícil\nserá hackeá-los, e mesmo se já tiver começado a hackear,\nvocê sempre pode apertar <s30><I1020><s24> e selecionar 'Encerrar Jogo'."
+				},
+				{
+					"long1": 33507,
+					"array": [],
+					"empty1": 0,
+					"id": 215,
+					"text_1": "Grim Garten",
+					"text_2": "O Grim Garten pode ser acessado via Portais Grim\ne estações de recarga. O tesouro de Primeiro Rank é geralmente\no mais valioso, então pode valer a pena fazer\nvárias viagens por lá."
+				},
+				{
+					"long1": 33507,
+					"array": [],
+					"empty1": 0,
+					"id": 44,
+					"text_1": "Aprimoramento de Craft",
+					"text_2": "A eficácia de Craft pode ser melhorada com pedras de habilidade no\nmenu de Crafts. Pedras diferentes correspondem a\natributos diferentes, como DMG e ADMG. Existem\naté pedras específicas de personagem que podem melhorar\nqualquer um de seus crafts."
+				},
+				{
+					"long1": 35171,
+					"array": [],
+					"empty1": 0,
+					"id": 210,
+					"text_1": "Pesca",
+					"text_2": "Você pode mudar para o modo de pesca a qualquer momento pressionando <s30><I1114><s24>\ne <s30><I1126><s24>. Embora seja possível pescar em qualquer corpo d'água,\nusar a busca por fragmentos com <s30><I912><s24> mostrará pontos de pesca\nque podem render uma captura melhor."
+				},
+				{
+					"long1": 32071,
+					"array": [],
+					"empty1": 0,
+					"id": 213,
+					"text_1": "Busca de Shard",
+					"text_2": "Ao realizar uma busca por fragmentos com <s30><I912><s24>, você pode encontrar e\ncoletar Fichas G em vários locais. Às vezes, você\npode achar traços visíveis mesmo sem a busca,\nentão se algo parecer estranho, por que não tentar ativá-lo?"
+				},
+				{
+					"long1": 33507,
+					"array": [],
+					"empty1": 0,
+					"id": 214,
+					"text_1": "Grim Tokens",
+					"text_2": "Fichas G podem ser encontradas explorando o Grim Garten e\nusando a busca por fragmentos em vários locais. Uma vez coletadas,\nelas podem ser usadas no Garten via Decodificação de Grimório."
+				},
+				{
+					"long1": 33507,
+					"array": [],
+					"empty1": 0,
+					"id": 216,
+					"text_1": "Trocando a BGM no Grim Garten",
+					"text_2": "Durante a Decodificação de Grimório, você ocasionalmente obterá\nitens únicos que permitem mudar a música que\ntoca no Grim Garten. Para isso, basta usar o\n'Serviço de Seleção de BGM' via Oficina Epstein."
+				},
+				{
+					"long1": 33507,
+					"array": [],
+					"empty1": 0,
+					"id": 217,
+					"text_1": "Pontos da Oficina",
+					"text_2": "Várias pedras de habilidade podem ser trocadas por Pontos de Oficina\nna Oficina Epstein. Esses pontos podem então ser resgatados\npor diferentes pontos de habilidade ou outros itens."
+				},
+				{
+					"long1": 36704,
+					"array": [],
+					"empty1": 0,
+					"id": 45,
+					"text_1": "Artes Duplas",
+					"text_2": "Artes Duplas são artes com dois atributos elementais. Inimigos atingidos\npor essas artes sofrerão dano com base no elemento que for\nmais eficaz contra eles."
+				}
+			]
+		}
+	]
+}

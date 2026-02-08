@@ -1,0 +1,122 @@
+[
+	{
+		"offset": 2702,
+		"max_len": 4,
+		"original": "@\"G\r",
+		"translation": "@\"G\r"
+	},
+	{
+		"offset": 2718,
+		"max_len": 3,
+		"original": "\"e\r",
+		"translation": "\"e\r"
+	},
+	{
+		"offset": 3147,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 3155,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 3175,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 3194,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 3213,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 3232,
+		"max_len": 21,
+		"original": "OnEventEndBattleStart",
+		"translation": "OnEventEndBattleStart"
+	},
+	{
+		"offset": 3261,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 3296,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 3333,
+		"max_len": 22,
+		"original": "OnYRChallengeBattleEnd",
+		"translation": "OnYRChallengeBattleEnd"
+	},
+	{
+		"offset": 3363,
+		"max_len": 17,
+		"original": "SetFDungeonLeader",
+		"translation": "SetFDungeonLeader"
+	},
+	{
+		"offset": 3406,
+		"max_len": 22,
+		"original": "OnYRChallengeBattleEnd",
+		"translation": "OnYRChallengeBattleEnd"
+	},
+	{
+		"offset": 3436,
+		"max_len": 17,
+		"original": "SetFDungeonLeader",
+		"translation": "SetFDungeonLeader"
+	},
+	{
+		"offset": 3479,
+		"max_len": 22,
+		"original": "OnYRChallengeBattleEnd",
+		"translation": "OnYRChallengeBattleEnd"
+	},
+	{
+		"offset": 3509,
+		"max_len": 17,
+		"original": "SetFDungeonLeader",
+		"translation": "SetFDungeonLeader"
+	},
+	{
+		"offset": 3552,
+		"max_len": 22,
+		"original": "OnYRChallengeBattleEnd",
+		"translation": "OnYRChallengeBattleEnd"
+	},
+	{
+		"offset": 3582,
+		"max_len": 17,
+		"original": "SetFDungeonLeader",
+		"translation": "SetFDungeonLeader"
+	},
+	{
+		"offset": 3939,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 3944,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	}
+]

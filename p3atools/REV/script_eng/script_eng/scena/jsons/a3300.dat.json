@@ -1,0 +1,2240 @@
+[
+	{
+		"offset": 8721,
+		"max_len": 3,
+		"original": "% \"",
+		"translation": "% \""
+	},
+	{
+		"offset": 8726,
+		"max_len": 3,
+		"original": "\"v7",
+		"translation": "\"v7"
+	},
+	{
+		"offset": 8741,
+		"max_len": 3,
+		"original": "%4\"",
+		"translation": "%4\""
+	},
+	{
+		"offset": 11160,
+		"max_len": 3,
+		"original": "\".9",
+		"translation": "\".9"
+	},
+	{
+		"offset": 14178,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 14186,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 14205,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 14225,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 14247,
+		"max_len": 56,
+		"original": "英伝９戦闘検証版αチュートリアルマップ",
+		"translation": "英伝９戦闘検証版αチュートリアルマップ"
+	},
+	{
+		"offset": 14333,
+		"max_len": 18,
+		"original": "a3300.TK_fie_START",
+		"translation": "a3300.TK_fie_START"
+	},
+	{
+		"offset": 14369,
+		"max_len": 13,
+		"original": "a3300.TK_fie0",
+		"translation": "a3300.TK_fie0"
+	},
+	{
+		"offset": 14400,
+		"max_len": 13,
+		"original": "a3300.TK_fie1",
+		"translation": "a3300.TK_fie1"
+	},
+	{
+		"offset": 14431,
+		"max_len": 15,
+		"original": "a3300.TK_fie1_B",
+		"translation": "a3300.TK_fie1_B"
+	},
+	{
+		"offset": 14464,
+		"max_len": 15,
+		"original": "a3300.TK_fie1_C",
+		"translation": "a3300.TK_fie1_C"
+	},
+	{
+		"offset": 14497,
+		"max_len": 13,
+		"original": "a3300.TK_fie2",
+		"translation": "a3300.TK_fie2"
+	},
+	{
+		"offset": 14528,
+		"max_len": 13,
+		"original": "a3300.TK_fie3",
+		"translation": "a3300.TK_fie3"
+	},
+	{
+		"offset": 14559,
+		"max_len": 13,
+		"original": "a3300.TK_fie4",
+		"translation": "a3300.TK_fie4"
+	},
+	{
+		"offset": 14590,
+		"max_len": 13,
+		"original": "a3300.TK_fie5",
+		"translation": "a3300.TK_fie5"
+	},
+	{
+		"offset": 14621,
+		"max_len": 16,
+		"original": "a3300.TK_fie_END",
+		"translation": "a3300.TK_fie_END"
+	},
+	{
+		"offset": 14645,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 14657,
+		"max_len": 67,
+		"original": "\\u3000A implementação atual é a <C2>Ver. de Outubro de 2020.</C>",
+		"translation": "\\u3000A implementação atual é a <C2>Ver. de Outubro de 2020.</C>"
+	},
+	{
+		"offset": 14725,
+		"max_len": 6,
+		"original": "jogo. ",
+		"translation": "jogo. "
+	},
+	{
+		"offset": 14732,
+		"max_len": 56,
+		"original": "・Aqui você confere o <C3>básico do combate neste</C>",
+		"translation": "・Aqui você confere o <C3>básico do combate neste</C>"
+	},
+	{
+		"offset": 14789,
+		"max_len": 44,
+		"original": "<K><C1>Eiden 9 《Tutorial de Combate》</C>",
+		"translation": "<K><C1>Eiden 9 《Tutorial de Combate》</C>"
+	},
+	{
+		"offset": 14834,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 14850,
+		"max_len": 16,
+		"original": "voltar a correr.",
+		"translation": "voltar a correr."
+	},
+	{
+		"offset": 14867,
+		"max_len": 53,
+		"original": "\\u3000Apertar (R1) de novo durante o dash fará você",
+		"translation": "\\u3000Apertar (R1) de novo durante o dash fará você"
+	},
+	{
+		"offset": 14921,
+		"max_len": 58,
+		"original": "・Ao mover, <C2>aperte (R1) uma vez pra</C> dar um dash. ",
+		"translation": "・Ao mover, <C2>aperte (R1) uma vez pra</C> dar um dash. "
+	},
+	{
+		"offset": 14980,
+		"max_len": 32,
+		"original": "<K><C1>Como dar um \"Dash\"】</C>",
+		"translation": "<K><C1>Como dar um \"Dash\"】</C>"
+	},
+	{
+		"offset": 15013,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 15029,
+		"max_len": 33,
+		"original": "Se me ver, por favor fale comigo.",
+		"translation": "Se me ver, por favor fale comigo."
+	},
+	{
+		"offset": 15063,
+		"max_len": 20,
+		"original": "Vou explicar assim: ",
+		"translation": "Vou explicar assim: "
+	},
+	{
+		"offset": 15084,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 15100,
+		"max_len": 52,
+		"original": "\\u3000 <C3>Por favor, tente jogar ouvindo o som.</C>",
+		"translation": "\\u3000 <C3>Por favor, tente jogar ouvindo o som.</C>"
+	},
+	{
+		"offset": 15153,
+		"max_len": 21,
+		"original": "provisoriamente</C>. ",
+		"translation": "provisoriamente</C>. "
+	},
+	{
+		"offset": 15175,
+		"max_len": 50,
+		"original": "Sim, <C2>BGM e Efeitos</C> foram <C2>implementados",
+		"translation": "Sim, <C2>BGM e Efeitos</C> foram <C2>implementados"
+	},
+	{
+		"offset": 15226,
+		"max_len": 50,
+		"original": "<K><C1>[《Som》Implementado provisoriamente]</C>",
+		"translation": "<K><C1>[《Som》Implementado provisoriamente]</C>"
+	},
+	{
+		"offset": 15277,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 15293,
+		"max_len": 56,
+		"original": "\\u3000Fique esperto que o inimigo também vai te atacar.",
+		"translation": "\\u3000Fique esperto que o inimigo também vai te atacar."
+	},
+	{
+		"offset": 15350,
+		"max_len": 32,
+		"original": "<C2>fazer um ataque normal</C>. ",
+		"translation": "<C2>fazer um ataque normal</C>. "
+	},
+	{
+		"offset": 15383,
+		"max_len": 68,
+		"original": "・Se chegar perto de um inimigo e <C2>apertar (○),</C> você pode",
+		"translation": "・Se chegar perto de um inimigo e <C2>apertar (○),</C> você pode"
+	},
+	{
+		"offset": 15452,
+		"max_len": 36,
+		"original": "<K><C1>Sobre \"Batalhas de Campo\"</C>",
+		"translation": "<K><C1>Sobre \"Batalhas de Campo\"</C>"
+	},
+	{
+		"offset": 15489,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 15505,
+		"max_len": 11,
+		"original": "ação</C>.",
+		"translation": "ação</C>."
+	},
+	{
+		"offset": 15517,
+		"max_len": 65,
+		"original": "\\u3000A <C3>linha branca no lado do jogador</C> é a <C2>barra de",
+		"translation": "\\u3000A <C3>linha branca no lado do jogador</C> é a <C2>barra de"
+	},
+	{
+		"offset": 15583,
+		"max_len": 27,
+		"original": "na parte inferior da tela. ",
+		"translation": "na parte inferior da tela. "
+	},
+	{
+		"offset": 15611,
+		"max_len": 50,
+		"original": "・O status do jogador e do inimigo são mostrados",
+		"translation": "・O status do jogador e do inimigo são mostrados"
+	},
+	{
+		"offset": 15662,
+		"max_len": 36,
+		"original": "<K><C1>Sobre a \"Barra de Ação\"</C>",
+		"translation": "<K><C1>Sobre a \"Barra de Ação\"</C>"
+	},
+	{
+		"offset": 15699,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 15715,
+		"max_len": 13,
+		"original": "atacando</C>.",
+		"translation": "atacando</C>."
+	},
+	{
+		"offset": 15729,
+		"max_len": 64,
+		"original": "\\u3000A barra de ação <C3>recupera enquanto você não estiver",
+		"translation": "\\u3000A barra de ação <C3>recupera enquanto você não estiver"
+	},
+	{
+		"offset": 15794,
+		"max_len": 12,
+		"original": "fracos</C>. ",
+		"translation": "fracos</C>. "
+	},
+	{
+		"offset": 15807,
+		"max_len": 56,
+		"original": "\\u3000 <C2>Quando a barra esvazia, você só faz ataques",
+		"translation": "\\u3000 <C2>Quando a barra esvazia, você só faz ataques"
+	},
+	{
+		"offset": 15864,
+		"max_len": 49,
+		"original": "<K>A Barra de Ação diminui ao atacar o inimigo.",
+		"translation": "<K>A Barra de Ação diminui ao atacar o inimigo."
+	},
+	{
+		"offset": 15914,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 15930,
+		"max_len": 15,
+		"original": "recuperada</C>.",
+		"translation": "recuperada</C>."
+	},
+	{
+		"offset": 15946,
+		"max_len": 69,
+		"original": "\\u3000Se a <C3>esquiva der certo a barra de ação</C> será <C3>toda",
+		"translation": "\\u3000Se a <C3>esquiva der certo a barra de ação</C> será <C3>toda"
+	},
+	{
+		"offset": 16016,
+		"max_len": 64,
+		"original": "・Ataques inimigos podem ser <C2>esquivados apertando (X)</C>. ",
+		"translation": "・Ataques inimigos podem ser <C2>esquivados apertando (X)</C>. "
+	},
+	{
+		"offset": 16081,
+		"max_len": 27,
+		"original": "<K><C1>Sobre \"Esquiva\"]</C>",
+		"translation": "<K><C1>Sobre \"Esquiva\"]</C>"
+	},
+	{
+		"offset": 16109,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 16125,
+		"max_len": 45,
+		"original": "brilhar, (×) Esquive! Esse é o esquema</C>.",
+		"translation": "brilhar, (×) Esquive! Esse é o esquema</C>."
+	},
+	{
+		"offset": 16171,
+		"max_len": 57,
+		"original": "\\u3000 <C3>(○) Ataque várias vezes, e quando o inimigo",
+		"translation": "\\u3000 <C3>(○) Ataque várias vezes, e quando o inimigo"
+	},
+	{
+		"offset": 16229,
+		"max_len": 53,
+		"original": "・Derrote um inimigo à frente em batalha de campo. ",
+		"translation": "・Derrote um inimigo à frente em batalha de campo. "
+	},
+	{
+		"offset": 16283,
+		"max_len": 43,
+		"original": "<K><C1>[Vamos tentar derrotar Bilgasso]</C>",
+		"translation": "<K><C1>[Vamos tentar derrotar Bilgasso]</C>"
+	},
+	{
+		"offset": 16327,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 16343,
+		"max_len": 64,
+		"original": "\\u3000Nas batalhas por turno, você usa crafts e arts pra lutar.",
+		"translation": "\\u3000Nas batalhas por turno, você usa crafts e arts pra lutar."
+	},
+	{
+		"offset": 16408,
+		"max_len": 33,
+		"original": "para <C2>batalhas por turno</C>. ",
+		"translation": "para <C2>batalhas por turno</C>. "
+	},
+	{
+		"offset": 16442,
+		"max_len": 71,
+		"original": "・ <C2>Quando</C> se aproximar de um inimigo <C2>(□),</C> pode mudar",
+		"translation": "・ <C2>Quando</C> se aproximar de um inimigo <C2>(□),</C> pode mudar"
+	},
+	{
+		"offset": 16514,
+		"max_len": 37,
+		"original": "<K><C1>Sobre 《Active Encount】</C>",
+		"translation": "<K><C1>Sobre 《Active Encount】</C>"
+	},
+	{
+		"offset": 16552,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 16568,
+		"max_len": 77,
+		"original": "\\u3000Você pode alternar para \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>.",
+		"translation": "\\u3000Você pode alternar para \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>."
+	},
+	{
+		"offset": 16646,
+		"max_len": 36,
+		"original": "no <C3>canto inferior esquerdo</C>. ",
+		"translation": "no <C3>canto inferior esquerdo</C>. "
+	},
+	{
+		"offset": 16683,
+		"max_len": 61,
+		"original": "・Numa batalha por turno a <C3>lista de comandos</C> aparece",
+		"translation": "・Numa batalha por turno a <C3>lista de comandos</C> aparece"
+	},
+	{
+		"offset": 16745,
+		"max_len": 40,
+		"original": "<K><C1>Como usar 《Craft/Arts》】</C>",
+		"translation": "<K><C1>Como usar 《Craft/Arts》】</C>"
+	},
+	{
+		"offset": 16786,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 16802,
+		"max_len": 81,
+		"original": "\\u3000 <C2>(Analógico L) Mover</C> / <C2>(Analógico R) Seleção de alcance</C>",
+		"translation": "\\u3000 <C2>(Analógico L) Mover</C> / <C2>(Analógico R) Seleção de alcance</C>"
+	},
+	{
+		"offset": 16884,
+		"max_len": 28,
+		"original": "um alvo</C> ao mesmo tempo. ",
+		"translation": "um alvo</C> ao mesmo tempo. "
+	},
+	{
+		"offset": 16913,
+		"max_len": 67,
+		"original": "・Ao escolher um comando, você pode <C3>mover e</C><C3>selecionar",
+		"translation": "・Ao escolher um comando, você pode <C3>mover e</C><C3>selecionar"
+	},
+	{
+		"offset": 16981,
+		"max_len": 65,
+		"original": "<K><C1>Movimento é possível durante seleção de comando】</C>",
+		"translation": "<K><C1>Movimento é possível durante seleção de comando】</C>"
+	},
+	{
+		"offset": 17047,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 17063,
+		"max_len": 32,
+		"original": "vários inimigos no alcance</C>.",
+		"translation": "vários inimigos no alcance</C>."
+	},
+	{
+		"offset": 17096,
+		"max_len": 60,
+		"original": "\\u3000 <C3>Depois de apertar (□) (R1), dá pra mover e por",
+		"translation": "\\u3000 <C3>Depois de apertar (□) (R1), dá pra mover e por"
+	},
+	{
+		"offset": 17157,
+		"max_len": 12,
+		"original": "sua frente. ",
+		"translation": "sua frente. "
+	},
+	{
+		"offset": 17170,
+		"max_len": 52,
+		"original": "- Use craft e arts para derrotar vários inimigos à",
+		"translation": "- Use craft e arts para derrotar vários inimigos à"
+	},
+	{
+		"offset": 17223,
+		"max_len": 61,
+		"original": "<K><C1>[Derrote vários bilgassos numa batalha por turno]</C>",
+		"translation": "<K><C1>[Derrote vários bilgassos numa batalha por turno]</C>"
+	},
+	{
+		"offset": 17285,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 17301,
+		"max_len": 10,
+		"original": "dominante.",
+		"translation": "dominante."
+	},
+	{
+		"offset": 17312,
+		"max_len": 75,
+		"original": "por um ataque de campo <C3>, nós vamos</C> começar numa <C3>posição</C>",
+		"translation": "por um ataque de campo <C3>, nós vamos</C> começar numa <C3>posição</C>"
+	},
+	{
+		"offset": 17388,
+		"max_len": 26,
+		"original": "provisório)\"</C> ocorrer ",
+		"translation": "provisório)\"</C> ocorrer "
+	},
+	{
+		"offset": 17415,
+		"max_len": 65,
+		"original": "・ <C3>Se entrar em batalha por turno</C> quando <C2>\"STUN (nome",
+		"translation": "・ <C3>Se entrar em batalha por turno</C> quando <C2>\"STUN (nome"
+	},
+	{
+		"offset": 17481,
+		"max_len": 62,
+		"original": "<K><C1>[《Encontro Dominante》 a partir de 《Colapso》</C>",
+		"translation": "<K><C1>[《Encontro Dominante》 a partir de 《Colapso》</C>"
+	},
+	{
+		"offset": 17544,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 17560,
+		"max_len": 7,
+		"original": "obtido.",
+		"translation": "obtido."
+	},
+	{
+		"offset": 17568,
+		"max_len": 47,
+		"original": "Você pode lutar por turnos com o efeito bônus",
+		"translation": "Você pode lutar por turnos com o efeito bônus"
+	},
+	{
+		"offset": 17616,
+		"max_len": 25,
+		"original": "provisório (10/09/2020) ",
+		"translation": "provisório (10/09/2020) "
+	},
+	{
+		"offset": 17642,
+		"max_len": 46,
+		"original": "O efeito bônus de superioridade é atualmente",
+		"translation": "O efeito bônus de superioridade é atualmente"
+	},
+	{
+		"offset": 17689,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 17705,
+		"max_len": 20,
+		"original": "(□) rapidinho</C>.",
+		"translation": "(□) rapidinho</C>."
+	},
+	{
+		"offset": 17726,
+		"max_len": 66,
+		"original": "\\u3000O efeito \" <C3>STUN\" dura uns 2 ou 3 segundos, então aperte",
+		"translation": "\\u3000O efeito \" <C3>STUN\" dura uns 2 ou 3 segundos, então aperte"
+	},
+	{
+		"offset": 17793,
+		"max_len": 27,
+		"original": "<C2>costas</C> do inimigo. ",
+		"translation": "<C2>costas</C> do inimigo. "
+	},
+	{
+		"offset": 17821,
+		"max_len": 63,
+		"original": "・O \"STUN\" tem mais chance de rolar se você <C2>atacar as</C>",
+		"translation": "・O \"STUN\" tem mais chance de rolar se você <C2>atacar as</C>"
+	},
+	{
+		"offset": 17885,
+		"max_len": 59,
+		"original": "<K><C1>Vamos tentar obter um encontro de superioridade.</C>",
+		"translation": "<K><C1>Vamos tentar obter um encontro de superioridade.</C>"
+	},
+	{
+		"offset": 17945,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 17961,
+		"max_len": 32,
+		"original": "combate e ao embainhar a espada.",
+		"translation": "combate e ao embainhar a espada."
+	},
+	{
+		"offset": 17994,
+		"max_len": 48,
+		"original": "- Por enquanto, recupera automaticamente fora de",
+		"translation": "- Por enquanto, recupera automaticamente fora de"
+	},
+	{
+		"offset": 18043,
+		"max_len": 42,
+		"original": "<C2>*Atualmente em ajuste (09/09/2020)</C>",
+		"translation": "<C2>*Atualmente em ajuste (09/09/2020)</C>"
+	},
+	{
+		"offset": 18086,
+		"max_len": 31,
+		"original": "<K><C1>Sobre \"HP Heal (M)\"]</C>",
+		"translation": "<K><C1>Sobre \"HP Heal (M)\"]</C>"
+	},
+	{
+		"offset": 18118,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 18134,
+		"max_len": 42,
+		"original": "culinária está em revisão (05/10/2020).",
+		"translation": "culinária está em revisão (05/10/2020)."
+	},
+	{
+		"offset": 18177,
+		"max_len": 57,
+		"original": "especificação da função de recuperação por itens de",
+		"translation": "especificação da função de recuperação por itens de"
+	},
+	{
+		"offset": 18235,
+		"max_len": 6,
+		"original": "<K>-A ",
+		"translation": "<K>-A "
+	},
+	{
+		"offset": 18242,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 18258,
+		"max_len": 38,
+		"original": "neste jogo é algo <C2>importante</C>.",
+		"translation": "neste jogo é algo <C2>importante</C>."
+	},
+	{
+		"offset": 18297,
+		"max_len": 65,
+		"original": "・De qual <C2>posição atacar</C> durante uma batalha por turno",
+		"translation": "・De qual <C2>posição atacar</C> durante uma batalha por turno"
+	},
+	{
+		"offset": 18363,
+		"max_len": 63,
+		"original": "<K><C1>Informação complementar sobre \"batalhas por turno\"</C>",
+		"translation": "<K><C1>Informação complementar sobre \"batalhas por turno\"</C>"
+	},
+	{
+		"offset": 18427,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 18443,
+		"max_len": 22,
+		"original": "lado ou por trás</C>.",
+		"translation": "lado ou por trás</C>."
+	},
+	{
+		"offset": 18466,
+		"max_len": 70,
+		"original": "\\u3000 <C3>Algumas crafts</C> têm <C3>efeito especial quando pegam de",
+		"translation": "\\u3000 <C3>Algumas crafts</C> têm <C3>efeito especial quando pegam de"
+	},
+	{
+		"offset": 18537,
+		"max_len": 33,
+		"original": "pelos lados ou pelas costas</C>. ",
+		"translation": "pelos lados ou pelas costas</C>. "
+	},
+	{
+		"offset": 18571,
+		"max_len": 50,
+		"original": "・Alguns <C2>inimigos sofrem mais quando atacados",
+		"translation": "・Alguns <C2>inimigos sofrem mais quando atacados"
+	},
+	{
+		"offset": 18622,
+		"max_len": 33,
+		"original": "<K><C1>Sobre \"Lados e Costas\"</C>",
+		"translation": "<K><C1>Sobre \"Lados e Costas\"</C>"
+	},
+	{
+		"offset": 18656,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 18672,
+		"max_len": 20,
+		"original": "e levará mais dano.",
+		"translation": "e levará mais dano."
+	},
+	{
+		"offset": 18693,
+		"max_len": 59,
+		"original": "\\u3000O inimigo atingido por um \"crumble\" ficará atordoado",
+		"translation": "\\u3000O inimigo atingido por um \"crumble\" ficará atordoado"
+	},
+	{
+		"offset": 18753,
+		"max_len": 39,
+		"original": "<C2>\"crumble\" ocorrer mais fácil</C>. ",
+		"translation": "<C2>\"crumble\" ocorrer mais fácil</C>. "
+	},
+	{
+		"offset": 18793,
+		"max_len": 48,
+		"original": "<K>Os pontos fracos e efeitos especiais farão o",
+		"translation": "<K>Os pontos fracos e efeitos especiais farão o"
+	},
+	{
+		"offset": 18842,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 18858,
+		"max_len": 14,
+		"original": "com sua craft!",
+		"translation": "com sua craft!"
+	},
+	{
+		"offset": 18873,
+		"max_len": 47,
+		"original": "Busque dano pesado batendo no inimigo atordoado",
+		"translation": "Busque dano pesado batendo no inimigo atordoado"
+	},
+	{
+		"offset": 18921,
+		"max_len": 24,
+		"original": "e atordoe o inimigo.</C>",
+		"translation": "e atordoe o inimigo.</C>"
+	},
+	{
+		"offset": 18946,
+		"max_len": 61,
+		"original": "・Durante a batalha por turno, <C2>mire nos \"lados e costas\"",
+		"translation": "・Durante a batalha por turno, <C2>mire nos \"lados e costas\""
+	},
+	{
+		"offset": 19008,
+		"max_len": 37,
+		"original": "<K><C1>Mire nas costas e lados】</C>",
+		"translation": "<K><C1>Mire nas costas e lados】</C>"
+	},
+	{
+		"offset": 19046,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 19062,
+		"max_len": 12,
+		"original": "amplificado.",
+		"translation": "amplificado."
+	},
+	{
+		"offset": 19075,
+		"max_len": 74,
+		"original": "Quando <C1>as</C><C3>áreas do shard</C> se sobrepõem o poder do shard é",
+		"translation": "Quando <C1>as</C><C3>áreas do shard</C> se sobrepõem o poder do shard é"
+	},
+	{
+		"offset": 19150,
+		"max_len": 3,
+		"original": "<K>",
+		"translation": "<K>"
+	},
+	{
+		"offset": 19154,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 19170,
+		"max_len": 50,
+		"original": "\\u3000O <C2>dano será aumentado em 1,5 vezes</C>.",
+		"translation": "\\u3000O <C2>dano será aumentado em 1,5 vezes</C>."
+	},
+	{
+		"offset": 19221,
+		"max_len": 37,
+		"original": "crafts e arts serão mais poderosas. ",
+		"translation": "crafts e arts serão mais poderosas. "
+	},
+	{
+		"offset": 19259,
+		"max_len": 44,
+		"original": "ataque extra durante o ataque normal, e suas",
+		"translation": "ataque extra durante o ataque normal, e suas"
+	},
+	{
+		"offset": 19304,
+		"max_len": 50,
+		"original": "<K>Quando estiver no estado \"SCLM\", você fará um",
+		"translation": "<K>Quando estiver no estado \"SCLM\", você fará um"
+	},
+	{
+		"offset": 19355,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 19371,
+		"max_len": 40,
+		"original": "<C3>se junte perto dos seus aliados</C>.",
+		"translation": "<C3>se junte perto dos seus aliados</C>."
+	},
+	{
+		"offset": 19412,
+		"max_len": 38,
+		"original": "onde colapsos tendem a ocorrer, ou</C>",
+		"translation": "onde colapsos tendem a ocorrer, ou</C>"
+	},
+	{
+		"offset": 19451,
+		"max_len": 70,
+		"original": "・Nas batalhas por turno, <C3>tente</C><C2>mirar nos \"lados e costas\"",
+		"translation": "・Nas batalhas por turno, <C3>tente</C><C2>mirar nos \"lados e costas\""
+	},
+	{
+		"offset": 19522,
+		"max_len": 57,
+		"original": "<K>Tente <C1>lutar ciente das posições de ataque】</C>",
+		"translation": "<K>Tente <C1>lutar ciente das posições de ataque】</C>"
+	},
+	{
+		"offset": 19580,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 19596,
+		"max_len": 32,
+		"original": "o primeiro turno na batalha</C>.",
+		"translation": "o primeiro turno na batalha</C>."
+	},
+	{
+		"offset": 19629,
+		"max_len": 62,
+		"original": "\\u3000 <C3>Quando um ataque forte é feito o inimigo forçará",
+		"translation": "\\u3000 <C3>Quando um ataque forte é feito o inimigo forçará"
+	},
+	{
+		"offset": 19692,
+		"max_len": 19,
+		"original": "batalhas de campo. ",
+		"translation": "batalhas de campo. "
+	},
+	{
+		"offset": 19712,
+		"max_len": 69,
+		"original": "・ <C2>Inimigos</C> as vezes fazem <C2>ataques poderosos</C> durante",
+		"translation": "・ <C2>Inimigos</C> as vezes fazem <C2>ataques poderosos</C> durante"
+	},
+	{
+		"offset": 19782,
+		"max_len": 49,
+		"original": "<K><C1>Sobre \"Deadly Strike(s)\" do inimigo】</C>",
+		"translation": "<K><C1>Sobre \"Deadly Strike(s)\" do inimigo】</C>"
+	},
+	{
+		"offset": 19832,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 19848,
+		"max_len": 35,
+		"original": "grandes ou quando seu HP tá baixo.",
+		"translation": "grandes ou quando seu HP tá baixo."
+	},
+	{
+		"offset": 19884,
+		"max_len": 52,
+		"original": "\\u3000Deadly Strike(s) são mais usados por inimigos",
+		"translation": "\\u3000Deadly Strike(s) são mais usados por inimigos"
+	},
+	{
+		"offset": 19937,
+		"max_len": 23,
+		"original": "alcance do ataque</C>. ",
+		"translation": "alcance do ataque</C>. "
+	},
+	{
+		"offset": 19961,
+		"max_len": 35,
+		"original": "turno apertando (□), ou saindo do",
+		"translation": "turno apertando (□), ou saindo do"
+	},
+	{
+		"offset": 19997,
+		"max_len": 61,
+		"original": "\\u3000Você <C3>pode evitar o ataque tornando uma batalha por",
+		"translation": "\\u3000Você <C3>pode evitar o ataque tornando uma batalha por"
+	},
+	{
+		"offset": 20059,
+		"max_len": 13,
+		"original": "evitado</C>. ",
+		"translation": "evitado</C>. "
+	},
+	{
+		"offset": 20073,
+		"max_len": 72,
+		"original": "<K><C2>Deadly Strike(s)\" é um</C> ataque poderoso que não pode <C2>ser",
+		"translation": "<K><C2>Deadly Strike(s)\" é um</C> ataque poderoso que não pode <C2>ser"
+	},
+	{
+		"offset": 20146,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 20162,
+		"max_len": 21,
+		"original": "Hardly Strike(s)</C>.",
+		"translation": "Hardly Strike(s)</C>."
+	},
+	{
+		"offset": 20184,
+		"max_len": 60,
+		"original": "e veja o que acontece quando <C2>você toma de propósito um",
+		"translation": "e veja o que acontece quando <C2>você toma de propósito um"
+	},
+	{
+		"offset": 20245,
+		"max_len": 11,
+		"original": "na estrada ",
+		"translation": "na estrada "
+	},
+	{
+		"offset": 20257,
+		"max_len": 61,
+		"original": "- <C3>Tente uma batalha de campo contra um</C> inimigo grande",
+		"translation": "- <C3>Tente uma batalha de campo contra um</C> inimigo grande"
+	},
+	{
+		"offset": 20319,
+		"max_len": 52,
+		"original": "<K><C1>[Vamos tomar um Hardly Strike(s) na real]</C>",
+		"translation": "<K><C1>[Vamos tomar um Hardly Strike(s) na real]</C>"
+	},
+	{
+		"offset": 20372,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 20388,
+		"max_len": 58,
+		"original": "por um tempo na</C><C3>borda do círculo de movimento</C>.",
+		"translation": "por um tempo na</C><C3>borda do círculo de movimento</C>."
+	},
+	{
+		"offset": 20447,
+		"max_len": 57,
+		"original": "voltar pra batalha de campo ao <C2>segurar o analógico L",
+		"translation": "voltar pra batalha de campo ao <C2>segurar o analógico L"
+	},
+	{
+		"offset": 20505,
+		"max_len": 62,
+		"original": "Quando quiser cancelar a batalha por <C1>turno</C>, você pode",
+		"translation": "Quando quiser cancelar a batalha por <C1>turno</C>, você pode"
+	},
+	{
+		"offset": 20568,
+		"max_len": 3,
+		"original": "<K>",
+		"translation": "<K>"
+	},
+	{
+		"offset": 20572,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 20588,
+		"max_len": 38,
+		"original": "movimento para cancelar a batalha</C>.",
+		"translation": "movimento para cancelar a batalha</C>."
+	},
+	{
+		"offset": 20627,
+		"max_len": 51,
+		"original": "<C3>segure o analógico até a borda do círculo de",
+		"translation": "<C3>segure o analógico até a borda do círculo de"
+	},
+	{
+		"offset": 20679,
+		"max_len": 17,
+		"original": "frente, e então ",
+		"translation": "frente, e então "
+	},
+	{
+		"offset": 20697,
+		"max_len": 63,
+		"original": "・ <C2>Mude para batalha por turno com (□)</C> no inimigo à",
+		"translation": "・ <C2>Mude para batalha por turno com (□)</C> no inimigo à"
+	},
+	{
+		"offset": 20761,
+		"max_len": 25,
+		"original": "<K><C1>[Vamos recuar]</C>",
+		"translation": "<K><C1>[Vamos recuar]</C>"
+	},
+	{
+		"offset": 20787,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 20803,
+		"max_len": 48,
+		"original": "caçar seus inimigos no mapa de teste à frente.",
+		"translation": "caçar seus inimigos no mapa de teste à frente."
+	},
+	{
+		"offset": 20852,
+		"max_len": 47,
+		"original": "- Com base no que foi dito, sinta-se livre para",
+		"translation": "- Com base no que foi dito, sinta-se livre para"
+	},
+	{
+		"offset": 20900,
+		"max_len": 35,
+		"original": "<K><C1>Obrigado pelo seu tempo.</C>",
+		"translation": "<K><C1>Obrigado pelo seu tempo.</C>"
+	},
+	{
+		"offset": 20936,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 20952,
+		"max_len": 55,
+		"original": "・ <C3>Rua</C>... Mapa de teste de exploração aberta",
+		"translation": "・ <C3>Rua</C>... Mapa de teste de exploração aberta"
+	},
+	{
+		"offset": 21008,
+		"max_len": 59,
+		"original": "・ <C3>Metrô</C>... Mapa de teste de exploração linear ",
+		"translation": "・ <C3>Metrô</C>... Mapa de teste de exploração linear "
+	},
+	{
+		"offset": 21068,
+		"max_len": 33,
+		"original": "<K><C1>Sobre o mapa de teste]</C>",
+		"translation": "<K><C1>Sobre o mapa de teste]</C>"
+	},
+	{
+		"offset": 21102,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 21118,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 21123,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 21150,
+		"max_len": 7,
+		"original": "TK_fie0",
+		"translation": "TK_fie0"
+	},
+	{
+		"offset": 21158,
+		"max_len": 7,
+		"original": "TK_fie1",
+		"translation": "TK_fie1"
+	},
+	{
+		"offset": 21166,
+		"max_len": 9,
+		"original": "TK_fie1_B",
+		"translation": "TK_fie1_B"
+	},
+	{
+		"offset": 21176,
+		"max_len": 9,
+		"original": "TK_fie1_C",
+		"translation": "TK_fie1_C"
+	},
+	{
+		"offset": 21186,
+		"max_len": 7,
+		"original": "TK_fie2",
+		"translation": "TK_fie2"
+	},
+	{
+		"offset": 21194,
+		"max_len": 7,
+		"original": "TK_fie3",
+		"translation": "TK_fie3"
+	},
+	{
+		"offset": 21202,
+		"max_len": 7,
+		"original": "TK_fie4",
+		"translation": "TK_fie4"
+	},
+	{
+		"offset": 21210,
+		"max_len": 7,
+		"original": "TK_fie5",
+		"translation": "TK_fie5"
+	},
+	{
+		"offset": 21218,
+		"max_len": 10,
+		"original": "TK_fie_END",
+		"translation": "TK_fie_END"
+	},
+	{
+		"offset": 21229,
+		"max_len": 12,
+		"original": "TK_fie_START",
+		"translation": "TK_fie_START"
+	},
+	{
+		"offset": 21513,
+		"max_len": 18,
+		"original": "a3300.TK_fie_START",
+		"translation": "a3300.TK_fie_START"
+	},
+	{
+		"offset": 21549,
+		"max_len": 13,
+		"original": "a3300.TK_fie0",
+		"translation": "a3300.TK_fie0"
+	},
+	{
+		"offset": 21580,
+		"max_len": 13,
+		"original": "a3300.TK_fie1",
+		"translation": "a3300.TK_fie1"
+	},
+	{
+		"offset": 21611,
+		"max_len": 15,
+		"original": "a3300.TK_fie1_B",
+		"translation": "a3300.TK_fie1_B"
+	},
+	{
+		"offset": 21644,
+		"max_len": 15,
+		"original": "a3300.TK_fie1_C",
+		"translation": "a3300.TK_fie1_C"
+	},
+	{
+		"offset": 21677,
+		"max_len": 13,
+		"original": "a3300.TK_fie2",
+		"translation": "a3300.TK_fie2"
+	},
+	{
+		"offset": 21708,
+		"max_len": 13,
+		"original": "a3300.TK_fie3",
+		"translation": "a3300.TK_fie3"
+	},
+	{
+		"offset": 21739,
+		"max_len": 13,
+		"original": "a3300.TK_fie4",
+		"translation": "a3300.TK_fie4"
+	},
+	{
+		"offset": 21770,
+		"max_len": 13,
+		"original": "a3300.TK_fie5",
+		"translation": "a3300.TK_fie5"
+	},
+	{
+		"offset": 21801,
+		"max_len": 16,
+		"original": "a3300.TK_fie_END",
+		"translation": "a3300.TK_fie_END"
+	},
+	{
+		"offset": 21893,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 21909,
+		"max_len": 32,
+		"original": "<K><C1>About \"Field Battles\"</C>",
+		"translation": "<K><C1>About \"Field Battles\"</C>"
+	},
+	{
+		"offset": 21942,
+		"max_len": 60,
+		"original": "・If you approach an enemy and <C2>press (○),</C> you can",
+		"translation": "・If you approach an enemy and <C2>press (○),</C> you can"
+	},
+	{
+		"offset": 22003,
+		"max_len": 30,
+		"original": "<C2>make a normal attack</C>. ",
+		"translation": "<C2>make a normal attack</C>. "
+	},
+	{
+		"offset": 22034,
+		"max_len": 51,
+		"original": "　Please note that the enemy will also attack you.",
+		"translation": "　Please note that the enemy will also attack you."
+	},
+	{
+		"offset": 22086,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 22102,
+		"max_len": 35,
+		"original": "<K><C1>About the \"Action Gauge\"</C>",
+		"translation": "<K><C1>About the \"Action Gauge\"</C>"
+	},
+	{
+		"offset": 22138,
+		"max_len": 55,
+		"original": "・The status of the player and the enemy are displayed",
+		"translation": "・The status of the player and the enemy are displayed"
+	},
+	{
+		"offset": 22194,
+		"max_len": 29,
+		"original": "at the bottom of the screen. ",
+		"translation": "at the bottom of the screen. "
+	},
+	{
+		"offset": 22224,
+		"max_len": 64,
+		"original": "　The <C3>white line on the player's side</C> is the <C2>action",
+		"translation": "　The <C3>white line on the player's side</C> is the <C2>action"
+	},
+	{
+		"offset": 22289,
+		"max_len": 10,
+		"original": "gauge</C>.",
+		"translation": "gauge</C>."
+	},
+	{
+		"offset": 22300,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 22316,
+		"max_len": 54,
+		"original": "<K>The Action Gauge decreases as you attack the enemy.",
+		"translation": "<K>The Action Gauge decreases as you attack the enemy."
+	},
+	{
+		"offset": 22371,
+		"max_len": 55,
+		"original": "　 <C2>When the gauge runs out, you can only make weak",
+		"translation": "　 <C2>When the gauge runs out, you can only make weak"
+	},
+	{
+		"offset": 22427,
+		"max_len": 13,
+		"original": "attacks</C>. ",
+		"translation": "attacks</C>. "
+	},
+	{
+		"offset": 22441,
+		"max_len": 50,
+		"original": "　The action gauge <C3>recovers while you are not",
+		"translation": "　The action gauge <C3>recovers while you are not"
+	},
+	{
+		"offset": 22492,
+		"max_len": 14,
+		"original": "attacking</C>.",
+		"translation": "attacking</C>."
+	},
+	{
+		"offset": 22507,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 22523,
+		"max_len": 27,
+		"original": "<K><C1>About \"Evasion\"]</C>",
+		"translation": "<K><C1>About \"Evasion\"]</C>"
+	},
+	{
+		"offset": 22551,
+		"max_len": 56,
+		"original": "・Enemy attacks can be <C2>evaded by pressing (X)</C>. ",
+		"translation": "・Enemy attacks can be <C2>evaded by pressing (X)</C>. "
+	},
+	{
+		"offset": 22608,
+		"max_len": 70,
+		"original": "　If the <C3>evasion is successful action gauge</C> will be <C3>fully",
+		"translation": "　If the <C3>evasion is successful action gauge</C> will be <C3>fully"
+	},
+	{
+		"offset": 22679,
+		"max_len": 14,
+		"original": "refreshed</C>.",
+		"translation": "refreshed</C>."
+	},
+	{
+		"offset": 22694,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 22710,
+		"max_len": 41,
+		"original": "<K><C1>[Let's try to defeat Bilgasso]</C>",
+		"translation": "<K><C1>[Let's try to defeat Bilgasso]</C>"
+	},
+	{
+		"offset": 22752,
+		"max_len": 52,
+		"original": "・Defeat one enemy ahead of you in a field battle. ",
+		"translation": "・Defeat one enemy ahead of you in a field battle. "
+	},
+	{
+		"offset": 22805,
+		"max_len": 54,
+		"original": "　 <C3>(○) Attack several times, and when the enemy",
+		"translation": "　 <C3>(○) Attack several times, and when the enemy"
+	},
+	{
+		"offset": 22860,
+		"max_len": 36,
+		"original": "glows, (×) Evade! is the point</C>.",
+		"translation": "glows, (×) Evade! is the point</C>."
+	},
+	{
+		"offset": 22897,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 22913,
+		"max_len": 37,
+		"original": "<K><C1>About 《Active Encount】</C>",
+		"translation": "<K><C1>About 《Active Encount】</C>"
+	},
+	{
+		"offset": 22951,
+		"max_len": 68,
+		"original": "・ <C2>When</C> you approach an enemy <C2>(□),</C> you can switch",
+		"translation": "・ <C2>When</C> you approach an enemy <C2>(□),</C> you can switch"
+	},
+	{
+		"offset": 23020,
+		"max_len": 25,
+		"original": "to <C2>turn battles</C>. ",
+		"translation": "to <C2>turn battles</C>. "
+	},
+	{
+		"offset": 23046,
+		"max_len": 56,
+		"original": "　In turn battles, you can use craft and arts to fight.",
+		"translation": "　In turn battles, you can use craft and arts to fight."
+	},
+	{
+		"offset": 23103,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 23119,
+		"max_len": 41,
+		"original": "<K><C1>How to use 《Craft/Arts》】</C>",
+		"translation": "<K><C1>How to use 《Craft/Arts》】</C>"
+	},
+	{
+		"offset": 23161,
+		"max_len": 62,
+		"original": "・During a turn battle <C3>command list</C> will be displayed",
+		"translation": "・During a turn battle <C3>command list</C> will be displayed"
+	},
+	{
+		"offset": 23224,
+		"max_len": 34,
+		"original": "in the <C3>lower left corner</C>. ",
+		"translation": "in the <C3>lower left corner</C>. "
+	},
+	{
+		"offset": 23259,
+		"max_len": 67,
+		"original": "　You can switch to \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>.",
+		"translation": "　You can switch to \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>."
+	},
+	{
+		"offset": 23327,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 23343,
+		"max_len": 59,
+		"original": "<K><C1>Movement is possible during command selection】</C>",
+		"translation": "<K><C1>Movement is possible during command selection】</C>"
+	},
+	{
+		"offset": 23403,
+		"max_len": 64,
+		"original": "・While selecting a command, you can <C3>move and</C><C3>select",
+		"translation": "・While selecting a command, you can <C3>move and</C><C3>select"
+	},
+	{
+		"offset": 23468,
+		"max_len": 31,
+		"original": "a target</C> at the same time. ",
+		"translation": "a target</C> at the same time. "
+	},
+	{
+		"offset": 23500,
+		"max_len": 62,
+		"original": "　 <C2>(L stick) Move</C> / <C2>(R stick) Range selection</C>",
+		"translation": "　 <C2>(L stick) Move</C> / <C2>(R stick) Range selection</C>"
+	},
+	{
+		"offset": 23563,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 23579,
+		"max_len": 55,
+		"original": "<K><C1>[Defeat multiple bilgassos in a turn battle]</C>",
+		"translation": "<K><C1>[Defeat multiple bilgassos in a turn battle]</C>"
+	},
+	{
+		"offset": 23635,
+		"max_len": 53,
+		"original": "- Use craft and arts to defeat multiple enemies ahead",
+		"translation": "- Use craft and arts to defeat multiple enemies ahead"
+	},
+	{
+		"offset": 23689,
+		"max_len": 8,
+		"original": "of you. ",
+		"translation": "of you. "
+	},
+	{
+		"offset": 23698,
+		"max_len": 55,
+		"original": "　 <C3>After pressing (□) (R1), you can move and put",
+		"translation": "　 <C3>After pressing (□) (R1), you can move and put"
+	},
+	{
+		"offset": 23754,
+		"max_len": 30,
+		"original": "multiple enemies in range</C>.",
+		"translation": "multiple enemies in range</C>."
+	},
+	{
+		"offset": 23785,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 23801,
+		"max_len": 56,
+		"original": "<K><C1>[《Dominant Encounter》 from 《Collapse》</C>",
+		"translation": "<K><C1>[《Dominant Encounter》 from 《Collapse》</C>"
+	},
+	{
+		"offset": 23858,
+		"max_len": 64,
+		"original": "・ <C3>If you enter a turn battle</C> when <C2>\"STUN (tentative",
+		"translation": "・ <C3>If you enter a turn battle</C> when <C2>\"STUN (tentative"
+	},
+	{
+		"offset": 23923,
+		"max_len": 18,
+		"original": "name)\"</C> occurs ",
+		"translation": "name)\"</C> occurs "
+	},
+	{
+		"offset": 23942,
+		"max_len": 65,
+		"original": "by a field attack <C3>, we will</C> start with a <C3>dominant</C>",
+		"translation": "by a field attack <C3>, we will</C> start with a <C3>dominant</C>"
+	},
+	{
+		"offset": 24008,
+		"max_len": 9,
+		"original": "position.",
+		"translation": "position."
+	},
+	{
+		"offset": 24018,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 24034,
+		"max_len": 45,
+		"original": "The bonus effect for superiority is currently",
+		"translation": "The bonus effect for superiority is currently"
+	},
+	{
+		"offset": 24080,
+		"max_len": 25,
+		"original": "provisional (2020/09/10) ",
+		"translation": "provisional (2020/09/10) "
+	},
+	{
+		"offset": 24106,
+		"max_len": 49,
+		"original": "You can fight a turn battle with the bonus effect",
+		"translation": "You can fight a turn battle with the bonus effect"
+	},
+	{
+		"offset": 24156,
+		"max_len": 9,
+		"original": "obtained.",
+		"translation": "obtained."
+	},
+	{
+		"offset": 24166,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 24182,
+		"max_len": 52,
+		"original": "<K><C1>Let's try to get a superiority encounter.</C>",
+		"translation": "<K><C1>Let's try to get a superiority encounter.</C>"
+	},
+	{
+		"offset": 24235,
+		"max_len": 58,
+		"original": "・The \"STUN\" is more likely to occur if you <C2>attack to",
+		"translation": "・The \"STUN\" is more likely to occur if you <C2>attack to"
+	},
+	{
+		"offset": 24294,
+		"max_len": 30,
+		"original": "the</C> enemy's <C2>back</C>. ",
+		"translation": "the</C> enemy's <C2>back</C>. "
+	},
+	{
+		"offset": 24325,
+		"max_len": 60,
+		"original": "　The \" <C3>STUN\" effect lasts for 2 or 3 seconds, so press",
+		"translation": "　The \" <C3>STUN\" effect lasts for 2 or 3 seconds, so press"
+	},
+	{
+		"offset": 24386,
+		"max_len": 18,
+		"original": "(□) quickly</C>.",
+		"translation": "(□) quickly</C>."
+	},
+	{
+		"offset": 24405,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 24421,
+		"max_len": 31,
+		"original": "<K><C1>About \"HP Heal (M)\"]</C>",
+		"translation": "<K><C1>About \"HP Heal (M)\"]</C>"
+	},
+	{
+		"offset": 24453,
+		"max_len": 48,
+		"original": "<C2>*Currently under adjustment (2020/09/09)</C>",
+		"translation": "<C2>*Currently under adjustment (2020/09/09)</C>"
+	},
+	{
+		"offset": 24502,
+		"max_len": 43,
+		"original": "- For now, it automatically recovers during",
+		"translation": "- For now, it automatically recovers during"
+	},
+	{
+		"offset": 24546,
+		"max_len": 48,
+		"original": "non-combat and during the delivery of the sword.",
+		"translation": "non-combat and during the delivery of the sword."
+	},
+	{
+		"offset": 24595,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 24611,
+		"max_len": 8,
+		"original": "<K>-The ",
+		"translation": "<K>-The "
+	},
+	{
+		"offset": 24620,
+		"max_len": 49,
+		"original": "specification of the recovery function by cooking",
+		"translation": "specification of the recovery function by cooking"
+	},
+	{
+		"offset": 24716,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 24732,
+		"max_len": 54,
+		"original": "<K><C1>Supplementary information on \"turn battles\"</C>",
+		"translation": "<K><C1>Supplementary information on \"turn battles\"</C>"
+	},
+	{
+		"offset": 24787,
+		"max_len": 61,
+		"original": "・Which <C2>position to attack from</C> during a turn battle",
+		"translation": "・Which <C2>position to attack from</C> during a turn battle"
+	},
+	{
+		"offset": 24849,
+		"max_len": 34,
+		"original": "in this work is <C2>important</C>.",
+		"translation": "in this work is <C2>important</C>."
+	},
+	{
+		"offset": 24884,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 24900,
+		"max_len": 35,
+		"original": "<K><C1>About \"Flanks and Backs\"</C>",
+		"translation": "<K><C1>About \"Flanks and Backs\"</C>"
+	},
+	{
+		"offset": 24936,
+		"max_len": 55,
+		"original": "・Some <C2>enemies may be more effective when attacked",
+		"translation": "・Some <C2>enemies may be more effective when attacked"
+	},
+	{
+		"offset": 24992,
+		"max_len": 29,
+		"original": "from the sides or backs</C>. ",
+		"translation": "from the sides or backs</C>. "
+	},
+	{
+		"offset": 25022,
+		"max_len": 63,
+		"original": "　 <C3>Some crafts</C> have a <C3>special effect when they are",
+		"translation": "　 <C3>Some crafts</C> have a <C3>special effect when they are"
+	},
+	{
+		"offset": 25086,
+		"max_len": 27,
+		"original": "flanked or rear-facing</C>.",
+		"translation": "flanked or rear-facing</C>."
+	},
+	{
+		"offset": 25114,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 25130,
+		"max_len": 49,
+		"original": "<K>The weak points and special effects will cause",
+		"translation": "<K>The weak points and special effects will cause"
+	},
+	{
+		"offset": 25180,
+		"max_len": 40,
+		"original": "<C2>\"crumble\" to occur more easily</C>. ",
+		"translation": "<C2>\"crumble\" to occur more easily</C>. "
+	},
+	{
+		"offset": 25221,
+		"max_len": 54,
+		"original": "　The enemy who is hit by a \"crumble\" will be stunned",
+		"translation": "　The enemy who is hit by a \"crumble\" will be stunned"
+	},
+	{
+		"offset": 25276,
+		"max_len": 21,
+		"original": "and take more damage.",
+		"translation": "and take more damage."
+	},
+	{
+		"offset": 25298,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 25314,
+		"max_len": 39,
+		"original": "<K><C1>Aim at the back and sides】</C>",
+		"translation": "<K><C1>Aim at the back and sides】</C>"
+	},
+	{
+		"offset": 25354,
+		"max_len": 58,
+		"original": "・During the turn battle, <C2>aim at the \"sides and back\"",
+		"translation": "・During the turn battle, <C2>aim at the \"sides and back\""
+	},
+	{
+		"offset": 25413,
+		"max_len": 23,
+		"original": "and stun the enemy.</C>",
+		"translation": "and stun the enemy.</C>"
+	},
+	{
+		"offset": 25437,
+		"max_len": 49,
+		"original": "Aim for heavy damage by hitting the stunned enemy",
+		"translation": "Aim for heavy damage by hitting the stunned enemy"
+	},
+	{
+		"offset": 25487,
+		"max_len": 16,
+		"original": "with your craft!",
+		"translation": "with your craft!"
+	},
+	{
+		"offset": 25504,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 25520,
+		"max_len": 3,
+		"original": "<K>",
+		"translation": "<K>"
+	},
+	{
+		"offset": 25524,
+		"max_len": 62,
+		"original": "When <C1>the</C><C3>shard's areas</C> overlap shard's power is",
+		"translation": "When <C1>the</C><C3>shard's areas</C> overlap shard's power is"
+	},
+	{
+		"offset": 25587,
+		"max_len": 10,
+		"original": "amplified.",
+		"translation": "amplified."
+	},
+	{
+		"offset": 25598,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 25614,
+		"max_len": 47,
+		"original": "<K>When you are in \"SCLM\" state, you will get a",
+		"translation": "<K>When you are in \"SCLM\" state, you will get a"
+	},
+	{
+		"offset": 25662,
+		"max_len": 49,
+		"original": "follow-up attack during a normal attack, and your",
+		"translation": "follow-up attack during a normal attack, and your"
+	},
+	{
+		"offset": 25712,
+		"max_len": 41,
+		"original": "crafting and arts will be more powerful. ",
+		"translation": "crafting and arts will be more powerful. "
+	},
+	{
+		"offset": 25754,
+		"max_len": 53,
+		"original": "　The <C2>damage will be increased by 1.5 times</C>.",
+		"translation": "　The <C2>damage will be increased by 1.5 times</C>."
+	},
+	{
+		"offset": 25808,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 25824,
+		"max_len": 61,
+		"original": "<K>Try to <C1>fight with awareness of attack positions】</C>",
+		"translation": "<K>Try to <C1>fight with awareness of attack positions】</C>"
+	},
+	{
+		"offset": 25886,
+		"max_len": 69,
+		"original": "・During turn battles, <C3>try to</C><C2>aim at the \"sides and back\"",
+		"translation": "・During turn battles, <C3>try to</C><C2>aim at the \"sides and back\""
+	},
+	{
+		"offset": 25956,
+		"max_len": 43,
+		"original": "where collapses are likely to occur, or</C>",
+		"translation": "where collapses are likely to occur, or</C>"
+	},
+	{
+		"offset": 26000,
+		"max_len": 42,
+		"original": "<C3>scramble near your fellow players</C>.",
+		"translation": "<C3>scramble near your fellow players</C>."
+	},
+	{
+		"offset": 26043,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 26059,
+		"max_len": 51,
+		"original": "<K><C1>About \"Deadly Strike(s)\" of the enemy】</C>",
+		"translation": "<K><C1>About \"Deadly Strike(s)\" of the enemy】</C>"
+	},
+	{
+		"offset": 26111,
+		"max_len": 66,
+		"original": "・ <C2>Enemies</C> sometimes make <C2>powerful attacks</C> during",
+		"translation": "・ <C2>Enemies</C> sometimes make <C2>powerful attacks</C> during"
+	},
+	{
+		"offset": 26178,
+		"max_len": 15,
+		"original": "field battles. ",
+		"translation": "field battles. "
+	},
+	{
+		"offset": 26194,
+		"max_len": 57,
+		"original": "　 <C3>When a strong attack is made enemy will be forced",
+		"translation": "　 <C3>When a strong attack is made enemy will be forced"
+	},
+	{
+		"offset": 26252,
+		"max_len": 41,
+		"original": "to take the first turn in the battle</C>.",
+		"translation": "to take the first turn in the battle</C>."
+	},
+	{
+		"offset": 26294,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 26310,
+		"max_len": 68,
+		"original": "<K><C2>Deadly Strike(s)\" is a</C> powerful attack that cannot <C2>be",
+		"translation": "<K><C2>Deadly Strike(s)\" is a</C> powerful attack that cannot <C2>be"
+	},
+	{
+		"offset": 26379,
+		"max_len": 13,
+		"original": "avoided</C>. ",
+		"translation": "avoided</C>. "
+	},
+	{
+		"offset": 26393,
+		"max_len": 57,
+		"original": "　You <C3>can avoid the attack by first making it a turn",
+		"translation": "　You <C3>can avoid the attack by first making it a turn"
+	},
+	{
+		"offset": 26451,
+		"max_len": 52,
+		"original": "battle by pressing (□), or by moving away from the",
+		"translation": "battle by pressing (□), or by moving away from the"
+	},
+	{
+		"offset": 26504,
+		"max_len": 18,
+		"original": "attack range</C>. ",
+		"translation": "attack range</C>. "
+	},
+	{
+		"offset": 26523,
+		"max_len": 55,
+		"original": "　Deadly Strike(s) are more likely to be used by large",
+		"translation": "　Deadly Strike(s) are more likely to be used by large"
+	},
+	{
+		"offset": 26579,
+		"max_len": 31,
+		"original": "enemies or when your HP is low.",
+		"translation": "enemies or when your HP is low."
+	},
+	{
+		"offset": 26611,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 26627,
+		"max_len": 51,
+		"original": "<K><C1>[Let's actually take a Hardly Strike(s)]</C>",
+		"translation": "<K><C1>[Let's actually take a Hardly Strike(s)]</C>"
+	},
+	{
+		"offset": 26679,
+		"max_len": 59,
+		"original": "- <C3>Try to fight a field battle against a</C> large enemy",
+		"translation": "- <C3>Try to fight a field battle against a</C> large enemy"
+	},
+	{
+		"offset": 26739,
+		"max_len": 14,
+		"original": "down the road ",
+		"translation": "down the road "
+	},
+	{
+		"offset": 26754,
+		"max_len": 53,
+		"original": "and see what happens when <C2>you deliberately take a",
+		"translation": "and see what happens when <C2>you deliberately take a"
+	},
+	{
+		"offset": 26808,
+		"max_len": 21,
+		"original": "Hardly Strike(s)</C>.",
+		"translation": "Hardly Strike(s)</C>."
+	},
+	{
+		"offset": 26830,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 26846,
+		"max_len": 3,
+		"original": "<K>",
+		"translation": "<K>"
+	},
+	{
+		"offset": 26850,
+		"max_len": 56,
+		"original": "When you want to cancel the <C1>turn</C> battle, you can",
+		"translation": "When you want to cancel the <C1>turn</C> battle, you can"
+	},
+	{
+		"offset": 26907,
+		"max_len": 53,
+		"original": "return to the field battle by <C2>knocking down the L",
+		"translation": "return to the field battle by <C2>knocking down the L"
+	},
+	{
+		"offset": 26961,
+		"max_len": 64,
+		"original": "stick for a while at</C><C3>the edge of the movement circle</C>.",
+		"translation": "stick for a while at</C><C3>the edge of the movement circle</C>."
+	},
+	{
+		"offset": 27026,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 27042,
+		"max_len": 26,
+		"original": "<K><C1>[Let's retreat]</C>",
+		"translation": "<K><C1>[Let's retreat]</C>"
+	},
+	{
+		"offset": 27069,
+		"max_len": 66,
+		"original": "・ <C2>Switch to turn battle with (□)</C> to the enemy ahead of",
+		"translation": "・ <C2>Switch to turn battle with (□)</C> to the enemy ahead of"
+	},
+	{
+		"offset": 27136,
+		"max_len": 14,
+		"original": "you, and then ",
+		"translation": "you, and then "
+	},
+	{
+		"offset": 27151,
+		"max_len": 55,
+		"original": "<C3>knock down the stick all the way to the edge of the",
+		"translation": "<C3>knock down the stick all the way to the edge of the"
+	},
+	{
+		"offset": 27207,
+		"max_len": 39,
+		"original": "moving circle to cancel the battle</C>.",
+		"translation": "moving circle to cancel the battle</C>."
+	},
+	{
+		"offset": 27247,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 27263,
+		"max_len": 35,
+		"original": "<K><C1>Thank you for your time.</C>",
+		"translation": "<K><C1>Thank you for your time.</C>"
+	},
+	{
+		"offset": 27299,
+		"max_len": 42,
+		"original": "- Based on the above, please feel free to ",
+		"translation": "- Based on the above, please feel free to "
+	},
+	{
+		"offset": 27342,
+		"max_len": 52,
+		"original": "hunt your enemies on the test map ahead of this one.",
+		"translation": "hunt your enemies on the test map ahead of this one."
+	},
+	{
+		"offset": 27395,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 27411,
+		"max_len": 30,
+		"original": "<K><C1>About the test map]</C>",
+		"translation": "<K><C1>About the test map]</C>"
+	},
+	{
+		"offset": 27442,
+		"max_len": 50,
+		"original": "・ <C3>Subway</C>... Test linear exploration map ",
+		"translation": "・ <C3>Subway</C>... Test linear exploration map "
+	},
+	{
+		"offset": 27493,
+		"max_len": 47,
+		"original": "・ <C3>Street</C>... Test open exploration map",
+		"translation": "・ <C3>Street</C>... Test open exploration map"
+	},
+	{
+		"offset": 27541,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 27557,
+		"max_len": 40,
+		"original": "<K><C1>Eiden 9 《Combat Tutorial》</C>",
+		"translation": "<K><C1>Eiden 9 《Combat Tutorial》</C>"
+	},
+	{
+		"offset": 27598,
+		"max_len": 58,
+		"original": "・Here you can check the <C3>basics of combat in</C> this",
+		"translation": "・Here you can check the <C3>basics of combat in</C> this"
+	},
+	{
+		"offset": 27657,
+		"max_len": 6,
+		"original": "work. ",
+		"translation": "work. "
+	},
+	{
+		"offset": 27664,
+		"max_len": 58,
+		"original": "　The current implementation is <C2>October 2020 Ver.</C>",
+		"translation": "　The current implementation is <C2>October 2020 Ver.</C>"
+	},
+	{
+		"offset": 27723,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 27739,
+		"max_len": 30,
+		"original": "<K><C1>How to do \"Dash\"】</C>",
+		"translation": "<K><C1>How to do \"Dash\"】</C>"
+	},
+	{
+		"offset": 27770,
+		"max_len": 50,
+		"original": "・While moving, <C2>press (R1) once to</C> dash. ",
+		"translation": "・While moving, <C2>press (R1) once to</C> dash. "
+	},
+	{
+		"offset": 27821,
+		"max_len": 52,
+		"original": "　Pressing (R1) once more during a dash will return",
+		"translation": "　Pressing (R1) once more during a dash will return"
+	},
+	{
+		"offset": 27874,
+		"max_len": 15,
+		"original": "you to running.",
+		"translation": "you to running."
+	},
+	{
+		"offset": 27890,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 27906,
+		"max_len": 27,
+		"original": "I'll explain it like this: ",
+		"translation": "I'll explain it like this: "
+	},
+	{
+		"offset": 27934,
+		"max_len": 33,
+		"original": "If you see me, please talk to me.",
+		"translation": "If you see me, please talk to me."
+	},
+	{
+		"offset": 27968,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 27984,
+		"max_len": 47,
+		"original": "<K><C1>[《Sound》Tentatively implemented]</C>",
+		"translation": "<K><C1>[《Sound》Tentatively implemented]</C>"
+	},
+	{
+		"offset": 28032,
+		"max_len": 48,
+		"original": "Yes <C2>BGM and SE</C> have been <C2>tentatively",
+		"translation": "Yes <C2>BGM and SE</C> have been <C2>tentatively"
+	},
+	{
+		"offset": 28081,
+		"max_len": 17,
+		"original": "implemented</C>. ",
+		"translation": "implemented</C>. "
+	},
+	{
+		"offset": 28099,
+		"max_len": 60,
+		"original": "　 <C3>Please try playing while listening to the sound.</C>",
+		"translation": "　 <C3>Please try playing while listening to the sound.</C>"
+	}
+]

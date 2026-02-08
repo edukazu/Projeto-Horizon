@@ -1,0 +1,4832 @@
+[
+	{
+		"offset": 24520,
+		"max_len": 4,
+		"original": "}?կ",
+		"translation": "}?կ"
+	},
+	{
+		"offset": 24560,
+		"max_len": 4,
+		"original": "MbЏ",
+		"translation": "MbЏ"
+	},
+	{
+		"offset": 24768,
+		"max_len": 4,
+		"original": "rhѯ",
+		"translation": "rhѯ"
+	},
+	{
+		"offset": 26776,
+		"max_len": 4,
+		"original": "jd",
+		"translation": "jd"
+	},
+	{
+		"offset": 27328,
+		"max_len": 4,
+		"original": "5^ڏ",
+		"translation": "5^ڏ"
+	},
+	{
+		"offset": 29768,
+		"max_len": 4,
+		"original": "33ӯ",
+		"translation": "33ӯ"
+	},
+	{
+		"offset": 31176,
+		"max_len": 4,
+		"original": "p=",
+		"translation": "p="
+	},
+	{
+		"offset": 31360,
+		"max_len": 4,
+		"original": "33ӯ",
+		"translation": "33ӯ"
+	},
+	{
+		"offset": 33696,
+		"max_len": 4,
+		"original": "33ӯ",
+		"translation": "33ӯ"
+	},
+	{
+		"offset": 34552,
+		"max_len": 4,
+		"original": "33ӯ",
+		"translation": "33ӯ"
+	},
+	{
+		"offset": 38696,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 104831,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 104839,
+		"max_len": 19,
+		"original": "OnGeneralEventBegin",
+		"translation": "OnGeneralEventBegin"
+	},
+	{
+		"offset": 104866,
+		"max_len": 17,
+		"original": "OnGeneralEventEnd",
+		"translation": "OnGeneralEventEnd"
+	},
+	{
+		"offset": 104892,
+		"max_len": 11,
+		"original": "StopperPlay",
+		"translation": "StopperPlay"
+	},
+	{
+		"offset": 104911,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 104931,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 104950,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 104969,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 104992,
+		"max_len": 11,
+		"original": "OnEventNext",
+		"translation": "OnEventNext"
+	},
+	{
+		"offset": 105004,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	},
+	{
+		"offset": 105036,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105052,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105063,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105079,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105090,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105106,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105117,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105133,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105144,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105160,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105171,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105187,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105198,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105214,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105225,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105241,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105252,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105268,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105279,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105295,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105306,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105322,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105333,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105349,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105360,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105376,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105387,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105403,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105414,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105430,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105441,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105457,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105468,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105484,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105495,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105511,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105522,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105538,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105549,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105565,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105576,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105592,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105603,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105619,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105630,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105646,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105657,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105673,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105684,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105700,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105711,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105727,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105738,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105754,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105765,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105781,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105792,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105808,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105819,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105835,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105846,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105862,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105873,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105889,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105900,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 105916,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 105927,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 105938,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 105949,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 105960,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 105971,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 105982,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 105993,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106004,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106015,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106026,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106037,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106048,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106059,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106070,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106081,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106092,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106103,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106114,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106125,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106136,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106147,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106158,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106169,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106180,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106191,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106202,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106213,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106224,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106235,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106246,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106257,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106268,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 106279,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106291,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106303,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106315,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106327,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106339,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106351,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106363,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106375,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106387,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106399,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106411,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106423,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106435,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106447,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106459,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106471,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106483,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106495,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106507,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106519,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106531,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106543,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106555,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106567,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106579,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106591,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106603,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106615,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106627,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106639,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106651,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 106665,
+		"max_len": 48,
+		"original": "EVENTBTL_NEXT:既にイベント起動中です(",
+		"translation": "EVENTBTL_NEXT:既にイベント起動中です("
+	},
+	{
+		"offset": 106714,
+		"max_len": 19,
+		"original": "EVENTBTL_NEXT開始",
+		"translation": "EVENTBTL_NEXT開始"
+	},
+	{
+		"offset": 106741,
+		"max_len": 16,
+		"original": "ExecuteEventNext",
+		"translation": "ExecuteEventNext"
+	},
+	{
+		"offset": 106777,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 106789,
+		"max_len": 9,
+		"original": "HealObj00",
+		"translation": "HealObj00"
+	},
+	{
+		"offset": 106799,
+		"max_len": 9,
+		"original": "HealObj01",
+		"translation": "HealObj01"
+	},
+	{
+		"offset": 106809,
+		"max_len": 9,
+		"original": "LP_Switch",
+		"translation": "LP_Switch"
+	},
+	{
+		"offset": 106819,
+		"max_len": 11,
+		"original": "LP_Switch00",
+		"translation": "LP_Switch00"
+	},
+	{
+		"offset": 106831,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 106843,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 106860,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 106878,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 106892,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 106909,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 106932,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 106956,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 106974,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 106988,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 107005,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 107028,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 107049,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00a",
+		"translation": "ST_EV_04_08_00a"
+	},
+	{
+		"offset": 107065,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00b",
+		"translation": "ST_EV_04_08_00b"
+	},
+	{
+		"offset": 107081,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00a",
+		"translation": "ST_EV_04_08_00a"
+	},
+	{
+		"offset": 107097,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00b",
+		"translation": "ST_EV_04_08_00b"
+	},
+	{
+		"offset": 107113,
+		"max_len": 39,
+		"original": "<C1>Pegar o elevador para a Seção L2?",
+		"translation": "<C1>Pegar o elevador para a Seção L2?"
+	},
+	{
+		"offset": 107153,
+		"max_len": 3,
+		"original": "Sim",
+		"translation": "Sim"
+	},
+	{
+		"offset": 107157,
+		"max_len": 4,
+		"original": "Não",
+		"translation": "Não"
+	},
+	{
+		"offset": 107168,
+		"max_len": 13,
+		"original": "EV_elevator00",
+		"translation": "EV_elevator00"
+	},
+	{
+		"offset": 107193,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 107208,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 107225,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 107239,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 107256,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 107270,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 107284,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 107301,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 107318,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 107335,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 107357,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 107369,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 107381,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 107422,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 107478,
+		"max_len": 52,
+		"original": "Então você também não faz ideia de quais são os",
+		"translation": "Então você também não faz ideia de quais são os"
+	},
+	{
+		"offset": 107531,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 107549,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 107570,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 107591,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 107612,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 107627,
+		"max_len": 19,
+		"original": "Projeto Laevateinn.",
+		"translation": "Projeto Laevateinn."
+	},
+	{
+		"offset": 107647,
+		"max_len": 51,
+		"original": "Pior que não. Tudo que temos é que o nome real é",
+		"translation": "Pior que não. Tudo que temos é que o nome real é"
+	},
+	{
+		"offset": 107699,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 107714,
+		"max_len": 27,
+		"original": "as chaves pro sucesso dele.",
+		"translation": "as chaves pro sucesso dele."
+	},
+	{
+		"offset": 107742,
+		"max_len": 52,
+		"original": "aliás—e aquele novo Assault Frame Excalibur sejam",
+		"translation": "aliás—e aquele novo Assault Frame Excalibur sejam"
+	},
+	{
+		"offset": 107795,
+		"max_len": 59,
+		"original": "Embora seja uma aposta segura que a Hermès—Major Emilia,",
+		"translation": "Embora seja uma aposta segura que a Hermès—Major Emilia,"
+	},
+	{
+		"offset": 107855,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 107871,
+		"max_len": 38,
+		"original": "de lutar na gravidade zero do espaço.",
+		"translation": "de lutar na gravidade zero do espaço."
+	},
+	{
+		"offset": 107910,
+		"max_len": 64,
+		"original": "termos de habilidade de combate quanto resistência, no contexto",
+		"translation": "termos de habilidade de combate quanto resistência, no contexto"
+	},
+	{
+		"offset": 107975,
+		"max_len": 51,
+		"original": "Olha, o plano exige o mais forte do mundo, tanto em",
+		"translation": "Olha, o plano exige o mais forte do mundo, tanto em"
+	},
+	{
+		"offset": 108027,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 108042,
+		"max_len": 13,
+		"original": "AniEvUdegumiF",
+		"translation": "AniEvUdegumiF"
+	},
+	{
+		"offset": 108056,
+		"max_len": 66,
+		"original": "no modelo mais recente de Assault Frame pro lançamento de hoje...",
+		"translation": "no modelo mais recente de Assault Frame pro lançamento de hoje..."
+	},
+	{
+		"offset": 108123,
+		"max_len": 41,
+		"original": "Nós sabíamos que a Major Emilia subiria",
+		"translation": "Nós sabíamos que a Major Emilia subiria"
+	},
+	{
+		"offset": 108165,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 108180,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 108192,
+		"max_len": 21,
+		"original": "Divina do Império...",
+		"translation": "Divina do Império..."
+	},
+	{
+		"offset": 108214,
+		"max_len": 46,
+		"original": "embate pau a pau contra o Armbrust e o Lâmina",
+		"translation": "embate pau a pau contra o Armbrust e o Lâmina"
+	},
+	{
+		"offset": 108261,
+		"max_len": 51,
+		"original": "É, e que eles finalizaram o desenvolvimento com um",
+		"translation": "É, e que eles finalizaram o desenvolvimento com um"
+	},
+	{
+		"offset": 108313,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 108328,
+		"max_len": 42,
+		"original": "essa batalha e resistência pra enfrentar?",
+		"translation": "essa batalha e resistência pra enfrentar?"
+	},
+	{
+		"offset": 108371,
+		"max_len": 56,
+		"original": "A única questão é, contra o que eles precisam de toda",
+		"translation": "A única questão é, contra o que eles precisam de toda"
+	},
+	{
+		"offset": 108428,
+		"max_len": 15,
+		"original": "<#E_2#M_2#B[7]>",
+		"translation": "<#E_2#M_2#B[7]>"
+	},
+	{
+		"offset": 108444,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 108457,
+		"max_len": 9,
+		"original": "AniEvSian",
+		"translation": "AniEvSian"
+	},
+	{
+		"offset": 108467,
+		"max_len": 15,
+		"original": "na atmosfera...",
+		"translation": "na atmosfera..."
+	},
+	{
+		"offset": 108483,
+		"max_len": 51,
+		"original": "operava apenas em órbita muito baixa, mal entrando",
+		"translation": "operava apenas em órbita muito baixa, mal entrando"
+	},
+	{
+		"offset": 108535,
+		"max_len": 56,
+		"original": "Um dos satélites anteriores da Marduk, o Prometheus II,",
+		"translation": "Um dos satélites anteriores da Marduk, o Prometheus II,"
+	},
+	{
+		"offset": 108592,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 108608,
+		"max_len": 12,
+		"original": "Dito isso...",
+		"translation": "Dito isso..."
+	},
+	{
+		"offset": 108621,
+		"max_len": 57,
+		"original": "primeiro a sair da atmosfera e chegar ao espaço sideral.",
+		"translation": "primeiro a sair da atmosfera e chegar ao espaço sideral."
+	},
+	{
+		"offset": 108679,
+		"max_len": 44,
+		"original": "Já o Prometheus IV, lançado em maio, foi o",
+		"translation": "Já o Prometheus IV, lançado em maio, foi o"
+	},
+	{
+		"offset": 108724,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 108739,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 108752,
+		"max_len": 15,
+		"original": "recebidos dele.",
+		"translation": "recebidos dele."
+	},
+	{
+		"offset": 108768,
+		"max_len": 48,
+		"original": "escondendo, ou talvez disfarçando, certos dados",
+		"translation": "escondendo, ou talvez disfarçando, certos dados"
+	},
+	{
+		"offset": 108817,
+		"max_len": 52,
+		"original": "Só podemos presumir que eles estão de alguma forma",
+		"translation": "Só podemos presumir que eles estão de alguma forma"
+	},
+	{
+		"offset": 108870,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 108886,
+		"max_len": 37,
+		"original": "a lâmina mais poderosa da história.",
+		"translation": "a lâmina mais poderosa da história."
+	},
+	{
+		"offset": 108924,
+		"max_len": 58,
+		"original": "Escritório Presidencial e a Força Aeroespacial forjassem",
+		"translation": "Escritório Presidencial e a Força Aeroespacial forjassem"
+	},
+	{
+		"offset": 108983,
+		"max_len": 57,
+		"original": "Por exemplo, a existência de um inimigo que exigiu que o",
+		"translation": "Por exemplo, a existência de um inimigo que exigiu que o"
+	},
+	{
+		"offset": 109041,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 109056,
+		"max_len": 5,
+		"original": "Ah...",
+		"translation": "Ah..."
+	},
+	{
+		"offset": 109062,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 109077,
+		"max_len": 18,
+		"original": "da espada mítica.",
+		"translation": "da espada mítica."
+	},
+	{
+		"offset": 109096,
+		"max_len": 46,
+		"original": "Laevateinn, hein... Devem ter tirado esse nome",
+		"translation": "Laevateinn, hein... Devem ter tirado esse nome"
+	},
+	{
+		"offset": 109143,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 109158,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 109169,
+		"max_len": 35,
+		"original": "Assim como fizeram com o Excalibur.",
+		"translation": "Assim como fizeram com o Excalibur."
+	},
+	{
+		"offset": 109205,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 109221,
+		"max_len": 26,
+		"original": "lendárias pra derrotar...",
+		"translation": "lendárias pra derrotar..."
+	},
+	{
+		"offset": 109248,
+		"max_len": 46,
+		"original": "no espaço que requer uma arma de proporções",
+		"translation": "no espaço que requer uma arma de proporções"
+	},
+	{
+		"offset": 109295,
+		"max_len": 48,
+		"original": "A implicação, então, é que tem algo lá fora",
+		"translation": "A implicação, então, é que tem algo lá fora"
+	},
+	{
+		"offset": 109344,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 109359,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 109370,
+		"max_len": 19,
+		"original": "geral, com certeza.",
+		"translation": "geral, com certeza."
+	},
+	{
+		"offset": 109390,
+		"max_len": 52,
+		"original": "isso...? Nada além das especificações e do resumo",
+		"translation": "isso...? Nada além das especificações e do resumo"
+	},
+	{
+		"offset": 109443,
+		"max_len": 51,
+		"original": "Quanto será que a Essy e o Sr. Giscard sabem sobre",
+		"translation": "Quanto será que a Essy e o Sr. Giscard sabem sobre"
+	},
+	{
+		"offset": 109495,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 109511,
+		"max_len": 57,
+		"original": "engenheiro que estaria por dentro de todos os detalhes...",
+		"translation": "engenheiro que estaria por dentro de todos os detalhes..."
+	},
+	{
+		"offset": 109569,
+		"max_len": 51,
+		"original": "Yang—quer dizer, o Professor Cronkite é o único",
+		"translation": "Yang—quer dizer, o Professor Cronkite é o único"
+	},
+	{
+		"offset": 109621,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[7]>",
+		"translation": "<#E_8#M_2#B[7]>"
+	},
+	{
+		"offset": 109637,
+		"max_len": 30,
+		"original": "ter a visão completa também?",
+		"translation": "ter a visão completa também?"
+	},
+	{
+		"offset": 109668,
+		"max_len": 49,
+		"original": "É o que parece. Mas aquela sua avó não deveria",
+		"translation": "É o que parece. Mas aquela sua avó não deveria"
+	},
+	{
+		"offset": 109718,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 109733,
+		"max_len": 32,
+		"original": "regulamento a torto e a direito?",
+		"translation": "regulamento a torto e a direito?"
+	},
+	{
+		"offset": 109766,
+		"max_len": 48,
+		"original": "Por que mais ela estaria fazendo jogadas fora do",
+		"translation": "Por que mais ela estaria fazendo jogadas fora do"
+	},
+	{
+		"offset": 109815,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 109831,
+		"max_len": 7,
+		"original": "Nngh...",
+		"translation": "Nngh..."
+	},
+	{
+		"offset": 109839,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 109854,
+		"max_len": 23,
+		"original": "pelas Geneses roubadas.",
+		"translation": "pelas Geneses roubadas."
+	},
+	{
+		"offset": 109878,
+		"max_len": 67,
+		"original": "seja, nossa prioridade máxima é trazer a Agnès de volta, seguida",
+		"translation": "seja, nossa prioridade máxima é trazer a Agnès de volta, seguida"
+	},
+	{
+		"offset": 109946,
+		"max_len": 62,
+		"original": "Bom, não importa o quão bizarro esse 'inimigo' provavelmente",
+		"translation": "Bom, não importa o quão bizarro esse 'inimigo' provavelmente"
+	},
+	{
+		"offset": 110009,
+		"max_len": 15,
+		"original": "<#E_0#M_2#B[3]>",
+		"translation": "<#E_0#M_2#B[3]>"
+	},
+	{
+		"offset": 110025,
+		"max_len": 14,
+		"original": "#E[1]#M[2]#B_0",
+		"translation": "#E[1]#M[2]#B_0"
+	},
+	{
+		"offset": 110040,
+		"max_len": 22,
+		"original": "táticas de batalha...",
+		"translation": "táticas de batalha..."
+	},
+	{
+		"offset": 110063,
+		"max_len": 57,
+		"original": "A propósito, Shizuna. Sei que você treinou a Hermès em",
+		"translation": "A propósito, Shizuna. Sei que você treinou a Hermès em"
+	},
+	{
+		"offset": 110121,
+		"max_len": 24,
+		"original": "<#E[10[autoE0]]#M_2#B_0>",
+		"translation": "<#E[10[autoE0]]#M_2#B_0>"
+	},
+	{
+		"offset": 110146,
+		"max_len": 46,
+		"original": "rótulo de 'o mais forte que o mundo já viu'?",
+		"translation": "rótulo de 'o mais forte que o mundo já viu'?"
+	},
+	{
+		"offset": 110193,
+		"max_len": 43,
+		"original": "Mas não tem mais alguém que se encaixa no",
+		"translation": "Mas não tem mais alguém que se encaixa no"
+	},
+	{
+		"offset": 110237,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 110253,
+		"max_len": 36,
+		"original": "que pode ser páreo pra você agora.",
+		"translation": "que pode ser páreo pra você agora."
+	},
+	{
+		"offset": 110290,
+		"max_len": 53,
+		"original": "Tô falando do único cara além do Eremita da Espada",
+		"translation": "Tô falando do único cara além do Eremita da Espada"
+	},
+	{
+		"offset": 110344,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 110359,
+		"max_len": 12,
+		"original": "#E_4#M_2#B_0",
+		"translation": "#E_4#M_2#B_0"
+	},
+	{
+		"offset": 110372,
+		"max_len": 23,
+		"original": "V-Você quer dizer...?!",
+		"translation": "V-Você quer dizer...?!"
+	},
+	{
+		"offset": 110396,
+		"max_len": 14,
+		"original": "<#E_2#M_6#B_0>",
+		"translation": "<#E_2#M_6#B_0>"
+	},
+	{
+		"offset": 110411,
+		"max_len": 47,
+		"original": "<K>Entendo... Faz sentido, logicamente falando.",
+		"translation": "<K>Entendo... Faz sentido, logicamente falando."
+	},
+	{
+		"offset": 110459,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 110481,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 110502,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 110523,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 110541,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 110556,
+		"max_len": 12,
+		"original": "está certo?",
+		"translation": "está certo?"
+	},
+	{
+		"offset": 110569,
+		"max_len": 42,
+		"original": "Chegamos. Que tal irmos ver se seu palpite",
+		"translation": "Chegamos. Que tal irmos ver se seu palpite"
+	},
+	{
+		"offset": 110612,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 110633,
+		"max_len": 14,
+		"original": "EventSkipSound",
+		"translation": "EventSkipSound"
+	},
+	{
+		"offset": 110648,
+		"max_len": 33,
+		"original": "<C1><C2>Jorda</C> deixou o grupo.",
+		"translation": "<C1><C2>Jorda</C> deixou o grupo."
+	},
+	{
+		"offset": 110682,
+		"max_len": 36,
+		"original": "<C1><C2>Shizuna</C> entrou no grupo.",
+		"translation": "<C1><C2>Shizuna</C> entrou no grupo."
+	},
+	{
+		"offset": 110727,
+		"max_len": 30,
+		"original": "ED9_3_04_01_SetUpadate_SHIZUNA",
+		"translation": "ED9_3_04_01_SetUpadate_SHIZUNA"
+	},
+	{
+		"offset": 110833,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 110859,
+		"max_len": 6,
+		"original": "Wow...",
+		"translation": "Wow..."
+	},
+	{
+		"offset": 110866,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 110881,
+		"max_len": 50,
+		"original": "Só imagina o quanto de construção isso levou...",
+		"translation": "Só imagina o quanto de construção isso levou..."
+	},
+	{
+		"offset": 110932,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 110947,
+		"max_len": 22,
+		"original": "Ou pelo menos presumo.",
+		"translation": "Ou pelo menos presumo."
+	},
+	{
+		"offset": 110970,
+		"max_len": 52,
+		"original": "seja lá qual ameaça do espaço estão esperando...",
+		"translation": "seja lá qual ameaça do espaço estão esperando..."
+	},
+	{
+		"offset": 111023,
+		"max_len": 50,
+		"original": "Deve ter sido considerado necessário para repelir",
+		"translation": "Deve ter sido considerado necessário para repelir"
+	},
+	{
+		"offset": 111074,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 111089,
+		"max_len": 30,
+		"original": "ditos 'exercícios simulados'?",
+		"translation": "ditos 'exercícios simulados'?"
+	},
+	{
+		"offset": 111120,
+		"max_len": 52,
+		"original": "alinhado suas divisões e frotas aéreas pra aqueles",
+		"translation": "alinhado suas divisões e frotas aéreas pra aqueles"
+	},
+	{
+		"offset": 111173,
+		"max_len": 50,
+		"original": "Faz sentido... Acha que é a mesma razão de terem",
+		"translation": "Faz sentido... Acha que é a mesma razão de terem"
+	},
+	{
+		"offset": 111224,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 111239,
+		"max_len": 34,
+		"original": "estiveram focados esse tempo todo.",
+		"translation": "estiveram focados esse tempo todo."
+	},
+	{
+		"offset": 111274,
+		"max_len": 68,
+		"original": "Sim. Provavelmente é aqui também que os recursos do meu empregador",
+		"translation": "Sim. Provavelmente é aqui também que os recursos do meu empregador"
+	},
+	{
+		"offset": 111343,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 111358,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 111371,
+		"max_len": 12,
+		"original": "#E_2#M_0#B_0",
+		"translation": "#E_2#M_0#B_0"
+	},
+	{
+		"offset": 111384,
+		"max_len": 18,
+		"original": "T-Temos companhia!",
+		"translation": "T-Temos companhia!"
+	},
+	{
+		"offset": 111403,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 111418,
+		"max_len": 15,
+		"original": "ainda por cima!",
+		"translation": "ainda por cima!"
+	},
+	{
+		"offset": 111434,
+		"max_len": 53,
+		"original": "Um dos mechas de combate da Marduk?! Um modelo Musha,",
+		"translation": "Um dos mechas de combate da Marduk?! Um modelo Musha,"
+	},
+	{
+		"offset": 111488,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 111503,
+		"max_len": 41,
+		"original": "Mirabel e o Sr. Thorndyke estavam usando!",
+		"translation": "Mirabel e o Sr. Thorndyke estavam usando!"
+	},
+	{
+		"offset": 111545,
+		"max_len": 44,
+		"original": "E aqueles drones orbais são os mesmos que a",
+		"translation": "E aqueles drones orbais são os mesmos que a"
+	},
+	{
+		"offset": 111590,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 111605,
+		"max_len": 11,
+		"original": "Drone Orbal",
+		"translation": "Drone Orbal"
+	},
+	{
+		"offset": 111617,
+		"max_len": 50,
+		"original": "<C1>Aviso: O acesso além deste ponto é restrito.",
+		"translation": "<C1>Aviso: O acesso além deste ponto é restrito."
+	},
+	{
+		"offset": 111668,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 111684,
+		"max_len": 11,
+		"original": "Drone Orbal",
+		"translation": "Drone Orbal"
+	},
+	{
+		"offset": 111696,
+		"max_len": 34,
+		"original": "à força das instalações agora.",
+		"translation": "à força das instalações agora."
+	},
+	{
+		"offset": 111731,
+		"max_len": 41,
+		"original": "Security Company. Vocês serão removidos",
+		"translation": "Security Company. Vocês serão removidos"
+	},
+	{
+		"offset": 111773,
+		"max_len": 59,
+		"original": "<C1>Por favor, direcione todas as perguntas à Marduk Total",
+		"translation": "<C1>Por favor, direcione todas as perguntas à Marduk Total"
+	},
+	{
+		"offset": 111833,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 111849,
+		"max_len": 23,
+		"original": "Lá vêm eles, pessoal!",
+		"translation": "Lá vêm eles, pessoal!"
+	},
+	{
+		"offset": 111873,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 111888,
+		"max_len": 42,
+		"original": "Implantem os shards quando acharem melhor!",
+		"translation": "Implantem os shards quando acharem melhor!"
+	},
+	{
+		"offset": 111931,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 111946,
+		"max_len": 18,
+		"original": "EV_04_08_01_btlend",
+		"translation": "EV_04_08_01_btlend"
+	},
+	{
+		"offset": 111985,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 112004,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 112019,
+		"max_len": 36,
+		"original": "nata da Marduk está logo à frente.",
+		"translation": "nata da Marduk está logo à frente."
+	},
+	{
+		"offset": 112056,
+		"max_len": 61,
+		"original": "Bem, esse é um sinal tão bom quanto qualquer outro de que a",
+		"translation": "Bem, esse é um sinal tão bom quanto qualquer outro de que a"
+	},
+	{
+		"offset": 112118,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 112134,
+		"max_len": 21,
+		"original": "como você mencionou.",
+		"translation": "como você mencionou."
+	},
+	{
+		"offset": 112156,
+		"max_len": 47,
+		"original": "Mais-Forte-que-o-Mundo-Já-Viu esteja com eles,",
+		"translation": "Mais-Forte-que-o-Mundo-Já-Viu esteja com eles,"
+	},
+	{
+		"offset": 112204,
+		"max_len": 53,
+		"original": "Isso é basicamente certeza também, mas talvez o Sr.",
+		"translation": "Isso é basicamente certeza também, mas talvez o Sr."
+	},
+	{
+		"offset": 112258,
+		"max_len": 15,
+		"original": "<#E_2#M_0#B[3]>",
+		"translation": "<#E_2#M_0#B[3]>"
+	},
+	{
+		"offset": 112274,
+		"max_len": 3,
+		"original": "...",
+		"translation": "..."
+	},
+	{
+		"offset": 112278,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 112293,
+		"max_len": 22,
+		"original": "negar a possibilidade.",
+		"translation": "negar a possibilidade."
+	},
+	{
+		"offset": 112316,
+		"max_len": 60,
+		"original": "Considerando a importância desta instalação, não podemos",
+		"translation": "Considerando a importância desta instalação, não podemos"
+	},
+	{
+		"offset": 112377,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 112392,
+		"max_len": 56,
+		"original": "E se ele estiver presente... então ela estará também.",
+		"translation": "E se ele estiver presente... então ela estará também."
+	},
+	{
+		"offset": 112449,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 112465,
+		"max_len": 10,
+		"original": "Thorndyke.",
+		"translation": "Thorndyke."
+	},
+	{
+		"offset": 112476,
+		"max_len": 40,
+		"original": "Bom, não custa ficar de olho neles e no",
+		"translation": "Bom, não custa ficar de olho neles e no"
+	},
+	{
+		"offset": 112517,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 112533,
+		"max_len": 32,
+		"original": "garantido de estar aqui embaixo.",
+		"translation": "garantido de estar aqui embaixo."
+	},
+	{
+		"offset": 112566,
+		"max_len": 39,
+		"original": "Falando no CID, o René é praticamente",
+		"translation": "Falando no CID, o René é praticamente"
+	},
+	{
+		"offset": 112606,
+		"max_len": 15,
+		"original": "<#E_2#M_2#B[3]>",
+		"translation": "<#E_2#M_2#B[3]>"
+	},
+	{
+		"offset": 112622,
+		"max_len": 8,
+		"original": "entocou.",
+		"translation": "entocou."
+	},
+	{
+		"offset": 112631,
+		"max_len": 41,
+		"original": "Ainda mais se é aqui que o presidente se",
+		"translation": "Ainda mais se é aqui que o presidente se"
+	},
+	{
+		"offset": 112673,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 112689,
+		"max_len": 14,
+		"original": "da Hercules...",
+		"translation": "da Hercules..."
+	},
+	{
+		"offset": 112704,
+		"max_len": 47,
+		"original": "Também tem chance de encontrarmos mais membros",
+		"translation": "Também tem chance de encontrarmos mais membros"
+	},
+	{
+		"offset": 112752,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 112767,
+		"max_len": 28,
+		"original": "dar um trabalhão na defesa.",
+		"translation": "dar um trabalhão na defesa."
+	},
+	{
+		"offset": 112796,
+		"max_len": 55,
+		"original": "Mesmo que não sejam da unidade Alpha, eles ainda podem",
+		"translation": "Mesmo que não sejam da unidade Alpha, eles ainda podem"
+	},
+	{
+		"offset": 112852,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 112868,
+		"max_len": 37,
+		"original": "Musha e os drones de agora há pouco.",
+		"translation": "Musha e os drones de agora há pouco."
+	},
+	{
+		"offset": 112906,
+		"max_len": 53,
+		"original": "Novas máquinas podem aparecer também, como o modelo",
+		"translation": "Novas máquinas podem aparecer também, como o modelo"
+	},
+	{
+		"offset": 112960,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 112976,
+		"max_len": 5,
+		"original": "e ir.",
+		"translation": "e ir."
+	},
+	{
+		"offset": 112982,
+		"max_len": 48,
+		"original": "vai. Mas não tem jeito, é arregaçar as mangas",
+		"translation": "vai. Mas não tem jeito, é arregaçar as mangas"
+	},
+	{
+		"offset": 113031,
+		"max_len": 46,
+		"original": "Além disso, não sabemos até onde esse lugar",
+		"translation": "Além disso, não sabemos até onde esse lugar"
+	},
+	{
+		"offset": 113078,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 113093,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 113106,
+		"max_len": 11,
+		"original": "AniEvYaruki",
+		"translation": "AniEvYaruki"
+	},
+	{
+		"offset": 113118,
+		"max_len": 38,
+		"original": "Temos uma Senhorita Refém pra buscar!",
+		"translation": "Temos uma Senhorita Refém pra buscar!"
+	},
+	{
+		"offset": 113157,
+		"max_len": 32,
+		"original": "<K>Chega de papo furado, então.",
+		"translation": "<K>Chega de papo furado, então."
+	},
+	{
+		"offset": 113190,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 113205,
+		"max_len": 8,
+		"original": "AniEvGyu",
+		"translation": "AniEvGyu"
+	},
+	{
+		"offset": 113214,
+		"max_len": 18,
+		"original": "ajudar a carregar!",
+		"translation": "ajudar a carregar!"
+	},
+	{
+		"offset": 113233,
+		"max_len": 60,
+		"original": "<K>É! O que quer que esteja pesando nela, é nosso trabalho",
+		"translation": "<K>É! O que quer que esteja pesando nela, é nosso trabalho"
+	},
+	{
+		"offset": 113294,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 113309,
+		"max_len": 26,
+		"original": "poderia ter sucesso nisso.",
+		"translation": "poderia ter sucesso nisso."
+	},
+	{
+		"offset": 113336,
+		"max_len": 60,
+		"original": "<KR>Sem dúvida, não há ninguém além de todos vocês que",
+		"translation": "<KR>Sem dúvida, não há ninguém além de todos vocês que"
+	},
+	{
+		"offset": 113397,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 113412,
+		"max_len": 32,
+		"original": "mais tempo antes do lançamento.",
+		"translation": "mais tempo antes do lançamento."
+	},
+	{
+		"offset": 113445,
+		"max_len": 56,
+		"original": "<K>De fato... Agora, são 12:15, então não temos muito",
+		"translation": "<K>De fato... Agora, são 12:15, então não temos muito"
+	},
+	{
+		"offset": 113502,
+		"max_len": 32,
+		"original": "<#E[3333333336[autoE6]]#M_2#B_0>",
+		"translation": "<#E[3333333336[autoE6]]#M_2#B_0>"
+	},
+	{
+		"offset": 113535,
+		"max_len": 54,
+		"original": "Garantir que acharemos a Agnès vem em primeiro lugar!",
+		"translation": "Garantir que acharemos a Agnès vem em primeiro lugar!"
+	},
+	{
+		"offset": 113590,
+		"max_len": 64,
+		"original": "Talvez tenhamos que deixar essa parte pra lá, se o bicho pegar.",
+		"translation": "Talvez tenhamos que deixar essa parte pra lá, se o bicho pegar."
+	},
+	{
+		"offset": 113655,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 113671,
+		"max_len": 12,
+		"original": "#E_6#M_2#B_0",
+		"translation": "#E_6#M_2#B_0"
+	},
+	{
+		"offset": 113684,
+		"max_len": 5,
+		"original": "Todos",
+		"translation": "Todos"
+	},
+	{
+		"offset": 113690,
+		"max_len": 10,
+		"original": "<S5>Certo!",
+		"translation": "<S5>Certo!"
+	},
+	{
+		"offset": 113701,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 113717,
+		"max_len": 15,
+		"original": "tempo limitado!",
+		"translation": "tempo limitado!"
+	},
+	{
+		"offset": 113733,
+		"max_len": 55,
+		"original": "<C1>A forma Grendel de Van agora está desbloqueada por",
+		"translation": "<C1>A forma Grendel de Van agora está desbloqueada por"
+	},
+	{
+		"offset": 114021,
+		"max_len": 18,
+		"original": "EV_04_08_01_btlend",
+		"translation": "EV_04_08_01_btlend"
+	},
+	{
+		"offset": 114084,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 114089,
+		"max_len": 12,
+		"original": "LPST_setting",
+		"translation": "LPST_setting"
+	},
+	{
+		"offset": 114102,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 114114,
+		"max_len": 9,
+		"original": "LP_Switch",
+		"translation": "LP_Switch"
+	},
+	{
+		"offset": 114124,
+		"max_len": 11,
+		"original": "LP_Switch00",
+		"translation": "LP_Switch00"
+	},
+	{
+		"offset": 114148,
+		"max_len": 13,
+		"original": "MonsterNotify",
+		"translation": "MonsterNotify"
+	},
+	{
+		"offset": 114162,
+		"max_len": 14,
+		"original": "OBJECT_setting",
+		"translation": "OBJECT_setting"
+	},
+	{
+		"offset": 114249,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 114271,
+		"max_len": 14,
+		"original": "ST_Out_Dungeon",
+		"translation": "ST_Out_Dungeon"
+	},
+	{
+		"offset": 115437,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 115494,
+		"max_len": 48,
+		"original": "EVENTBTL_NEXT:既にイベント起動中です(",
+		"translation": "EVENTBTL_NEXT:既にイベント起動中です("
+	},
+	{
+		"offset": 115669,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 115682,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 115697,
+		"max_len": 49,
+		"original": "So you don't have a clue what the space program's",
+		"translation": "So you don't have a clue what the space program's"
+	},
+	{
+		"offset": 115747,
+		"max_len": 27,
+		"original": "true goals are either, huh?",
+		"translation": "true goals are either, huh?"
+	},
+	{
+		"offset": 115775,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 115793,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 115814,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 115835,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 115856,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 115871,
+		"max_len": 52,
+		"original": "'Fraid not. All we've got is that its actual name is",
+		"translation": "'Fraid not. All we've got is that its actual name is"
+	},
+	{
+		"offset": 115924,
+		"max_len": 19,
+		"original": "Project Laevateinn.",
+		"translation": "Project Laevateinn."
+	},
+	{
+		"offset": 115944,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 115960,
+		"max_len": 51,
+		"original": "Though it's a fair bet that Hermès—Major Emilia,",
+		"translation": "Though it's a fair bet that Hermès—Major Emilia,"
+	},
+	{
+		"offset": 116012,
+		"max_len": 49,
+		"original": "rather—and that new Excalibur Assault Frame are",
+		"translation": "rather—and that new Excalibur Assault Frame are"
+	},
+	{
+		"offset": 116062,
+		"max_len": 24,
+		"original": "the keys to its success.",
+		"translation": "the keys to its success."
+	},
+	{
+		"offset": 116087,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 116102,
+		"max_len": 54,
+		"original": "See, the plan calls for the world's strongest, both in",
+		"translation": "See, the plan calls for the world's strongest, both in"
+	},
+	{
+		"offset": 116157,
+		"max_len": 53,
+		"original": "terms of combat ability and endurance, in the context",
+		"translation": "terms of combat ability and endurance, in the context"
+	},
+	{
+		"offset": 116211,
+		"max_len": 41,
+		"original": "of fighting in the zero gravity of space.",
+		"translation": "of fighting in the zero gravity of space."
+	},
+	{
+		"offset": 116253,
+		"max_len": 13,
+		"original": "AniEvUdegumiF",
+		"translation": "AniEvUdegumiF"
+	},
+	{
+		"offset": 116267,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 116282,
+		"max_len": 47,
+		"original": "We did know that Major Emilia would be going up",
+		"translation": "We did know that Major Emilia would be going up"
+	},
+	{
+		"offset": 116330,
+		"max_len": 55,
+		"original": "in the latest Assault Frame model for today's launch...",
+		"translation": "in the latest Assault Frame model for today's launch..."
+	},
+	{
+		"offset": 116386,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 116398,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 116413,
+		"max_len": 45,
+		"original": "Yeah, and that they capped off its dev with a",
+		"translation": "Yeah, and that they capped off its dev with a"
+	},
+	{
+		"offset": 116459,
+		"max_len": 50,
+		"original": "toe-to-toe clash against Armbrust and the Empire's",
+		"translation": "toe-to-toe clash against Armbrust and the Empire's"
+	},
+	{
+		"offset": 116510,
+		"max_len": 15,
+		"original": "Divine Blade...",
+		"translation": "Divine Blade..."
+	},
+	{
+		"offset": 116526,
+		"max_len": 15,
+		"original": "<#E_2#M_2#B[7]>",
+		"translation": "<#E_2#M_2#B[7]>"
+	},
+	{
+		"offset": 116542,
+		"max_len": 55,
+		"original": "The only question is, what do they need all that battle",
+		"translation": "The only question is, what do they need all that battle"
+	},
+	{
+		"offset": 116598,
+		"max_len": 35,
+		"original": "and staying power to go up against?",
+		"translation": "and staying power to go up against?"
+	},
+	{
+		"offset": 116634,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 116647,
+		"max_len": 9,
+		"original": "AniEvSian",
+		"translation": "AniEvSian"
+	},
+	{
+		"offset": 116657,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 116673,
+		"max_len": 50,
+		"original": "One of Marduk's earlier satellites, Prometheus II,",
+		"translation": "One of Marduk's earlier satellites, Prometheus II,"
+	},
+	{
+		"offset": 116724,
+		"max_len": 51,
+		"original": "operated only in very low orbit, just barely within",
+		"translation": "operated only in very low orbit, just barely within"
+	},
+	{
+		"offset": 116776,
+		"max_len": 17,
+		"original": "the atmosphere...",
+		"translation": "the atmosphere..."
+	},
+	{
+		"offset": 116794,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 116809,
+		"max_len": 47,
+		"original": "Whereas Prometheus IV, launched in May, was the",
+		"translation": "Whereas Prometheus IV, launched in May, was the"
+	},
+	{
+		"offset": 116857,
+		"max_len": 51,
+		"original": "first to exit the atmosphere and reach outer space.",
+		"translation": "first to exit the atmosphere and reach outer space."
+	},
+	{
+		"offset": 116909,
+		"max_len": 19,
+		"original": "Having said that...",
+		"translation": "Having said that..."
+	},
+	{
+		"offset": 116929,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 116942,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 116958,
+		"max_len": 40,
+		"original": "One can only assume they are in some way",
+		"translation": "One can only assume they are in some way"
+	},
+	{
+		"offset": 116999,
+		"max_len": 47,
+		"original": "concealing, or perhaps disguising, certain data",
+		"translation": "concealing, or perhaps disguising, certain data"
+	},
+	{
+		"offset": 117047,
+		"max_len": 23,
+		"original": "being received from it.",
+		"translation": "being received from it."
+	},
+	{
+		"offset": 117071,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 117086,
+		"max_len": 53,
+		"original": "For example, the existence of a foe that required the",
+		"translation": "For example, the existence of a foe that required the"
+	},
+	{
+		"offset": 117140,
+		"max_len": 52,
+		"original": "Presidential Office and the Aerospace Force to forge",
+		"translation": "Presidential Office and the Aerospace Force to forge"
+	},
+	{
+		"offset": 117193,
+		"max_len": 31,
+		"original": "the mightiest blade in history.",
+		"translation": "the mightiest blade in history."
+	},
+	{
+		"offset": 117225,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 117240,
+		"max_len": 5,
+		"original": "Ah...",
+		"translation": "Ah..."
+	},
+	{
+		"offset": 117246,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 117261,
+		"max_len": 51,
+		"original": "Laevateinn, though... They must've gotten that name",
+		"translation": "Laevateinn, though... They must've gotten that name"
+	},
+	{
+		"offset": 117313,
+		"max_len": 24,
+		"original": "from the mythical sword.",
+		"translation": "from the mythical sword."
+	},
+	{
+		"offset": 117338,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 117349,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 117365,
+		"max_len": 31,
+		"original": "As they did with the Excalibur.",
+		"translation": "As they did with the Excalibur."
+	},
+	{
+		"offset": 117397,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 117412,
+		"max_len": 52,
+		"original": "The implication, then, is that there's something out",
+		"translation": "The implication, then, is that there's something out"
+	},
+	{
+		"offset": 117465,
+		"max_len": 44,
+		"original": "in space that requires a weapon of legendary",
+		"translation": "in space that requires a weapon of legendary"
+	},
+	{
+		"offset": 117510,
+		"max_len": 24,
+		"original": "proportions to defeat...",
+		"translation": "proportions to defeat..."
+	},
+	{
+		"offset": 117535,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 117546,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 117562,
+		"max_len": 43,
+		"original": "How much do Essy and Mr. Giscard know about",
+		"translation": "How much do Essy and Mr. Giscard know about"
+	},
+	{
+		"offset": 117606,
+		"max_len": 48,
+		"original": "this...? Nothing more than the specs and general",
+		"translation": "this...? Nothing more than the specs and general"
+	},
+	{
+		"offset": 117655,
+		"max_len": 16,
+		"original": "outline, surely.",
+		"translation": "outline, surely."
+	},
+	{
+		"offset": 117672,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[7]>",
+		"translation": "<#E_8#M_2#B[7]>"
+	},
+	{
+		"offset": 117688,
+		"max_len": 45,
+		"original": "Yang—I mean, Professor Cronkite is the sole",
+		"translation": "Yang—I mean, Professor Cronkite is the sole"
+	},
+	{
+		"offset": 117734,
+		"max_len": 45,
+		"original": "engineer who'd be privy to all the details...",
+		"translation": "engineer who'd be privy to all the details..."
+	},
+	{
+		"offset": 117780,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 117795,
+		"max_len": 51,
+		"original": "So it seems. Though shouldn't that grandma of yours",
+		"translation": "So it seems. Though shouldn't that grandma of yours"
+	},
+	{
+		"offset": 117847,
+		"max_len": 25,
+		"original": "have the full scope, too?",
+		"translation": "have the full scope, too?"
+	},
+	{
+		"offset": 117873,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 117889,
+		"max_len": 49,
+		"original": "Why else would she be making outside-the-rulebook",
+		"translation": "Why else would she be making outside-the-rulebook"
+	},
+	{
+		"offset": 117939,
+		"max_len": 21,
+		"original": "plays left and right?",
+		"translation": "plays left and right?"
+	},
+	{
+		"offset": 117961,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 117976,
+		"max_len": 7,
+		"original": "Nngh...",
+		"translation": "Nngh..."
+	},
+	{
+		"offset": 117984,
+		"max_len": 15,
+		"original": "<#E_0#M_2#B[3]>",
+		"translation": "<#E_0#M_2#B[3]>"
+	},
+	{
+		"offset": 118000,
+		"max_len": 52,
+		"original": "Well, no matter how off-the-wall this 'foe' probably",
+		"translation": "Well, no matter how off-the-wall this 'foe' probably"
+	},
+	{
+		"offset": 118053,
+		"max_len": 55,
+		"original": "is, our top priority's gettin' Agnès back, followed by",
+		"translation": "is, our top priority's gettin' Agnès back, followed by"
+	},
+	{
+		"offset": 118109,
+		"max_len": 21,
+		"original": "those stolen Geneses.",
+		"translation": "those stolen Geneses."
+	},
+	{
+		"offset": 118131,
+		"max_len": 14,
+		"original": "#E[1]#M[2]#B_0",
+		"translation": "#E[1]#M[2]#B_0"
+	},
+	{
+		"offset": 118146,
+		"max_len": 24,
+		"original": "<#E[10[autoE0]]#M_2#B_0>",
+		"translation": "<#E[10[autoE0]]#M_2#B_0>"
+	},
+	{
+		"offset": 118171,
+		"max_len": 50,
+		"original": "By the way, Shizuna. I know you coached Hermès in",
+		"translation": "By the way, Shizuna. I know you coached Hermès in"
+	},
+	{
+		"offset": 118222,
+		"max_len": 17,
+		"original": "battle tactics...",
+		"translation": "battle tactics..."
+	},
+	{
+		"offset": 118240,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 118256,
+		"max_len": 49,
+		"original": "But ain't there somebody else who falls under the",
+		"translation": "But ain't there somebody else who falls under the"
+	},
+	{
+		"offset": 118306,
+		"max_len": 43,
+		"original": "label of 'strongest the world's ever seen'?",
+		"translation": "label of 'strongest the world's ever seen'?"
+	},
+	{
+		"offset": 118350,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 118365,
+		"max_len": 52,
+		"original": "I'm talkin' the only guy outside of the Sword Hermit",
+		"translation": "I'm talkin' the only guy outside of the Sword Hermit"
+	},
+	{
+		"offset": 118418,
+		"max_len": 39,
+		"original": "who might be a match for you right now.",
+		"translation": "who might be a match for you right now."
+	},
+	{
+		"offset": 118458,
+		"max_len": 12,
+		"original": "#E_4#M_2#B_0",
+		"translation": "#E_4#M_2#B_0"
+	},
+	{
+		"offset": 118471,
+		"max_len": 14,
+		"original": "<#E_2#M_6#B_0>",
+		"translation": "<#E_2#M_6#B_0>"
+	},
+	{
+		"offset": 118486,
+		"max_len": 15,
+		"original": "Y-You mean...?!",
+		"translation": "Y-You mean...?!"
+	},
+	{
+		"offset": 118502,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 118518,
+		"max_len": 47,
+		"original": "<K>I see... It does follow, logically speaking.",
+		"translation": "<K>I see... It does follow, logically speaking."
+	},
+	{
+		"offset": 118566,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 118587,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 118608,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 118629,
+		"max_len": 14,
+		"original": "EV_indicator00",
+		"translation": "EV_indicator00"
+	},
+	{
+		"offset": 118647,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 118662,
+		"max_len": 49,
+		"original": "Here's our stop. What say we go see if your hunch",
+		"translation": "Here's our stop. What say we go see if your hunch"
+	},
+	{
+		"offset": 118712,
+		"max_len": 9,
+		"original": "is right?",
+		"translation": "is right?"
+	},
+	{
+		"offset": 118722,
+		"max_len": 20,
+		"original": "sound.EventSkipSound",
+		"translation": "sound.EventSkipSound"
+	},
+	{
+		"offset": 118743,
+		"max_len": 37,
+		"original": "<C1><C2>Jorda</C> has left the party.",
+		"translation": "<C1><C2>Jorda</C> has left the party."
+	},
+	{
+		"offset": 118781,
+		"max_len": 41,
+		"original": "<C1><C2>Shizuna</C> has joined the party.",
+		"translation": "<C1><C2>Shizuna</C> has joined the party."
+	},
+	{
+		"offset": 118911,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 118943,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 118958,
+		"max_len": 6,
+		"original": "Wow...",
+		"translation": "Wow..."
+	},
+	{
+		"offset": 118965,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 118980,
+		"max_len": 47,
+		"original": "Just imagine how much construction this took...",
+		"translation": "Just imagine how much construction this took..."
+	},
+	{
+		"offset": 119028,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 119043,
+		"max_len": 52,
+		"original": "It must have been deemed necessary in order to repel",
+		"translation": "It must have been deemed necessary in order to repel"
+	},
+	{
+		"offset": 119096,
+		"max_len": 53,
+		"original": "whatever threat from outer space they're expecting...",
+		"translation": "whatever threat from outer space they're expecting..."
+	},
+	{
+		"offset": 119150,
+		"max_len": 16,
+		"original": "Or so I presume.",
+		"translation": "Or so I presume."
+	},
+	{
+		"offset": 119167,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 119182,
+		"max_len": 52,
+		"original": "Makes sense... You think that's the same reason they",
+		"translation": "Makes sense... You think that's the same reason they"
+	},
+	{
+		"offset": 119235,
+		"max_len": 53,
+		"original": "got their divisions and air fleets lined up for those",
+		"translation": "got their divisions and air fleets lined up for those"
+	},
+	{
+		"offset": 119289,
+		"max_len": 31,
+		"original": "quote-unquote 'mock exercises'?",
+		"translation": "quote-unquote 'mock exercises'?"
+	},
+	{
+		"offset": 119321,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 119336,
+		"max_len": 54,
+		"original": "Yes. This is also likely where my employer's resources",
+		"translation": "Yes. This is also likely where my employer's resources"
+	},
+	{
+		"offset": 119391,
+		"max_len": 32,
+		"original": "have been focused all this time.",
+		"translation": "have been focused all this time."
+	},
+	{
+		"offset": 119424,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 119437,
+		"max_len": 12,
+		"original": "#E_2#M_0#B_0",
+		"translation": "#E_2#M_0#B_0"
+	},
+	{
+		"offset": 119450,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 119465,
+		"max_len": 18,
+		"original": "W-We have company!",
+		"translation": "W-We have company!"
+	},
+	{
+		"offset": 119484,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 119499,
+		"max_len": 45,
+		"original": "One of Marduk's combat mechs?! A Musha model,",
+		"translation": "One of Marduk's combat mechs?! A Musha model,"
+	},
+	{
+		"offset": 119545,
+		"max_len": 8,
+		"original": "at that!",
+		"translation": "at that!"
+	},
+	{
+		"offset": 119554,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 119569,
+		"max_len": 47,
+		"original": "And those orbal drones are the same as the ones",
+		"translation": "And those orbal drones are the same as the ones"
+	},
+	{
+		"offset": 119617,
+		"max_len": 37,
+		"original": "Mirabel and Mr. Thorndyke were using!",
+		"translation": "Mirabel and Mr. Thorndyke were using!"
+	},
+	{
+		"offset": 119655,
+		"max_len": 11,
+		"original": "Orbal Drone",
+		"translation": "Orbal Drone"
+	},
+	{
+		"offset": 119667,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 119682,
+		"max_len": 52,
+		"original": "<C1>Warning: Access beyond this point is restricted.",
+		"translation": "<C1>Warning: Access beyond this point is restricted."
+	},
+	{
+		"offset": 119736,
+		"max_len": 11,
+		"original": "Orbal Drone",
+		"translation": "Orbal Drone"
+	},
+	{
+		"offset": 119748,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 119763,
+		"max_len": 51,
+		"original": "<C1>Please direct all inquiries to the Marduk Total",
+		"translation": "<C1>Please direct all inquiries to the Marduk Total"
+	},
+	{
+		"offset": 119815,
+		"max_len": 42,
+		"original": "Security Company. You will now be forcibly",
+		"translation": "Security Company. You will now be forcibly"
+	},
+	{
+		"offset": 119858,
+		"max_len": 26,
+		"original": "removed from the premises.",
+		"translation": "removed from the premises."
+	},
+	{
+		"offset": 119886,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 119901,
+		"max_len": 21,
+		"original": "Here they come, guys!",
+		"translation": "Here they come, guys!"
+	},
+	{
+		"offset": 119923,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 119938,
+		"max_len": 31,
+		"original": "Deploy shards when you see fit!",
+		"translation": "Deploy shards when you see fit!"
+	},
+	{
+		"offset": 119970,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 119983,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 120004,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 120020,
+		"max_len": 49,
+		"original": "Well, that's about as good a sign as any that the",
+		"translation": "Well, that's about as good a sign as any that the"
+	},
+	{
+		"offset": 120070,
+		"max_len": 35,
+		"original": "cream of Marduk's crop is up ahead.",
+		"translation": "cream of Marduk's crop is up ahead."
+	},
+	{
+		"offset": 120106,
+		"max_len": 15,
+		"original": "<#E_2#M_0#B[3]>",
+		"translation": "<#E_2#M_0#B[3]>"
+	},
+	{
+		"offset": 120122,
+		"max_len": 45,
+		"original": "This is basically a given, too, but maybe Sir",
+		"translation": "This is basically a given, too, but maybe Sir"
+	},
+	{
+		"offset": 120168,
+		"max_len": 44,
+		"original": "Strongest-the-World's-Ever-Seen is with 'em,",
+		"translation": "Strongest-the-World's-Ever-Seen is with 'em,"
+	},
+	{
+		"offset": 120213,
+		"max_len": 19,
+		"original": "like you mentioned.",
+		"translation": "like you mentioned."
+	},
+	{
+		"offset": 120233,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 120248,
+		"max_len": 3,
+		"original": "...",
+		"translation": "..."
+	},
+	{
+		"offset": 120252,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 120267,
+		"max_len": 53,
+		"original": "Considering the importance of this facility, we can't",
+		"translation": "Considering the importance of this facility, we can't"
+	},
+	{
+		"offset": 120321,
+		"max_len": 21,
+		"original": "deny the possibility.",
+		"translation": "deny the possibility."
+	},
+	{
+		"offset": 120343,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 120359,
+		"max_len": 45,
+		"original": "And if he is present...then she will be, too.",
+		"translation": "And if he is present...then she will be, too."
+	},
+	{
+		"offset": 120405,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 120421,
+		"max_len": 51,
+		"original": "Well, it won't hurt to keep an eye out for them and",
+		"translation": "Well, it won't hurt to keep an eye out for them and"
+	},
+	{
+		"offset": 120473,
+		"max_len": 10,
+		"original": "Thorndyke.",
+		"translation": "Thorndyke."
+	},
+	{
+		"offset": 120484,
+		"max_len": 15,
+		"original": "<#E_2#M_2#B[3]>",
+		"translation": "<#E_2#M_2#B[3]>"
+	},
+	{
+		"offset": 120500,
+		"max_len": 48,
+		"original": "Far as the CID goes, though, René's pretty much",
+		"translation": "Far as the CID goes, though, René's pretty much"
+	},
+	{
+		"offset": 120549,
+		"max_len": 27,
+		"original": "guaranteed to be down here.",
+		"translation": "guaranteed to be down here."
+	},
+	{
+		"offset": 120577,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 120593,
+		"max_len": 51,
+		"original": "Even more so if this is where the president's holed",
+		"translation": "Even more so if this is where the president's holed"
+	},
+	{
+		"offset": 120645,
+		"max_len": 11,
+		"original": "himself up.",
+		"translation": "himself up."
+	},
+	{
+		"offset": 120657,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 120672,
+		"max_len": 50,
+		"original": "There's also a chance we'll run into more Hercules",
+		"translation": "There's also a chance we'll run into more Hercules"
+	},
+	{
+		"offset": 120723,
+		"max_len": 10,
+		"original": "members...",
+		"translation": "members..."
+	},
+	{
+		"offset": 120734,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 120750,
+		"max_len": 51,
+		"original": "Even if they're not from the Alpha unit, they could",
+		"translation": "Even if they're not from the Alpha unit, they could"
+	},
+	{
+		"offset": 120802,
+		"max_len": 43,
+		"original": "still prove a real handful playing defense.",
+		"translation": "still prove a real handful playing defense."
+	},
+	{
+		"offset": 120846,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 120862,
+		"max_len": 49,
+		"original": "New machinery may turn up as well, like the Musha",
+		"translation": "New machinery may turn up as well, like the Musha"
+	},
+	{
+		"offset": 120912,
+		"max_len": 31,
+		"original": "model and drones from just now.",
+		"translation": "model and drones from just now."
+	},
+	{
+		"offset": 120944,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 120959,
+		"max_len": 48,
+		"original": "On top of that, we don't know how far this place",
+		"translation": "On top of that, we don't know how far this place"
+	},
+	{
+		"offset": 121008,
+		"max_len": 51,
+		"original": "extends. Nothing for it but to roll up our sleeves,",
+		"translation": "extends. Nothing for it but to roll up our sleeves,"
+	},
+	{
+		"offset": 121060,
+		"max_len": 7,
+		"original": "though.",
+		"translation": "though."
+	},
+	{
+		"offset": 121068,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 121081,
+		"max_len": 11,
+		"original": "AniEvYaruki",
+		"translation": "AniEvYaruki"
+	},
+	{
+		"offset": 121093,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 121108,
+		"max_len": 42,
+		"original": "<K>That's enough running our mouths, then.",
+		"translation": "<K>That's enough running our mouths, then."
+	},
+	{
+		"offset": 121151,
+		"max_len": 43,
+		"original": "We've got a Little Miss Hostage to pick up!",
+		"translation": "We've got a Little Miss Hostage to pick up!"
+	},
+	{
+		"offset": 121195,
+		"max_len": 8,
+		"original": "AniEvGyu",
+		"translation": "AniEvGyu"
+	},
+	{
+		"offset": 121204,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 121219,
+		"max_len": 54,
+		"original": "<K>Yeah! Whatever's weighing her down, it's our job to",
+		"translation": "<K>Yeah! Whatever's weighing her down, it's our job to"
+	},
+	{
+		"offset": 121274,
+		"max_len": 21,
+		"original": "help her shoulder it!",
+		"translation": "help her shoulder it!"
+	},
+	{
+		"offset": 121296,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 121311,
+		"max_len": 55,
+		"original": "<KR>Doubtless, there are none other than all of you who",
+		"translation": "<KR>Doubtless, there are none other than all of you who"
+	},
+	{
+		"offset": 121367,
+		"max_len": 26,
+		"original": "could succeed in doing so.",
+		"translation": "could succeed in doing so."
+	},
+	{
+		"offset": 121394,
+		"max_len": 32,
+		"original": "<#E[3333333336[autoE6]]#M_2#B_0>",
+		"translation": "<#E[3333333336[autoE6]]#M_2#B_0>"
+	},
+	{
+		"offset": 121427,
+		"max_len": 55,
+		"original": "<K>Indeed... Now, the time is 12:15, so we haven't much",
+		"translation": "<K>Indeed... Now, the time is 12:15, so we haven't much"
+	},
+	{
+		"offset": 121483,
+		"max_len": 25,
+		"original": "longer before the launch.",
+		"translation": "longer before the launch."
+	},
+	{
+		"offset": 121509,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 121525,
+		"max_len": 52,
+		"original": "Might need to let that part go, push comes to shove.",
+		"translation": "Might need to let that part go, push comes to shove."
+	},
+	{
+		"offset": 121578,
+		"max_len": 52,
+		"original": "Makin' sure we find Agnès comes first and foremost!",
+		"translation": "Makin' sure we find Agnès comes first and foremost!"
+	},
+	{
+		"offset": 121631,
+		"max_len": 12,
+		"original": "#E_6#M_2#B_0",
+		"translation": "#E_6#M_2#B_0"
+	},
+	{
+		"offset": 121644,
+		"max_len": 8,
+		"original": "Everyone",
+		"translation": "Everyone"
+	},
+	{
+		"offset": 121653,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 121668,
+		"max_len": 10,
+		"original": "<S5>Right!",
+		"translation": "<S5>Right!"
+	},
+	{
+		"offset": 121680,
+		"max_len": 52,
+		"original": "<C1>Van's Grendel form is now unlocked for a limited",
+		"translation": "<C1>Van's Grendel form is now unlocked for a limited"
+	},
+	{
+		"offset": 121733,
+		"max_len": 5,
+		"original": "time!",
+		"translation": "time!"
+	},
+	{
+		"offset": 121803,
+		"max_len": 9,
+		"original": "LP_Switch",
+		"translation": "LP_Switch"
+	},
+	{
+		"offset": 121813,
+		"max_len": 11,
+		"original": "LP_Switch00",
+		"translation": "LP_Switch00"
+	},
+	{
+		"offset": 121825,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 121837,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 121849,
+		"max_len": 9,
+		"original": "LP_Switch",
+		"translation": "LP_Switch"
+	},
+	{
+		"offset": 121859,
+		"max_len": 11,
+		"original": "LP_Switch00",
+		"translation": "LP_Switch00"
+	},
+	{
+		"offset": 121871,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 121883,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 121895,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 121912,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 121924,
+		"max_len": 11,
+		"original": "LP_Ladder01",
+		"translation": "LP_Ladder01"
+	},
+	{
+		"offset": 121945,
+		"max_len": 36,
+		"original": "<C1>Take the elevator to Section L2?",
+		"translation": "<C1>Take the elevator to Section L2?"
+	},
+	{
+		"offset": 121982,
+		"max_len": 3,
+		"original": "Yes",
+		"translation": "Yes"
+	},
+	{
+		"offset": 121989,
+		"max_len": 13,
+		"original": "EV_elevator00",
+		"translation": "EV_elevator00"
+	},
+	{
+		"offset": 122014,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 122031,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 122046,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122065,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122079,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122096,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122110,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 122127,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 122144,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 122161,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 122178,
+		"max_len": 18,
+		"original": "EV_04_08_01_btlend",
+		"translation": "EV_04_08_01_btlend"
+	},
+	{
+		"offset": 122197,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 122214,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122234,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 122251,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 122268,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 122295,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 122310,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122330,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 122347,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 122364,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 122391,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00a",
+		"translation": "ST_EV_04_08_00a"
+	},
+	{
+		"offset": 122407,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00b",
+		"translation": "ST_EV_04_08_00b"
+	},
+	{
+		"offset": 122423,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00a",
+		"translation": "ST_EV_04_08_00a"
+	},
+	{
+		"offset": 122439,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00b",
+		"translation": "ST_EV_04_08_00b"
+	},
+	{
+		"offset": 122455,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 122472,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122492,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 122509,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 122526,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 122553,
+		"max_len": 11,
+		"original": "EV_switch00",
+		"translation": "EV_switch00"
+	},
+	{
+		"offset": 122568,
+		"max_len": 13,
+		"original": "EV_elevator01",
+		"translation": "EV_elevator01"
+	},
+	{
+		"offset": 122588,
+		"max_len": 16,
+		"original": "EV_elevator01_c1",
+		"translation": "EV_elevator01_c1"
+	},
+	{
+		"offset": 122605,
+		"max_len": 16,
+		"original": "EV_elevator01_c2",
+		"translation": "EV_elevator01_c2"
+	},
+	{
+		"offset": 122622,
+		"max_len": 11,
+		"original": "EV_ladder00",
+		"translation": "EV_ladder00"
+	},
+	{
+		"offset": 122649,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00a",
+		"translation": "ST_EV_04_08_00a"
+	},
+	{
+		"offset": 122665,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00b",
+		"translation": "ST_EV_04_08_00b"
+	},
+	{
+		"offset": 122681,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00a",
+		"translation": "ST_EV_04_08_00a"
+	},
+	{
+		"offset": 122697,
+		"max_len": 15,
+		"original": "ST_EV_04_08_00b",
+		"translation": "ST_EV_04_08_00b"
+	},
+	{
+		"offset": 122713,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122724,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122735,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122746,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122757,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122768,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122779,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122790,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122801,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122812,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122823,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122834,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122845,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122856,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122867,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122878,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122889,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122900,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122911,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122922,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122933,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122944,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122955,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122966,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122977,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122988,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 122999,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 123010,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 123021,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 123032,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 123043,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 123054,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 123065,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123077,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123089,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123101,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123113,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123125,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123137,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123149,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123161,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123173,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123185,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123197,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123209,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123221,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123233,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123245,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123257,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123269,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123281,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123293,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123305,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123317,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123329,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123341,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123353,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123365,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123377,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123389,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123401,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123413,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123425,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123437,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 123449,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123465,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123476,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123492,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123503,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123519,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123530,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123546,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123557,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123573,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123584,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123600,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123611,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123627,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123638,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123654,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123665,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123681,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123692,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123708,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123719,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123735,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123746,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123762,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123773,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123789,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123800,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123816,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123827,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123843,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123854,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123870,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123881,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123897,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123908,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123924,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123935,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123951,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123962,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 123978,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 123989,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124005,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124016,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124032,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124043,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124059,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124070,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124086,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124097,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124113,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124124,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124140,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124151,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124167,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124178,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124194,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124205,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124221,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124232,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124248,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124259,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124275,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124286,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124302,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124313,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 124329,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 124359,
+		"max_len": 9,
+		"original": "HealObj00",
+		"translation": "HealObj00"
+	},
+	{
+		"offset": 124369,
+		"max_len": 9,
+		"original": "HealObj01",
+		"translation": "HealObj01"
+	},
+	{
+		"offset": 124379,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	}
+]

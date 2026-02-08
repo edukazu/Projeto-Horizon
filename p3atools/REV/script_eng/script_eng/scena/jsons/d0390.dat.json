@@ -1,0 +1,158 @@
+[
+	{
+		"offset": 3007,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 3015,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 3035,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 3054,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 3073,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 3092,
+		"max_len": 21,
+		"original": "OnEventEndBattleStart",
+		"translation": "OnEventEndBattleStart"
+	},
+	{
+		"offset": 3121,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 3209,
+		"max_len": 55,
+		"original": "Floor５　ボス選出：　初回orランダムＡ　",
+		"translation": "Floor５　ボス選出：　初回orランダムＡ　"
+	},
+	{
+		"offset": 3279,
+		"max_len": 47,
+		"original": "Floor５　ボス選出：　ランダムＢ　",
+		"translation": "Floor５　ボス選出：　ランダムＢ　"
+	},
+	{
+		"offset": 3341,
+		"max_len": 47,
+		"original": "Floor５　ボス選出：　ランダムＣ　",
+		"translation": "Floor５　ボス選出：　ランダムＣ　"
+	},
+	{
+		"offset": 3403,
+		"max_len": 55,
+		"original": "Floor６　ボス選出：　初回orランダムＡ　",
+		"translation": "Floor６　ボス選出：　初回orランダムＡ　"
+	},
+	{
+		"offset": 3473,
+		"max_len": 47,
+		"original": "Floor６　ボス選出：　ランダムＢ　",
+		"translation": "Floor６　ボス選出：　ランダムＢ　"
+	},
+	{
+		"offset": 3535,
+		"max_len": 47,
+		"original": "Floor６　ボス選出：　ランダムＣ　",
+		"translation": "Floor６　ボス選出：　ランダムＣ　"
+	},
+	{
+		"offset": 3597,
+		"max_len": 58,
+		"original": "Floor１２　ボス選出：　初回orランダムＡ　",
+		"translation": "Floor１２　ボス選出：　初回orランダムＡ　"
+	},
+	{
+		"offset": 3670,
+		"max_len": 50,
+		"original": "Floor１２　ボス選出：　ランダムＢ　",
+		"translation": "Floor１２　ボス選出：　ランダムＢ　"
+	},
+	{
+		"offset": 3735,
+		"max_len": 50,
+		"original": "Floor１２　ボス選出：　ランダムＣ　",
+		"translation": "Floor１２　ボス選出：　ランダムＣ　"
+	},
+	{
+		"offset": 3800,
+		"max_len": 37,
+		"original": "XXXXXXX　ボス選出：　エラー",
+		"translation": "XXXXXXX　ボス選出：　エラー"
+	},
+	{
+		"offset": 3903,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 3915,
+		"max_len": 15,
+		"original": "btl_FD_00_03_00",
+		"translation": "btl_FD_00_03_00"
+	},
+	{
+		"offset": 4004,
+		"max_len": 38,
+		"original": "　Floor１２のボスを倒した！",
+		"translation": "　Floor１２のボスを倒した！"
+	},
+	{
+		"offset": 4159,
+		"max_len": 35,
+		"original": "　Floor６のボスを倒した！",
+		"translation": "　Floor６のボスを倒した！"
+	},
+	{
+		"offset": 4311,
+		"max_len": 35,
+		"original": "　Floor５のボスを倒した！",
+		"translation": "　Floor５のボスを倒した！"
+	},
+	{
+		"offset": 4412,
+		"max_len": 18,
+		"original": "SetFreeDungeonOpen",
+		"translation": "SetFreeDungeonOpen"
+	},
+	{
+		"offset": 4542,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 4547,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 4749,
+		"max_len": 15,
+		"original": "btl_FD_00_03_00",
+		"translation": "btl_FD_00_03_00"
+	}
+]

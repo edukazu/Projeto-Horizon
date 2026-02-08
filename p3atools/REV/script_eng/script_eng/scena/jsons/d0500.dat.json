@@ -1,0 +1,2624 @@
+[
+	{
+		"offset": 1200,
+		"max_len": 6,
+		"original": "|;᜿",
+		"translation": "|;᜿"
+	},
+	{
+		"offset": 11176,
+		"max_len": 4,
+		"original": "^\n͐",
+		"translation": "^\n͐"
+	},
+	{
+		"offset": 11200,
+		"max_len": 4,
+		"original": "bHʐ",
+		"translation": "bHʐ"
+	},
+	{
+		"offset": 11296,
+		"max_len": 4,
+		"original": "9|͐",
+		"translation": "9|͐"
+	},
+	{
+		"offset": 13208,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 14328,
+		"max_len": 4,
+		"original": "33ۏ",
+		"translation": "33ۏ"
+	},
+	{
+		"offset": 14656,
+		"max_len": 4,
+		"original": "/m͐",
+		"translation": "/m͐"
+	},
+	{
+		"offset": 14952,
+		"max_len": 4,
+		"original": "33ۏ",
+		"translation": "33ۏ"
+	},
+	{
+		"offset": 15080,
+		"max_len": 4,
+		"original": "33ۏ",
+		"translation": "33ۏ"
+	},
+	{
+		"offset": 17088,
+		"max_len": 4,
+		"original": "IlȐ",
+		"translation": "IlȐ"
+	},
+	{
+		"offset": 17848,
+		"max_len": 4,
+		"original": "x\t͐",
+		"translation": "x\t͐"
+	},
+	{
+		"offset": 18328,
+		"max_len": 4,
+		"original": "=R͐",
+		"translation": "=R͐"
+	},
+	{
+		"offset": 42882,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 42890,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 42910,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 42929,
+		"max_len": 21,
+		"original": "OnEventEndBattleStart",
+		"translation": "OnEventEndBattleStart"
+	},
+	{
+		"offset": 42958,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 42981,
+		"max_len": 11,
+		"original": "OnEventNext",
+		"translation": "OnEventNext"
+	},
+	{
+		"offset": 42993,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	},
+	{
+		"offset": 43073,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 43227,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 43240,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 43253,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 43266,
+		"max_len": 18,
+		"original": "AniEvPhoneTalkLoop",
+		"translation": "AniEvPhoneTalkLoop"
+	},
+	{
+		"offset": 43285,
+		"max_len": 18,
+		"original": "AniEvPhoneTalkLoop",
+		"translation": "AniEvPhoneTalkLoop"
+	},
+	{
+		"offset": 43304,
+		"max_len": 18,
+		"original": "AniEvPhoneTalkLoop",
+		"translation": "AniEvPhoneTalkLoop"
+	},
+	{
+		"offset": 43323,
+		"max_len": 18,
+		"original": "AniEvPhoneHoldLoop",
+		"translation": "AniEvPhoneHoldLoop"
+	},
+	{
+		"offset": 43342,
+		"max_len": 15,
+		"original": "AniEvTekosiLoop",
+		"translation": "AniEvTekosiLoop"
+	},
+	{
+		"offset": 43358,
+		"max_len": 15,
+		"original": "AniEvTekosiLoop",
+		"translation": "AniEvTekosiLoop"
+	},
+	{
+		"offset": 43374,
+		"max_len": 16,
+		"original": "AniEvUdegumiLoop",
+		"translation": "AniEvUdegumiLoop"
+	},
+	{
+		"offset": 43391,
+		"max_len": 16,
+		"original": "AniEvUdegumiLoop",
+		"translation": "AniEvUdegumiLoop"
+	},
+	{
+		"offset": 43408,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43423,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43438,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43453,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43468,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43483,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43498,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43513,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 43528,
+		"max_len": 18,
+		"original": "sistema de esgoto.",
+		"translation": "sistema de esgoto."
+	},
+	{
+		"offset": 43547,
+		"max_len": 51,
+		"original": "<C1>E assim eles avançaram com cuidado pelo antigo",
+		"translation": "<C1>E assim eles avançaram com cuidado pelo antigo"
+	},
+	{
+		"offset": 43599,
+		"max_len": 12,
+		"original": "profundezas.",
+		"translation": "profundezas."
+	},
+	{
+		"offset": 43612,
+		"max_len": 45,
+		"original": "<C1>Por fim, chegaram a uma câmara ampla nas",
+		"translation": "<C1>Por fim, chegaram a uma câmara ampla nas"
+	},
+	{
+		"offset": 43658,
+		"max_len": 44,
+		"original": "#E_0#M[00110011001100110011000011001100]#B_0",
+		"translation": "#E_0#M[00110011001100110011000011001100]#B_0"
+	},
+	{
+		"offset": 43709,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 43724,
+		"max_len": 16,
+		"original": "AniEvTeburiRyote",
+		"translation": "AniEvTeburiRyote"
+	},
+	{
+		"offset": 43741,
+		"max_len": 40,
+		"original": "Então eram vocês — a Família Dolor!",
+		"translation": "Então eram vocês — a Família Dolor!"
+	},
+	{
+		"offset": 43782,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 43797,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 43815,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 43833,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 43851,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 43869,
+		"max_len": 17,
+		"original": "AniEvPhoneHoldEnd",
+		"translation": "AniEvPhoneHoldEnd"
+	},
+	{
+		"offset": 43887,
+		"max_len": 11,
+		"original": "AniEvKintyo",
+		"translation": "AniEvKintyo"
+	},
+	{
+		"offset": 43899,
+		"max_len": 21,
+		"original": "<K>Quem são vocês?!",
+		"translation": "<K>Quem são vocês?!"
+	},
+	{
+		"offset": 43921,
+		"max_len": 14,
+		"original": "<#E_2#M_6#B_0>",
+		"translation": "<#E_2#M_6#B_0>"
+	},
+	{
+		"offset": 43936,
+		"max_len": 51,
+		"original": "<KR>É o maldito spriggan! Por que ele está aqui?!",
+		"translation": "<KR>É o maldito spriggan! Por que ele está aqui?!"
+	},
+	{
+		"offset": 43988,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 44003,
+		"max_len": 9,
+		"original": "AniEvHuan",
+		"translation": "AniEvHuan"
+	},
+	{
+		"offset": 44013,
+		"max_len": 35,
+		"original": "ser preso pelo incidente da Aramis.",
+		"translation": "ser preso pelo incidente da Aramis."
+	},
+	{
+		"offset": 44049,
+		"max_len": 58,
+		"original": "<K>Essa é a gangue da qual o Ronald fazia parte, antes de",
+		"translation": "<K>Essa é a gangue da qual o Ronald fazia parte, antes de"
+	},
+	{
+		"offset": 44108,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 44123,
+		"max_len": 66,
+		"original": "<K>Então, vocês que estão por trás do tráfico de armas, hein?",
+		"translation": "<K>Então, vocês que estão por trás do tráfico de armas, hein?"
+	},
+	{
+		"offset": 44190,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 44205,
+		"max_len": 13,
+		"original": "AniEvYareyare",
+		"translation": "AniEvYareyare"
+	},
+	{
+		"offset": 44219,
+		"max_len": 40,
+		"original": "que já enfrentamos um milhão de vezes.",
+		"translation": "que já enfrentamos um milhão de vezes."
+	},
+	{
+		"offset": 44260,
+		"max_len": 62,
+		"original": "vilão, mas vocês são só o mesmo lixo de máfia de terceira",
+		"translation": "vilão, mas vocês são só o mesmo lixo de máfia de terceira"
+	},
+	{
+		"offset": 44323,
+		"max_len": 61,
+		"original": "<KR>E eu aqui, todo empolgado para um confronto com um grande",
+		"translation": "<KR>E eu aqui, todo empolgado para um confronto com um grande"
+	},
+	{
+		"offset": 44385,
+		"max_len": 15,
+		"original": "<#E[A]#M_0#B_0>",
+		"translation": "<#E[A]#M_0#B_0>"
+	},
+	{
+		"offset": 44401,
+		"max_len": 18,
+		"original": "AniEvKintyo2Teburi",
+		"translation": "AniEvKintyo2Teburi"
+	},
+	{
+		"offset": 44420,
+		"max_len": 31,
+		"original": "R-Repete isso se tiver coragem!",
+		"translation": "R-Repete isso se tiver coragem!"
+	},
+	{
+		"offset": 44452,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 44467,
+		"max_len": 16,
+		"original": "AniEvTeburiRyote",
+		"translation": "AniEvTeburiRyote"
+	},
+	{
+		"offset": 44484,
+		"max_len": 52,
+		"original": "e da guilda, graças àquele moleque mimado maldito.",
+		"translation": "e da guilda, graças àquele moleque mimado maldito."
+	},
+	{
+		"offset": 44537,
+		"max_len": 61,
+		"original": "Já tivemos problemas suficientes ficando na mira da polícia",
+		"translation": "Já tivemos problemas suficientes ficando na mira da polícia"
+	},
+	{
+		"offset": 44599,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 44615,
+		"max_len": 9,
+		"original": "sozinhos!",
+		"translation": "sozinhos!"
+	},
+	{
+		"offset": 44625,
+		"max_len": 47,
+		"original": "esquema da galinha dos ovos de ouro que bolamos",
+		"translation": "esquema da galinha dos ovos de ouro que bolamos"
+	},
+	{
+		"offset": 44673,
+		"max_len": 51,
+		"original": "De jeito nenhum vamos deixar vocês arruinarem esse",
+		"translation": "De jeito nenhum vamos deixar vocês arruinarem esse"
+	},
+	{
+		"offset": 44725,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 44740,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44751,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44762,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44773,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44784,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44795,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44806,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44817,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44828,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44839,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44850,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44861,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44872,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44883,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 44894,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 44907,
+		"max_len": 9,
+		"original": "Sozinhos?",
+		"translation": "Sozinhos?"
+	},
+	{
+		"offset": 44917,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 44933,
+		"max_len": 28,
+		"original": "as pessoas a cometer crimes?",
+		"translation": "as pessoas a cometer crimes?"
+	},
+	{
+		"offset": 44962,
+		"max_len": 55,
+		"original": "Coletar informações pessoais? Usar o medo pra forçar",
+		"translation": "Coletar informações pessoais? Usar o medo pra forçar"
+	},
+	{
+		"offset": 45018,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 45034,
+		"max_len": 45,
+		"original": "Cara, isso saiu direto da cartilha da Almata.",
+		"translation": "Cara, isso saiu direto da cartilha da Almata."
+	},
+	{
+		"offset": 45080,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 45095,
+		"max_len": 18,
+		"original": "foram aniquilados.",
+		"translation": "foram aniquilados."
+	},
+	{
+		"offset": 45114,
+		"max_len": 52,
+		"original": "Você só perdeu uma lição crucial: no final, eles",
+		"translation": "Você só perdeu uma lição crucial: no final, eles"
+	},
+	{
+		"offset": 45167,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 45182,
+		"max_len": 47,
+		"original": "vocês arrastaram para sua empresa criminosa...",
+		"translation": "vocês arrastaram para sua empresa criminosa..."
+	},
+	{
+		"offset": 45230,
+		"max_len": 60,
+		"original": "Agora, quanto aos podres que têm sobre todas as pessoas que",
+		"translation": "Agora, quanto aos podres que têm sobre todas as pessoas que"
+	},
+	{
+		"offset": 45291,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 45307,
+		"max_len": 36,
+		"original": "Vocês vão entregar tudo pra gente!",
+		"translation": "Vocês vão entregar tudo pra gente!"
+	},
+	{
+		"offset": 45344,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 45359,
+		"max_len": 18,
+		"original": "serviços também!",
+		"translation": "serviços também!"
+	},
+	{
+		"offset": 45378,
+		"max_len": 51,
+		"original": "<KR>E queremos todo o equipamento que usaram nesses",
+		"translation": "<KR>E queremos todo o equipamento que usaram nesses"
+	},
+	{
+		"offset": 45430,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 45445,
+		"max_len": 21,
+		"original": "<KR>Vão pro inferno!",
+		"translation": "<KR>Vão pro inferno!"
+	},
+	{
+		"offset": 45467,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 45482,
+		"max_len": 46,
+		"original": "<K>Acham que vamos deixar vocês nos pararem?!",
+		"translation": "<K>Acham que vamos deixar vocês nos pararem?!"
+	},
+	{
+		"offset": 45529,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 45544,
+		"max_len": 12,
+		"original": "rapidamente!",
+		"translation": "rapidamente!"
+	},
+	{
+		"offset": 45557,
+		"max_len": 56,
+		"original": "<KR>Oito hostis confirmados. Teremos que interceptá-los",
+		"translation": "<KR>Oito hostis confirmados. Teremos que interceptá-los"
+	},
+	{
+		"offset": 45614,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 45629,
+		"max_len": 14,
+		"original": "logo com isso!",
+		"translation": "logo com isso!"
+	},
+	{
+		"offset": 45644,
+		"max_len": 48,
+		"original": "<K>Não tem com o que se preocupar. Vamos acabar",
+		"translation": "<K>Não tem com o que se preocupar. Vamos acabar"
+	},
+	{
+		"offset": 45693,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 45708,
+		"max_len": 19,
+		"original": "problema para nós!",
+		"translation": "problema para nós!"
+	},
+	{
+		"offset": 45728,
+		"max_len": 56,
+		"original": "<KR>Eles têm vantagem numérica, mas isso não deve ser",
+		"translation": "<KR>Eles têm vantagem numérica, mas isso não deve ser"
+	},
+	{
+		"offset": 45785,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 45800,
+		"max_len": 39,
+		"original": "<K>Claro que não! Vamos derrubar eles!",
+		"translation": "<K>Claro que não! Vamos derrubar eles!"
+	},
+	{
+		"offset": 45840,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 45855,
+		"max_len": 16,
+		"original": "btl_QSV101_04_00",
+		"translation": "btl_QSV101_04_00"
+	},
+	{
+		"offset": 46123,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 46139,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 46152,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 46168,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 46181,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 46197,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 46210,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 46226,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 46239,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 46255,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 46268,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 46284,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 46297,
+		"max_len": 11,
+		"original": "AniEvTaore3",
+		"translation": "AniEvTaore3"
+	},
+	{
+		"offset": 46309,
+		"max_len": 11,
+		"original": "AniEvTaore1",
+		"translation": "AniEvTaore1"
+	},
+	{
+		"offset": 46321,
+		"max_len": 11,
+		"original": "AniEvTaore3",
+		"translation": "AniEvTaore3"
+	},
+	{
+		"offset": 46333,
+		"max_len": 11,
+		"original": "AniEvTaore1",
+		"translation": "AniEvTaore1"
+	},
+	{
+		"offset": 46345,
+		"max_len": 11,
+		"original": "AniEvTaore2",
+		"translation": "AniEvTaore2"
+	},
+	{
+		"offset": 46357,
+		"max_len": 11,
+		"original": "AniEvTaore3",
+		"translation": "AniEvTaore3"
+	},
+	{
+		"offset": 46369,
+		"max_len": 11,
+		"original": "AniEvTaore2",
+		"translation": "AniEvTaore2"
+	},
+	{
+		"offset": 46381,
+		"max_len": 11,
+		"original": "AniEvTaore1",
+		"translation": "AniEvTaore1"
+	},
+	{
+		"offset": 46393,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46408,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46423,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46438,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46453,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46468,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46483,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46498,
+		"max_len": 14,
+		"original": "Família Dolor",
+		"translation": "Família Dolor"
+	},
+	{
+		"offset": 46519,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 46534,
+		"max_len": 31,
+		"original": "<K>Urgh... Eles são durões...",
+		"translation": "<K>Urgh... Eles são durões..."
+	},
+	{
+		"offset": 46566,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 46582,
+		"max_len": 28,
+		"original": "<KR>Nosso... Nosso dinheiro!",
+		"translation": "<KR>Nosso... Nosso dinheiro!"
+	},
+	{
+		"offset": 46611,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 46627,
+		"max_len": 28,
+		"original": "<K>Ufa... Hostis suprimidos!",
+		"translation": "<K>Ufa... Hostis suprimidos!"
+	},
+	{
+		"offset": 46656,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 46671,
+		"max_len": 40,
+		"original": "<K>Hah. É só pra isso que eles servem?",
+		"translation": "<K>Hah. É só pra isso que eles servem?"
+	},
+	{
+		"offset": 46712,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 46727,
+		"max_len": 21,
+		"original": "dados e equipamentos.",
+		"translation": "dados e equipamentos."
+	},
+	{
+		"offset": 46749,
+		"max_len": 56,
+		"original": "<KR>Agora precisamos decidir o que fazer com todos esses",
+		"translation": "<KR>Agora precisamos decidir o que fazer com todos esses"
+	},
+	{
+		"offset": 46806,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 46821,
+		"max_len": 19,
+		"original": "serão descartados.",
+		"translation": "serão descartados."
+	},
+	{
+		"offset": 46841,
+		"max_len": 51,
+		"original": "pessoais e registros de atividades criminosas deles",
+		"translation": "pessoais e registros de atividades criminosas deles"
+	},
+	{
+		"offset": 46893,
+		"max_len": 59,
+		"original": "<KR>Fizemos um acordo com nossos clientes. As informações",
+		"translation": "<KR>Fizemos um acordo com nossos clientes. As informações"
+	},
+	{
+		"offset": 46953,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 46969,
+		"max_len": 8,
+		"original": "decidir.",
+		"translation": "decidir."
+	},
+	{
+		"offset": 46978,
+		"max_len": 52,
+		"original": "<KR>Mas quanto ao resto... É melhor deixar a guilda",
+		"translation": "<KR>Mas quanto ao resto... É melhor deixar a guilda"
+	},
+	{
+		"offset": 47031,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 47046,
+		"max_len": 20,
+		"original": "os bandidos também.",
+		"translation": "os bandidos também."
+	},
+	{
+		"offset": 47067,
+		"max_len": 54,
+		"original": "<KR>Tem razão... E eles podem decidir o que fazer com",
+		"translation": "<KR>Tem razão... E eles podem decidir o que fazer com"
+	},
+	{
+		"offset": 47122,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 47138,
+		"max_len": 8,
+		"original": "de novo.",
+		"translation": "de novo."
+	},
+	{
+		"offset": 47147,
+		"max_len": 45,
+		"original": "possam garantir que algo assim não aconteça",
+		"translation": "possam garantir que algo assim não aconteça"
+	},
+	{
+		"offset": 47193,
+		"max_len": 53,
+		"original": "<KR>Devemos cooperar com a polícia também, para que",
+		"translation": "<KR>Devemos cooperar com a polícia também, para que"
+	},
+	{
+		"offset": 47247,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 47262,
+		"max_len": 26,
+		"original": "<KR>Sim, é uma boa ideia.",
+		"translation": "<KR>Sim, é uma boa ideia."
+	},
+	{
+		"offset": 47289,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 47304,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 47316,
+		"max_len": 9,
+		"original": "clientes.",
+		"translation": "clientes."
+	},
+	{
+		"offset": 47326,
+		"max_len": 64,
+		"original": "<KR>...Na verdade, talvez seja melhor deixar isso para os nossos",
+		"translation": "<KR>...Na verdade, talvez seja melhor deixar isso para os nossos"
+	},
+	{
+		"offset": 47391,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 47407,
+		"max_len": 30,
+		"original": "estando informado e preparado.",
+		"translation": "estando informado e preparado."
+	},
+	{
+		"offset": 47438,
+		"max_len": 56,
+		"original": "<KR>Trabalhos assim geralmente podem ser evitados apenas",
+		"translation": "<KR>Trabalhos assim geralmente podem ser evitados apenas"
+	},
+	{
+		"offset": 47495,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 47510,
+		"max_len": 45,
+		"original": "encarar a participação deles em algo assim.",
+		"translation": "encarar a participação deles em algo assim."
+	},
+	{
+		"offset": 47556,
+		"max_len": 51,
+		"original": "<KR>Caberá aos nossos clientes decidir como querem",
+		"translation": "<KR>Caberá aos nossos clientes decidir como querem"
+	},
+	{
+		"offset": 47608,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 47624,
+		"max_len": 37,
+		"original": "completamente não me agradava mesmo.",
+		"translation": "completamente não me agradava mesmo."
+	},
+	{
+		"offset": 47662,
+		"max_len": 50,
+		"original": "<K>Por mim tudo bem. A ideia de deixá-los impunes",
+		"translation": "<K>Por mim tudo bem. A ideia de deixá-los impunes"
+	},
+	{
+		"offset": 47713,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 47728,
+		"max_len": 39,
+		"original": "que possam refletir sobre suas ações.",
+		"translation": "que possam refletir sobre suas ações."
+	},
+	{
+		"offset": 47768,
+		"max_len": 53,
+		"original": "<KR>Talvez seja bom fazê-los pagar algum preço para",
+		"translation": "<KR>Talvez seja bom fazê-los pagar algum preço para"
+	},
+	{
+		"offset": 47822,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 47837,
+		"max_len": 41,
+		"original": "do que ter problemas com isso mais tarde.",
+		"translation": "do que ter problemas com isso mais tarde."
+	},
+	{
+		"offset": 47879,
+		"max_len": 63,
+		"original": "<KR>Eu digo pra destruirmos tudo. Melhor cortar o mal pela raiz",
+		"translation": "<KR>Eu digo pra destruirmos tudo. Melhor cortar o mal pela raiz"
+	},
+	{
+		"offset": 47943,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 47958,
+		"max_len": 20,
+		"original": "do que quebrar tudo!",
+		"translation": "do que quebrar tudo!"
+	},
+	{
+		"offset": 47979,
+		"max_len": 53,
+		"original": "<K>Com certeza. Não existe jeito mais rápido e sujo",
+		"translation": "<K>Com certeza. Não existe jeito mais rápido e sujo"
+	},
+	{
+		"offset": 48033,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 48048,
+		"max_len": 42,
+		"original": "tenho minhas reservas sobre essa aborda—",
+		"translation": "tenho minhas reservas sobre essa aborda—"
+	},
+	{
+		"offset": 48091,
+		"max_len": 55,
+		"original": "<KR>Tem material de qualidade aqui, então confesso que",
+		"translation": "<KR>Tem material de qualidade aqui, então confesso que"
+	},
+	{
+		"offset": 48147,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 48162,
+		"max_len": 46,
+		"original": "<K>Sem piedade. Vou queimar tudo até o chão!",
+		"translation": "<K>Sem piedade. Vou queimar tudo até o chão!"
+	},
+	{
+		"offset": 48209,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 48230,
+		"max_len": 9,
+		"original": "StopEnvSe",
+		"translation": "StopEnvSe"
+	},
+	{
+		"offset": 48246,
+		"max_len": 9,
+		"original": "StopEnvSe",
+		"translation": "StopEnvSe"
+	},
+	{
+		"offset": 48256,
+		"max_len": 23,
+		"original": "Dolor e foram embora...",
+		"translation": "Dolor e foram embora..."
+	},
+	{
+		"offset": 48280,
+		"max_len": 58,
+		"original": "<C1>Depois disso, eles denunciaram anonimamente a Família",
+		"translation": "<C1>Depois disso, eles denunciaram anonimamente a Família"
+	},
+	{
+		"offset": 48339,
+		"max_len": 60,
+		"original": "<C1>Então eles voltaram ao cliente para fazer o relatório.",
+		"translation": "<C1>Então eles voltaram ao cliente para fazer o relatório."
+	},
+	{
+		"offset": 48406,
+		"max_len": 13,
+		"original": "PortraitSound",
+		"translation": "PortraitSound"
+	},
+	{
+		"offset": 48420,
+		"max_len": 43,
+		"original": "Wipe the Data and Leave Things to the Guild",
+		"translation": "Wipe the Data and Leave Things to the Guild"
+	},
+	{
+		"offset": 48464,
+		"max_len": 38,
+		"original": "Leave the Data to the Affected Parties",
+		"translation": "Leave the Data to the Affected Parties"
+	},
+	{
+		"offset": 48503,
+		"max_len": 20,
+		"original": "Destroy the Hardware",
+		"translation": "Destroy the Hardware"
+	},
+	{
+		"offset": 48524,
+		"max_len": 23,
+		"original": "What should we do here?",
+		"translation": "What should we do here?"
+	},
+	{
+		"offset": 48554,
+		"max_len": 13,
+		"original": "PortraitSound",
+		"translation": "PortraitSound"
+	},
+	{
+		"offset": 48645,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 48650,
+		"max_len": 12,
+		"original": "LPST_setting",
+		"translation": "LPST_setting"
+	},
+	{
+		"offset": 48675,
+		"max_len": 14,
+		"original": "OBJECT_setting",
+		"translation": "OBJECT_setting"
+	},
+	{
+		"offset": 48773,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 49691,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 49704,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 49717,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 49730,
+		"max_len": 18,
+		"original": "AniEvPhoneTalkLoop",
+		"translation": "AniEvPhoneTalkLoop"
+	},
+	{
+		"offset": 49749,
+		"max_len": 18,
+		"original": "AniEvPhoneTalkLoop",
+		"translation": "AniEvPhoneTalkLoop"
+	},
+	{
+		"offset": 49768,
+		"max_len": 18,
+		"original": "AniEvPhoneTalkLoop",
+		"translation": "AniEvPhoneTalkLoop"
+	},
+	{
+		"offset": 49787,
+		"max_len": 18,
+		"original": "AniEvPhoneHoldLoop",
+		"translation": "AniEvPhoneHoldLoop"
+	},
+	{
+		"offset": 49806,
+		"max_len": 15,
+		"original": "AniEvTekosiLoop",
+		"translation": "AniEvTekosiLoop"
+	},
+	{
+		"offset": 49822,
+		"max_len": 15,
+		"original": "AniEvTekosiLoop",
+		"translation": "AniEvTekosiLoop"
+	},
+	{
+		"offset": 49838,
+		"max_len": 16,
+		"original": "AniEvUdegumiLoop",
+		"translation": "AniEvUdegumiLoop"
+	},
+	{
+		"offset": 49855,
+		"max_len": 16,
+		"original": "AniEvUdegumiLoop",
+		"translation": "AniEvUdegumiLoop"
+	},
+	{
+		"offset": 49872,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49885,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49898,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49911,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49924,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49937,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49950,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49963,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 49976,
+		"max_len": 54,
+		"original": "<C1>And so they carefully made their way along the old",
+		"translation": "<C1>And so they carefully made their way along the old"
+	},
+	{
+		"offset": 50031,
+		"max_len": 13,
+		"original": "sewer system.",
+		"translation": "sewer system."
+	},
+	{
+		"offset": 50045,
+		"max_len": 51,
+		"original": "<C1>Eventually, they arrived in a wide chamber deep",
+		"translation": "<C1>Eventually, they arrived in a wide chamber deep"
+	},
+	{
+		"offset": 50097,
+		"max_len": 7,
+		"original": "inside.",
+		"translation": "inside."
+	},
+	{
+		"offset": 50105,
+		"max_len": 44,
+		"original": "#E_0#M[00110011001100110011000011001100]#B_0",
+		"translation": "#E_0#M[00110011001100110011000011001100]#B_0"
+	},
+	{
+		"offset": 50150,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 50171,
+		"max_len": 16,
+		"original": "AniEvTeburiRyote",
+		"translation": "AniEvTeburiRyote"
+	},
+	{
+		"offset": 50188,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 50203,
+		"max_len": 39,
+		"original": "So, it was you guys—the Dolor Family!",
+		"translation": "So, it was you guys—the Dolor Family!"
+	},
+	{
+		"offset": 50243,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 50261,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 50279,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 50297,
+		"max_len": 17,
+		"original": "AniEvPhoneTalkEnd",
+		"translation": "AniEvPhoneTalkEnd"
+	},
+	{
+		"offset": 50315,
+		"max_len": 17,
+		"original": "AniEvPhoneHoldEnd",
+		"translation": "AniEvPhoneHoldEnd"
+	},
+	{
+		"offset": 50333,
+		"max_len": 11,
+		"original": "AniEvKintyo",
+		"translation": "AniEvKintyo"
+	},
+	{
+		"offset": 50345,
+		"max_len": 14,
+		"original": "<#E_2#M_6#B_0>",
+		"translation": "<#E_2#M_6#B_0>"
+	},
+	{
+		"offset": 50360,
+		"max_len": 16,
+		"original": "<K>Who are you?!",
+		"translation": "<K>Who are you?!"
+	},
+	{
+		"offset": 50377,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 50392,
+		"max_len": 43,
+		"original": "<KR>It's the damn spriggan! Why's he here?!",
+		"translation": "<KR>It's the damn spriggan! Why's he here?!"
+	},
+	{
+		"offset": 50436,
+		"max_len": 9,
+		"original": "AniEvHuan",
+		"translation": "AniEvHuan"
+	},
+	{
+		"offset": 50446,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 50461,
+		"max_len": 56,
+		"original": "<K>This is the gang that Ronald was a part of, before he",
+		"translation": "<K>This is the gang that Ronald was a part of, before he"
+	},
+	{
+		"offset": 50518,
+		"max_len": 37,
+		"original": "was arrested for the Aramis incident.",
+		"translation": "was arrested for the Aramis incident."
+	},
+	{
+		"offset": 50556,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 50571,
+		"max_len": 52,
+		"original": "<K>So, you're the ones behind the gun peddling, huh?",
+		"translation": "<K>So, you're the ones behind the gun peddling, huh?"
+	},
+	{
+		"offset": 50624,
+		"max_len": 13,
+		"original": "AniEvYareyare",
+		"translation": "AniEvYareyare"
+	},
+	{
+		"offset": 50638,
+		"max_len": 15,
+		"original": "<#E[A]#M_0#B_0>",
+		"translation": "<#E[A]#M_0#B_0>"
+	},
+	{
+		"offset": 50654,
+		"max_len": 56,
+		"original": "<KR>Here I was, all psyched up for a big-shot mastermind",
+		"translation": "<KR>Here I was, all psyched up for a big-shot mastermind"
+	},
+	{
+		"offset": 50711,
+		"max_len": 51,
+		"original": "showdown, but you're just the same third-rate mafia",
+		"translation": "showdown, but you're just the same third-rate mafia"
+	},
+	{
+		"offset": 50763,
+		"max_len": 49,
+		"original": "gutter trash we've fought a million times before.",
+		"translation": "gutter trash we've fought a million times before."
+	},
+	{
+		"offset": 50813,
+		"max_len": 18,
+		"original": "AniEvKintyo2Teburi",
+		"translation": "AniEvKintyo2Teburi"
+	},
+	{
+		"offset": 50832,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 50847,
+		"max_len": 29,
+		"original": "S-Say that again, I dare you!",
+		"translation": "S-Say that again, I dare you!"
+	},
+	{
+		"offset": 50877,
+		"max_len": 16,
+		"original": "AniEvTeburiRyote",
+		"translation": "AniEvTeburiRyote"
+	},
+	{
+		"offset": 50894,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 50910,
+		"max_len": 50,
+		"original": "We've had enough trouble as is being on the police",
+		"translation": "We've had enough trouble as is being on the police"
+	},
+	{
+		"offset": 50961,
+		"max_len": 52,
+		"original": "and guild's radar, thanks to that damn spoiled brat.",
+		"translation": "and guild's radar, thanks to that damn spoiled brat."
+	},
+	{
+		"offset": 51014,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 51029,
+		"max_len": 44,
+		"original": "There's no way we're gonna let you ruin this",
+		"translation": "There's no way we're gonna let you ruin this"
+	},
+	{
+		"offset": 51074,
+		"max_len": 41,
+		"original": "golden-egg-laying scheme we thought up on",
+		"translation": "golden-egg-laying scheme we thought up on"
+	},
+	{
+		"offset": 51116,
+		"max_len": 8,
+		"original": "our own!",
+		"translation": "our own!"
+	},
+	{
+		"offset": 51125,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51136,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51147,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51158,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51169,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51180,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51191,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51202,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51213,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51224,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51235,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51246,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51257,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51268,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 51279,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 51292,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 51308,
+		"max_len": 12,
+		"original": "On your own?",
+		"translation": "On your own?"
+	},
+	{
+		"offset": 51321,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 51337,
+		"max_len": 53,
+		"original": "Gathering people's personal info? Using fear to force",
+		"translation": "Gathering people's personal info? Using fear to force"
+	},
+	{
+		"offset": 51391,
+		"max_len": 22,
+		"original": "them to commit crimes?",
+		"translation": "them to commit crimes?"
+	},
+	{
+		"offset": 51414,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 51429,
+		"max_len": 44,
+		"original": "Buddy, that's right outta Almata's playbook.",
+		"translation": "Buddy, that's right outta Almata's playbook."
+	},
+	{
+		"offset": 51474,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 51489,
+		"max_len": 52,
+		"original": "You just missed one crucial lesson: in the end, they",
+		"translation": "You just missed one crucial lesson: in the end, they"
+	},
+	{
+		"offset": 51542,
+		"max_len": 14,
+		"original": "got wiped out.",
+		"translation": "got wiped out."
+	},
+	{
+		"offset": 51557,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 51573,
+		"max_len": 51,
+		"original": "Now, as for the dirt you have on all the people you",
+		"translation": "Now, as for the dirt you have on all the people you"
+	},
+	{
+		"offset": 51625,
+		"max_len": 40,
+		"original": "dragged into your criminal enterprise...",
+		"translation": "dragged into your criminal enterprise..."
+	},
+	{
+		"offset": 51666,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 51681,
+		"max_len": 34,
+		"original": "You're going to give it all to us!",
+		"translation": "You're going to give it all to us!"
+	},
+	{
+		"offset": 51716,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 51731,
+		"max_len": 51,
+		"original": "<KR>And we want all the hardware you used for these",
+		"translation": "<KR>And we want all the hardware you used for these"
+	},
+	{
+		"offset": 51783,
+		"max_len": 10,
+		"original": "jobs, too!",
+		"translation": "jobs, too!"
+	},
+	{
+		"offset": 51794,
+		"max_len": 14,
+		"original": "<#E_6#M_6#B_0>",
+		"translation": "<#E_6#M_6#B_0>"
+	},
+	{
+		"offset": 51809,
+		"max_len": 15,
+		"original": "<KR>Go to hell!",
+		"translation": "<KR>Go to hell!"
+	},
+	{
+		"offset": 51825,
+		"max_len": 14,
+		"original": "<#E_6#M_2#B_0>",
+		"translation": "<#E_6#M_2#B_0>"
+	},
+	{
+		"offset": 51840,
+		"max_len": 42,
+		"original": "<K>You think we're gonna let you stop us?!",
+		"translation": "<K>You think we're gonna let you stop us?!"
+	},
+	{
+		"offset": 51883,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 51898,
+		"max_len": 53,
+		"original": "<KR>Eight hostiles confirmed. We'll have to intercept",
+		"translation": "<KR>Eight hostiles confirmed. We'll have to intercept"
+	},
+	{
+		"offset": 51952,
+		"max_len": 13,
+		"original": "them quickly!",
+		"translation": "them quickly!"
+	},
+	{
+		"offset": 51966,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 51981,
+		"max_len": 54,
+		"original": "<K>There's nothin' to worry about. Let's just get this",
+		"translation": "<K>There's nothin' to worry about. Let's just get this"
+	},
+	{
+		"offset": 52036,
+		"max_len": 10,
+		"original": "over with!",
+		"translation": "over with!"
+	},
+	{
+		"offset": 52047,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 52062,
+		"max_len": 55,
+		"original": "<KR>They have superior numbers, but that shouldn't be a",
+		"translation": "<KR>They have superior numbers, but that shouldn't be a"
+	},
+	{
+		"offset": 52118,
+		"max_len": 15,
+		"original": "problem for us!",
+		"translation": "problem for us!"
+	},
+	{
+		"offset": 52134,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 52149,
+		"max_len": 38,
+		"original": "<K>Of course not! Let's take 'em down!",
+		"translation": "<K>Of course not! Let's take 'em down!"
+	},
+	{
+		"offset": 52209,
+		"max_len": 16,
+		"original": "btl_QSV101_04_00",
+		"translation": "btl_QSV101_04_00"
+	},
+	{
+		"offset": 52420,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 52436,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 52449,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 52465,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 52478,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 52494,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 52507,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 52523,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 52536,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 52552,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 52565,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 52581,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 52594,
+		"max_len": 11,
+		"original": "AniEvTaore3",
+		"translation": "AniEvTaore3"
+	},
+	{
+		"offset": 52606,
+		"max_len": 11,
+		"original": "AniEvTaore1",
+		"translation": "AniEvTaore1"
+	},
+	{
+		"offset": 52618,
+		"max_len": 11,
+		"original": "AniEvTaore3",
+		"translation": "AniEvTaore3"
+	},
+	{
+		"offset": 52630,
+		"max_len": 11,
+		"original": "AniEvTaore1",
+		"translation": "AniEvTaore1"
+	},
+	{
+		"offset": 52642,
+		"max_len": 11,
+		"original": "AniEvTaore2",
+		"translation": "AniEvTaore2"
+	},
+	{
+		"offset": 52654,
+		"max_len": 11,
+		"original": "AniEvTaore3",
+		"translation": "AniEvTaore3"
+	},
+	{
+		"offset": 52666,
+		"max_len": 11,
+		"original": "AniEvTaore2",
+		"translation": "AniEvTaore2"
+	},
+	{
+		"offset": 52678,
+		"max_len": 11,
+		"original": "AniEvTaore1",
+		"translation": "AniEvTaore1"
+	},
+	{
+		"offset": 52690,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52703,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52716,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52729,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52742,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52755,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52768,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52781,
+		"max_len": 12,
+		"original": "Dolor Family",
+		"translation": "Dolor Family"
+	},
+	{
+		"offset": 52794,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 52815,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 52831,
+		"max_len": 27,
+		"original": "<K>Urgh... They're tough...",
+		"translation": "<K>Urgh... They're tough..."
+	},
+	{
+		"offset": 52859,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 52875,
+		"max_len": 21,
+		"original": "<KR>Our... Our money!",
+		"translation": "<KR>Our... Our money!"
+	},
+	{
+		"offset": 52897,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 52912,
+		"max_len": 31,
+		"original": "<K>Phew... Hostiles suppressed!",
+		"translation": "<K>Phew... Hostiles suppressed!"
+	},
+	{
+		"offset": 52944,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 52959,
+		"max_len": 44,
+		"original": "<K>Hah. Is this really all they're good for?",
+		"translation": "<K>Hah. Is this really all they're good for?"
+	},
+	{
+		"offset": 53004,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 53019,
+		"max_len": 54,
+		"original": "<KR>Now we need to figure out what to do with all this",
+		"translation": "<KR>Now we need to figure out what to do with all this"
+	},
+	{
+		"offset": 53074,
+		"max_len": 18,
+		"original": "data and hardware.",
+		"translation": "data and hardware."
+	},
+	{
+		"offset": 53093,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 53109,
+		"max_len": 48,
+		"original": "<KR>We made an agreement with our clients. Their",
+		"translation": "<KR>We made an agreement with our clients. Their"
+	},
+	{
+		"offset": 53158,
+		"max_len": 50,
+		"original": "personal information and records of their criminal",
+		"translation": "personal information and records of their criminal"
+	},
+	{
+		"offset": 53209,
+		"max_len": 14,
+		"original": "activity goes.",
+		"translation": "activity goes."
+	},
+	{
+		"offset": 53224,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 53239,
+		"max_len": 60,
+		"original": "<KR>But as for the rest of it... Might as well let the guild",
+		"translation": "<KR>But as for the rest of it... Might as well let the guild"
+	},
+	{
+		"offset": 53300,
+		"max_len": 7,
+		"original": "decide.",
+		"translation": "decide."
+	},
+	{
+		"offset": 53308,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 53324,
+		"max_len": 55,
+		"original": "<KR>You're right... And they can decide what to do with",
+		"translation": "<KR>You're right... And they can decide what to do with"
+	},
+	{
+		"offset": 53380,
+		"max_len": 10,
+		"original": "them, too.",
+		"translation": "them, too."
+	},
+	{
+		"offset": 53391,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 53406,
+		"max_len": 53,
+		"original": "<KR>We should cooperate with the police, too, so that",
+		"translation": "<KR>We should cooperate with the police, too, so that"
+	},
+	{
+		"offset": 53460,
+		"max_len": 46,
+		"original": "they can make sure something like this doesn't",
+		"translation": "they can make sure something like this doesn't"
+	},
+	{
+		"offset": 53507,
+		"max_len": 13,
+		"original": "happen again.",
+		"translation": "happen again."
+	},
+	{
+		"offset": 53521,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 53536,
+		"max_len": 29,
+		"original": "<KR>Yeah, that's a good idea.",
+		"translation": "<KR>Yeah, that's a good idea."
+	},
+	{
+		"offset": 53566,
+		"max_len": 11,
+		"original": "AniEvDisarm",
+		"translation": "AniEvDisarm"
+	},
+	{
+		"offset": 53578,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 53594,
+		"max_len": 57,
+		"original": "<KR>...Actually, it might be best just to leave it to our",
+		"translation": "<KR>...Actually, it might be best just to leave it to our"
+	},
+	{
+		"offset": 53652,
+		"max_len": 8,
+		"original": "clients.",
+		"translation": "clients."
+	},
+	{
+		"offset": 53661,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 53676,
+		"max_len": 55,
+		"original": "<KR>Gigs like this can usually be avoided just by being",
+		"translation": "<KR>Gigs like this can usually be avoided just by being"
+	},
+	{
+		"offset": 53732,
+		"max_len": 22,
+		"original": "informed and prepared.",
+		"translation": "informed and prepared."
+	},
+	{
+		"offset": 53755,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 53771,
+		"max_len": 58,
+		"original": "<KR>It'll be up to our clients to figure out how they want",
+		"translation": "<KR>It'll be up to our clients to figure out how they want"
+	},
+	{
+		"offset": 53830,
+		"max_len": 42,
+		"original": "to face their part in something like this.",
+		"translation": "to face their part in something like this."
+	},
+	{
+		"offset": 53873,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 53888,
+		"max_len": 54,
+		"original": "<K>That works for me. The idea of letting them off the",
+		"translation": "<K>That works for me. The idea of letting them off the"
+	},
+	{
+		"offset": 53943,
+		"max_len": 48,
+		"original": "hook completely didn't sit right with me anyway.",
+		"translation": "hook completely didn't sit right with me anyway."
+	},
+	{
+		"offset": 53992,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 54007,
+		"max_len": 56,
+		"original": "<KR>It might be good to have them pay some sort of price",
+		"translation": "<KR>It might be good to have them pay some sort of price"
+	},
+	{
+		"offset": 54064,
+		"max_len": 37,
+		"original": "so they can reflect on their actions.",
+		"translation": "so they can reflect on their actions."
+	},
+	{
+		"offset": 54102,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 54117,
+		"max_len": 60,
+		"original": "<KR>I say we destroy it all. Rather nip this in the bud than",
+		"translation": "<KR>I say we destroy it all. Rather nip this in the bud than"
+	},
+	{
+		"offset": 54178,
+		"max_len": 43,
+		"original": "have it come back to bite us down the line.",
+		"translation": "have it come back to bite us down the line."
+	},
+	{
+		"offset": 54222,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 54237,
+		"max_len": 53,
+		"original": "<K>Hell yeah. It doesn't get much quicker and dirtier",
+		"translation": "<K>Hell yeah. It doesn't get much quicker and dirtier"
+	},
+	{
+		"offset": 54291,
+		"max_len": 22,
+		"original": "than to smash shit up!",
+		"translation": "than to smash shit up!"
+	},
+	{
+		"offset": 54314,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 54329,
+		"max_len": 56,
+		"original": "<KR>There's some quality material here, so admittedly, I",
+		"translation": "<KR>There's some quality material here, so admittedly, I"
+	},
+	{
+		"offset": 54386,
+		"max_len": 44,
+		"original": "do have my reservations about that approa—",
+		"translation": "do have my reservations about that approa—"
+	},
+	{
+		"offset": 54431,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 54446,
+		"max_len": 46,
+		"original": "<K>No mercy. I will burn it all to the ground!",
+		"translation": "<K>No mercy. I will burn it all to the ground!"
+	},
+	{
+		"offset": 54493,
+		"max_len": 15,
+		"original": "sound.StopEnvSe",
+		"translation": "sound.StopEnvSe"
+	},
+	{
+		"offset": 54509,
+		"max_len": 15,
+		"original": "sound.StopEnvSe",
+		"translation": "sound.StopEnvSe"
+	},
+	{
+		"offset": 54525,
+		"max_len": 51,
+		"original": "<C1>After that, they anonymously reported the Dolor",
+		"translation": "<C1>After that, they anonymously reported the Dolor"
+	},
+	{
+		"offset": 54577,
+		"max_len": 18,
+		"original": "Family and left...",
+		"translation": "Family and left..."
+	},
+	{
+		"offset": 54596,
+		"max_len": 56,
+		"original": "<C1>Then they returned to their client to make a report.",
+		"translation": "<C1>Then they returned to their client to make a report."
+	},
+	{
+		"offset": 54653,
+		"max_len": 19,
+		"original": "sound.PortraitSound",
+		"translation": "sound.PortraitSound"
+	},
+	{
+		"offset": 54673,
+		"max_len": 43,
+		"original": "Wipe the Data and Leave Things to the Guild",
+		"translation": "Wipe the Data and Leave Things to the Guild"
+	},
+	{
+		"offset": 54717,
+		"max_len": 38,
+		"original": "Leave the Data to the Affected Parties",
+		"translation": "Leave the Data to the Affected Parties"
+	},
+	{
+		"offset": 54756,
+		"max_len": 20,
+		"original": "Destroy the Hardware",
+		"translation": "Destroy the Hardware"
+	},
+	{
+		"offset": 54777,
+		"max_len": 23,
+		"original": "What should we do here?",
+		"translation": "What should we do here?"
+	},
+	{
+		"offset": 54801,
+		"max_len": 19,
+		"original": "sound.PortraitSound",
+		"translation": "sound.PortraitSound"
+	},
+	{
+		"offset": 54821,
+		"max_len": 19,
+		"original": "sound.PortraitSound",
+		"translation": "sound.PortraitSound"
+	},
+	{
+		"offset": 54841,
+		"max_len": 43,
+		"original": "Wipe the Data and Leave Things to the Guild",
+		"translation": "Wipe the Data and Leave Things to the Guild"
+	},
+	{
+		"offset": 54885,
+		"max_len": 38,
+		"original": "Leave the Data to the Affected Parties",
+		"translation": "Leave the Data to the Affected Parties"
+	},
+	{
+		"offset": 54924,
+		"max_len": 20,
+		"original": "Destroy the Hardware",
+		"translation": "Destroy the Hardware"
+	},
+	{
+		"offset": 54945,
+		"max_len": 23,
+		"original": "What should we do here?",
+		"translation": "What should we do here?"
+	},
+	{
+		"offset": 54969,
+		"max_len": 19,
+		"original": "sound.PortraitSound",
+		"translation": "sound.PortraitSound"
+	},
+	{
+		"offset": 55008,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	}
+]

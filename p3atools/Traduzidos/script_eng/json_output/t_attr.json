@@ -1,0 +1,183 @@
+{
+	"headers": [
+		{
+			"name": "AttrData",
+			"schema": "Kuro2"
+		}
+	],
+	"data": [
+		{
+			"name": "AttrData",
+			"data": [
+				{
+					"id": 1,
+					"element_id_1": 1,
+					"element_id_2": 0,
+					"byte1": 0,
+					"icon_id": 42,
+					"element_name": "地"
+				},
+				{
+					"id": 2,
+					"element_id_1": 2,
+					"element_id_2": 0,
+					"byte1": 0,
+					"icon_id": 43,
+					"element_name": "水"
+				},
+				{
+					"id": 3,
+					"element_id_1": 3,
+					"element_id_2": 0,
+					"byte1": 0,
+					"icon_id": 44,
+					"element_name": "火"
+				},
+				{
+					"id": 4,
+					"element_id_1": 4,
+					"element_id_2": 0,
+					"byte1": 0,
+					"icon_id": 45,
+					"element_name": "風"
+				},
+				{
+					"id": 5,
+					"element_id_1": 5,
+					"element_id_2": 0,
+					"byte1": 0,
+					"icon_id": 46,
+					"element_name": "時"
+				},
+				{
+					"id": 6,
+					"element_id_1": 6,
+					"element_id_2": 0,
+					"byte1": 0,
+					"icon_id": 47,
+					"element_name": "空"
+				},
+				{
+					"id": 7,
+					"element_id_1": 7,
+					"element_id_2": 0,
+					"byte1": 0,
+					"icon_id": 48,
+					"element_name": "幻"
+				},
+				{
+					"id": 10,
+					"element_id_1": 4,
+					"element_id_2": 6,
+					"byte1": 0,
+					"icon_id": 66,
+					"element_name": "風＆空"
+				},
+				{
+					"id": 11,
+					"element_id_1": 1,
+					"element_id_2": 2,
+					"byte1": 0,
+					"icon_id": 64,
+					"element_name": "水＆地"
+				},
+				{
+					"id": 12,
+					"element_id_1": 3,
+					"element_id_2": 4,
+					"byte1": 0,
+					"icon_id": 65,
+					"element_name": "火＆風"
+				},
+				{
+					"id": 13,
+					"element_id_1": 1,
+					"element_id_2": 5,
+					"byte1": 0,
+					"icon_id": 63,
+					"element_name": "地＆時"
+				},
+				{
+					"id": 14,
+					"element_id_1": 5,
+					"element_id_2": 7,
+					"byte1": 0,
+					"icon_id": 67,
+					"element_name": "時＆幻"
+				},
+				{
+					"id": 15,
+					"element_id_1": 3,
+					"element_id_2": 6,
+					"byte1": 0,
+					"icon_id": 68,
+					"element_name": "空＆火"
+				},
+				{
+					"id": 16,
+					"element_id_1": 2,
+					"element_id_2": 7,
+					"byte1": 0,
+					"icon_id": 69,
+					"element_name": "幻＆水"
+				},
+				{
+					"id": 17,
+					"element_id_1": 1,
+					"element_id_2": 4,
+					"byte1": 0,
+					"icon_id": 127,
+					"element_name": "地＆風"
+				},
+				{
+					"id": 18,
+					"element_id_1": 1,
+					"element_id_2": 6,
+					"byte1": 0,
+					"icon_id": 131,
+					"element_name": "地＆空"
+				},
+				{
+					"id": 19,
+					"element_id_1": 2,
+					"element_id_2": 3,
+					"byte1": 0,
+					"icon_id": 128,
+					"element_name": "水＆火"
+				},
+				{
+					"id": 20,
+					"element_id_1": 2,
+					"element_id_2": 5,
+					"byte1": 0,
+					"icon_id": 129,
+					"element_name": "水＆時"
+				},
+				{
+					"id": 21,
+					"element_id_1": 3,
+					"element_id_2": 7,
+					"byte1": 0,
+					"icon_id": 126,
+					"element_name": "火＆幻"
+				},
+				{
+					"id": 22,
+					"element_id_1": 4,
+					"element_id_2": 7,
+					"byte1": 0,
+					"icon_id": 130,
+					"element_name": "風＆幻"
+				},
+				{
+					"id": 23,
+					"element_id_1": 5,
+					"element_id_2": 6,
+					"byte1": 0,
+					"icon_id": 132,
+					"element_name": "時＆空"
+				}
+			]
+		}
+	]
+}

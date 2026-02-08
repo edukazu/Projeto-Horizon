@@ -1,0 +1,1454 @@
+[
+	{
+		"offset": 1360,
+		"max_len": 6,
+		"original": "|;ṿ",
+		"translation": "|;ṿ"
+	},
+	{
+		"offset": 11104,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 11736,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 12368,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 13000,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 13648,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 14296,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 14968,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 15640,
+		"max_len": 4,
+		"original": "82͐",
+		"translation": "82͐"
+	},
+	{
+		"offset": 32618,
+		"max_len": 3,
+		"original": "%y",
+		"translation": "%y"
+	},
+	{
+		"offset": 46530,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 46549,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 46569,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 46586,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 46606,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 46625,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 46649,
+		"max_len": 11,
+		"original": "a1005です",
+		"translation": "a1005です"
+	},
+	{
+		"offset": 46671,
+		"max_len": 10,
+		"original": "Sr. Teste.",
+		"translation": "Sr. Teste."
+	},
+	{
+		"offset": 46682,
+		"max_len": 13,
+		"original": "a1005.TK_Test",
+		"translation": "a1005.TK_Test"
+	},
+	{
+		"offset": 46705,
+		"max_len": 11,
+		"original": "AniBtlArmed",
+		"translation": "AniBtlArmed"
+	},
+	{
+		"offset": 46726,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 46742,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 46760,
+		"max_len": 25,
+		"original": "UlricaMonitorOn_Mekakushi",
+		"translation": "UlricaMonitorOn_Mekakushi"
+	},
+	{
+		"offset": 46786,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 46804,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 46820,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 46829,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_A",
+		"translation": "TestMonitorEffectMekakushi_A"
+	},
+	{
+		"offset": 46867,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 46883,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 46892,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_B",
+		"translation": "TestMonitorEffectMekakushi_B"
+	},
+	{
+		"offset": 46930,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 46946,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 46955,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_C",
+		"translation": "TestMonitorEffectMekakushi_C"
+	},
+	{
+		"offset": 46993,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 47009,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 47018,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_D",
+		"translation": "TestMonitorEffectMekakushi_D"
+	},
+	{
+		"offset": 47076,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47087,
+		"max_len": 15,
+		"original": "AniBtlAuraEffSt",
+		"translation": "AniBtlAuraEffSt"
+	},
+	{
+		"offset": 47112,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47123,
+		"max_len": 19,
+		"original": "AniShinsyokuEffects",
+		"translation": "AniShinsyokuEffects"
+	},
+	{
+		"offset": 47143,
+		"max_len": 11,
+		"original": "AniLiveWait",
+		"translation": "AniLiveWait"
+	},
+	{
+		"offset": 47163,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 47179,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 47195,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 47218,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 47296,
+		"max_len": 11,
+		"original": "jimen_yariB",
+		"translation": "jimen_yariB"
+	},
+	{
+		"offset": 47313,
+		"max_len": 11,
+		"original": "jimen_yariE",
+		"translation": "jimen_yariE"
+	},
+	{
+		"offset": 47330,
+		"max_len": 11,
+		"original": "jimen_yariA",
+		"translation": "jimen_yariA"
+	},
+	{
+		"offset": 47347,
+		"max_len": 11,
+		"original": "jimen_yariC",
+		"translation": "jimen_yariC"
+	},
+	{
+		"offset": 47364,
+		"max_len": 11,
+		"original": "jimen_yariD",
+		"translation": "jimen_yariD"
+	},
+	{
+		"offset": 47376,
+		"max_len": 36,
+		"original": "Teste de transição para espaço RA",
+		"translation": "Teste de transição para espaço RA"
+	},
+	{
+		"offset": 47423,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47434,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 47459,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47470,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 47495,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47506,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 47531,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47542,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 47575,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47586,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 47619,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47630,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 47663,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47674,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 47706,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47717,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 47749,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47760,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 47796,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 47804,
+		"max_len": 14,
+		"original": "AniEFactorTest",
+		"translation": "AniEFactorTest"
+	},
+	{
+		"offset": 47832,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 47840,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 47860,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47871,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 47895,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47906,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 47926,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47937,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 47961,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 47972,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 48002,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 48013,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 48043,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 48054,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 48080,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 48091,
+		"max_len": 14,
+		"original": "AniEFactorTest",
+		"translation": "AniEFactorTest"
+	},
+	{
+		"offset": 48119,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 48130,
+		"max_len": 15,
+		"original": "event/ev3etc_00",
+		"translation": "event/ev3etc_00"
+	},
+	{
+		"offset": 48146,
+		"max_len": 15,
+		"original": "event/ev3etc_01",
+		"translation": "event/ev3etc_01"
+	},
+	{
+		"offset": 48176,
+		"max_len": 8,
+		"original": "M__movie",
+		"translation": "M__movie"
+	},
+	{
+		"offset": 48197,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 48242,
+		"max_len": 70,
+		"original": "#E[#1c]#M[#1c]#B[#1c]#G[#1c]#L[#1c]#e[#1c]#l[#1c]#g[#1c]#S[#1c]#P[#1c]",
+		"translation": "#E[#1c]#M[#1c]#B[#1c]#G[#1c]#L[#1c]#e[#1c]#l[#1c]#g[#1c]#S[#1c]#P[#1c]"
+	},
+	{
+		"offset": 48314,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 48359,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 48364,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 48409,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 48414,
+		"max_len": 15,
+		"original": "event/ev3etc_04",
+		"translation": "event/ev3etc_04"
+	},
+	{
+		"offset": 48449,
+		"max_len": 9,
+		"original": "M_monitor",
+		"translation": "M_monitor"
+	},
+	{
+		"offset": 48460,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 48465,
+		"max_len": 13,
+		"original": "ChrBigMonitor",
+		"translation": "ChrBigMonitor"
+	},
+	{
+		"offset": 48479,
+		"max_len": 10,
+		"original": "ChrMonitor",
+		"translation": "ChrMonitor"
+	},
+	{
+		"offset": 48490,
+		"max_len": 14,
+		"original": "ChrMonitorTest",
+		"translation": "ChrMonitorTest"
+	},
+	{
+		"offset": 48505,
+		"max_len": 14,
+		"original": "ChrMonitor_Red",
+		"translation": "ChrMonitor_Red"
+	},
+	{
+		"offset": 48520,
+		"max_len": 14,
+		"original": "EFactorEffects",
+		"translation": "EFactorEffects"
+	},
+	{
+		"offset": 48557,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 48562,
+		"max_len": 9,
+		"original": "MovieTest",
+		"translation": "MovieTest"
+	},
+	{
+		"offset": 48572,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 48579,
+		"max_len": 13,
+		"original": "SwordTowerEnd",
+		"translation": "SwordTowerEnd"
+	},
+	{
+		"offset": 48613,
+		"max_len": 7,
+		"original": "TK_Test",
+		"translation": "TK_Test"
+	},
+	{
+		"offset": 48621,
+		"max_len": 16,
+		"original": "TransitionARTest",
+		"translation": "TransitionARTest"
+	},
+	{
+		"offset": 49434,
+		"max_len": 11,
+		"original": "AniLiveWait",
+		"translation": "AniLiveWait"
+	},
+	{
+		"offset": 49451,
+		"max_len": 15,
+		"original": "event/ev3etc_04",
+		"translation": "event/ev3etc_04"
+	},
+	{
+		"offset": 49486,
+		"max_len": 9,
+		"original": "M_monitor",
+		"translation": "M_monitor"
+	},
+	{
+		"offset": 49496,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 49501,
+		"max_len": 15,
+		"original": "event/ev3etc_04",
+		"translation": "event/ev3etc_04"
+	},
+	{
+		"offset": 49536,
+		"max_len": 9,
+		"original": "M_monitor",
+		"translation": "M_monitor"
+	},
+	{
+		"offset": 49546,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 49551,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 49595,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 49600,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 49644,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 49649,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 49693,
+		"max_len": 70,
+		"original": "#E[#1c]#M[#1c]#B[#1c]#G[#1c]#L[#1c]#e[#1c]#l[#1c]#g[#1c]#S[#1c]#P[#1c]",
+		"translation": "#E[#1c]#M[#1c]#B[#1c]#G[#1c]#L[#1c]#e[#1c]#l[#1c]#g[#1c]#S[#1c]#P[#1c]"
+	},
+	{
+		"offset": 49765,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 49809,
+		"max_len": 70,
+		"original": "#E[#1c]#M[#1c]#B[#1c]#G[#1c]#L[#1c]#e[#1c]#l[#1c]#g[#1c]#S[#1c]#P[#1c]",
+		"translation": "#E[#1c]#M[#1c]#B[#1c]#G[#1c]#L[#1c]#e[#1c]#l[#1c]#g[#1c]#S[#1c]#P[#1c]"
+	},
+	{
+		"offset": 49881,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 49925,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 49930,
+		"max_len": 15,
+		"original": "event/ev3etc_02",
+		"translation": "event/ev3etc_02"
+	},
+	{
+		"offset": 49974,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 49988,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 49999,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 50024,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50035,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 50060,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50071,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 50096,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50107,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 50140,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50151,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 50184,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50195,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 50228,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50239,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 50271,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50282,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 50314,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50325,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 50361,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 50369,
+		"max_len": 14,
+		"original": "AniEFactorTest",
+		"translation": "AniEFactorTest"
+	},
+	{
+		"offset": 50397,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 50405,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 50425,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50436,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 50460,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50471,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 50491,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50502,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 50526,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50537,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 50567,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50578,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 50608,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50619,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 50645,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50656,
+		"max_len": 14,
+		"original": "AniEFactorTest",
+		"translation": "AniEFactorTest"
+	},
+	{
+		"offset": 50684,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50704,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50715,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 50740,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50751,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 50776,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50787,
+		"max_len": 15,
+		"original": "AniEFactorTest6",
+		"translation": "AniEFactorTest6"
+	},
+	{
+		"offset": 50812,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50823,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 50856,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50867,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 50900,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50911,
+		"max_len": 23,
+		"original": "AniEFactorTest_HITUZIN3",
+		"translation": "AniEFactorTest_HITUZIN3"
+	},
+	{
+		"offset": 50944,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50955,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 50987,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50998,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 51030,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51041,
+		"max_len": 22,
+		"original": "AniEFactorTest_ADAMAN3",
+		"translation": "AniEFactorTest_ADAMAN3"
+	},
+	{
+		"offset": 51077,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 51085,
+		"max_len": 14,
+		"original": "AniEFactorTest",
+		"translation": "AniEFactorTest"
+	},
+	{
+		"offset": 51113,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 51121,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 51141,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51152,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 51176,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51187,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 51207,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51218,
+		"max_len": 10,
+		"original": "AniEFactor",
+		"translation": "AniEFactor"
+	},
+	{
+		"offset": 51242,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51253,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 51283,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51294,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 51324,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51335,
+		"max_len": 16,
+		"original": "AniStealthEffect",
+		"translation": "AniStealthEffect"
+	},
+	{
+		"offset": 51361,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51372,
+		"max_len": 14,
+		"original": "AniEFactorTest",
+		"translation": "AniEFactorTest"
+	},
+	{
+		"offset": 51400,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51501,
+		"max_len": 8,
+		"original": "M__movie",
+		"translation": "M__movie"
+	},
+	{
+		"offset": 51520,
+		"max_len": 9,
+		"original": "Mr. Test.",
+		"translation": "Mr. Test."
+	},
+	{
+		"offset": 51530,
+		"max_len": 13,
+		"original": "a1005.TK_Test",
+		"translation": "a1005.TK_Test"
+	},
+	{
+		"offset": 51552,
+		"max_len": 11,
+		"original": "AniBtlArmed",
+		"translation": "AniBtlArmed"
+	},
+	{
+		"offset": 51572,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 51588,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 51605,
+		"max_len": 25,
+		"original": "UlricaMonitorOn_Mekakushi",
+		"translation": "UlricaMonitorOn_Mekakushi"
+	},
+	{
+		"offset": 51631,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 51648,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 51664,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 51673,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_A",
+		"translation": "TestMonitorEffectMekakushi_A"
+	},
+	{
+		"offset": 51710,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 51726,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 51735,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_B",
+		"translation": "TestMonitorEffectMekakushi_B"
+	},
+	{
+		"offset": 51772,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 51788,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 51797,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_C",
+		"translation": "TestMonitorEffectMekakushi_C"
+	},
+	{
+		"offset": 51834,
+		"max_len": 15,
+		"original": "UlricaMonitorOn",
+		"translation": "UlricaMonitorOn"
+	},
+	{
+		"offset": 51850,
+		"max_len": 8,
+		"original": "AniWait2",
+		"translation": "AniWait2"
+	},
+	{
+		"offset": 51859,
+		"max_len": 28,
+		"original": "TestMonitorEffectMekakushi_D",
+		"translation": "TestMonitorEffectMekakushi_D"
+	},
+	{
+		"offset": 51915,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51926,
+		"max_len": 15,
+		"original": "AniBtlAuraEffSt",
+		"translation": "AniBtlAuraEffSt"
+	},
+	{
+		"offset": 51950,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51961,
+		"max_len": 19,
+		"original": "AniShinsyokuEffects",
+		"translation": "AniShinsyokuEffects"
+	},
+	{
+		"offset": 51989,
+		"max_len": 11,
+		"original": "AniLiveWait",
+		"translation": "AniLiveWait"
+	},
+	{
+		"offset": 52009,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 52025,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 52041,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 52129,
+		"max_len": 11,
+		"original": "jimen_yariB",
+		"translation": "jimen_yariB"
+	},
+	{
+		"offset": 52146,
+		"max_len": 11,
+		"original": "jimen_yariE",
+		"translation": "jimen_yariE"
+	},
+	{
+		"offset": 52163,
+		"max_len": 11,
+		"original": "jimen_yariA",
+		"translation": "jimen_yariA"
+	},
+	{
+		"offset": 52180,
+		"max_len": 11,
+		"original": "jimen_yariC",
+		"translation": "jimen_yariC"
+	},
+	{
+		"offset": 52197,
+		"max_len": 11,
+		"original": "jimen_yariD",
+		"translation": "jimen_yariD"
+	},
+	{
+		"offset": 52270,
+		"max_len": 27,
+		"original": "Transition test to AR space",
+		"translation": "Transition test to AR space"
+	},
+	{
+		"offset": 52298,
+		"max_len": 15,
+		"original": "event/ev3etc_00",
+		"translation": "event/ev3etc_00"
+	},
+	{
+		"offset": 52314,
+		"max_len": 15,
+		"original": "event/ev3etc_01",
+		"translation": "event/ev3etc_01"
+	},
+	{
+		"offset": 52334,
+		"max_len": 15,
+		"original": "event/ev3etc_00",
+		"translation": "event/ev3etc_00"
+	},
+	{
+		"offset": 52350,
+		"max_len": 15,
+		"original": "event/ev3etc_01",
+		"translation": "event/ev3etc_01"
+	}
+]

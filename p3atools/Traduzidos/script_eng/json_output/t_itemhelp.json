@@ -1,0 +1,5671 @@
+{
+	"headers": [
+		{
+			"name": "ConditionHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillEffectTypeHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillEffectHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "AttrTypeHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillTypeHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillRangeHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "ItemKindHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillItemStatusData",
+			"schema": "Kai"
+		},
+		{
+			"name": "EquipLineHelpData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillConnectListData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillTextArrayData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillRangeData",
+			"schema": "Kai"
+		},
+		{
+			"name": "SkillLevelHelpData",
+			"schema": "Kai"
+		}
+	],
+	"data": [
+		{
+			"name": "ConditionHelpData",
+			"data": [
+				{
+					"id": 1,
+					"text1": "Podridão %d%%",
+					"text2": "Podridão",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 2,
+					"text1": "Congelar %d%%",
+					"text2": "Congelar",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 3,
+					"text1": "Queimar %d%%",
+					"text2": "Queimadura",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 4,
+					"text1": "Selar %d%%",
+					"text2": "Selar",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 5,
+					"text1": "Mudo %d%%",
+					"text2": "Mudo",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 6,
+					"text1": "Cegueira %d%%",
+					"text2": "Cego",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 7,
+					"text1": "Percepção %d%%",
+					"text2": "Intuição",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 8,
+					"text1": "Golpe Mortal %d%%",
+					"text2": "Golpe Mortal",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 9,
+					"text1": "Medo %d%%",
+					"text2": "Medo",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 10,
+					"text1": "S-Boost",
+					"text2": "S-Boost",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 12,
+					"text1": "Quebra de Shard",
+					"text2": "Quebra de Shard",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 13,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 14,
+					"text1": "Lento",
+					"text2": "Lento",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 15,
+					"text1": "Rápido",
+					"text2": "Rápido",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 16,
+					"text1": "Têmpera",
+					"text2": "Têmpera",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 17,
+					"text1": "Têmpera",
+					"text2": "Têmpera",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 18,
+					"text1": "Restrição",
+					"text2": "Restrição",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 19,
+					"text1": "Enfeitiçar",
+					"text2": "Enfeitiçar",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 20,
+					"text1": "Vigor",
+					"text2": "Vigor",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 21,
+					"text1": "Furtividade %d%%",
+					"text2": "Furtividade",
+					"text3": "%d%%",
+					"text4": ""
+				},
+				{
+					"id": 22,
+					"text1": "Marca",
+					"text2": "Marca",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 23,
+					"text1": "Redução de Dano %d",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 24,
+					"text1": "Imunidade",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 25,
+					"text1": "Refletir Total",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 26,
+					"text1": "Refletir Físico",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 27,
+					"text1": "Refletir Mágico",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 28,
+					"text1": "Joia Demoníaca",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 29,
+					"text1": "Veneno Infeccioso",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 30,
+					"text1": "Pressa",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 34,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 35,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 36,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 40,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 41,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 42,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 43,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 44,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 45,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 46,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 47,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 48,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 49,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 50,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 51,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 52,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 53,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 54,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 55,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 56,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 57,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 58,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 59,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 60,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 61,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 62,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 63,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 64,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 65,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 67,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				},
+				{
+					"id": 68,
+					"text1": "",
+					"text2": "",
+					"text3": "",
+					"text4": ""
+				}
+			]
+		},
+		{
+			"name": "SkillEffectTypeHelpData",
+			"data": [
+				{
+					"id": 0,
+					"skill_type_name": "Attack",
+					"text": ""
+				},
+				{
+					"id": 1,
+					"skill_type_name": "Recov.",
+					"text": ""
+				},
+				{
+					"id": 2,
+					"skill_type_name": "Support",
+					"text": ""
+				}
+			]
+		},
+		{
+			"name": "SkillEffectHelpData",
+			"data": [
+				{
+					"effect_id": 13,
+					"text1": "Bônus de Ataque Lateral",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 14,
+					"text1": "Bônus de Ataque Traseiro",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 16,
+					"text1": "Bônus de Ataque Lateral",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 17,
+					"text1": "Bônus de Ataque Traseiro",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 18,
+					"text1": "Assistência Mágica",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 21,
+					"text1": "Assistência de %s",
+					"array": [
+						16
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 22,
+					"text1": "Custo de HP",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 31,
+					"text1": "Podridão%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Podridão",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 32,
+					"text1": "Congelar%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Congelar",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 33,
+					"text1": "Queimar%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Queimadura",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 34,
+					"text1": "Selar%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Selar",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 35,
+					"text1": "Mudo%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Mudo",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 36,
+					"text1": "Cegueira%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Cego",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 37,
+					"text1": "Intuição",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 38,
+					"text1": "Golpe Mortal%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Golpe Mortal",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 39,
+					"text1": "Medo%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Medo",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 40,
+					"text1": "Lentidão%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "Lento",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 41,
+					"text1": "Rapidez%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Rápido",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 334,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 42,
+					"text1": "Atraso%s",
+					"array": [
+						13
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 43,
+					"text1": "Pressa",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 44,
+					"text1": "Impedir",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 45,
+					"text1": "Marcar%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Marca",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 46,
+					"text1": "Têmpera",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 47,
+					"text1": "Khamsin",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 48,
+					"text1": "Restrição",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 49,
+					"text1": "Vigor",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 50,
+					"text1": "Enfeitiçar%s",
+					"array": [
+						10
+					],
+					"int1": 0,
+					"text2": "Enfeitiçar",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 51,
+					"text1": "Joia Demoníaca",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 52,
+					"text1": "Veneno Infeccioso",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 55,
+					"text1": "Espírito Divino",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 56,
+					"text1": "Espírito Piedoso",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 57,
+					"text1": "Estigma",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 58,
+					"text1": "Toxina de Ônix",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 59,
+					"text1": "Olho de Asura",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 60,
+					"text1": "Fís.",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano+%d%%",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 348,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 61,
+					"text1": "Mágico",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano A.+%d%%",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 350,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 62,
+					"text1": "Defesa",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano Recebido x%.1f",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 349,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 63,
+					"text1": "Velocidade",
+					"array": [],
+					"int1": 0,
+					"text2": "Tempo de Conj./Pós-Atraso x%1.1f",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 334,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 64,
+					"text1": "Fís.",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano+%d%%",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 65,
+					"text1": "Mágico",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano A.+%d%%",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 66,
+					"text1": "Defesa",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano recebido %1.1f vezes",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 67,
+					"text1": "Velocidade",
+					"array": [],
+					"int1": 0,
+					"text2": "Tempo de Conj./Pós-Atraso x%1.1f",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 72,
+					"text1": "Dano%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Ataque",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 348,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 73,
+					"text1": "RES%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Defender",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 349,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 74,
+					"text1": "Dano A.%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "ADMG",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 350,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 75,
+					"text1": "RES A.%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "ARES",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 351,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 76,
+					"text1": "Dano%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "DMG",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 352,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 77,
+					"text1": "RES%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "RES",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 353,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 78,
+					"text1": "Dano A.%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "ADMG",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 354,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 79,
+					"text1": "RES A.%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "ARES",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 355,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 80,
+					"text1": "FOR%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "STR",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 81,
+					"text1": "DEF%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "DEF",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 82,
+					"text1": "ATS%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "ATS",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 83,
+					"text1": "ADF%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "ADF",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 84,
+					"text1": "VEL%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "SPD",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 85,
+					"text1": "MOV%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "MOV",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 86,
+					"text1": "FOR%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "STR",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 87,
+					"text1": "DEF%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "DEF",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 88,
+					"text1": "ATS%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "ATS",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 89,
+					"text1": "ADF%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "ADF",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 90,
+					"text1": "VEL%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "SPD",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 91,
+					"text1": "MOV%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "MOV",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 92,
+					"text1": "Todos Atributos%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Todos Atributos",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 93,
+					"text1": "Todos Atributos%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "Todos Atributos",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 94,
+					"text1": "Remove Buffs",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 95,
+					"text1": "Cura Males",
+					"array": [],
+					"int1": 0,
+					"text2": "Mal de Status",
+					"text3": "Cura",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 389,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 96,
+					"text1": "Cura Redução de Atributo",
+					"array": [],
+					"int1": 0,
+					"text2": "Redução de Atributo",
+					"text3": "Cura",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 390,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 97,
+					"text1": "Imunidade a Debuff",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 98,
+					"text1": "Resist. a Males%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "Resist. a Males",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 99,
+					"text1": "Taxa de CRT%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Taxa de CRT",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 100,
+					"text1": "Taxa de CRT%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "Taxa de CRT",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 101,
+					"text1": "Atenção%s",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Atenção",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 102,
+					"text1": "Atenção%s",
+					"array": [
+						12
+					],
+					"int1": 0,
+					"text2": "Atenção",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 104,
+					"text1": "Congelar++ OU Queimar++",
+					"array": [],
+					"int1": 0,
+					"text2": "Congelar++ OU Queimar++",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 105,
+					"text1": "Dano físico em inimigo com Queimadura",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano físico em inimigo com Queimadura",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 106,
+					"text1": "Dano mágico em inimigo com Congelamento",
+					"array": [],
+					"int1": 0,
+					"text2": "Dano mágico em inimigo com Congelamento",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 107,
+					"text1": "Queimadura OU Cegueira",
+					"array": [],
+					"int1": 0,
+					"text2": "Queimadura OU Cegueira",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 110,
+					"text1": "Cura Podridão",
+					"array": [],
+					"int1": 0,
+					"text2": "Cura Podridão",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 377,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 111,
+					"text1": "Cura Congelamento",
+					"array": [],
+					"int1": 0,
+					"text2": "Cura Congelamento",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 372,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 112,
+					"text1": "Cura Queimadura",
+					"array": [],
+					"int1": 0,
+					"text2": "Cura Queimadura",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 371,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 113,
+					"text1": "Cura Selo",
+					"array": [],
+					"int1": 0,
+					"text2": "Cura Selo",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 373,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 114,
+					"text1": "Cura Mudez",
+					"array": [],
+					"int1": 0,
+					"text2": "Cura Mudez",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 374,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 115,
+					"text1": "Cura Cegueira",
+					"array": [],
+					"int1": 0,
+					"text2": "Cura Cegueira",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 375,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 116,
+					"text1": "Cura Medo",
+					"array": [],
+					"int1": 0,
+					"text2": "Cura Medo",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 376,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 118,
+					"text1": "Reviver",
+					"array": [
+						0,
+						4
+					],
+					"int1": 1,
+					"text2": "Reviver",
+					"text3": "Restaura %s HP",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 391,
+					"int3": 368,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 119,
+					"text1": "Reviver",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 120,
+					"text1": "Restaura %d HP",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "HP",
+					"text3": "Restaura %s HP",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 368,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 121,
+					"text1": "Restaura %s HP",
+					"array": [
+						4
+					],
+					"int1": 0,
+					"text2": "HP",
+					"text3": "Restaura %s HP",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 368,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 122,
+					"text1": "Restaura %d EP",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "EP",
+					"text3": "Restaura %s EP",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 369,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 123,
+					"text1": "Restaura %s EP",
+					"array": [
+						4
+					],
+					"int1": 0,
+					"text2": "EP",
+					"text3": "Restaura %s EP",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 369,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 124,
+					"text1": "CP+%d",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "CP",
+					"text3": "+%d",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 370,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 125,
+					"text1": "Reviver",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Reviver",
+					"text3": "Restaura %d HP",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 391,
+					"int3": 368,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 126,
+					"text1": "Cura HP%s",
+					"array": [
+						14
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 127,
+					"text1": "Regen HP",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 128,
+					"text1": "Regen EP",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 129,
+					"text1": "Regen CP",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 130,
+					"text1": "Divisão de CP",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 134,
+					"text1": "Furtividade",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 135,
+					"text1": "Clone",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 140,
+					"text1": "Ganhar Sepith",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 141,
+					"text1": "Isca que atrai um Pom Brilhante. Invoque para subir nível.\n<C1>Limitado a uma vez por luta. Só batalhas onde se pode fugir.</C>",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 150,
+					"text1": "Aumenta atributos base %s HP Máx+%d",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Aumenta atributos base",
+					"text3": "HP Máx+%d",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 392,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 151,
+					"text1": "Aumenta atributos base %s FOR+%d",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Aumenta atributos base",
+					"text3": "FOR+%d",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 393,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 152,
+					"text1": "Aumenta atributos base %s DEF+%d",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Aumenta atributos base",
+					"text3": "DEF+%d",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 394,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 153,
+					"text1": "Aumenta atributos base %s ATS+%d",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Aumenta atributos base",
+					"text3": "ATS+%d",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 395,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 154,
+					"text1": "Aumenta atributos base %s ADF+%d",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Aumenta atributos base",
+					"text3": "ADF+%d",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 396,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 155,
+					"text1": "EXP+%d",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Até o Nv. %d",
+					"text3": "",
+					"text4": "<C3>",
+					"text5": "<C2>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 200,
+					"text1": "Absorção de HP",
+					"array": [],
+					"int1": 0,
+					"text2": "HP",
+					"text3": " Absorção",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 201,
+					"text1": "Absorção de EP",
+					"array": [],
+					"int1": 0,
+					"text2": "EP",
+					"text3": " Absorção",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 202,
+					"text1": "Absorção de CP",
+					"array": [],
+					"int1": 0,
+					"text2": "CP",
+					"text3": " Absorção",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 210,
+					"text1": "Absorção de HP",
+					"array": [],
+					"int1": 0,
+					"text2": "HP",
+					"text3": " Absorção",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 211,
+					"text1": "Absorção de EP",
+					"array": [],
+					"int1": 0,
+					"text2": "EP",
+					"text3": " Absorção",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 212,
+					"text1": "Absorção de CP",
+					"array": [],
+					"int1": 0,
+					"text2": "CP",
+					"text3": " Absorção",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 220,
+					"text1": "Reforçar Recuperação",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 221,
+					"text1": "Bônus de Roubo",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 222,
+					"text1": "Refletir Dano",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 223,
+					"text1": "Refletir Físico",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 224,
+					"text1": "Refletir Mágico",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 225,
+					"text1": "Escudo%s",
+					"array": [
+						15
+					],
+					"int1": 0,
+					"text2": "Escudo",
+					"text3": "%s",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 226,
+					"text1": "Imunidade",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 230,
+					"text1": "Ação Contínua",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 256,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 257,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 260,
+					"text1": "Reduz o dano recebido em Batalhas de Campo.",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<C3>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 261,
+					"text1": "Aumenta o poder de Ataques Carregados em Batalhas de Campo.",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<C3>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 262,
+					"text1": "Torna Esquivas Perfeitas mais fáceis de realizar em Batalhas de Campo.",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<C3>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 263,
+					"text1": "Faz a Barra de Carga encher mais rápido em Batalhas de Campo.",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<C3>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 264,
+					"text1": "Acelera o tempo de conjuração de Artes Rápidas em Batalhas de Campo.",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<C3>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 265,
+					"text1": "Aumenta o poder de Artes Rápidas em Batalhas de Campo.",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<C3>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1004,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta FOR",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1005,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta DEF",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1006,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta ATS",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1007,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "ADF Aum.",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1008,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta VEL",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1009,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta MOV",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1010,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Diminui DEF",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1011,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "ADF Dim.",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1012,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Fís. Aum.",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1013,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Dano mágico aumentado",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1014,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Regenera HP Após Agir",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1015,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Regenera EP Após Agir",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1016,
+					"text1": "CP por Turno+%d",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Regenera CP Após Agir",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1017,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Precisão",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1018,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Evasão",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1020,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Taxa Crítica",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1021,
+					"text1": "Tempo de Conj. de Artes x%1.1f",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Diminui Tempo de Recuperação",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1022,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Consumo de EP",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1024,
+					"text1": "Custo de EP x%1.1f",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Diminui Consumo de EP",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1025,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Poder do S-Craft",
+					"text7": "+%d"
+				},
+				{
+					"effect_id": 1026,
+					"text1": "Pós-Atraso de S-Craft x%1.1f",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Diminui Pós-Atraso de S-Craft",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1027,
+					"text1": "Corta o pós-atraso após artes de %s em %d%%.",
+					"array": [
+						6
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1028,
+					"text1": "Dano Causado +%d%%, mas o atraso posterior é %1.1fx maior.",
+					"array": [
+						9
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1029,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Dano de Contra-Ataque de Evasão Infligido",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1030,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Taxa de Contra-Ataque de Evasão",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1031,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Recup. de HP de Artes/Crafts de Cura",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1032,
+					"text1": "Efeito de Artes de Cura+%d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1033,
+					"text1": "Alcance de Item de Cura+%dm",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1034,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Poder das Artes",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1035,
+					"text1": "Área de Efeito de Artes à Distância+%dm",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Área de Efeito das Artes",
+					"text7": "+%d"
+				},
+				{
+					"effect_id": 1036,
+					"text1": "Atordoamento Infligido+%d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Dano de Atordoamento",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1037,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta a duração ao atacar um inimigo atordoado.",
+					"text7": "+%d"
+				},
+				{
+					"effect_id": 1038,
+					"text1": "Absorve ataques físicos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1039,
+					"text1": "Absorve ataques mágicos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Absorve ataques mágicos (90%% de chance).",
+					"text7": "Qtd. de Cura %d%%"
+				},
+				{
+					"effect_id": 1040,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Duração de Turno do S-Boost",
+					"text7": "+%d"
+				},
+				{
+					"effect_id": 1041,
+					"text1": "Sepith+%d%% ao derrotar inimigo em batalha de comando.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1042,
+					"text1": "Taxa de Drop de Item+%d%% ao derrotar inimigo em batalha de comando.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Drop de Item",
+					"text3": "+%d",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1047,
+					"text1": "Ataques/crafts podem apodrecer inimigos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1048,
+					"text1": "Ataques/crafts podem congelar inimigos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1049,
+					"text1": "Ataques/crafts podem queimar inimigos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1050,
+					"text1": "Ataques/crafts podem selar inimigos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1051,
+					"text1": "Ataques/crafts podem emudecer inimigos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1052,
+					"text1": "Ataques/crafts podem cegar inimigos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1053,
+					"text1": "Ataques/crafts podem amedrontar inimigos (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1054,
+					"text1": "Aumenta dano crítico de ataques/crafts em %d%%.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1058,
+					"text1": "Concede FOR +%s quando HP estiver baixo.",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Concede efeito %s%s por %d turnos quando HP estiver baixo.",
+					"text3": "STR",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1059,
+					"text1": "Concede DEF +%s quando HP estiver baixo.",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Concede efeito %s%s por %d turnos quando HP estiver baixo.",
+					"text3": "DEF",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1060,
+					"text1": "Concede ATS +%s quando HP estiver baixo.",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Concede efeito %s%s por %d turnos quando HP estiver baixo.",
+					"text3": "ATS",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1061,
+					"text1": "Concede ADF +%s quando HP estiver baixo.",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Concede efeito %s%s por %d turnos quando HP estiver baixo.",
+					"text3": "ADF",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1062,
+					"text1": "Concede Rapidez %s quando HP estiver baixo.",
+					"array": [
+						11
+					],
+					"int1": 0,
+					"text2": "Concede efeito %s%s por %d turnos quando HP estiver baixo.",
+					"text3": "Rápido",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1063,
+					"text1": "Concede Regen de HP por %d %s quando HP estiver baixo.",
+					"array": [
+						18
+					],
+					"int1": 0,
+					"text2": "turno",
+					"text3": "turnos",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1064,
+					"text1": "Concede efeito de Percepção por %d %s quando HP estiver baixo.",
+					"array": [
+						18
+					],
+					"int1": 0,
+					"text2": "turno",
+					"text3": "turnos",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1065,
+					"text1": "Concede efeito de Furtividade por %d %s quando HP estiver baixo.",
+					"array": [
+						18
+					],
+					"int1": 0,
+					"text2": "turno",
+					"text3": "turnos",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1066,
+					"text1": "Dano causado a inimigos atordoados aumenta em %d%%.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta Dano a Inimigos Atordoados",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1067,
+					"text1": "Dano físico aumenta quando HP está mais baixo.",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Dano físico aumenta quando HP está mais baixo.",
+					"text3": "(MÁX: %d%%)",
+					"text4": "<c698>",
+					"text5": "<C2>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1068,
+					"text1": "Dano físico aumenta quando HP está mais alto.",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Dano físico aumenta quando HP está mais alto.",
+					"text3": "(MÁX: %d%%)",
+					"text4": "<c698>",
+					"text5": "<C2>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1069,
+					"text1": "Dano de artes aumenta quando HP está mais baixo.",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Dano de artes aumenta quando HP está mais baixo.",
+					"text3": "(MÁX: %d%%)",
+					"text4": "<c698>",
+					"text5": "<C2>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1070,
+					"text1": "Dano de artes aumenta quando HP está mais alto.",
+					"array": [
+						0,
+						1
+					],
+					"int1": 1,
+					"text2": "Dano de artes aumenta quando HP está mais alto.",
+					"text3": "(MÁX: %d%%)",
+					"text4": "<c698>",
+					"text5": "<C2>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1071,
+					"text1": "Artes ofensivas causam dano crítico (%d%% de chance).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1072,
+					"text1": "Aumenta taxa de aparição de Bônus AT em %d%%.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1073,
+					"text1": "Aumenta dano de ataque de shard preventivo em x%1.1f.",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1074,
+					"text1": "Aumenta CP ganho ao receber dano em x%1.1f.",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1075,
+					"text1": "Aumento de CP +%d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1077,
+					"text1": "Atrai a atenção durante batalhas de comando (%d%%).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1078,
+					"text1": "Desvia a atenção durante batalhas de comando (%d%%).",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1079,
+					"text1": "Efeito de Mudança de Status 'Escudo' %1.1fx",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1080,
+					"text1": "Taxa de Ativação de Habilidade de Shard+%d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1081,
+					"text1": "Aumenta taxa de enchimento da barra de boost ao atacar inimigos em x%1.1f.",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1082,
+					"text1": "Taxa de Acerto Crítico+%d%% enquanto com HP cheio em batalhas de comando.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1083,
+					"text1": "EVA+%d%% quando abaixo de %d%% de HP durante batalhas de comando.",
+					"array": [
+						7
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1084,
+					"text1": "EVA+%d%% enquanto conjura artes.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1085,
+					"text1": "Pós-Atraso de S-Craft x%1.1f",
+					"array": [
+						3
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1086,
+					"text1": "Ao recuperar aliados, CP+%d.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1087,
+					"text1": "%d%% de chance de conceder um efeito de furtividade ao ser atingido por um ataque.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1088,
+					"text1": "Máx da Barra de Boost+%d ao implantar shards.",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1089,
+					"text1": "EVA+%d%% e EAV+%d%% enquanto conjura artes.",
+					"array": [
+						7
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1100,
+					"text1": "Prevenção de Podridão %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Podridão",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1101,
+					"text1": "Prevenção de Congelamento %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Congelar",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1102,
+					"text1": "Prevenção de Queimadura %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Queimadura",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1103,
+					"text1": "Prevenção de Selo %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Selar",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1104,
+					"text1": "Prevenção de Mudez %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Mudo",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1105,
+					"text1": "Prevenção de Cegueira %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Cego",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1106,
+					"text1": "Prevenção de Medo %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Medo",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1107,
+					"text1": "Prevenção de Golpe Mortal %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Golpe Mortal",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1108,
+					"text1": "Prevenção de Redução de Atributo %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Redução de Atributo",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1109,
+					"text1": "Prevenção de Lentidão %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Lento",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1110,
+					"text1": "Prevenção de Atraso %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Atraso",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1111,
+					"text1": "Prevenção de Mal de Status %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Mal de Status",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1112,
+					"text1": "Prevenção de Enfeitiçar %d%%",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "Enfeitiçar",
+					"text3": "Previne %s (%d%%)",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1113,
+					"text1": "Imunidade a Debuff (%d%%)",
+					"array": [
+						1
+					],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "<c698>",
+					"text5": "<c252>",
+					"int2": 0,
+					"int3": 0,
+					"text6": "",
+					"text7": ""
+				},
+				{
+					"effect_id": 1150,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta FOR/ATS, DEF/ADF, VEL, MOV",
+					"text7": "FOR/ATS+%d%%, DEF/ADF+%d%%, VEL+%d%%, MOV+%d%%"
+				},
+				{
+					"effect_id": 1151,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta FOR/ATS, DEF/ADF",
+					"text7": "FOR/ATS+%d%%, DEF/ADF+%d%%"
+				},
+				{
+					"effect_id": 1152,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta FOR/ATS, SPD, MOV",
+					"text7": "FOR/ATS+%d%%, SPD+%d%%, MOV+%d%%"
+				},
+				{
+					"effect_id": 1153,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta FOR/ATS, SPD",
+					"text7": "FOR/ATS+%d%%, SPD+%d%%"
+				},
+				{
+					"effect_id": 1154,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta FOR/ATS",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1155,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta FOR/DEF",
+					"text7": "FOR+%d%%, DEF+%d%%"
+				},
+				{
+					"effect_id": 1156,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta DEF/ADF, SPD, MOV",
+					"text7": "DEF/ADF+%d%%, SPD+%d%%, MOV+%d%%"
+				},
+				{
+					"effect_id": 1157,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta DEF/ADF",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1158,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Diminui DEF/ADF",
+					"text7": "%d%%"
+				},
+				{
+					"effect_id": 1159,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta ATS/ADF",
+					"text7": "ATS+%d%%, ADF+%d%%"
+				},
+				{
+					"effect_id": 1160,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta ATS/SPD",
+					"text7": "ATS+%d%%, SPD+%d%%"
+				},
+				{
+					"effect_id": 1161,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta SPD, MOV",
+					"text7": "SPD+%d%%, MOV+%d%%"
+				},
+				{
+					"effect_id": 1162,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Todo Turno: Recup. HP e EP・Aum. CP",
+					"text7": "HP/EP%d%%, CP %d%%"
+				},
+				{
+					"effect_id": 1163,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Todo Turno: Recup. HP e EP",
+					"text7": "HP/EP%d%%"
+				},
+				{
+					"effect_id": 1164,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta evasão e taxa crítica",
+					"text7": "Evasão e Taxa Crítica+%d%%"
+				},
+				{
+					"effect_id": 1165,
+					"text1": "",
+					"array": [],
+					"int1": 0,
+					"text2": "",
+					"text3": "",
+					"text4": "",
+					"text5": "",
+					"int2": 0,
+					"int3": 0,
+					"text6": "Aumenta o poder das artes, mas artes consomem 1.5x mais EP.",
+					"text7": "+%d"
+				}
+			]
+		},
+		{
+			"name": "AttrTypeHelpData",
+			"data": [
+				{
+					"id": 0,
+					"element_name": "None",
+					"long": 0
+				},
+				{
+					"id": 1,
+					"element_name": "Earth",
+					"long": 42
+				},
+				{
+					"id": 2,
+					"element_name": "Water",
+					"long": 43
+				},
+				{
+					"id": 3,
+					"element_name": "Fire",
+					"long": 44
+				},
+				{
+					"id": 4,
+					"element_name": "Wind",
+					"long": 45
+				},
+				{
+					"id": 5,
+					"element_name": "Time",
+					"long": 46
+				},
+				{
+					"id": 6,
+					"element_name": "Space",
+					"long": 47
+				},
+				{
+					"id": 7,
+					"element_name": "Mirage",
+					"long": 48
+				},
+				{
+					"id": 10,
+					"element_name": "Wind + Space",
+					"long": 66
+				},
+				{
+					"id": 11,
+					"element_name": "Earth + Water",
+					"long": 64
+				},
+				{
+					"id": 12,
+					"element_name": "Fire + Wind",
+					"long": 65
+				},
+				{
+					"id": 13,
+					"element_name": "Earth + Time",
+					"long": 63
+				},
+				{
+					"id": 14,
+					"element_name": "Time + Mirage",
+					"long": 67
+				},
+				{
+					"id": 15,
+					"element_name": "Fire + Space",
+					"long": 68
+				},
+				{
+					"id": 16,
+					"element_name": "Water + Mirage",
+					"long": 69
+				},
+				{
+					"id": 17,
+					"element_name": "Earth + Wind",
+					"long": 0
+				},
+				{
+					"id": 18,
+					"element_name": "Earth + Space",
+					"long": 0
+				},
+				{
+					"id": 19,
+					"element_name": "Water + Fire",
+					"long": 0
+				},
+				{
+					"id": 20,
+					"element_name": "Water + Time",
+					"long": 0
+				},
+				{
+					"id": 21,
+					"element_name": "Fire + Mirage",
+					"long": 0
+				},
+				{
+					"id": 22,
+					"element_name": "Wind + Mirage",
+					"long": 0
+				},
+				{
+					"id": 23,
+					"element_name": "Time + Space",
+					"long": 0
+				}
+			]
+		},
+		{
+			"name": "SkillTypeHelpData",
+			"data": [
+				{
+					"id": 0,
+					"text1": "Ataque de Campo",
+					"text2": ""
+				},
+				{
+					"id": 1,
+					"text1": "Ataque",
+					"text2": ""
+				},
+				{
+					"id": 2,
+					"text1": "Crafts",
+					"text2": ""
+				},
+				{
+					"id": 3,
+					"text1": "S-Crafts",
+					"text2": ""
+				},
+				{
+					"id": 4,
+					"text1": "Artes",
+					"text2": ""
+				},
+				{
+					"id": 5,
+					"text1": "Defender",
+					"text2": ""
+				},
+				{
+					"id": 6,
+					"text1": "Item",
+					"text2": ""
+				},
+				{
+					"id": 7,
+					"text1": "Ataque Link (Cadeia SLCM)",
+					"text2": ""
+				},
+				{
+					"id": 8,
+					"text1": "Skill de Shard",
+					"text2": ""
+				},
+				{
+					"id": 10,
+					"text1": "Equipamento",
+					"text2": ""
+				},
+				{
+					"id": 11,
+					"text1": "Contra-ataque",
+					"text2": ""
+				},
+				{
+					"id": 12,
+					"text1": "Cobertura",
+					"text2": ""
+				},
+				{
+					"id": 13,
+					"text1": "Cadeias EX",
+					"text2": ""
+				},
+				{
+					"id": 14,
+					"text1": "Quick Arts",
+					"text2": ""
+				},
+				{
+					"id": 15,
+					"text1": "Refletir",
+					"text2": ""
+				},
+				{
+					"id": 16,
+					"text1": "Comando de Shard",
+					"text2": ""
+				}
+			]
+		},
+		{
+			"name": "SkillRangeHelpData",
+			"data": [
+				{
+					"id": 1,
+					"text1": "Único/Movimento",
+					"icon": 294,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 2,
+					"text1": "Um",
+					"icon": 294,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 3,
+					"text1": "Aliado/Único",
+					"icon": 299,
+					"text2": "Um",
+					"text3": "<C3>"
+				},
+				{
+					"id": 4,
+					"text1": "Próprio",
+					"icon": 299,
+					"text2": "Um",
+					"text3": "<C3>"
+				},
+				{
+					"id": 5,
+					"text1": "Cone Curto",
+					"icon": 297,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 6,
+					"text1": "Cone",
+					"icon": 302,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 7,
+					"text1": "Próprio/Círculo Alvo",
+					"icon": 300,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 8,
+					"text1": "Círculo Definido",
+					"icon": 295,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 9,
+					"text1": "Aliado/Círculo Definido",
+					"icon": 300,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 10,
+					"text1": "Movimento/Linha",
+					"icon": 296,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 11,
+					"text1": "Linha Reta",
+					"icon": 296,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 12,
+					"text1": "Único/Linha",
+					"icon": 296,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 13,
+					"text1": "Círculo",
+					"icon": 295,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 14,
+					"text1": "Grupo/Círculo Alvo",
+					"icon": 300,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 15,
+					"text1": "Personagem/Círculo Alvo/Movimento",
+					"icon": 295,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 16,
+					"text1": "Todos",
+					"icon": 298,
+					"text2": "",
+					"text3": "<C3>"
+				},
+				{
+					"id": 17,
+					"text1": "Todos os Aliados",
+					"icon": 301,
+					"text2": "Todos (Fora de Batalha)",
+					"text3": "<C3>"
+				}
+			]
+		},
+		{
+			"name": "ItemKindHelpData",
+			"data": [
+				{
+					"category_id": 2,
+					"subcategory_id": 8,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Visível na aba Livros no Caderno.</C>",
+					"long": 0,
+					"text2": "Documentos"
+				},
+				{
+					"category_id": 2,
+					"subcategory_id": 34,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Equip. de Pesca",
+					"long": 1,
+					"text2": "Equip. de Pesca"
+				},
+				{
+					"category_id": 2,
+					"subcategory_id": 9,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Visível no Connect na Lista de Tarefas. Presente para %s.</C>",
+					"long": 2,
+					"text2": "Presentes"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 19,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Usar via Itens no menu principal.</C>",
+					"long": 0,
+					"text2": "Receita"
+				},
+				{
+					"category_id": 30,
+					"subcategory_id": 5,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Usado para troca e melhoria em lojas.</C>",
+					"long": 0,
+					"text2": "Materiais"
+				},
+				{
+					"category_id": 30,
+					"subcategory_id": 34,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<s30><I1114><s22>+<s30><I1126><s22><c698> perto da água para pescar.</C>",
+					"long": 0,
+					"text2": "Isca de Pesca"
+				},
+				{
+					"category_id": 30,
+					"subcategory_id": 6,
+					"short1": 0,
+					"short2": 0,
+					"text1": "%s",
+					"long": 9,
+					"text2": "Troca"
+				},
+				{
+					"category_id": 30,
+					"subcategory_id": 38,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Usar via Item de Suporte no Menu de Análise do Cubo Místico.</C>",
+					"long": 0,
+					"text2": "Suporte de Análise"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 1,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Recup. ",
+					"long": 3,
+					"text2": "Recup. "
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 2,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Recup. ",
+					"long": 3,
+					"text2": "Suporte"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 36,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Fortalecer",
+					"long": 3,
+					"text2": "Melhorar Item"
+				},
+				{
+					"category_id": 2,
+					"subcategory_id": 20,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698><c698>Usar via Melhoria de Craft.</C>",
+					"long": 0,
+					"text2": "Pedra de Habilidade"
+				},
+				{
+					"category_id": 30,
+					"subcategory_id": 7,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Usado em receitas culinárias.</C>",
+					"long": 0,
+					"text2": "Ingrediente"
+				},
+				{
+					"category_id": 30,
+					"subcategory_id": 33,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Informações detalhadas visíveis na aba Pesca no Caderno.</C>",
+					"long": 0,
+					"text2": "Peixes"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 3,
+					"short1": 9,
+					"short2": 0,
+					"text1": "Caseiro",
+					"long": 3,
+					"text2": "Refeições"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 3,
+					"short1": 10,
+					"short2": 0,
+					"text1": "Capuz",
+					"long": 3,
+					"text2": "Refeições"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 3,
+					"short1": 11,
+					"short2": 0,
+					"text1": "Doces Premium",
+					"long": 3,
+					"text2": "Refeições"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 3,
+					"short1": 12,
+					"short2": 0,
+					"text1": "Bebidas",
+					"long": 3,
+					"text2": "Refeições"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 4,
+					"short1": 9,
+					"short2": 0,
+					"text1": "Caseiro",
+					"long": 3,
+					"text2": "Caseiro"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 4,
+					"short1": 10,
+					"short2": 0,
+					"text1": "Capuz",
+					"long": 3,
+					"text2": "Lanches"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 4,
+					"short1": 11,
+					"short2": 0,
+					"text1": "Doces Premium",
+					"long": 3,
+					"text2": "Doces"
+				},
+				{
+					"category_id": 1,
+					"subcategory_id": 4,
+					"short1": 12,
+					"short2": 0,
+					"text1": "Bebidas",
+					"long": 3,
+					"text2": "Bebidas"
+				},
+				{
+					"category_id": 12,
+					"subcategory_id": 10,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Exclusivo de %s",
+					"long": 4,
+					"text2": "Armas"
+				},
+				{
+					"category_id": 13,
+					"subcategory_id": 11,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Peças Secundárias",
+					"long": 3,
+					"text2": "Peças Secundárias"
+				},
+				{
+					"category_id": 14,
+					"subcategory_id": 12,
+					"short1": 0,
+					"short2": 0,
+					"text1": "",
+					"long": 6,
+					"text2": "Armadura"
+				},
+				{
+					"category_id": 15,
+					"subcategory_id": 13,
+					"short1": 0,
+					"short2": 0,
+					"text1": "",
+					"long": 6,
+					"text2": "Calçados"
+				},
+				{
+					"category_id": 16,
+					"subcategory_id": 14,
+					"short1": 0,
+					"short2": 0,
+					"text1": "",
+					"long": 6,
+					"text2": "Acessórios"
+				},
+				{
+					"category_id": 20,
+					"subcategory_id": 28,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Trocável no menu do Orbment.</C>",
+					"long": 2,
+					"text2": "Holo Core"
+				},
+				{
+					"category_id": 21,
+					"subcategory_id": 29,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Trocável em Artes no menu do Orbment.</C>",
+					"long": 0,
+					"text2": "Driver de Artes"
+				},
+				{
+					"category_id": 23,
+					"subcategory_id": 30,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Define %s para um Driver de Artes.",
+					"long": 7,
+					"text2": "Plugin de Artes"
+				},
+				{
+					"category_id": 22,
+					"subcategory_id": 21,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Valor Elemental: %s",
+					"long": 8,
+					"text2": "Quartzo de Terra"
+				},
+				{
+					"category_id": 22,
+					"subcategory_id": 22,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Valor Elemental: %s",
+					"long": 8,
+					"text2": "Quartzo de Água"
+				},
+				{
+					"category_id": 22,
+					"subcategory_id": 23,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Valor Elemental: %s",
+					"long": 8,
+					"text2": "Quartzo de Fogo"
+				},
+				{
+					"category_id": 22,
+					"subcategory_id": 24,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Valor Elemental: %s",
+					"long": 8,
+					"text2": "Quartzo de Vento"
+				},
+				{
+					"category_id": 22,
+					"subcategory_id": 25,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Valor Elemental: %s",
+					"long": 8,
+					"text2": "Quartzo de Tempo"
+				},
+				{
+					"category_id": 22,
+					"subcategory_id": 26,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Valor Elemental: %s",
+					"long": 8,
+					"text2": "Quartzo de Espaço"
+				},
+				{
+					"category_id": 22,
+					"subcategory_id": 27,
+					"short1": 0,
+					"short2": 0,
+					"text1": "Valor Elemental: %s",
+					"long": 8,
+					"text2": "Quartzo de Miragem"
+				},
+				{
+					"category_id": 17,
+					"subcategory_id": 16,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Alterável em Traje no menu Equipar.</C>",
+					"long": 0,
+					"text2": "Traje"
+				},
+				{
+					"category_id": 18,
+					"subcategory_id": 16,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Alterável em Traje no menu Equipar.</C>",
+					"long": 0,
+					"text2": "Cor do Cabelo"
+				},
+				{
+					"category_id": 19,
+					"subcategory_id": 16,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Alterável em Traje no menu Equipar.</C>",
+					"long": 0,
+					"text2": "Acessório"
+				},
+				{
+					"category_id": 24,
+					"subcategory_id": 18,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Trocável via opção Modificar Orbment em oficinas.</C>",
+					"long": 0,
+					"text2": "Capas"
+				},
+				{
+					"category_id": 26,
+					"subcategory_id": 35,
+					"short1": 0,
+					"short2": 0,
+					"text1": "[<c698>Utilizável na Oficina Epstein.<C0>]",
+					"long": 0,
+					"text2": "BGM"
+				},
+				{
+					"category_id": 25,
+					"subcategory_id": 31,
+					"short1": 0,
+					"short2": 0,
+					"text1": "[<c698>Alterar Holo Core > Alterar Configurações de Voz no menu do Orbment.</C>]",
+					"long": 0,
+					"text2": "Voz do Holo Core"
+				},
+				{
+					"category_id": 2,
+					"subcategory_id": 37,
+					"short1": 0,
+					"short2": 0,
+					"text1": "<c698>Troque por itens especiais no menu de <C3>reparo de fragmentos<c698> da Fábrica Epstein.<C0>",
+					"long": 0,
+					"text2": "Fragmento"
+				},
+				{
+					"category_id": 27,
+					"subcategory_id": 40,
+					"short1": 0,
+					"short2": 0,
+					"text1": "[<c698>Trocável via opção Alterar Avatar no Grim Garten.</C>]",
+					"long": 0,
+					"text2": "Avatar"
+				},
+				{
+					"category_id": 2,
+					"subcategory_id": 17,
+					"short1": 0,
+					"short2": 0,
+					"text1": "",
+					"long": 9,
+					"text2": "Eventos"
+				}
+			]
+		},
+		{
+			"name": "SkillItemStatusData",
+			"data": [
+				{
+					"id": 0,
+					"text1": "HP Máx+%d",
+					"text2": "HP Máx",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 1,
+					"text1": "EP Máx+%d",
+					"text2": "EP Máx",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 2,
+					"text1": "DMG+%d",
+					"text2": "DMG",
+					"text3": "+%d",
+					"long": 49,
+					"text4": "<c698>"
+				},
+				{
+					"id": 3,
+					"text1": "RES+%d",
+					"text2": "RES",
+					"text3": "+%d",
+					"long": 51,
+					"text4": "<c698>"
+				},
+				{
+					"id": 4,
+					"text1": "ADMG+%d",
+					"text2": "ADMG",
+					"text3": "+%d",
+					"long": 50,
+					"text4": "<c698>"
+				},
+				{
+					"id": 5,
+					"text1": "ARES+%d",
+					"text2": "ARES",
+					"text3": "+%d",
+					"long": 52,
+					"text4": "<c698>"
+				},
+				{
+					"id": 6,
+					"text1": "FOR+%d",
+					"text2": "STR",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 7,
+					"text1": "DEF+%d",
+					"text2": "DEF",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 8,
+					"text1": "ATS+%d",
+					"text2": "ATS",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 9,
+					"text1": "ADF+%d",
+					"text2": "ADF",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 10,
+					"text1": "PRE+%d",
+					"text2": "ACC",
+					"text3": "+%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 11,
+					"text1": "EVA+%d",
+					"text2": "EVA",
+					"text3": "+%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 12,
+					"text1": "AEV+%d",
+					"text2": "AEV",
+					"text3": "+%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 13,
+					"text1": "CRT+%d%%",
+					"text2": "CRT",
+					"text3": "+%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 14,
+					"text1": "SPD+%d",
+					"text2": "SPD",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 15,
+					"text1": "MOV+%d",
+					"text2": "MOV",
+					"text3": "+%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 16,
+					"text1": "HP Máx%d",
+					"text2": "HP Máx",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 17,
+					"text1": "EP Máx%d",
+					"text2": "EP Máx",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 18,
+					"text1": "DMG%d",
+					"text2": "DMG",
+					"text3": "%d",
+					"long": 49,
+					"text4": "<c698>"
+				},
+				{
+					"id": 19,
+					"text1": "RES%d",
+					"text2": "RES",
+					"text3": "%d",
+					"long": 51,
+					"text4": "<c698>"
+				},
+				{
+					"id": 20,
+					"text1": "ADMG%d",
+					"text2": "ADMG",
+					"text3": "%d",
+					"long": 50,
+					"text4": "<c698>"
+				},
+				{
+					"id": 21,
+					"text1": "ARES%d",
+					"text2": "ARES",
+					"text3": "%d",
+					"long": 52,
+					"text4": "<c698>"
+				},
+				{
+					"id": 22,
+					"text1": "FOR%d",
+					"text2": "STR",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 23,
+					"text1": "DEF%d",
+					"text2": "DEF",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 24,
+					"text1": "ATS%d",
+					"text2": "ATS",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 25,
+					"text1": "ADF%d",
+					"text2": "ADF",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 26,
+					"text1": "PRE%d",
+					"text2": "ACC",
+					"text3": "%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 27,
+					"text1": "EVA%d",
+					"text2": "EVA",
+					"text3": "%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 28,
+					"text1": "AEV%d",
+					"text2": "AEV",
+					"text3": "%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 39,
+					"text1": "CRT%d",
+					"text2": "CRT",
+					"text3": "%d%%",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 30,
+					"text1": "SPD%d",
+					"text2": "SPD",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				},
+				{
+					"id": 31,
+					"text1": "MOV%d",
+					"text2": "MOV",
+					"text3": "%d",
+					"long": 0,
+					"text4": "<c698>"
+				}
+			]
+		},
+		{
+			"name": "EquipLineHelpData",
+			"data": [
+				{
+					"id": 1,
+					"text1": "Apenas Linha de Arma",
+					"text2": "Arma",
+					"text3": " Apenas Linha",
+					"text4": "<C2>"
+				},
+				{
+					"id": 3,
+					"text1": "Apenas Linha de Drive",
+					"text2": "Drive",
+					"text3": " Apenas Linha",
+					"text4": "<C2>"
+				},
+				{
+					"id": 2,
+					"text1": "Apenas Linha de Escudo",
+					"text2": "Escudo",
+					"text3": " Apenas Linha",
+					"text4": "<C2>"
+				},
+				{
+					"id": 4,
+					"text1": "Apenas Linha Extra",
+					"text2": "Extra",
+					"text3": " Apenas Linha",
+					"text4": "<C2>"
+				}
+			]
+		},
+		{
+			"name": "SkillConnectListData",
+			"data": [
+				{
+					"id": 1,
+					"array": [
+						1100,
+						1101,
+						1102,
+						1103,
+						1104,
+						1105,
+						1106,
+						1107,
+						1108,
+						1109,
+						1110,
+						1112
+					],
+					"int": 0
+				},
+				{
+					"id": 2,
+					"array": [
+						1058,
+						1059,
+						1060,
+						1061,
+						1062
+					],
+					"int": 0
+				},
+				{
+					"id": 3,
+					"array": [
+						72,
+						73,
+						74,
+						75,
+						41
+					],
+					"int": 0
+				},
+				{
+					"id": 4,
+					"array": [
+						80,
+						81,
+						82,
+						83,
+						84,
+						85,
+						92
+					],
+					"int": 0
+				},
+				{
+					"id": 5,
+					"array": [
+						76,
+						77,
+						78,
+						79,
+						40
+					],
+					"int": 0
+				},
+				{
+					"id": 6,
+					"array": [
+						86,
+						87,
+						88,
+						89,
+						90,
+						91,
+						93
+					],
+					"int": 0
+				},
+				{
+					"id": 7,
+					"array": [
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						39,
+						50,
+						38
+					],
+					"int": 0
+				},
+				{
+					"id": 8,
+					"array": [
+						101
+					],
+					"int": 0
+				},
+				{
+					"id": 9,
+					"array": [
+						98,
+						102
+					],
+					"int": 0
+				},
+				{
+					"id": 10,
+					"array": [
+						95,
+						96
+					],
+					"int": 0
+				},
+				{
+					"id": 11,
+					"array": [
+						210,
+						211,
+						212
+					],
+					"int": 0
+				},
+				{
+					"id": 12,
+					"array": [
+						200,
+						201,
+						202
+					],
+					"int": 0
+				},
+				{
+					"id": 13,
+					"array": [
+						121,
+						123
+					],
+					"int": 0
+				},
+				{
+					"id": 14,
+					"array": [
+						95,
+						96
+					],
+					"int": 0
+				}
+			]
+		},
+		{
+			"name": "SkillTextArrayData",
+			"data": [
+				{
+					"id": 0,
+					"text1": "",
+					"text2": "<C3>"
+				},
+				{
+					"id": 65536,
+					"text1": "Fís.",
+					"text2": "<C3>"
+				},
+				{
+					"id": 131072,
+					"text1": "Mágico",
+					"text2": "<C3>"
+				},
+				{
+					"id": 196608,
+					"text1": "Atributo %s",
+					"text2": "<C3>"
+				},
+				{
+					"id": 262144,
+					"text1": "Suporte",
+					"text2": "<C3>"
+				},
+				{
+					"id": 327680,
+					"text1": "Recup. ",
+					"text2": "<C3>"
+				},
+				{
+					"id": 393216,
+					"text1": "Suporte",
+					"text2": "<C3>"
+				},
+				{
+					"id": 458752,
+					"text1": "Recup. ",
+					"text2": "<C3>"
+				},
+				{
+					"id": 524288,
+					"text1": "DEF",
+					"text2": "<C0>"
+				},
+				{
+					"id": 589824,
+					"text1": "Fortalecer",
+					"text2": "<C3>"
+				},
+				{
+					"id": 655360,
+					"text1": "Enfraquecer",
+					"text2": "<C3>"
+				},
+				{
+					"id": 720896,
+					"text1": "Fortalecer",
+					"text2": "<C3>"
+				},
+				{
+					"id": 786432,
+					"text1": "%s",
+					"text2": "<C0>"
+				},
+				{
+					"id": 851968,
+					"text1": "",
+					"text2": "<C0>"
+				},
+				{
+					"id": 917504,
+					"text1": "%s",
+					"text2": "<C0>"
+				},
+				{
+					"id": 1,
+					"text1": " [Poder:%s - Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 262145,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 327681,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 393217,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 458753,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 524289,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 589825,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 655361,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 720897,
+					"text1": " [Alvo:",
+					"text2": "<C3>"
+				},
+				{
+					"id": 786433,
+					"text1": " [Por %d turnos: <I%d>",
+					"text2": "<C3>"
+				},
+				{
+					"id": 851969,
+					"text1": "",
+					"text2": "<C0>"
+				},
+				{
+					"id": 917505,
+					"text1": " [%d turnos",
+					"text2": "<C3>"
+				},
+				{
+					"id": 2,
+					"text1": "%s] ",
+					"text2": "<C3>"
+				},
+				{
+					"id": 851970,
+					"text1": "%s",
+					"text2": "<C0>"
+				}
+			]
+		},
+		{
+			"name": "SkillRangeData",
+			"data": [
+				{
+					"int": 5,
+					"float1": 2.25,
+					"float2": 10.0,
+					"float3": 36.0,
+					"float4": 64.0
+				},
+				{
+					"int": 7,
+					"float1": 2.25,
+					"float2": 9.0,
+					"float3": 36.0,
+					"float4": 64.0
+				},
+				{
+					"int": 8,
+					"float1": 2.25,
+					"float2": 9.0,
+					"float3": 36.0,
+					"float4": 64.0
+				},
+				{
+					"int": 9,
+					"float1": 2.25,
+					"float2": 9.0,
+					"float3": 36.0,
+					"float4": 64.0
+				},
+				{
+					"int": 10,
+					"float1": 2.0,
+					"float2": 4.0,
+					"float3": 5.0,
+					"float4": 8.0
+				},
+				{
+					"int": 11,
+					"float1": 2.0,
+					"float2": 4.0,
+					"float3": 5.0,
+					"float4": 8.0
+				},
+				{
+					"int": 12,
+					"float1": 2.0,
+					"float2": 4.0,
+					"float3": 5.0,
+					"float4": 8.0
+				},
+				{
+					"int": 13,
+					"float1": 2.25,
+					"float2": 9.0,
+					"float3": 36.0,
+					"float4": 64.0
+				},
+				{
+					"int": 14,
+					"float1": 2.25,
+					"float2": 9.0,
+					"float3": 36.0,
+					"float4": 64.0
+				},
+				{
+					"int": 15,
+					"float1": 2.25,
+					"float2": 9.0,
+					"float3": 36.0,
+					"float4": 64.0
+				}
+			]
+		},
+		{
+			"name": "SkillLevelHelpData",
+			"data": [
+				{
+					"id": 1,
+					"text1": "Custo de CP",
+					"text2": "%d"
+				},
+				{
+					"id": 2,
+					"text1": "Poder",
+					"text2": "+%d"
+				},
+				{
+					"id": 3,
+					"text1": "Atordoamento",
+					"text2": "+%d"
+				},
+				{
+					"id": 4,
+					"text1": "Pós-Atraso",
+					"text2": "+%d"
+				},
+				{
+					"id": 5,
+					"text1": "Bônus de Ataque Lateral",
+					"text2": "+%d"
+				},
+				{
+					"id": 6,
+					"text1": "Bônus de Ataque Traseiro",
+					"text2": "+%d"
+				},
+				{
+					"id": 7,
+					"text1": "Recuperação de HP",
+					"text2": "+%d"
+				},
+				{
+					"id": 8,
+					"text1": "Aumento de CP",
+					"text2": "+%d"
+				},
+				{
+					"id": 9,
+					"text1": "Recup. Turno HP",
+					"text2": "+%d"
+				},
+				{
+					"id": 10,
+					"text1": "Recup. Turno EP",
+					"text2": "+%d"
+				},
+				{
+					"id": 11,
+					"text1": "Recup. Turno CP",
+					"text2": "+%d"
+				},
+				{
+					"id": 12,
+					"text1": "Absorção de HP",
+					"text2": "+%d"
+				},
+				{
+					"id": 13,
+					"text1": "Absorção de EP",
+					"text2": "+%d"
+				},
+				{
+					"id": 14,
+					"text1": "Custo de HP",
+					"text2": "%d"
+				},
+				{
+					"id": 15,
+					"text1": "Valor do Escudo",
+					"text2": "+%d"
+				},
+				{
+					"id": 16,
+					"text1": "Reforçar Recuperação",
+					"text2": "+%d"
+				},
+				{
+					"id": 17,
+					"text1": "Nível de Queimadura",
+					"text2": "+%d"
+				},
+				{
+					"id": 18,
+					"text1": "Nível de Congelamento",
+					"text2": "+%d"
+				},
+				{
+					"id": 19,
+					"text1": "Chance de Queimadura +",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 20,
+					"text1": "Chance de Congelamento +",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 21,
+					"text1": "Chance de Selamento +",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 22,
+					"text1": "Chance de Enfeitiçar +",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 23,
+					"text1": "Chance de Morte Súbita +",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 24,
+					"text1": "Chance de Cegueira +",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 25,
+					"text1": "Turnos de Têmpera",
+					"text2": "+%d Turno(s)"
+				},
+				{
+					"id": 26,
+					"text1": "Turnos de Estreito",
+					"text2": "+%d Turno(s)"
+				},
+				{
+					"id": 27,
+					"text1": "Turnos Rápidos",
+					"text2": "+%d Turno(s)"
+				},
+				{
+					"id": 28,
+					"text1": "Todos Status Baixos Turnos",
+					"text2": "+%d Turno(s)"
+				},
+				{
+					"id": 29,
+					"text1": "ATQ Baixo",
+					"text2": "%d%%"
+				},
+				{
+					"id": 30,
+					"text1": "ATQ Alto",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 31,
+					"text1": "DEF Dim.",
+					"text2": "%d%%"
+				},
+				{
+					"id": 32,
+					"text1": "DEF Aum.",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 33,
+					"text1": "ADMG Dim.",
+					"text2": "%d%%"
+				},
+				{
+					"id": 34,
+					"text1": "ADMG Aum.",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 35,
+					"text1": "ARES Dim.",
+					"text2": "%d%%"
+				},
+				{
+					"id": 36,
+					"text1": "ARES Aum.",
+					"text2": "+%d%%"
+				},
+				{
+					"id": 37,
+					"text1": "Recuperação de EP",
+					"text2": "+%d"
+				},
+				{
+					"id": 38,
+					"text1": "Todos Status Altos Turnos",
+					"text2": "+%d Turno(s)"
+				},
+				{
+					"id": 39,
+					"text1": "Chance de Mudez +",
+					"text2": "+%d%%"
+				}
+			]
+		}
+	]
+}

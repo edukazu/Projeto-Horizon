@@ -1,0 +1,3074 @@
+[
+	{
+		"offset": 48509,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 48528,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 48548,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 48606,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 48622,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 48638,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 48654,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 48680,
+		"max_len": 7,
+		"original": "PutChrs",
+		"translation": "PutChrs"
+	},
+	{
+		"offset": 48695,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 48707,
+		"max_len": 7,
+		"original": "PutChrs",
+		"translation": "PutChrs"
+	},
+	{
+		"offset": 49695,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 49705,
+		"max_len": 14,
+		"original": "a0103.TK_Front",
+		"translation": "a0103.TK_Front"
+	},
+	{
+		"offset": 49721,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 49731,
+		"max_len": 14,
+		"original": "a0103.TK_Front",
+		"translation": "a0103.TK_Front"
+	},
+	{
+		"offset": 49746,
+		"max_len": 25,
+		"original": "Teste de Sincronia Labial",
+		"translation": "Teste de Sincronia Labial"
+	},
+	{
+		"offset": 49772,
+		"max_len": 29,
+		"original": "Teste de movimento (sem arma)",
+		"translation": "Teste de movimento (sem arma)"
+	},
+	{
+		"offset": 49802,
+		"max_len": 29,
+		"original": "Teste de movimento (com arma)",
+		"translation": "Teste de movimento (com arma)"
+	},
+	{
+		"offset": 49832,
+		"max_len": 28,
+		"original": "Anexar eixo local para teste",
+		"translation": "Anexar eixo local para teste"
+	},
+	{
+		"offset": 49861,
+		"max_len": 29,
+		"original": "Movimento de Checagem de Pele",
+		"translation": "Movimento de Checagem de Pele"
+	},
+	{
+		"offset": 49891,
+		"max_len": 41,
+		"original": "Movimento DESLIGADO no teste de movimento",
+		"translation": "Movimento DESLIGADO no teste de movimento"
+	},
+	{
+		"offset": 49933,
+		"max_len": 38,
+		"original": "Movimento LIGADO no teste de movimento",
+		"translation": "Movimento LIGADO no teste de movimento"
+	},
+	{
+		"offset": 49973,
+		"max_len": 13,
+		"original": "AniAttachAxis",
+		"translation": "AniAttachAxis"
+	},
+	{
+		"offset": 49987,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 50000,
+		"max_len": 9,
+		"original": "Standby 1",
+		"translation": "Standby 1"
+	},
+	{
+		"offset": 50010,
+		"max_len": 9,
+		"original": "Standby 2",
+		"translation": "Standby 2"
+	},
+	{
+		"offset": 50020,
+		"max_len": 5,
+		"original": "Andar",
+		"translation": "Andar"
+	},
+	{
+		"offset": 50026,
+		"max_len": 5,
+		"original": "Rodar",
+		"translation": "Rodar"
+	},
+	{
+		"offset": 50032,
+		"max_len": 8,
+		"original": "Disparar",
+		"translation": "Disparar"
+	},
+	{
+		"offset": 50041,
+		"max_len": 5,
+		"original": "Parar",
+		"translation": "Parar"
+	},
+	{
+		"offset": 50047,
+		"max_len": 16,
+		"original": "Virar à direita",
+		"translation": "Virar à direita"
+	},
+	{
+		"offset": 50064,
+		"max_len": 17,
+		"original": "Virar à esquerda",
+		"translation": "Virar à esquerda"
+	},
+	{
+		"offset": 50082,
+		"max_len": 16,
+		"original": "Dano (desarmado)",
+		"translation": "Dano (desarmado)"
+	},
+	{
+		"offset": 50099,
+		"max_len": 21,
+		"original": "Sentando numa cadeira",
+		"translation": "Sentando numa cadeira"
+	},
+	{
+		"offset": 50121,
+		"max_len": 32,
+		"original": "Sentando numa cadeira (com mesa)",
+		"translation": "Sentando numa cadeira (com mesa)"
+	},
+	{
+		"offset": 50154,
+		"max_len": 5,
+		"original": "Queda",
+		"translation": "Queda"
+	},
+	{
+		"offset": 50160,
+		"max_len": 25,
+		"original": "Virar à direita 35 graus",
+		"translation": "Virar à direita 35 graus"
+	},
+	{
+		"offset": 50186,
+		"max_len": 26,
+		"original": "Virar à esquerda 35 graus",
+		"translation": "Virar à esquerda 35 graus"
+	},
+	{
+		"offset": 50213,
+		"max_len": 26,
+		"original": "Virar à direita 140 graus",
+		"translation": "Virar à direita 140 graus"
+	},
+	{
+		"offset": 50240,
+		"max_len": 27,
+		"original": "Virar à esquerda 140 graus",
+		"translation": "Virar à esquerda 140 graus"
+	},
+	{
+		"offset": 50268,
+		"max_len": 19,
+		"original": "Câmera: Inclinando",
+		"translation": "Câmera: Inclinando"
+	},
+	{
+		"offset": 50288,
+		"max_len": 15,
+		"original": "Câmera: Normal",
+		"translation": "Câmera: Normal"
+	},
+	{
+		"offset": 50304,
+		"max_len": 6,
+		"original": "Voltar",
+		"translation": "Voltar"
+	},
+	{
+		"offset": 50312,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 50325,
+		"max_len": 15,
+		"original": "AniDetachWeapon",
+		"translation": "AniDetachWeapon"
+	},
+	{
+		"offset": 50341,
+		"max_len": 13,
+		"original": "AniEvWait2End",
+		"translation": "AniEvWait2End"
+	},
+	{
+		"offset": 50355,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 50366,
+		"max_len": 9,
+		"original": "AniEvWalk",
+		"translation": "AniEvWalk"
+	},
+	{
+		"offset": 50376,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 50385,
+		"max_len": 8,
+		"original": "AniEvRun",
+		"translation": "AniEvRun"
+	},
+	{
+		"offset": 50394,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 50403,
+		"max_len": 9,
+		"original": "AniEvDash",
+		"translation": "AniEvDash"
+	},
+	{
+		"offset": 50413,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 50422,
+		"max_len": 10,
+		"original": "AniStopRun",
+		"translation": "AniStopRun"
+	},
+	{
+		"offset": 50433,
+		"max_len": 9,
+		"original": "AniDamage",
+		"translation": "AniDamage"
+	},
+	{
+		"offset": 50443,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 50454,
+		"max_len": 7,
+		"original": "AniFall",
+		"translation": "AniFall"
+	},
+	{
+		"offset": 50462,
+		"max_len": 8,
+		"original": "landWait",
+		"translation": "landWait"
+	},
+	{
+		"offset": 50473,
+		"max_len": 7,
+		"original": "AniLand",
+		"translation": "AniLand"
+	},
+	{
+		"offset": 50481,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 50494,
+		"max_len": 10,
+		"original": "Sacar arma",
+		"translation": "Sacar arma"
+	},
+	{
+		"offset": 50505,
+		"max_len": 18,
+		"original": "Standby de combate",
+		"translation": "Standby de combate"
+	},
+	{
+		"offset": 50524,
+		"max_len": 12,
+		"original": "Guardar arma",
+		"translation": "Guardar arma"
+	},
+	{
+		"offset": 50537,
+		"max_len": 22,
+		"original": "Guardar arma (rápido)",
+		"translation": "Guardar arma (rápido)"
+	},
+	{
+		"offset": 50560,
+		"max_len": 30,
+		"original": "Ação enquanto espera batalha",
+		"translation": "Ação enquanto espera batalha"
+	},
+	{
+		"offset": 50591,
+		"max_len": 15,
+		"original": "Carregando arma",
+		"translation": "Carregando arma"
+	},
+	{
+		"offset": 50607,
+		"max_len": 15,
+		"original": "Recuar com arma",
+		"translation": "Recuar com arma"
+	},
+	{
+		"offset": 50623,
+		"max_len": 27,
+		"original": "Andar pra esquerda com arma",
+		"translation": "Andar pra esquerda com arma"
+	},
+	{
+		"offset": 50651,
+		"max_len": 26,
+		"original": "Andar pra direita com arma",
+		"translation": "Andar pra direita com arma"
+	},
+	{
+		"offset": 50678,
+		"max_len": 17,
+		"original": "Ataque de campo 1",
+		"translation": "Ataque de campo 1"
+	},
+	{
+		"offset": 50696,
+		"max_len": 17,
+		"original": "Ataque de campo 2",
+		"translation": "Ataque de campo 2"
+	},
+	{
+		"offset": 50714,
+		"max_len": 17,
+		"original": "Ataque de campo 3",
+		"translation": "Ataque de campo 3"
+	},
+	{
+		"offset": 50732,
+		"max_len": 24,
+		"original": "Carga de ataque de campo",
+		"translation": "Carga de ataque de campo"
+	},
+	{
+		"offset": 50757,
+		"max_len": 23,
+		"original": "Pulo de ataque de campo",
+		"translation": "Pulo de ataque de campo"
+	},
+	{
+		"offset": 50781,
+		"max_len": 15,
+		"original": "Passo pra trás",
+		"translation": "Passo pra trás"
+	},
+	{
+		"offset": 50797,
+		"max_len": 4,
+		"original": "Dano",
+		"translation": "Dano"
+	},
+	{
+		"offset": 50802,
+		"max_len": 21,
+		"original": "Incapacidade de lutar",
+		"translation": "Incapacidade de lutar"
+	},
+	{
+		"offset": 50824,
+		"max_len": 8,
+		"original": "Morrendo",
+		"translation": "Morrendo"
+	},
+	{
+		"offset": 50833,
+		"max_len": 20,
+		"original": "Morrendo dano médio",
+		"translation": "Morrendo dano médio"
+	},
+	{
+		"offset": 50854,
+		"max_len": 17,
+		"original": "Sendo arremessado",
+		"translation": "Sendo arremessado"
+	},
+	{
+		"offset": 50872,
+		"max_len": 32,
+		"original": "Esquiva com rolamento pra frente",
+		"translation": "Esquiva com rolamento pra frente"
+	},
+	{
+		"offset": 50905,
+		"max_len": 28,
+		"original": "Esquiva com mortal pra trás",
+		"translation": "Esquiva com mortal pra trás"
+	},
+	{
+		"offset": 50934,
+		"max_len": 10,
+		"original": "Conjurando",
+		"translation": "Conjurando"
+	},
+	{
+		"offset": 50945,
+		"max_len": 25,
+		"original": "Dano durante conjuração",
+		"translation": "Dano durante conjuração"
+	},
+	{
+		"offset": 50971,
+		"max_len": 18,
+		"original": "Ativação de Arts",
+		"translation": "Ativação de Arts"
+	},
+	{
+		"offset": 50990,
+		"max_len": 9,
+		"original": "Usar item",
+		"translation": "Usar item"
+	},
+	{
+		"offset": 51000,
+		"max_len": 25,
+		"original": "Virar à direita com arma",
+		"translation": "Virar à direita com arma"
+	},
+	{
+		"offset": 51026,
+		"max_len": 26,
+		"original": "Virar à esquerda com arma",
+		"translation": "Virar à esquerda com arma"
+	},
+	{
+		"offset": 51053,
+		"max_len": 15,
+		"original": "Correr com arma",
+		"translation": "Correr com arma"
+	},
+	{
+		"offset": 51069,
+		"max_len": 18,
+		"original": "Disparada com arma",
+		"translation": "Disparada com arma"
+	},
+	{
+		"offset": 51088,
+		"max_len": 24,
+		"original": "Parar de correr com arma",
+		"translation": "Parar de correr com arma"
+	},
+	{
+		"offset": 51113,
+		"max_len": 15,
+		"original": "Ataque com arma",
+		"translation": "Ataque com arma"
+	},
+	{
+		"offset": 51129,
+		"max_len": 6,
+		"original": "Voltar",
+		"translation": "Voltar"
+	},
+	{
+		"offset": 51137,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 51150,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 51166,
+		"max_len": 11,
+		"original": "AniBtlArmed",
+		"translation": "AniBtlArmed"
+	},
+	{
+		"offset": 51178,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 51191,
+		"max_len": 12,
+		"original": "AniBtlDisarm",
+		"translation": "AniBtlDisarm"
+	},
+	{
+		"offset": 51204,
+		"max_len": 17,
+		"original": "AniBtlDisarmShort",
+		"translation": "AniBtlDisarmShort"
+	},
+	{
+		"offset": 51222,
+		"max_len": 18,
+		"original": "AniEvBtlWaitAction",
+		"translation": "AniEvBtlWaitAction"
+	},
+	{
+		"offset": 51241,
+		"max_len": 12,
+		"original": "AniEvBtlWalk",
+		"translation": "AniEvBtlWalk"
+	},
+	{
+		"offset": 51254,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 51263,
+		"max_len": 16,
+		"original": "AniEvBtlWalkBack",
+		"translation": "AniEvBtlWalkBack"
+	},
+	{
+		"offset": 51280,
+		"max_len": 16,
+		"original": "AniEvBtlWalkLeft",
+		"translation": "AniEvBtlWalkLeft"
+	},
+	{
+		"offset": 51297,
+		"max_len": 17,
+		"original": "AniEvBtlWalkRight",
+		"translation": "AniEvBtlWalkRight"
+	},
+	{
+		"offset": 51315,
+		"max_len": 13,
+		"original": "AniEvFattack1",
+		"translation": "AniEvFattack1"
+	},
+	{
+		"offset": 51329,
+		"max_len": 13,
+		"original": "AniEvFattack2",
+		"translation": "AniEvFattack2"
+	},
+	{
+		"offset": 51343,
+		"max_len": 13,
+		"original": "AniEvFattack3",
+		"translation": "AniEvFattack3"
+	},
+	{
+		"offset": 51357,
+		"max_len": 18,
+		"original": "AniEvFattackCharge",
+		"translation": "AniEvFattackCharge"
+	},
+	{
+		"offset": 51376,
+		"max_len": 15,
+		"original": "AniEvJumpAttack",
+		"translation": "AniEvJumpAttack"
+	},
+	{
+		"offset": 51392,
+		"max_len": 16,
+		"original": "AniEvBtlBackStep",
+		"translation": "AniEvBtlBackStep"
+	},
+	{
+		"offset": 51409,
+		"max_len": 17,
+		"original": "AniEvBtlFrontStep",
+		"translation": "AniEvBtlFrontStep"
+	},
+	{
+		"offset": 51427,
+		"max_len": 14,
+		"original": "AniEvBtlDamage",
+		"translation": "AniEvBtlDamage"
+	},
+	{
+		"offset": 51442,
+		"max_len": 10,
+		"original": "AniBtlDead",
+		"translation": "AniBtlDead"
+	},
+	{
+		"offset": 51453,
+		"max_len": 10,
+		"original": "AniBtlWeak",
+		"translation": "AniBtlWeak"
+	},
+	{
+		"offset": 51464,
+		"max_len": 16,
+		"original": "AniBtlDamageWeak",
+		"translation": "AniBtlDamageWeak"
+	},
+	{
+		"offset": 51481,
+		"max_len": 15,
+		"original": "AniBtlKnockDown",
+		"translation": "AniBtlKnockDown"
+	},
+	{
+		"offset": 51497,
+		"max_len": 16,
+		"original": "knockDownEndWait",
+		"translation": "knockDownEndWait"
+	},
+	{
+		"offset": 51514,
+		"max_len": 15,
+		"original": "AniEvBtlRolling",
+		"translation": "AniEvBtlRolling"
+	},
+	{
+		"offset": 51530,
+		"max_len": 19,
+		"original": "AniEvBtlBackRolling",
+		"translation": "AniEvBtlBackRolling"
+	},
+	{
+		"offset": 51550,
+		"max_len": 12,
+		"original": "AniEvBtlAria",
+		"translation": "AniEvBtlAria"
+	},
+	{
+		"offset": 51563,
+		"max_len": 16,
+		"original": "AniBtlDamageAria",
+		"translation": "AniBtlDamageAria"
+	},
+	{
+		"offset": 51580,
+		"max_len": 12,
+		"original": "AniEvBtlArts",
+		"translation": "AniEvBtlArts"
+	},
+	{
+		"offset": 51593,
+		"max_len": 12,
+		"original": "AniEvBtlItem",
+		"translation": "AniEvBtlItem"
+	},
+	{
+		"offset": 51606,
+		"max_len": 13,
+		"original": "AniEvBtlTurnR",
+		"translation": "AniEvBtlTurnR"
+	},
+	{
+		"offset": 51620,
+		"max_len": 13,
+		"original": "AniEvBtlTurnL",
+		"translation": "AniEvBtlTurnL"
+	},
+	{
+		"offset": 51634,
+		"max_len": 9,
+		"original": "AniBtlRun",
+		"translation": "AniBtlRun"
+	},
+	{
+		"offset": 51644,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 51653,
+		"max_len": 10,
+		"original": "AniBtlDash",
+		"translation": "AniBtlDash"
+	},
+	{
+		"offset": 51664,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 51673,
+		"max_len": 13,
+		"original": "AniBtlStopRun",
+		"translation": "AniBtlStopRun"
+	},
+	{
+		"offset": 51687,
+		"max_len": 14,
+		"original": "AniEvBtlAttack",
+		"translation": "AniEvBtlAttack"
+	},
+	{
+		"offset": 51702,
+		"max_len": 18,
+		"original": "AniBtlKnockDownEnd",
+		"translation": "AniBtlKnockDownEnd"
+	},
+	{
+		"offset": 51721,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 51732,
+		"max_len": 30,
+		"original": "Confirmação de Corpo Inteiro",
+		"translation": "Confirmação de Corpo Inteiro"
+	},
+	{
+		"offset": 51766,
+		"max_len": 27,
+		"original": "rotação do ombro esquerdo",
+		"translation": "rotação do ombro esquerdo"
+	},
+	{
+		"offset": 51794,
+		"max_len": 43,
+		"original": "Pescoço → braços → cintura → pernas",
+		"translation": "Pescoço → braços → cintura → pernas"
+	},
+	{
+		"offset": 51838,
+		"max_len": 8,
+		"original": "Cancelar",
+		"translation": "Cancelar"
+	},
+	{
+		"offset": 51848,
+		"max_len": 15,
+		"original": "AniWeightCheck2",
+		"translation": "AniWeightCheck2"
+	},
+	{
+		"offset": 51864,
+		"max_len": 15,
+		"original": "AniWeightCheck2",
+		"translation": "AniWeightCheck2"
+	},
+	{
+		"offset": 51880,
+		"max_len": 15,
+		"original": "AniWeightCheck3",
+		"translation": "AniWeightCheck3"
+	},
+	{
+		"offset": 51896,
+		"max_len": 15,
+		"original": "AniWeightCheck3",
+		"translation": "AniWeightCheck3"
+	},
+	{
+		"offset": 51912,
+		"max_len": 15,
+		"original": "AniWeightCheck4",
+		"translation": "AniWeightCheck4"
+	},
+	{
+		"offset": 51928,
+		"max_len": 15,
+		"original": "AniWeightCheck4",
+		"translation": "AniWeightCheck4"
+	},
+	{
+		"offset": 51944,
+		"max_len": 15,
+		"original": "AniWeightCheck6",
+		"translation": "AniWeightCheck6"
+	},
+	{
+		"offset": 51960,
+		"max_len": 15,
+		"original": "AniWeightCheck6",
+		"translation": "AniWeightCheck6"
+	},
+	{
+		"offset": 51976,
+		"max_len": 10,
+		"original": "Head_Point",
+		"translation": "Head_Point"
+	},
+	{
+		"offset": 51987,
+		"max_len": 18,
+		"original": "expressão padrão",
+		"translation": "expressão padrão"
+	},
+	{
+		"offset": 52006,
+		"max_len": 71,
+		"original": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)",
+		"translation": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)"
+	},
+	{
+		"offset": 52108,
+		"max_len": 16,
+		"original": "sorriso irônico",
+		"translation": "sorriso irônico"
+	},
+	{
+		"offset": 52125,
+		"max_len": 9,
+		"original": "angústia",
+		"translation": "angústia"
+	},
+	{
+		"offset": 52143,
+		"max_len": 8,
+		"original": "Cancelar",
+		"translation": "Cancelar"
+	},
+	{
+		"offset": 52153,
+		"max_len": 87,
+		"original": "jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu",
+		"translation": "jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu-jyu"
+	},
+	{
+		"offset": 52241,
+		"max_len": 181,
+		"original": "where you eat where you sleep where you live bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush",
+		"translation": "where you eat where you sleep where you live bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush"
+	},
+	{
+		"offset": 52423,
+		"max_len": 59,
+		"original": "Schuringan's Gourindai, Gourindai's Pompocopy of Gourindai.",
+		"translation": "Schuringan's Gourindai, Gourindai's Pompocopy of Gourindai."
+	},
+	{
+		"offset": 52483,
+		"max_len": 40,
+		"original": "Pompoconer's Chokusuke of Chokusuke Life",
+		"translation": "Pompoconer's Chokusuke of Chokusuke Life"
+	},
+	{
+		"offset": 52524,
+		"max_len": 39,
+		"original": "Ceccheccoli Cecchecorissa Lisa Samangan",
+		"translation": "Ceccheccoli Cecchecorissa Lisa Samangan"
+	},
+	{
+		"offset": 52564,
+		"max_len": 28,
+		"original": "Sansa manganese Houman chech",
+		"translation": "Sansa manganese Houman chech"
+	},
+	{
+		"offset": 52593,
+		"max_len": 55,
+		"original": "Patchon Bo Mooi Noi Noi Chakareta Patong Pangkoraketong",
+		"translation": "Patchon Bo Mooi Noi Noi Chakareta Patong Pangkoraketong"
+	},
+	{
+		"offset": 52649,
+		"max_len": 60,
+		"original": "nora lattu ture ley loton pola pola peton puro lattu tan tan",
+		"translation": "nora lattu ture ley loton pola pola peton puro lattu tan tan"
+	},
+	{
+		"offset": 52710,
+		"max_len": 55,
+		"original": "Phap lak Moi Noi Noi Chakareta Patton Pangkoraket Thong",
+		"translation": "Phap lak Moi Noi Noi Chakareta Patton Pangkoraket Thong"
+	},
+	{
+		"offset": 52766,
+		"max_len": 33,
+		"original": "Auracco porchettino popolattanso.",
+		"translation": "Auracco porchettino popolattanso."
+	},
+	{
+		"offset": 52800,
+		"max_len": 13,
+		"original": "<#E_0#M_0><K>",
+		"translation": "<#E_0#M_0><K>"
+	},
+	{
+		"offset": 52814,
+		"max_len": 14,
+		"original": "<#E_0#M_0><KR>",
+		"translation": "<#E_0#M_0><KR>"
+	},
+	{
+		"offset": 52829,
+		"max_len": 13,
+		"original": "<#E_2#M_2><K>",
+		"translation": "<#E_2#M_2><K>"
+	},
+	{
+		"offset": 52843,
+		"max_len": 14,
+		"original": "<#E_2#M_2><KR>",
+		"translation": "<#E_2#M_2><KR>"
+	},
+	{
+		"offset": 52858,
+		"max_len": 14,
+		"original": "<#E[5]#M_4><K>",
+		"translation": "<#E[5]#M_4><K>"
+	},
+	{
+		"offset": 52873,
+		"max_len": 15,
+		"original": "<#E[5]#M_4><KR>",
+		"translation": "<#E[5]#M_4><KR>"
+	},
+	{
+		"offset": 52889,
+		"max_len": 13,
+		"original": "<#E_6#M_6><K>",
+		"translation": "<#E_6#M_6><K>"
+	},
+	{
+		"offset": 52903,
+		"max_len": 14,
+		"original": "<#E_6#M_6><KR>",
+		"translation": "<#E_6#M_6><KR>"
+	},
+	{
+		"offset": 52918,
+		"max_len": 13,
+		"original": "<#E_E#M_8><K>",
+		"translation": "<#E_E#M_8><K>"
+	},
+	{
+		"offset": 52932,
+		"max_len": 14,
+		"original": "<#E_E#M_8><KR>",
+		"translation": "<#E_E#M_8><KR>"
+	},
+	{
+		"offset": 52947,
+		"max_len": 13,
+		"original": "<#E_4#M_A><K>",
+		"translation": "<#E_4#M_A><K>"
+	},
+	{
+		"offset": 52961,
+		"max_len": 14,
+		"original": "<#E_4#M_A><KR>",
+		"translation": "<#E_4#M_A><KR>"
+	},
+	{
+		"offset": 52976,
+		"max_len": 14,
+		"original": "<#E[G]#M_C><K>",
+		"translation": "<#E[G]#M_C><K>"
+	},
+	{
+		"offset": 52991,
+		"max_len": 15,
+		"original": "<#E[G]#M_C><KR>",
+		"translation": "<#E[G]#M_C><KR>"
+	},
+	{
+		"offset": 53007,
+		"max_len": 14,
+		"original": "<#E[I]#M_E><K>",
+		"translation": "<#E[I]#M_E><K>"
+	},
+	{
+		"offset": 53022,
+		"max_len": 15,
+		"original": "<#E[I]#M_E><KR>",
+		"translation": "<#E[I]#M_E><KR>"
+	},
+	{
+		"offset": 53038,
+		"max_len": 14,
+		"original": "<#E[9]#M_G><K>",
+		"translation": "<#E[9]#M_G><K>"
+	},
+	{
+		"offset": 53053,
+		"max_len": 15,
+		"original": "<#E[9]#M_G><KR>",
+		"translation": "<#E[9]#M_G><KR>"
+	},
+	{
+		"offset": 53069,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 53074,
+		"max_len": 20,
+		"original": "MotionTestBattleMenu",
+		"translation": "MotionTestBattleMenu"
+	},
+	{
+		"offset": 53095,
+		"max_len": 14,
+		"original": "MotionTestMenu",
+		"translation": "MotionTestMenu"
+	},
+	{
+		"offset": 53110,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 53119,
+		"max_len": 7,
+		"original": "PutChrs",
+		"translation": "PutChrs"
+	},
+	{
+		"offset": 53127,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 53134,
+		"max_len": 13,
+		"original": "SkinCheckMenu",
+		"translation": "SkinCheckMenu"
+	},
+	{
+		"offset": 53148,
+		"max_len": 19,
+		"original": "SpeechMouthTestMenu",
+		"translation": "SpeechMouthTestMenu"
+	},
+	{
+		"offset": 53188,
+		"max_len": 8,
+		"original": "TK_Front",
+		"translation": "TK_Front"
+	},
+	{
+		"offset": 53197,
+		"max_len": 9,
+		"original": "TK_Front2",
+		"translation": "TK_Front2"
+	},
+	{
+		"offset": 53503,
+		"max_len": 16,
+		"original": "knockDownEndWait",
+		"translation": "knockDownEndWait"
+	},
+	{
+		"offset": 53520,
+		"max_len": 8,
+		"original": "landWait",
+		"translation": "landWait"
+	},
+	{
+		"offset": 53662,
+		"max_len": 13,
+		"original": "putArrangeChr",
+		"translation": "putArrangeChr"
+	},
+	{
+		"offset": 53676,
+		"max_len": 6,
+		"original": "putChr",
+		"translation": "putChr"
+	},
+	{
+		"offset": 53772,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 53785,
+		"max_len": 15,
+		"original": "Take out weapon",
+		"translation": "Take out weapon"
+	},
+	{
+		"offset": 53801,
+		"max_len": 14,
+		"original": "Combat standby",
+		"translation": "Combat standby"
+	},
+	{
+		"offset": 53816,
+		"max_len": 12,
+		"original": "Store weapon",
+		"translation": "Store weapon"
+	},
+	{
+		"offset": 53829,
+		"max_len": 19,
+		"original": "Store weapon (fast)",
+		"translation": "Store weapon (fast)"
+	},
+	{
+		"offset": 53849,
+		"max_len": 31,
+		"original": "Action while waiting for battle",
+		"translation": "Action while waiting for battle"
+	},
+	{
+		"offset": 53881,
+		"max_len": 15,
+		"original": "Carrying weapon",
+		"translation": "Carrying weapon"
+	},
+	{
+		"offset": 53897,
+		"max_len": 19,
+		"original": "Retreat with weapon",
+		"translation": "Retreat with weapon"
+	},
+	{
+		"offset": 53917,
+		"max_len": 21,
+		"original": "Walk left with weapon",
+		"translation": "Walk left with weapon"
+	},
+	{
+		"offset": 53939,
+		"max_len": 22,
+		"original": "Walk right with weapon",
+		"translation": "Walk right with weapon"
+	},
+	{
+		"offset": 53962,
+		"max_len": 14,
+		"original": "Field attack 1",
+		"translation": "Field attack 1"
+	},
+	{
+		"offset": 53977,
+		"max_len": 14,
+		"original": "Field attack 2",
+		"translation": "Field attack 2"
+	},
+	{
+		"offset": 53992,
+		"max_len": 14,
+		"original": "Field attack 3",
+		"translation": "Field attack 3"
+	},
+	{
+		"offset": 54007,
+		"max_len": 19,
+		"original": "Field attack charge",
+		"translation": "Field attack charge"
+	},
+	{
+		"offset": 54027,
+		"max_len": 17,
+		"original": "Field attack jump",
+		"translation": "Field attack jump"
+	},
+	{
+		"offset": 54045,
+		"max_len": 9,
+		"original": "Step back",
+		"translation": "Step back"
+	},
+	{
+		"offset": 54055,
+		"max_len": 6,
+		"original": "Damage",
+		"translation": "Damage"
+	},
+	{
+		"offset": 54062,
+		"max_len": 18,
+		"original": "Inability to fight",
+		"translation": "Inability to fight"
+	},
+	{
+		"offset": 54081,
+		"max_len": 5,
+		"original": "Dying",
+		"translation": "Dying"
+	},
+	{
+		"offset": 54087,
+		"max_len": 19,
+		"original": "Dying medium damage",
+		"translation": "Dying medium damage"
+	},
+	{
+		"offset": 54107,
+		"max_len": 16,
+		"original": "Being blown away",
+		"translation": "Being blown away"
+	},
+	{
+		"offset": 54124,
+		"max_len": 18,
+		"original": "Forward roll dodge",
+		"translation": "Forward roll dodge"
+	},
+	{
+		"offset": 54143,
+		"max_len": 14,
+		"original": "Backflip dodge",
+		"translation": "Backflip dodge"
+	},
+	{
+		"offset": 54158,
+		"max_len": 7,
+		"original": "Casting",
+		"translation": "Casting"
+	},
+	{
+		"offset": 54166,
+		"max_len": 21,
+		"original": "Damage during casting",
+		"translation": "Damage during casting"
+	},
+	{
+		"offset": 54188,
+		"max_len": 15,
+		"original": "Arts activation",
+		"translation": "Arts activation"
+	},
+	{
+		"offset": 54204,
+		"max_len": 8,
+		"original": "Use item",
+		"translation": "Use item"
+	},
+	{
+		"offset": 54213,
+		"max_len": 22,
+		"original": "Turn right with weapon",
+		"translation": "Turn right with weapon"
+	},
+	{
+		"offset": 54236,
+		"max_len": 21,
+		"original": "Turn left with weapon",
+		"translation": "Turn left with weapon"
+	},
+	{
+		"offset": 54258,
+		"max_len": 15,
+		"original": "Run with weapon",
+		"translation": "Run with weapon"
+	},
+	{
+		"offset": 54274,
+		"max_len": 16,
+		"original": "Dash with weapon",
+		"translation": "Dash with weapon"
+	},
+	{
+		"offset": 54291,
+		"max_len": 24,
+		"original": "Stop running with weapon",
+		"translation": "Stop running with weapon"
+	},
+	{
+		"offset": 54316,
+		"max_len": 18,
+		"original": "Attack with weapon",
+		"translation": "Attack with weapon"
+	},
+	{
+		"offset": 54335,
+		"max_len": 6,
+		"original": "Return",
+		"translation": "Return"
+	},
+	{
+		"offset": 54342,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 54355,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 54371,
+		"max_len": 11,
+		"original": "AniBtlArmed",
+		"translation": "AniBtlArmed"
+	},
+	{
+		"offset": 54383,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 54396,
+		"max_len": 12,
+		"original": "AniBtlDisarm",
+		"translation": "AniBtlDisarm"
+	},
+	{
+		"offset": 54409,
+		"max_len": 17,
+		"original": "AniBtlDisarmShort",
+		"translation": "AniBtlDisarmShort"
+	},
+	{
+		"offset": 54427,
+		"max_len": 18,
+		"original": "AniEvBtlWaitAction",
+		"translation": "AniEvBtlWaitAction"
+	},
+	{
+		"offset": 54446,
+		"max_len": 12,
+		"original": "AniEvBtlWalk",
+		"translation": "AniEvBtlWalk"
+	},
+	{
+		"offset": 54459,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 54468,
+		"max_len": 16,
+		"original": "AniEvBtlWalkBack",
+		"translation": "AniEvBtlWalkBack"
+	},
+	{
+		"offset": 54485,
+		"max_len": 16,
+		"original": "AniEvBtlWalkLeft",
+		"translation": "AniEvBtlWalkLeft"
+	},
+	{
+		"offset": 54502,
+		"max_len": 17,
+		"original": "AniEvBtlWalkRight",
+		"translation": "AniEvBtlWalkRight"
+	},
+	{
+		"offset": 54520,
+		"max_len": 13,
+		"original": "AniEvFattack1",
+		"translation": "AniEvFattack1"
+	},
+	{
+		"offset": 54534,
+		"max_len": 13,
+		"original": "AniEvFattack2",
+		"translation": "AniEvFattack2"
+	},
+	{
+		"offset": 54548,
+		"max_len": 13,
+		"original": "AniEvFattack3",
+		"translation": "AniEvFattack3"
+	},
+	{
+		"offset": 54562,
+		"max_len": 18,
+		"original": "AniEvFattackCharge",
+		"translation": "AniEvFattackCharge"
+	},
+	{
+		"offset": 54581,
+		"max_len": 15,
+		"original": "AniEvJumpAttack",
+		"translation": "AniEvJumpAttack"
+	},
+	{
+		"offset": 54597,
+		"max_len": 16,
+		"original": "AniEvBtlBackStep",
+		"translation": "AniEvBtlBackStep"
+	},
+	{
+		"offset": 54614,
+		"max_len": 17,
+		"original": "AniEvBtlFrontStep",
+		"translation": "AniEvBtlFrontStep"
+	},
+	{
+		"offset": 54632,
+		"max_len": 14,
+		"original": "AniEvBtlDamage",
+		"translation": "AniEvBtlDamage"
+	},
+	{
+		"offset": 54647,
+		"max_len": 10,
+		"original": "AniBtlDead",
+		"translation": "AniBtlDead"
+	},
+	{
+		"offset": 54658,
+		"max_len": 10,
+		"original": "AniBtlWeak",
+		"translation": "AniBtlWeak"
+	},
+	{
+		"offset": 54669,
+		"max_len": 16,
+		"original": "AniBtlDamageWeak",
+		"translation": "AniBtlDamageWeak"
+	},
+	{
+		"offset": 54686,
+		"max_len": 15,
+		"original": "AniBtlKnockDown",
+		"translation": "AniBtlKnockDown"
+	},
+	{
+		"offset": 54702,
+		"max_len": 16,
+		"original": "knockDownEndWait",
+		"translation": "knockDownEndWait"
+	},
+	{
+		"offset": 54719,
+		"max_len": 15,
+		"original": "AniEvBtlRolling",
+		"translation": "AniEvBtlRolling"
+	},
+	{
+		"offset": 54735,
+		"max_len": 19,
+		"original": "AniEvBtlBackRolling",
+		"translation": "AniEvBtlBackRolling"
+	},
+	{
+		"offset": 54755,
+		"max_len": 12,
+		"original": "AniEvBtlAria",
+		"translation": "AniEvBtlAria"
+	},
+	{
+		"offset": 54768,
+		"max_len": 16,
+		"original": "AniBtlDamageAria",
+		"translation": "AniBtlDamageAria"
+	},
+	{
+		"offset": 54785,
+		"max_len": 12,
+		"original": "AniEvBtlArts",
+		"translation": "AniEvBtlArts"
+	},
+	{
+		"offset": 54798,
+		"max_len": 12,
+		"original": "AniEvBtlItem",
+		"translation": "AniEvBtlItem"
+	},
+	{
+		"offset": 54811,
+		"max_len": 13,
+		"original": "AniEvBtlTurnR",
+		"translation": "AniEvBtlTurnR"
+	},
+	{
+		"offset": 54825,
+		"max_len": 13,
+		"original": "AniEvBtlTurnL",
+		"translation": "AniEvBtlTurnL"
+	},
+	{
+		"offset": 54839,
+		"max_len": 9,
+		"original": "AniBtlRun",
+		"translation": "AniBtlRun"
+	},
+	{
+		"offset": 54849,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 54858,
+		"max_len": 10,
+		"original": "AniBtlDash",
+		"translation": "AniBtlDash"
+	},
+	{
+		"offset": 54869,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 54878,
+		"max_len": 13,
+		"original": "AniBtlStopRun",
+		"translation": "AniBtlStopRun"
+	},
+	{
+		"offset": 54892,
+		"max_len": 14,
+		"original": "AniEvBtlAttack",
+		"translation": "AniEvBtlAttack"
+	},
+	{
+		"offset": 54907,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 54920,
+		"max_len": 15,
+		"original": "Take out weapon",
+		"translation": "Take out weapon"
+	},
+	{
+		"offset": 54936,
+		"max_len": 14,
+		"original": "Combat standby",
+		"translation": "Combat standby"
+	},
+	{
+		"offset": 54951,
+		"max_len": 12,
+		"original": "Store weapon",
+		"translation": "Store weapon"
+	},
+	{
+		"offset": 54964,
+		"max_len": 19,
+		"original": "Store weapon (fast)",
+		"translation": "Store weapon (fast)"
+	},
+	{
+		"offset": 54984,
+		"max_len": 31,
+		"original": "Action while waiting for battle",
+		"translation": "Action while waiting for battle"
+	},
+	{
+		"offset": 55016,
+		"max_len": 15,
+		"original": "Carrying weapon",
+		"translation": "Carrying weapon"
+	},
+	{
+		"offset": 55032,
+		"max_len": 19,
+		"original": "Retreat with weapon",
+		"translation": "Retreat with weapon"
+	},
+	{
+		"offset": 55052,
+		"max_len": 21,
+		"original": "Walk left with weapon",
+		"translation": "Walk left with weapon"
+	},
+	{
+		"offset": 55074,
+		"max_len": 22,
+		"original": "Walk right with weapon",
+		"translation": "Walk right with weapon"
+	},
+	{
+		"offset": 55097,
+		"max_len": 14,
+		"original": "Field attack 1",
+		"translation": "Field attack 1"
+	},
+	{
+		"offset": 55112,
+		"max_len": 14,
+		"original": "Field attack 2",
+		"translation": "Field attack 2"
+	},
+	{
+		"offset": 55127,
+		"max_len": 14,
+		"original": "Field attack 3",
+		"translation": "Field attack 3"
+	},
+	{
+		"offset": 55142,
+		"max_len": 19,
+		"original": "Field attack charge",
+		"translation": "Field attack charge"
+	},
+	{
+		"offset": 55162,
+		"max_len": 17,
+		"original": "Field attack jump",
+		"translation": "Field attack jump"
+	},
+	{
+		"offset": 55180,
+		"max_len": 9,
+		"original": "Step back",
+		"translation": "Step back"
+	},
+	{
+		"offset": 55190,
+		"max_len": 6,
+		"original": "Damage",
+		"translation": "Damage"
+	},
+	{
+		"offset": 55197,
+		"max_len": 18,
+		"original": "Inability to fight",
+		"translation": "Inability to fight"
+	},
+	{
+		"offset": 55216,
+		"max_len": 5,
+		"original": "Dying",
+		"translation": "Dying"
+	},
+	{
+		"offset": 55222,
+		"max_len": 19,
+		"original": "Dying medium damage",
+		"translation": "Dying medium damage"
+	},
+	{
+		"offset": 55242,
+		"max_len": 16,
+		"original": "Being blown away",
+		"translation": "Being blown away"
+	},
+	{
+		"offset": 55259,
+		"max_len": 18,
+		"original": "Forward roll dodge",
+		"translation": "Forward roll dodge"
+	},
+	{
+		"offset": 55278,
+		"max_len": 14,
+		"original": "Backflip dodge",
+		"translation": "Backflip dodge"
+	},
+	{
+		"offset": 55293,
+		"max_len": 7,
+		"original": "Casting",
+		"translation": "Casting"
+	},
+	{
+		"offset": 55301,
+		"max_len": 21,
+		"original": "Damage during casting",
+		"translation": "Damage during casting"
+	},
+	{
+		"offset": 55323,
+		"max_len": 15,
+		"original": "Arts activation",
+		"translation": "Arts activation"
+	},
+	{
+		"offset": 55339,
+		"max_len": 8,
+		"original": "Use item",
+		"translation": "Use item"
+	},
+	{
+		"offset": 55348,
+		"max_len": 22,
+		"original": "Turn right with weapon",
+		"translation": "Turn right with weapon"
+	},
+	{
+		"offset": 55371,
+		"max_len": 21,
+		"original": "Turn left with weapon",
+		"translation": "Turn left with weapon"
+	},
+	{
+		"offset": 55393,
+		"max_len": 15,
+		"original": "Run with weapon",
+		"translation": "Run with weapon"
+	},
+	{
+		"offset": 55409,
+		"max_len": 16,
+		"original": "Dash with weapon",
+		"translation": "Dash with weapon"
+	},
+	{
+		"offset": 55426,
+		"max_len": 24,
+		"original": "Stop running with weapon",
+		"translation": "Stop running with weapon"
+	},
+	{
+		"offset": 55451,
+		"max_len": 18,
+		"original": "Attack with weapon",
+		"translation": "Attack with weapon"
+	},
+	{
+		"offset": 55470,
+		"max_len": 6,
+		"original": "Return",
+		"translation": "Return"
+	},
+	{
+		"offset": 55477,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 55490,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 55506,
+		"max_len": 11,
+		"original": "AniBtlArmed",
+		"translation": "AniBtlArmed"
+	},
+	{
+		"offset": 55518,
+		"max_len": 12,
+		"original": "AniEvBtlWait",
+		"translation": "AniEvBtlWait"
+	},
+	{
+		"offset": 55531,
+		"max_len": 12,
+		"original": "AniBtlDisarm",
+		"translation": "AniBtlDisarm"
+	},
+	{
+		"offset": 55544,
+		"max_len": 17,
+		"original": "AniBtlDisarmShort",
+		"translation": "AniBtlDisarmShort"
+	},
+	{
+		"offset": 55562,
+		"max_len": 18,
+		"original": "AniEvBtlWaitAction",
+		"translation": "AniEvBtlWaitAction"
+	},
+	{
+		"offset": 55581,
+		"max_len": 12,
+		"original": "AniEvBtlWalk",
+		"translation": "AniEvBtlWalk"
+	},
+	{
+		"offset": 55594,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 55603,
+		"max_len": 16,
+		"original": "AniEvBtlWalkBack",
+		"translation": "AniEvBtlWalkBack"
+	},
+	{
+		"offset": 55620,
+		"max_len": 16,
+		"original": "AniEvBtlWalkLeft",
+		"translation": "AniEvBtlWalkLeft"
+	},
+	{
+		"offset": 55637,
+		"max_len": 17,
+		"original": "AniEvBtlWalkRight",
+		"translation": "AniEvBtlWalkRight"
+	},
+	{
+		"offset": 55655,
+		"max_len": 13,
+		"original": "AniEvFattack1",
+		"translation": "AniEvFattack1"
+	},
+	{
+		"offset": 55669,
+		"max_len": 13,
+		"original": "AniEvFattack2",
+		"translation": "AniEvFattack2"
+	},
+	{
+		"offset": 55683,
+		"max_len": 13,
+		"original": "AniEvFattack3",
+		"translation": "AniEvFattack3"
+	},
+	{
+		"offset": 55697,
+		"max_len": 18,
+		"original": "AniEvFattackCharge",
+		"translation": "AniEvFattackCharge"
+	},
+	{
+		"offset": 55716,
+		"max_len": 15,
+		"original": "AniEvJumpAttack",
+		"translation": "AniEvJumpAttack"
+	},
+	{
+		"offset": 55732,
+		"max_len": 16,
+		"original": "AniEvBtlBackStep",
+		"translation": "AniEvBtlBackStep"
+	},
+	{
+		"offset": 55749,
+		"max_len": 17,
+		"original": "AniEvBtlFrontStep",
+		"translation": "AniEvBtlFrontStep"
+	},
+	{
+		"offset": 55767,
+		"max_len": 14,
+		"original": "AniEvBtlDamage",
+		"translation": "AniEvBtlDamage"
+	},
+	{
+		"offset": 55782,
+		"max_len": 10,
+		"original": "AniBtlDead",
+		"translation": "AniBtlDead"
+	},
+	{
+		"offset": 55793,
+		"max_len": 10,
+		"original": "AniBtlWeak",
+		"translation": "AniBtlWeak"
+	},
+	{
+		"offset": 55804,
+		"max_len": 16,
+		"original": "AniBtlDamageWeak",
+		"translation": "AniBtlDamageWeak"
+	},
+	{
+		"offset": 55821,
+		"max_len": 15,
+		"original": "AniBtlKnockDown",
+		"translation": "AniBtlKnockDown"
+	},
+	{
+		"offset": 55837,
+		"max_len": 16,
+		"original": "knockDownEndWait",
+		"translation": "knockDownEndWait"
+	},
+	{
+		"offset": 55854,
+		"max_len": 15,
+		"original": "AniEvBtlRolling",
+		"translation": "AniEvBtlRolling"
+	},
+	{
+		"offset": 55870,
+		"max_len": 19,
+		"original": "AniEvBtlBackRolling",
+		"translation": "AniEvBtlBackRolling"
+	},
+	{
+		"offset": 55890,
+		"max_len": 12,
+		"original": "AniEvBtlAria",
+		"translation": "AniEvBtlAria"
+	},
+	{
+		"offset": 55903,
+		"max_len": 16,
+		"original": "AniBtlDamageAria",
+		"translation": "AniBtlDamageAria"
+	},
+	{
+		"offset": 55920,
+		"max_len": 12,
+		"original": "AniEvBtlArts",
+		"translation": "AniEvBtlArts"
+	},
+	{
+		"offset": 55933,
+		"max_len": 12,
+		"original": "AniEvBtlItem",
+		"translation": "AniEvBtlItem"
+	},
+	{
+		"offset": 55946,
+		"max_len": 13,
+		"original": "AniEvBtlTurnR",
+		"translation": "AniEvBtlTurnR"
+	},
+	{
+		"offset": 55960,
+		"max_len": 13,
+		"original": "AniEvBtlTurnL",
+		"translation": "AniEvBtlTurnL"
+	},
+	{
+		"offset": 55974,
+		"max_len": 9,
+		"original": "AniBtlRun",
+		"translation": "AniBtlRun"
+	},
+	{
+		"offset": 55984,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 55993,
+		"max_len": 10,
+		"original": "AniBtlDash",
+		"translation": "AniBtlDash"
+	},
+	{
+		"offset": 56004,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 56013,
+		"max_len": 13,
+		"original": "AniBtlStopRun",
+		"translation": "AniBtlStopRun"
+	},
+	{
+		"offset": 56027,
+		"max_len": 14,
+		"original": "AniEvBtlAttack",
+		"translation": "AniEvBtlAttack"
+	},
+	{
+		"offset": 56042,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 56055,
+		"max_len": 9,
+		"original": "Standby 1",
+		"translation": "Standby 1"
+	},
+	{
+		"offset": 56065,
+		"max_len": 9,
+		"original": "Standby 2",
+		"translation": "Standby 2"
+	},
+	{
+		"offset": 56075,
+		"max_len": 4,
+		"original": "Walk",
+		"translation": "Walk"
+	},
+	{
+		"offset": 56080,
+		"max_len": 3,
+		"original": "Run",
+		"translation": "Run"
+	},
+	{
+		"offset": 56084,
+		"max_len": 4,
+		"original": "Dash",
+		"translation": "Dash"
+	},
+	{
+		"offset": 56089,
+		"max_len": 4,
+		"original": "Stop",
+		"translation": "Stop"
+	},
+	{
+		"offset": 56094,
+		"max_len": 10,
+		"original": "Turn right",
+		"translation": "Turn right"
+	},
+	{
+		"offset": 56105,
+		"max_len": 9,
+		"original": "Turn left",
+		"translation": "Turn left"
+	},
+	{
+		"offset": 56115,
+		"max_len": 16,
+		"original": "Damage (unarmed)",
+		"translation": "Damage (unarmed)"
+	},
+	{
+		"offset": 56132,
+		"max_len": 18,
+		"original": "Sitting in a chair",
+		"translation": "Sitting in a chair"
+	},
+	{
+		"offset": 56151,
+		"max_len": 30,
+		"original": "Sitting in a chair (with desk)",
+		"translation": "Sitting in a chair (with desk)"
+	},
+	{
+		"offset": 56182,
+		"max_len": 4,
+		"original": "Fall",
+		"translation": "Fall"
+	},
+	{
+		"offset": 56187,
+		"max_len": 21,
+		"original": "Turn right 35 degrees",
+		"translation": "Turn right 35 degrees"
+	},
+	{
+		"offset": 56209,
+		"max_len": 20,
+		"original": "Turn left 35 degrees",
+		"translation": "Turn left 35 degrees"
+	},
+	{
+		"offset": 56230,
+		"max_len": 22,
+		"original": "Turn right 140 degrees",
+		"translation": "Turn right 140 degrees"
+	},
+	{
+		"offset": 56253,
+		"max_len": 21,
+		"original": "Turn left 140 degrees",
+		"translation": "Turn left 140 degrees"
+	},
+	{
+		"offset": 56275,
+		"max_len": 15,
+		"original": "Camera: Leaning",
+		"translation": "Camera: Leaning"
+	},
+	{
+		"offset": 56291,
+		"max_len": 14,
+		"original": "Camera: Normal",
+		"translation": "Camera: Normal"
+	},
+	{
+		"offset": 56306,
+		"max_len": 6,
+		"original": "Return",
+		"translation": "Return"
+	},
+	{
+		"offset": 56313,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 56326,
+		"max_len": 15,
+		"original": "AniDetachWeapon",
+		"translation": "AniDetachWeapon"
+	},
+	{
+		"offset": 56342,
+		"max_len": 13,
+		"original": "AniEvWait2End",
+		"translation": "AniEvWait2End"
+	},
+	{
+		"offset": 56356,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 56367,
+		"max_len": 9,
+		"original": "AniEvWalk",
+		"translation": "AniEvWalk"
+	},
+	{
+		"offset": 56377,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 56386,
+		"max_len": 8,
+		"original": "AniEvRun",
+		"translation": "AniEvRun"
+	},
+	{
+		"offset": 56395,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 56404,
+		"max_len": 9,
+		"original": "AniEvDash",
+		"translation": "AniEvDash"
+	},
+	{
+		"offset": 56414,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 56423,
+		"max_len": 10,
+		"original": "AniStopRun",
+		"translation": "AniStopRun"
+	},
+	{
+		"offset": 56434,
+		"max_len": 9,
+		"original": "AniDamage",
+		"translation": "AniDamage"
+	},
+	{
+		"offset": 56444,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 56455,
+		"max_len": 7,
+		"original": "AniFall",
+		"translation": "AniFall"
+	},
+	{
+		"offset": 56463,
+		"max_len": 8,
+		"original": "landWait",
+		"translation": "landWait"
+	},
+	{
+		"offset": 56472,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 56485,
+		"max_len": 9,
+		"original": "Standby 1",
+		"translation": "Standby 1"
+	},
+	{
+		"offset": 56495,
+		"max_len": 9,
+		"original": "Standby 2",
+		"translation": "Standby 2"
+	},
+	{
+		"offset": 56505,
+		"max_len": 4,
+		"original": "Walk",
+		"translation": "Walk"
+	},
+	{
+		"offset": 56510,
+		"max_len": 3,
+		"original": "Run",
+		"translation": "Run"
+	},
+	{
+		"offset": 56514,
+		"max_len": 4,
+		"original": "Dash",
+		"translation": "Dash"
+	},
+	{
+		"offset": 56519,
+		"max_len": 4,
+		"original": "Stop",
+		"translation": "Stop"
+	},
+	{
+		"offset": 56524,
+		"max_len": 10,
+		"original": "Turn right",
+		"translation": "Turn right"
+	},
+	{
+		"offset": 56535,
+		"max_len": 9,
+		"original": "Turn left",
+		"translation": "Turn left"
+	},
+	{
+		"offset": 56545,
+		"max_len": 16,
+		"original": "Damage (unarmed)",
+		"translation": "Damage (unarmed)"
+	},
+	{
+		"offset": 56562,
+		"max_len": 18,
+		"original": "Sitting in a chair",
+		"translation": "Sitting in a chair"
+	},
+	{
+		"offset": 56581,
+		"max_len": 30,
+		"original": "Sitting in a chair (with desk)",
+		"translation": "Sitting in a chair (with desk)"
+	},
+	{
+		"offset": 56612,
+		"max_len": 4,
+		"original": "Fall",
+		"translation": "Fall"
+	},
+	{
+		"offset": 56617,
+		"max_len": 21,
+		"original": "Turn right 35 degrees",
+		"translation": "Turn right 35 degrees"
+	},
+	{
+		"offset": 56639,
+		"max_len": 20,
+		"original": "Turn left 35 degrees",
+		"translation": "Turn left 35 degrees"
+	},
+	{
+		"offset": 56660,
+		"max_len": 22,
+		"original": "Turn right 140 degrees",
+		"translation": "Turn right 140 degrees"
+	},
+	{
+		"offset": 56683,
+		"max_len": 21,
+		"original": "Turn left 140 degrees",
+		"translation": "Turn left 140 degrees"
+	},
+	{
+		"offset": 56705,
+		"max_len": 15,
+		"original": "Camera: Leaning",
+		"translation": "Camera: Leaning"
+	},
+	{
+		"offset": 56721,
+		"max_len": 14,
+		"original": "Camera: Normal",
+		"translation": "Camera: Normal"
+	},
+	{
+		"offset": 56736,
+		"max_len": 6,
+		"original": "Return",
+		"translation": "Return"
+	},
+	{
+		"offset": 56743,
+		"max_len": 12,
+		"original": "Center_Point",
+		"translation": "Center_Point"
+	},
+	{
+		"offset": 56756,
+		"max_len": 15,
+		"original": "AniDetachWeapon",
+		"translation": "AniDetachWeapon"
+	},
+	{
+		"offset": 56772,
+		"max_len": 13,
+		"original": "AniEvWait2End",
+		"translation": "AniEvWait2End"
+	},
+	{
+		"offset": 56786,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 56797,
+		"max_len": 9,
+		"original": "AniEvWalk",
+		"translation": "AniEvWalk"
+	},
+	{
+		"offset": 56807,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 56816,
+		"max_len": 8,
+		"original": "AniEvRun",
+		"translation": "AniEvRun"
+	},
+	{
+		"offset": 56825,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 56834,
+		"max_len": 9,
+		"original": "AniEvDash",
+		"translation": "AniEvDash"
+	},
+	{
+		"offset": 56844,
+		"max_len": 8,
+		"original": "MoveLoop",
+		"translation": "MoveLoop"
+	},
+	{
+		"offset": 56853,
+		"max_len": 10,
+		"original": "AniStopRun",
+		"translation": "AniStopRun"
+	},
+	{
+		"offset": 56864,
+		"max_len": 9,
+		"original": "AniDamage",
+		"translation": "AniDamage"
+	},
+	{
+		"offset": 56874,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 56885,
+		"max_len": 7,
+		"original": "AniFall",
+		"translation": "AniFall"
+	},
+	{
+		"offset": 56893,
+		"max_len": 8,
+		"original": "landWait",
+		"translation": "landWait"
+	},
+	{
+		"offset": 57909,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 57925,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 57941,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 57957,
+		"max_len": 15,
+		"original": "a0103.TK_Front2",
+		"translation": "a0103.TK_Front2"
+	},
+	{
+		"offset": 57982,
+		"max_len": 7,
+		"original": "PutChrs",
+		"translation": "PutChrs"
+	},
+	{
+		"offset": 58009,
+		"max_len": 23,
+		"original": "Whole Body Confirmation",
+		"translation": "Whole Body Confirmation"
+	},
+	{
+		"offset": 58036,
+		"max_len": 22,
+		"original": "left shoulder rotation",
+		"translation": "left shoulder rotation"
+	},
+	{
+		"offset": 58059,
+		"max_len": 32,
+		"original": "Neck → arms → waist → legs",
+		"translation": "Neck → arms → waist → legs"
+	},
+	{
+		"offset": 58092,
+		"max_len": 6,
+		"original": "Cancel",
+		"translation": "Cancel"
+	},
+	{
+		"offset": 58099,
+		"max_len": 15,
+		"original": "AniWeightCheck2",
+		"translation": "AniWeightCheck2"
+	},
+	{
+		"offset": 58115,
+		"max_len": 15,
+		"original": "AniWeightCheck2",
+		"translation": "AniWeightCheck2"
+	},
+	{
+		"offset": 58131,
+		"max_len": 15,
+		"original": "AniWeightCheck3",
+		"translation": "AniWeightCheck3"
+	},
+	{
+		"offset": 58147,
+		"max_len": 15,
+		"original": "AniWeightCheck3",
+		"translation": "AniWeightCheck3"
+	},
+	{
+		"offset": 58163,
+		"max_len": 15,
+		"original": "AniWeightCheck4",
+		"translation": "AniWeightCheck4"
+	},
+	{
+		"offset": 58179,
+		"max_len": 15,
+		"original": "AniWeightCheck4",
+		"translation": "AniWeightCheck4"
+	},
+	{
+		"offset": 58195,
+		"max_len": 15,
+		"original": "AniWeightCheck6",
+		"translation": "AniWeightCheck6"
+	},
+	{
+		"offset": 58211,
+		"max_len": 15,
+		"original": "AniWeightCheck6",
+		"translation": "AniWeightCheck6"
+	},
+	{
+		"offset": 58227,
+		"max_len": 23,
+		"original": "Whole Body Confirmation",
+		"translation": "Whole Body Confirmation"
+	},
+	{
+		"offset": 58254,
+		"max_len": 22,
+		"original": "left shoulder rotation",
+		"translation": "left shoulder rotation"
+	},
+	{
+		"offset": 58277,
+		"max_len": 32,
+		"original": "Neck → arms → waist → legs",
+		"translation": "Neck → arms → waist → legs"
+	},
+	{
+		"offset": 58310,
+		"max_len": 6,
+		"original": "Cancel",
+		"translation": "Cancel"
+	},
+	{
+		"offset": 58317,
+		"max_len": 15,
+		"original": "AniWeightCheck2",
+		"translation": "AniWeightCheck2"
+	},
+	{
+		"offset": 58333,
+		"max_len": 15,
+		"original": "AniWeightCheck2",
+		"translation": "AniWeightCheck2"
+	},
+	{
+		"offset": 58349,
+		"max_len": 15,
+		"original": "AniWeightCheck3",
+		"translation": "AniWeightCheck3"
+	},
+	{
+		"offset": 58365,
+		"max_len": 15,
+		"original": "AniWeightCheck3",
+		"translation": "AniWeightCheck3"
+	},
+	{
+		"offset": 58381,
+		"max_len": 15,
+		"original": "AniWeightCheck4",
+		"translation": "AniWeightCheck4"
+	},
+	{
+		"offset": 58397,
+		"max_len": 15,
+		"original": "AniWeightCheck4",
+		"translation": "AniWeightCheck4"
+	},
+	{
+		"offset": 58413,
+		"max_len": 15,
+		"original": "AniWeightCheck6",
+		"translation": "AniWeightCheck6"
+	},
+	{
+		"offset": 58429,
+		"max_len": 15,
+		"original": "AniWeightCheck6",
+		"translation": "AniWeightCheck6"
+	},
+	{
+		"offset": 58445,
+		"max_len": 10,
+		"original": "Head_Point",
+		"translation": "Head_Point"
+	},
+	{
+		"offset": 58456,
+		"max_len": 19,
+		"original": "standard expression",
+		"translation": "standard expression"
+	},
+	{
+		"offset": 58476,
+		"max_len": 75,
+		"original": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+		"translation": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)"
+	},
+	{
+		"offset": 58582,
+		"max_len": 9,
+		"original": "wry smile",
+		"translation": "wry smile"
+	},
+	{
+		"offset": 58605,
+		"max_len": 6,
+		"original": "Cancel",
+		"translation": "Cancel"
+	},
+	{
+		"offset": 58612,
+		"max_len": 13,
+		"original": "<#E_0#M_0><K>",
+		"translation": "<#E_0#M_0><K>"
+	},
+	{
+		"offset": 58626,
+		"max_len": 14,
+		"original": "<#E_0#M_0><KR>",
+		"translation": "<#E_0#M_0><KR>"
+	},
+	{
+		"offset": 58641,
+		"max_len": 13,
+		"original": "<#E_2#M_2><K>",
+		"translation": "<#E_2#M_2><K>"
+	},
+	{
+		"offset": 58655,
+		"max_len": 14,
+		"original": "<#E_2#M_2><KR>",
+		"translation": "<#E_2#M_2><KR>"
+	},
+	{
+		"offset": 58670,
+		"max_len": 14,
+		"original": "<#E[5]#M_4><K>",
+		"translation": "<#E[5]#M_4><K>"
+	},
+	{
+		"offset": 58685,
+		"max_len": 15,
+		"original": "<#E[5]#M_4><KR>",
+		"translation": "<#E[5]#M_4><KR>"
+	},
+	{
+		"offset": 58701,
+		"max_len": 13,
+		"original": "<#E_6#M_6><K>",
+		"translation": "<#E_6#M_6><K>"
+	},
+	{
+		"offset": 58715,
+		"max_len": 14,
+		"original": "<#E_6#M_6><KR>",
+		"translation": "<#E_6#M_6><KR>"
+	},
+	{
+		"offset": 58730,
+		"max_len": 13,
+		"original": "<#E_E#M_8><K>",
+		"translation": "<#E_E#M_8><K>"
+	},
+	{
+		"offset": 58744,
+		"max_len": 14,
+		"original": "<#E_E#M_8><KR>",
+		"translation": "<#E_E#M_8><KR>"
+	},
+	{
+		"offset": 58759,
+		"max_len": 13,
+		"original": "<#E_4#M_A><K>",
+		"translation": "<#E_4#M_A><K>"
+	},
+	{
+		"offset": 58773,
+		"max_len": 14,
+		"original": "<#E_4#M_A><KR>",
+		"translation": "<#E_4#M_A><KR>"
+	},
+	{
+		"offset": 58788,
+		"max_len": 14,
+		"original": "<#E[G]#M_C><K>",
+		"translation": "<#E[G]#M_C><K>"
+	},
+	{
+		"offset": 58803,
+		"max_len": 15,
+		"original": "<#E[G]#M_C><KR>",
+		"translation": "<#E[G]#M_C><KR>"
+	},
+	{
+		"offset": 58819,
+		"max_len": 14,
+		"original": "<#E[I]#M_E><K>",
+		"translation": "<#E[I]#M_E><K>"
+	},
+	{
+		"offset": 58834,
+		"max_len": 15,
+		"original": "<#E[I]#M_E><KR>",
+		"translation": "<#E[I]#M_E><KR>"
+	},
+	{
+		"offset": 58850,
+		"max_len": 14,
+		"original": "<#E[9]#M_G><K>",
+		"translation": "<#E[9]#M_G><K>"
+	},
+	{
+		"offset": 58865,
+		"max_len": 15,
+		"original": "<#E[9]#M_G><KR>",
+		"translation": "<#E[9]#M_G><KR>"
+	},
+	{
+		"offset": 58881,
+		"max_len": 10,
+		"original": "Head_Point",
+		"translation": "Head_Point"
+	},
+	{
+		"offset": 58892,
+		"max_len": 19,
+		"original": "standard expression",
+		"translation": "standard expression"
+	},
+	{
+		"offset": 58912,
+		"max_len": 75,
+		"original": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+		"translation": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)"
+	},
+	{
+		"offset": 59018,
+		"max_len": 9,
+		"original": "wry smile",
+		"translation": "wry smile"
+	},
+	{
+		"offset": 59041,
+		"max_len": 6,
+		"original": "Cancel",
+		"translation": "Cancel"
+	},
+	{
+		"offset": 59048,
+		"max_len": 13,
+		"original": "<#E_0#M_0><K>",
+		"translation": "<#E_0#M_0><K>"
+	},
+	{
+		"offset": 59062,
+		"max_len": 14,
+		"original": "<#E_0#M_0><KR>",
+		"translation": "<#E_0#M_0><KR>"
+	},
+	{
+		"offset": 59077,
+		"max_len": 13,
+		"original": "<#E_2#M_2><K>",
+		"translation": "<#E_2#M_2><K>"
+	},
+	{
+		"offset": 59091,
+		"max_len": 14,
+		"original": "<#E_2#M_2><KR>",
+		"translation": "<#E_2#M_2><KR>"
+	},
+	{
+		"offset": 59106,
+		"max_len": 14,
+		"original": "<#E[5]#M_4><K>",
+		"translation": "<#E[5]#M_4><K>"
+	},
+	{
+		"offset": 59121,
+		"max_len": 15,
+		"original": "<#E[5]#M_4><KR>",
+		"translation": "<#E[5]#M_4><KR>"
+	},
+	{
+		"offset": 59137,
+		"max_len": 13,
+		"original": "<#E_6#M_6><K>",
+		"translation": "<#E_6#M_6><K>"
+	},
+	{
+		"offset": 59151,
+		"max_len": 14,
+		"original": "<#E_6#M_6><KR>",
+		"translation": "<#E_6#M_6><KR>"
+	},
+	{
+		"offset": 59166,
+		"max_len": 13,
+		"original": "<#E_E#M_8><K>",
+		"translation": "<#E_E#M_8><K>"
+	},
+	{
+		"offset": 59180,
+		"max_len": 14,
+		"original": "<#E_E#M_8><KR>",
+		"translation": "<#E_E#M_8><KR>"
+	},
+	{
+		"offset": 59195,
+		"max_len": 13,
+		"original": "<#E_4#M_A><K>",
+		"translation": "<#E_4#M_A><K>"
+	},
+	{
+		"offset": 59209,
+		"max_len": 14,
+		"original": "<#E_4#M_A><KR>",
+		"translation": "<#E_4#M_A><KR>"
+	},
+	{
+		"offset": 59224,
+		"max_len": 14,
+		"original": "<#E[G]#M_C><K>",
+		"translation": "<#E[G]#M_C><K>"
+	},
+	{
+		"offset": 59239,
+		"max_len": 15,
+		"original": "<#E[G]#M_C><KR>",
+		"translation": "<#E[G]#M_C><KR>"
+	},
+	{
+		"offset": 59255,
+		"max_len": 14,
+		"original": "<#E[I]#M_E><K>",
+		"translation": "<#E[I]#M_E><K>"
+	},
+	{
+		"offset": 59270,
+		"max_len": 15,
+		"original": "<#E[I]#M_E><KR>",
+		"translation": "<#E[I]#M_E><KR>"
+	},
+	{
+		"offset": 59286,
+		"max_len": 14,
+		"original": "<#E[9]#M_G><K>",
+		"translation": "<#E[9]#M_G><K>"
+	},
+	{
+		"offset": 59301,
+		"max_len": 15,
+		"original": "<#E[9]#M_G><KR>",
+		"translation": "<#E[9]#M_G><KR>"
+	},
+	{
+		"offset": 59373,
+		"max_len": 24,
+		"original": "Lip Synchronization Test",
+		"translation": "Lip Synchronization Test"
+	},
+	{
+		"offset": 59398,
+		"max_len": 23,
+		"original": "Motion test (no weapon)",
+		"translation": "Motion test (no weapon)"
+	},
+	{
+		"offset": 59422,
+		"max_len": 25,
+		"original": "Motion test (with weapon)",
+		"translation": "Motion test (with weapon)"
+	},
+	{
+		"offset": 59448,
+		"max_len": 29,
+		"original": "Attach local axis for testing",
+		"translation": "Attach local axis for testing"
+	},
+	{
+		"offset": 59478,
+		"max_len": 17,
+		"original": "Skin Check Motion",
+		"translation": "Skin Check Motion"
+	},
+	{
+		"offset": 59496,
+		"max_len": 27,
+		"original": "Movement OFF in motion test",
+		"translation": "Movement OFF in motion test"
+	},
+	{
+		"offset": 59524,
+		"max_len": 22,
+		"original": "Move ON in motion test",
+		"translation": "Move ON in motion test"
+	},
+	{
+		"offset": 59547,
+		"max_len": 13,
+		"original": "AniAttachAxis",
+		"translation": "AniAttachAxis"
+	},
+	{
+		"offset": 59561,
+		"max_len": 18,
+		"original": "AniBtlKnockDownEnd",
+		"translation": "AniBtlKnockDownEnd"
+	},
+	{
+		"offset": 59580,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 59591,
+		"max_len": 7,
+		"original": "AniLand",
+		"translation": "AniLand"
+	},
+	{
+		"offset": 59600,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 59610,
+		"max_len": 14,
+		"original": "a0103.TK_Front",
+		"translation": "a0103.TK_Front"
+	},
+	{
+		"offset": 59626,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 59636,
+		"max_len": 14,
+		"original": "a0103.TK_Front",
+		"translation": "a0103.TK_Front"
+	},
+	{
+		"offset": 59662,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 59672,
+		"max_len": 14,
+		"original": "a0103.TK_Front",
+		"translation": "a0103.TK_Front"
+	},
+	{
+		"offset": 59698,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 59708,
+		"max_len": 14,
+		"original": "a0103.TK_Front",
+		"translation": "a0103.TK_Front"
+	},
+	{
+		"offset": 59723,
+		"max_len": 6,
+		"original": "chrNum",
+		"translation": "chrNum"
+	},
+	{
+		"offset": 59730,
+		"max_len": 4,
+		"original": "chrX",
+		"translation": "chrX"
+	},
+	{
+		"offset": 59735,
+		"max_len": 4,
+		"original": "chrZ",
+		"translation": "chrZ"
+	},
+	{
+		"offset": 59740,
+		"max_len": 9,
+		"original": "standardX",
+		"translation": "standardX"
+	},
+	{
+		"offset": 59750,
+		"max_len": 9,
+		"original": "standardZ",
+		"translation": "standardZ"
+	},
+	{
+		"offset": 59760,
+		"max_len": 11,
+		"original": "lastMenuSel",
+		"translation": "lastMenuSel"
+	},
+	{
+		"offset": 59772,
+		"max_len": 10,
+		"original": "lastMotSel",
+		"translation": "lastMotSel"
+	},
+	{
+		"offset": 59783,
+		"max_len": 13,
+		"original": "lastBtlMotSel",
+		"translation": "lastBtlMotSel"
+	},
+	{
+		"offset": 59797,
+		"max_len": 10,
+		"original": "moveOnFlag",
+		"translation": "moveOnFlag"
+	}
+]

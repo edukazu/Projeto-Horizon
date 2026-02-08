@@ -1,0 +1,4274 @@
+[
+	{
+		"offset": 17208,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 17240,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 17808,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 18424,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 18456,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 18776,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 18840,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 18896,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 18928,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 19016,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 19040,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 19120,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 19272,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 20208,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 21200,
+		"max_len": 4,
+		"original": "xaՐ",
+		"translation": "xaՐ"
+	},
+	{
+		"offset": 22680,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 22960,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 23312,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 24336,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 24704,
+		"max_len": 4,
+		"original": "\ngӐ",
+		"translation": "\ngӐ"
+	},
+	{
+		"offset": 25872,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 26136,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 26240,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 33208,
+		"max_len": 4,
+		"original": "\r%ҁ",
+		"translation": "\r%ҁ"
+	},
+	{
+		"offset": 37560,
+		"max_len": 4,
+		"original": "\r%Ȓ",
+		"translation": "\r%Ȓ"
+	},
+	{
+		"offset": 58944,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 58952,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 58971,
+		"max_len": 14,
+		"original": "OnTalkBeginCam",
+		"translation": "OnTalkBeginCam"
+	},
+	{
+		"offset": 58993,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 59013,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 59030,
+		"max_len": 11,
+		"original": "SetTalkFlag",
+		"translation": "SetTalkFlag"
+	},
+	{
+		"offset": 59049,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 59069,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 59088,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 59107,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 59130,
+		"max_len": 11,
+		"original": "OnEventNext",
+		"translation": "OnEventNext"
+	},
+	{
+		"offset": 59216,
+		"max_len": 9,
+		"original": "door.Open",
+		"translation": "door.Open"
+	},
+	{
+		"offset": 59240,
+		"max_len": 10,
+		"original": "door.Close",
+		"translation": "door.Close"
+	},
+	{
+		"offset": 59251,
+		"max_len": 66,
+		"original": "パーティ離脱判定が設定されていないキャラです",
+		"translation": "パーティ離脱判定が設定されていないキャラです"
+	},
+	{
+		"offset": 59337,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 59367,
+		"max_len": 8,
+		"original": "gente...",
+		"translation": "gente..."
+	},
+	{
+		"offset": 59376,
+		"max_len": 42,
+		"original": "Ufa. Não esperava ter que cuidar de tanta",
+		"translation": "Ufa. Não esperava ter que cuidar de tanta"
+	},
+	{
+		"offset": 59419,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 59434,
+		"max_len": 44,
+		"original": "fortes pelo lugar. Ou pelo seu povo, aliás.",
+		"translation": "fortes pelo lugar. Ou pelo seu povo, aliás."
+	},
+	{
+		"offset": 59479,
+		"max_len": 57,
+		"original": "pela primeira vez, não posso dizer que tinha sentimentos",
+		"translation": "pela primeira vez, não posso dizer que tinha sentimentos"
+	},
+	{
+		"offset": 59537,
+		"max_len": 51,
+		"original": "Sinceramente, quando vim para o Distrito Blacklight",
+		"translation": "Sinceramente, quando vim para o Distrito Blacklight"
+	},
+	{
+		"offset": 59589,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 59604,
+		"max_len": 38,
+		"original": "que vagabundos sobrevivem neste mundo.",
+		"translation": "que vagabundos sobrevivem neste mundo."
+	},
+	{
+		"offset": 59643,
+		"max_len": 58,
+		"original": "...Afinal, não criar laços, não ter dívidas—é assim",
+		"translation": "...Afinal, não criar laços, não ter dívidas—é assim"
+	},
+	{
+		"offset": 59702,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 59717,
+		"max_len": 37,
+		"original": "certamente não seja ruim, também...",
+		"translation": "certamente não seja ruim, também..."
+	},
+	{
+		"offset": 59755,
+		"max_len": 54,
+		"original": "Embora a Isabelle oferecendo me dar uma parte do lucro",
+		"translation": "Embora a Isabelle oferecendo me dar uma parte do lucro"
+	},
+	{
+		"offset": 59810,
+		"max_len": 56,
+		"original": "Mas acho que as coisas estão um pouco diferentes agora.",
+		"translation": "Mas acho que as coisas estão um pouco diferentes agora."
+	},
+	{
+		"offset": 59867,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 59882,
+		"max_len": 30,
+		"original": "à Soluções Arkride também.",
+		"translation": "à Soluções Arkride também."
+	},
+	{
+		"offset": 59913,
+		"max_len": 52,
+		"original": "talvez esteja disposta a oferecer primeiros socorros",
+		"translation": "talvez esteja disposta a oferecer primeiros socorros"
+	},
+	{
+		"offset": 59966,
+		"max_len": 53,
+		"original": "Falando nisso—comprem algumas das minhas ervas e eu",
+		"translation": "Falando nisso—comprem algumas das minhas ervas e eu"
+	},
+	{
+		"offset": 60020,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 60035,
+		"max_len": 41,
+		"original": "e vou garantir que eu cumpra o combinado.",
+		"translation": "e vou garantir que eu cumpra o combinado."
+	},
+	{
+		"offset": 60077,
+		"max_len": 57,
+		"original": "confiou em mim o bastante pra pedir ajuda com os feridos,",
+		"translation": "confiou em mim o bastante pra pedir ajuda com os feridos,"
+	},
+	{
+		"offset": 60135,
+		"max_len": 56,
+		"original": "Não precisam se preocupar com as coisas aqui. O chefão",
+		"translation": "Não precisam se preocupar com as coisas aqui. O chefão"
+	},
+	{
+		"offset": 60192,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 60207,
+		"max_len": 31,
+		"original": "estiverem interessados, beleza?",
+		"translation": "estiverem interessados, beleza?"
+	},
+	{
+		"offset": 60239,
+		"max_len": 52,
+		"original": "primeiros socorros mais especializados. Me avisem se",
+		"translation": "primeiros socorros mais especializados. Me avisem se"
+	},
+	{
+		"offset": 60292,
+		"max_len": 58,
+		"original": "A Isabelle até me deu umas dicas rápidas de como aplicar",
+		"translation": "A Isabelle até me deu umas dicas rápidas de como aplicar"
+	},
+	{
+		"offset": 60351,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 60366,
+		"max_len": 22,
+		"original": "sair dessa com vida...",
+		"translation": "sair dessa com vida..."
+	},
+	{
+		"offset": 60389,
+		"max_len": 41,
+		"original": "Sem eles, não sei se eu teria conseguido",
+		"translation": "Sem eles, não sei se eu teria conseguido"
+	},
+	{
+		"offset": 60431,
+		"max_len": 43,
+		"original": "O pessoal aqui me ajudou a escapar da luta.",
+		"translation": "O pessoal aqui me ajudou a escapar da luta."
+	},
+	{
+		"offset": 60475,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 60490,
+		"max_len": 27,
+		"original": "lava a outra, sabe como é?",
+		"translation": "lava a outra, sabe como é?"
+	},
+	{
+		"offset": 60518,
+		"max_len": 53,
+		"original": "a dor deles—mesmo que só temporariamente. Uma mão",
+		"translation": "a dor deles—mesmo que só temporariamente. Uma mão"
+	},
+	{
+		"offset": 60572,
+		"max_len": 51,
+		"original": "É por isso que tô fazendo o possível pra aliviar",
+		"translation": "É por isso que tô fazendo o possível pra aliviar"
+	},
+	{
+		"offset": 60624,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 60639,
+		"max_len": 18,
+		"original": "no fim das contas.",
+		"translation": "no fim das contas."
+	},
+	{
+		"offset": 60658,
+		"max_len": 58,
+		"original": "Acho que foi uma boa ideia começar a estocar minhas ervas",
+		"translation": "Acho que foi uma boa ideia começar a estocar minhas ervas"
+	},
+	{
+		"offset": 60717,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 60732,
+		"max_len": 23,
+		"original": "batendo bem da cabeça.",
+		"translation": "batendo bem da cabeça."
+	},
+	{
+		"offset": 60756,
+		"max_len": 56,
+		"original": "...Tomem cuidado por aí, pessoal. Aquela gente não tá",
+		"translation": "...Tomem cuidado por aí, pessoal. Aquela gente não tá"
+	},
+	{
+		"offset": 60813,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 60828,
+		"max_len": 20,
+		"original": "ferida AINDA dói...",
+		"translation": "ferida AINDA dói..."
+	},
+	{
+		"offset": 60849,
+		"max_len": 38,
+		"original": "<k>Maldita mulher... Meses depois, e a",
+		"translation": "<k>Maldita mulher... Meses depois, e a"
+	},
+	{
+		"offset": 60888,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 60904,
+		"max_len": 52,
+		"original": "Tem certeza que tô liberado pra Ultra Luta amanhã?",
+		"translation": "Tem certeza que tô liberado pra Ultra Luta amanhã?"
+	},
+	{
+		"offset": 60957,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 60972,
+		"max_len": 45,
+		"original": "<k>Sei lá. Mas o machucado parece estar bom.",
+		"translation": "<k>Sei lá. Mas o machucado parece estar bom."
+	},
+	{
+		"offset": 61018,
+		"max_len": 15,
+		"original": "<#E[1]#M_A#B_0>",
+		"translation": "<#E[1]#M_A#B_0>"
+	},
+	{
+		"offset": 61034,
+		"max_len": 19,
+		"original": "pra quê, Doutora?!",
+		"translation": "pra quê, Doutora?!"
+	},
+	{
+		"offset": 61054,
+		"max_len": 55,
+		"original": "<k>É só isso que tem a dizer?! Diabos, tô te pagando",
+		"translation": "<k>É só isso que tem a dizer?! Diabos, tô te pagando"
+	},
+	{
+		"offset": 61110,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 61125,
+		"max_len": 20,
+		"original": "Distrito Blacklight.",
+		"translation": "Distrito Blacklight."
+	},
+	{
+		"offset": 61146,
+		"max_len": 38,
+		"original": "Fui esfaqueado um tempo atrás aqui no",
+		"translation": "Fui esfaqueado um tempo atrás aqui no"
+	},
+	{
+		"offset": 61185,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 61200,
+		"max_len": 23,
+		"original": "que dói pra caramba...",
+		"translation": "que dói pra caramba..."
+	},
+	{
+		"offset": 61224,
+		"max_len": 50,
+		"original": "A Doutora diz que tá curado, mas cara... tem dias",
+		"translation": "A Doutora diz que tá curado, mas cara... tem dias"
+	},
+	{
+		"offset": 61275,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 61290,
+		"max_len": 37,
+		"original": "Luta, tenho que estar em plena forma.",
+		"translation": "Luta, tenho que estar em plena forma."
+	},
+	{
+		"offset": 61328,
+		"max_len": 54,
+		"original": "de parecer um fracote lá fora. Se vou entrar na Ultra",
+		"translation": "de parecer um fracote lá fora. Se vou entrar na Ultra"
+	},
+	{
+		"offset": 61383,
+		"max_len": 58,
+		"original": "Mas eu sou o campeão da arena—não posso me dar ao luxo",
+		"translation": "Mas eu sou o campeão da arena—não posso me dar ao luxo"
+	},
+	{
+		"offset": 61442,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 61457,
+		"max_len": 26,
+		"original": "drinques de vez em quando.",
+		"translation": "drinques de vez em quando."
+	},
+	{
+		"offset": 61484,
+		"max_len": 53,
+		"original": "Sabe, o chefão e eu na verdade gostamos de tomar uns",
+		"translation": "Sabe, o chefão e eu na verdade gostamos de tomar uns"
+	},
+	{
+		"offset": 61538,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 61553,
+		"max_len": 25,
+		"original": "Rapaz, e como eles bebem.",
+		"translation": "Rapaz, e como eles bebem."
+	},
+	{
+		"offset": 61579,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 61594,
+		"max_len": 53,
+		"original": "<k>Tá tentando dar uma dica pra gente ou algo assim?",
+		"translation": "<k>Tá tentando dar uma dica pra gente ou algo assim?"
+	},
+	{
+		"offset": 61648,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 61663,
+		"max_len": 22,
+		"original": "se estiverem curiosos.",
+		"translation": "se estiverem curiosos."
+	},
+	{
+		"offset": 61686,
+		"max_len": 60,
+		"original": "Só jogando conversa fora, só isso. Mas também é fumante,",
+		"translation": "Só jogando conversa fora, só isso. Mas também é fumante,"
+	},
+	{
+		"offset": 61747,
+		"max_len": 15,
+		"original": "<#E[1]#M_A#B_0>",
+		"translation": "<#E[1]#M_A#B_0>"
+	},
+	{
+		"offset": 61763,
+		"max_len": 58,
+		"original": "<k>(Ela com certeza tá provocando a gente. Mas talvez...)",
+		"translation": "<k>(Ela com certeza tá provocando a gente. Mas talvez...)"
+	},
+	{
+		"offset": 61822,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 61837,
+		"max_len": 40,
+		"original": "Calvard tá dando uma conferência hoje.",
+		"translation": "Calvard tá dando uma conferência hoje."
+	},
+	{
+		"offset": 61878,
+		"max_len": 53,
+		"original": "Falando da minha juventude, a Associação Médica de",
+		"translation": "Falando da minha juventude, a Associação Médica de"
+	},
+	{
+		"offset": 61932,
+		"max_len": 15,
+		"original": "<#E_0#M_A#B[7]>",
+		"translation": "<#E_0#M_A#B[7]>"
+	},
+	{
+		"offset": 61948,
+		"max_len": 27,
+		"original": "aí já é outra história.",
+		"translation": "aí já é outra história."
+	},
+	{
+		"offset": 61976,
+		"max_len": 57,
+		"original": "Agora, se vamos ter chance de botar o papo em dia depois,",
+		"translation": "Agora, se vamos ter chance de botar o papo em dia depois,"
+	},
+	{
+		"offset": 62034,
+		"max_len": 35,
+		"original": "Um velho amigo meu deve participar.",
+		"translation": "Um velho amigo meu deve participar."
+	},
+	{
+		"offset": 62070,
+		"max_len": 15,
+		"original": "<#E_0#M_A#B[0]>",
+		"translation": "<#E_0#M_A#B[0]>"
+	},
+	{
+		"offset": 62086,
+		"max_len": 41,
+		"original": "eu dê um pulo lá só pra encher o saco.",
+		"translation": "eu dê um pulo lá só pra encher o saco."
+	},
+	{
+		"offset": 62128,
+		"max_len": 56,
+		"original": "Deve ser duro trabalhar num hospital tão grande. Talvez",
+		"translation": "Deve ser duro trabalhar num hospital tão grande. Talvez"
+	},
+	{
+		"offset": 62185,
+		"max_len": 16,
+		"original": "<#E[1]#M_A#B[0]>",
+		"translation": "<#E[1]#M_A#B[0]>"
+	},
+	{
+		"offset": 62222,
+		"max_len": 16,
+		"original": "AniCampWait2Loop",
+		"translation": "AniCampWait2Loop"
+	},
+	{
+		"offset": 62239,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 62250,
+		"max_len": 16,
+		"original": "AniEvSianSitLoop",
+		"translation": "AniEvSianSitLoop"
+	},
+	{
+		"offset": 62273,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 62288,
+		"max_len": 46,
+		"original": "sem saber exatamente o que tá rolando, ehh...",
+		"translation": "sem saber exatamente o que tá rolando, ehh..."
+	},
+	{
+		"offset": 62335,
+		"max_len": 51,
+		"original": "Parece que daria pra tirar uma boa grana disso, mas",
+		"translation": "Parece que daria pra tirar uma boa grana disso, mas"
+	},
+	{
+		"offset": 62387,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 62403,
+		"max_len": 11,
+		"original": "AniEvTeburi",
+		"translation": "AniEvTeburi"
+	},
+	{
+		"offset": 62415,
+		"max_len": 48,
+		"original": "<K>E aí, Isabelle. Alguma coisa te incomodando?",
+		"translation": "<K>E aí, Isabelle. Alguma coisa te incomodando?"
+	},
+	{
+		"offset": 62464,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 62479,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 62492,
+		"max_len": 15,
+		"original": "AniEvSianSitEnd",
+		"translation": "AniEvSianSitEnd"
+	},
+	{
+		"offset": 62508,
+		"max_len": 26,
+		"original": "mencionou que você viria.",
+		"translation": "mencionou que você viria."
+	},
+	{
+		"offset": 62535,
+		"max_len": 43,
+		"original": "Ah, Arkride. Um passarinho chamado Bermotti",
+		"translation": "Ah, Arkride. Um passarinho chamado Bermotti"
+	},
+	{
+		"offset": 62579,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 62594,
+		"max_len": 51,
+		"original": "astronauta—finalmente se encontraram cara a cara?",
+		"translation": "astronauta—finalmente se encontraram cara a cara?"
+	},
+	{
+		"offset": 62646,
+		"max_len": 45,
+		"original": "Parece que você e a entregadora—ou melhor,",
+		"translation": "Parece que você e a entregadora—ou melhor,"
+	},
+	{
+		"offset": 62692,
+		"max_len": 43,
+		"original": "<#E[11111111111111111111111111110]#M_4#B_0>",
+		"translation": "<#E[11111111111111111111111111110]#M_4#B_0>"
+	},
+	{
+		"offset": 62736,
+		"max_len": 11,
+		"original": "nesse caso.",
+		"translation": "nesse caso."
+	},
+	{
+		"offset": 62748,
+		"max_len": 44,
+		"original": "<K>As notícias voam. Talvez rápido DEMAIS,",
+		"translation": "<K>As notícias voam. Talvez rápido DEMAIS,"
+	},
+	{
+		"offset": 62793,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 62808,
+		"max_len": 50,
+		"original": "época da faculdade de medicina. Mantemos contato.",
+		"translation": "época da faculdade de medicina. Mantemos contato."
+	},
+	{
+		"offset": 62859,
+		"max_len": 55,
+		"original": "<KR>O que posso dizer? O Bermotti é um velho colega da",
+		"translation": "<KR>O que posso dizer? O Bermotti é um velho colega da"
+	},
+	{
+		"offset": 62915,
+		"max_len": 14,
+		"original": "<#E_0#M_4#B_0>",
+		"translation": "<#E_0#M_4#B_0>"
+	},
+	{
+		"offset": 62930,
+		"max_len": 55,
+		"original": "se formou na Faculdade de Medicina de Remiferia, não?)",
+		"translation": "se formou na Faculdade de Medicina de Remiferia, não?)"
+	},
+	{
+		"offset": 62986,
+		"max_len": 50,
+		"original": "<KR>(Ah. Se não me engano, o Sr. Bermotti também",
+		"translation": "<KR>(Ah. Se não me engano, o Sr. Bermotti também"
+	},
+	{
+		"offset": 63037,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63052,
+		"max_len": 13,
+		"original": "de medicina.)",
+		"translation": "de medicina.)"
+	},
+	{
+		"offset": 63066,
+		"max_len": 36,
+		"original": "farmácia em vez de seguir o caminho",
+		"translation": "farmácia em vez de seguir o caminho"
+	},
+	{
+		"offset": 63103,
+		"max_len": 55,
+		"original": "<KR>(Isso mesmo. Embora ele tenha buscado um diploma em",
+		"translation": "<KR>(Isso mesmo. Embora ele tenha buscado um diploma em"
+	},
+	{
+		"offset": 63159,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 63174,
+		"max_len": 41,
+		"original": "acabaria vindo pra cá uma hora ou outra.",
+		"translation": "acabaria vindo pra cá uma hora ou outra."
+	},
+	{
+		"offset": 63216,
+		"max_len": 55,
+		"original": "<K>Aquele filho da mãe. Deve ter imaginado que a gente",
+		"translation": "<K>Aquele filho da mãe. Deve ter imaginado que a gente"
+	},
+	{
+		"offset": 63272,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 63287,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 63299,
+		"max_len": 51,
+		"original": "achando que tem algo errado no Distrito Blacklight.",
+		"translation": "achando que tem algo errado no Distrito Blacklight."
+	},
+	{
+		"offset": 63351,
+		"max_len": 60,
+		"original": "<K>Bom, de qualquer forma, imagino que não somos os únicos",
+		"translation": "<K>Bom, de qualquer forma, imagino que não somos os únicos"
+	},
+	{
+		"offset": 63412,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63427,
+		"max_len": 52,
+		"original": "perspectiva se limita ao que está na minha alçada.",
+		"translation": "perspectiva se limita ao que está na minha alçada."
+	},
+	{
+		"offset": 63480,
+		"max_len": 44,
+		"original": "<KR>Acertou. Embora eu deva avisar que minha",
+		"translation": "<KR>Acertou. Embora eu deva avisar que minha"
+	},
+	{
+		"offset": 63525,
+		"max_len": 15,
+		"original": "<#E[1]#M_A#B_0>",
+		"translation": "<#E[1]#M_A#B_0>"
+	},
+	{
+		"offset": 63541,
+		"max_len": 14,
+		"original": "para as lutas.",
+		"translation": "para as lutas."
+	},
+	{
+		"offset": 63556,
+		"max_len": 51,
+		"original": "número de competidores da arena chegando atrasados",
+		"translation": "número de competidores da arena chegando atrasados"
+	},
+	{
+		"offset": 63608,
+		"max_len": 42,
+		"original": "<KR>Nos últimos dias, houve um aumento no",
+		"translation": "<KR>Nos últimos dias, houve um aumento no"
+	},
+	{
+		"offset": 63651,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63666,
+		"max_len": 11,
+		"original": "'disputas'.",
+		"translation": "'disputas'."
+	},
+	{
+		"offset": 63678,
+		"max_len": 54,
+		"original": "nunca são claras, e isso tem causado muitas, digamos,",
+		"translation": "nunca são claras, e isso tem causado muitas, digamos,"
+	},
+	{
+		"offset": 63733,
+		"max_len": 41,
+		"original": "<KR>As desculpas deles para esses atrasos",
+		"translation": "<KR>As desculpas deles para esses atrasos"
+	},
+	{
+		"offset": 63775,
+		"max_len": 14,
+		"original": "<#E_A#M_A#B_0>",
+		"translation": "<#E_A#M_A#B_0>"
+	},
+	{
+		"offset": 63790,
+		"max_len": 19,
+		"original": "AniEvTeburiRyoteSit",
+		"translation": "AniEvTeburiRyoteSit"
+	},
+	{
+		"offset": 63810,
+		"max_len": 23,
+		"original": "encho o bolso de grana.",
+		"translation": "encho o bolso de grana."
+	},
+	{
+		"offset": 63834,
+		"max_len": 51,
+		"original": "Brigadas de rua e um monte de ferimentos é como eu",
+		"translation": "Brigadas de rua e um monte de ferimentos é como eu"
+	},
+	{
+		"offset": 63886,
+		"max_len": 49,
+		"original": "<KR>Mas não vai me ouvir reclamando disso, hein.",
+		"translation": "<KR>Mas não vai me ouvir reclamando disso, hein."
+	},
+	{
+		"offset": 63936,
+		"max_len": 15,
+		"original": "<#E[5]#M_4#B_0>",
+		"translation": "<#E[5]#M_4#B_0>"
+	},
+	{
+		"offset": 63952,
+		"max_len": 13,
+		"original": "AniEvSianFSit",
+		"translation": "AniEvSianFSit"
+	},
+	{
+		"offset": 63966,
+		"max_len": 38,
+		"original": "tendência é motivo de preocupação.",
+		"translation": "tendência é motivo de preocupação."
+	},
+	{
+		"offset": 64005,
+		"max_len": 51,
+		"original": "<KR>Dito isso, o fato de que isso está virando uma",
+		"translation": "<KR>Dito isso, o fato de que isso está virando uma"
+	},
+	{
+		"offset": 64057,
+		"max_len": 15,
+		"original": "<#E[9]#M_4#B_0>",
+		"translation": "<#E[9]#M_4#B_0>"
+	},
+	{
+		"offset": 64073,
+		"max_len": 17,
+		"original": "fogem do assunto.",
+		"translation": "fogem do assunto."
+	},
+	{
+		"offset": 64091,
+		"max_len": 45,
+		"original": "durante o tratamento, mas as respostas sempre",
+		"translation": "durante o tratamento, mas as respostas sempre"
+	},
+	{
+		"offset": 64137,
+		"max_len": 48,
+		"original": "<KR>Tentei sondar as causas dos atrasos com eles",
+		"translation": "<KR>Tentei sondar as causas dos atrasos com eles"
+	},
+	{
+		"offset": 64186,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 64201,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 64214,
+		"max_len": 45,
+		"original": "com certeza há uma razão por trás de tudo.",
+		"translation": "com certeza há uma razão por trás de tudo."
+	},
+	{
+		"offset": 64260,
+		"max_len": 54,
+		"original": "<KR>Se isso tem sido uma ocorrência frequente, então",
+		"translation": "<KR>Se isso tem sido uma ocorrência frequente, então"
+	},
+	{
+		"offset": 64315,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 64331,
+		"max_len": 16,
+		"original": "senhora, madame?",
+		"translation": "senhora, madame?"
+	},
+	{
+		"offset": 64348,
+		"max_len": 46,
+		"original": "<KR>Alguém tem investigado o assunto além da",
+		"translation": "<KR>Alguém tem investigado o assunto além da"
+	},
+	{
+		"offset": 64395,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 64410,
+		"max_len": 16,
+		"original": "AniEvSianFSitEnd",
+		"translation": "AniEvSianFSitEnd"
+	},
+	{
+		"offset": 64427,
+		"max_len": 23,
+		"original": "descobriram nada ainda.",
+		"translation": "descobriram nada ainda."
+	},
+	{
+		"offset": 64451,
+		"max_len": 45,
+		"original": "<KR>A administração da arena, sim, mas não",
+		"translation": "<KR>A administração da arena, sim, mas não"
+	},
+	{
+		"offset": 64497,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 64512,
+		"max_len": 14,
+		"original": "AniEvTemuneSit",
+		"translation": "AniEvTemuneSit"
+	},
+	{
+		"offset": 64527,
+		"max_len": 41,
+		"original": "Consigo pensar numa possibilidade óbvia.",
+		"translation": "Consigo pensar numa possibilidade óbvia."
+	},
+	{
+		"offset": 64569,
+		"max_len": 25,
+		"original": "<KR>Além deles... Hmm...",
+		"translation": "<KR>Além deles... Hmm..."
+	},
+	{
+		"offset": 64595,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 64611,
+		"max_len": 14,
+		"original": "AniEvTekosiEnd",
+		"translation": "AniEvTekosiEnd"
+	},
+	{
+		"offset": 64626,
+		"max_len": 31,
+		"original": "<K>O chefão, você quer dizer?",
+		"translation": "<K>O chefão, você quer dizer?"
+	},
+	{
+		"offset": 64658,
+		"max_len": 18,
+		"original": "<#E[3332]#M_2#B_0>",
+		"translation": "<#E[3332]#M_2#B_0>"
+	},
+	{
+		"offset": 64677,
+		"max_len": 32,
+		"original": "<KR>Lá vem esse nome de novo...",
+		"translation": "<KR>Lá vem esse nome de novo..."
+	},
+	{
+		"offset": 64710,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 64725,
+		"max_len": 17,
+		"original": "<KR>O quem agora?",
+		"translation": "<KR>O quem agora?"
+	},
+	{
+		"offset": 64743,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 64758,
+		"max_len": 14,
+		"original": "devem favores.",
+		"translation": "devem favores."
+	},
+	{
+		"offset": 64773,
+		"max_len": 47,
+		"original": "o mundo exterior—uma pessoa a quem todos aqui",
+		"translation": "o mundo exterior—uma pessoa a quem todos aqui"
+	},
+	{
+		"offset": 64821,
+		"max_len": 53,
+		"original": "<K>O manda-chuva do Distrito Blacklight e contato com",
+		"translation": "<K>O manda-chuva do Distrito Blacklight e contato com"
+	},
+	{
+		"offset": 64875,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 64891,
+		"max_len": 44,
+		"original": "realmente é ou como é, não saberia dizer.",
+		"translation": "realmente é ou como é, não saberia dizer."
+	},
+	{
+		"offset": 64936,
+		"max_len": 47,
+		"original": "<K>O pessoal chama de 'chefão', mas sobre quem",
+		"translation": "<K>O pessoal chama de 'chefão', mas sobre quem"
+	},
+	{
+		"offset": 64984,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 64999,
+		"max_len": 7,
+		"original": "boatos.",
+		"translation": "boatos."
+	},
+	{
+		"offset": 65007,
+		"max_len": 47,
+		"original": "<KR>Mesmo dentro da guilda, tudo que ouvi foram",
+		"translation": "<KR>Mesmo dentro da guilda, tudo que ouvi foram"
+	},
+	{
+		"offset": 65055,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 65071,
+		"max_len": 20,
+		"original": "Distrito Blacklight.",
+		"translation": "Distrito Blacklight."
+	},
+	{
+		"offset": 65092,
+		"max_len": 45,
+		"original": "desenvolvimento do que acabaria se tornando o",
+		"translation": "desenvolvimento do que acabaria se tornando o"
+	},
+	{
+		"offset": 65138,
+		"max_len": 42,
+		"original": "<KR>Dizem que teve um papel fundamental no",
+		"translation": "<KR>Dizem que teve um papel fundamental no"
+	},
+	{
+		"offset": 65181,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 65196,
+		"max_len": 17,
+		"original": "AniEvTemuneSitEnd",
+		"translation": "AniEvTemuneSitEnd"
+	},
+	{
+		"offset": 65214,
+		"max_len": 28,
+		"original": "Por que não estou surpresa?",
+		"translation": "Por que não estou surpresa?"
+	},
+	{
+		"offset": 65243,
+		"max_len": 54,
+		"original": "<KR>Então, você conhece a peça, hein, Arkride? Heh.",
+		"translation": "<KR>Então, você conhece a peça, hein, Arkride? Heh."
+	},
+	{
+		"offset": 65298,
+		"max_len": 14,
+		"original": "<#E_0#M_4#B_0>",
+		"translation": "<#E_0#M_4#B_0>"
+	},
+	{
+		"offset": 65313,
+		"max_len": 25,
+		"original": "isso neste exato momento.",
+		"translation": "isso neste exato momento."
+	},
+	{
+		"offset": 65339,
+		"max_len": 58,
+		"original": "<KR>Também não ficaria chocada se estivesse investigando",
+		"translation": "<KR>Também não ficaria chocada se estivesse investigando"
+	},
+	{
+		"offset": 65398,
+		"max_len": 15,
+		"original": "<#E[1]#M_4#B_0>",
+		"translation": "<#E[1]#M_4#B_0>"
+	},
+	{
+		"offset": 65414,
+		"max_len": 13,
+		"original": "pessoalmente.",
+		"translation": "pessoalmente."
+	},
+	{
+		"offset": 65428,
+		"max_len": 48,
+		"original": "<K>Só pra esclarecer, nunca encontrei o chefão",
+		"translation": "<K>Só pra esclarecer, nunca encontrei o chefão"
+	},
+	{
+		"offset": 65477,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 65492,
+		"max_len": 56,
+		"original": "pra trocar umas informações. Importa de fazer a ponte?",
+		"translation": "pra trocar umas informações. Importa de fazer a ponte?"
+	},
+	{
+		"offset": 65549,
+		"max_len": 57,
+		"original": "<K>Mas não me importaria de bater um papo, nem que fosse",
+		"translation": "<K>Mas não me importaria de bater um papo, nem que fosse"
+	},
+	{
+		"offset": 65607,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 65622,
+		"max_len": 14,
+		"original": "AniEvTeburiSit",
+		"translation": "AniEvTeburiSit"
+	},
+	{
+		"offset": 65637,
+		"max_len": 48,
+		"original": "<KR>Ah, qual é... Você sabe que não é assim.",
+		"translation": "<KR>Ah, qual é... Você sabe que não é assim."
+	},
+	{
+		"offset": 65686,
+		"max_len": 15,
+		"original": "<#E[9]#M_4#B_0>",
+		"translation": "<#E[9]#M_4#B_0>"
+	},
+	{
+		"offset": 65702,
+		"max_len": 35,
+		"original": "ou onde encontrá-lo assim do nada.",
+		"translation": "ou onde encontrá-lo assim do nada."
+	},
+	{
+		"offset": 65738,
+		"max_len": 54,
+		"original": "<KR>Não posso simplesmente te dizer quem é o chefão",
+		"translation": "<KR>Não posso simplesmente te dizer quem é o chefão"
+	},
+	{
+		"offset": 65793,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 65809,
+		"max_len": 32,
+		"original": "Distrito Blacklight, pelo menos.",
+		"translation": "Distrito Blacklight, pelo menos."
+	},
+	{
+		"offset": 65842,
+		"max_len": 42,
+		"original": "<KR>Não sem quebrar o código de honra do",
+		"translation": "<KR>Não sem quebrar o código de honra do"
+	},
+	{
+		"offset": 65885,
+		"max_len": 14,
+		"original": "<#E_A#M_4#B_0>",
+		"translation": "<#E_A#M_4#B_0>"
+	},
+	{
+		"offset": 65900,
+		"max_len": 46,
+		"original": "<K>Droga. Imaginei que não seria tão fácil.",
+		"translation": "<K>Droga. Imaginei que não seria tão fácil."
+	},
+	{
+		"offset": 65947,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 65963,
+		"max_len": 17,
+		"original": "valeu pela ajuda.",
+		"translation": "valeu pela ajuda."
+	},
+	{
+		"offset": 65981,
+		"max_len": 59,
+		"original": "<K>Bom, fazer o quê. Você nos deu algo pra pensar, então",
+		"translation": "<K>Bom, fazer o quê. Você nos deu algo pra pensar, então"
+	},
+	{
+		"offset": 66041,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 66056,
+		"max_len": 18,
+		"original": "<KR>Não foi nada.",
+		"translation": "<KR>Não foi nada."
+	},
+	{
+		"offset": 66075,
+		"max_len": 15,
+		"original": "<#E[5]#M_4#B_0>",
+		"translation": "<#E[5]#M_4#B_0>"
+	},
+	{
+		"offset": 66091,
+		"max_len": 57,
+		"original": "futuro, então considere isso um pequeno ato de caridade.",
+		"translation": "futuro, então considere isso um pequeno ato de caridade."
+	},
+	{
+		"offset": 66149,
+		"max_len": 51,
+		"original": "<KR>É bem provável que eu precise da sua ajuda no",
+		"translation": "<KR>É bem provável que eu precise da sua ajuda no"
+	},
+	{
+		"offset": 66201,
+		"max_len": 14,
+		"original": "<#E_2#M_4#B_0>",
+		"translation": "<#E_2#M_4#B_0>"
+	},
+	{
+		"offset": 66216,
+		"max_len": 54,
+		"original": "perfeitamente feliz em soltar a língua um pouco mais.",
+		"translation": "perfeitamente feliz em soltar a língua um pouco mais."
+	},
+	{
+		"offset": 66271,
+		"max_len": 54,
+		"original": "<KR>Claro, desembolse miras o suficiente, e eu ficaria",
+		"translation": "<KR>Claro, desembolse miras o suficiente, e eu ficaria"
+	},
+	{
+		"offset": 66326,
+		"max_len": 15,
+		"original": "<#E[3]#M_4#B_0>",
+		"translation": "<#E[3]#M_4#B_0>"
+	},
+	{
+		"offset": 66357,
+		"max_len": 12,
+		"original": "Joe Browning",
+		"translation": "Joe Browning"
+	},
+	{
+		"offset": 66370,
+		"max_len": 54,
+		"original": "<K>Ei, Doutora. Sobre aquele machucado do outro dia...",
+		"translation": "<K>Ei, Doutora. Sobre aquele machucado do outro dia..."
+	},
+	{
+		"offset": 66425,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 66441,
+		"max_len": 57,
+		"original": "<K>Bem, vamos deixar você voltar ao trabalho. Até mais.",
+		"translation": "<K>Bem, vamos deixar você voltar ao trabalho. Até mais."
+	},
+	{
+		"offset": 66499,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 66559,
+		"max_len": 16,
+		"original": "AniCampWait2Loop",
+		"translation": "AniCampWait2Loop"
+	},
+	{
+		"offset": 66576,
+		"max_len": 15,
+		"original": "AniDetachWeapon",
+		"translation": "AniDetachWeapon"
+	},
+	{
+		"offset": 66592,
+		"max_len": 17,
+		"original": "AniEvUdegumiFLoop",
+		"translation": "AniEvUdegumiFLoop"
+	},
+	{
+		"offset": 66610,
+		"max_len": 16,
+		"original": "AniMobSitSankaku",
+		"translation": "AniMobSitSankaku"
+	},
+	{
+		"offset": 66627,
+		"max_len": 11,
+		"original": "AniMobDead2",
+		"translation": "AniMobDead2"
+	},
+	{
+		"offset": 66639,
+		"max_len": 13,
+		"original": "#E[D]#M_6#B_0",
+		"translation": "#E[D]#M_6#B_0"
+	},
+	{
+		"offset": 66653,
+		"max_len": 12,
+		"original": "#E_8#M_8#B_0",
+		"translation": "#E_8#M_8#B_0"
+	},
+	{
+		"offset": 66666,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 66679,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 66692,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 66705,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 66718,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 66731,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 66744,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 66757,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 66776,
+		"max_len": 13,
+		"original": "PortraitSound",
+		"translation": "PortraitSound"
+	},
+	{
+		"offset": 66796,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 66811,
+		"max_len": 13,
+		"original": "Pessoa ferida",
+		"translation": "Pessoa ferida"
+	},
+	{
+		"offset": 66825,
+		"max_len": 24,
+		"original": "Argh... *tosse* *chiado*",
+		"translation": "Argh... *tosse* *chiado*"
+	},
+	{
+		"offset": 66850,
+		"max_len": 15,
+		"original": "<#E[D]#M_6#B_0>",
+		"translation": "<#E[D]#M_6#B_0>"
+	},
+	{
+		"offset": 66867,
+		"max_len": 13,
+		"original": "Pessoa ferida",
+		"translation": "Pessoa ferida"
+	},
+	{
+		"offset": 66881,
+		"max_len": 24,
+		"original": "Aaah... Meu... braço...",
+		"translation": "Aaah... Meu... braço..."
+	},
+	{
+		"offset": 66906,
+		"max_len": 14,
+		"original": "<#E_8#M_8#B_0>",
+		"translation": "<#E_8#M_8#B_0>"
+	},
+	{
+		"offset": 66922,
+		"max_len": 20,
+		"original": "Isso é horrível...",
+		"translation": "Isso é horrível..."
+	},
+	{
+		"offset": 66943,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 66958,
+		"max_len": 11,
+		"original": "AniEvTemune",
+		"translation": "AniEvTemune"
+	},
+	{
+		"offset": 66970,
+		"max_len": 62,
+		"original": "Com um tumulto tão grande, não é inesperado. Ainda assim...",
+		"translation": "Com um tumulto tão grande, não é inesperado. Ainda assim..."
+	},
+	{
+		"offset": 67033,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 67048,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 67060,
+		"max_len": 57,
+		"original": "Nenhuma fatalidade até agora. Isso vale de alguma coisa.",
+		"translation": "Nenhuma fatalidade até agora. Isso vale de alguma coisa."
+	},
+	{
+		"offset": 67118,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 67133,
+		"max_len": 46,
+		"original": "Que aroma calmante é esse que estou sentindo?",
+		"translation": "Que aroma calmante é esse que estou sentindo?"
+	},
+	{
+		"offset": 67180,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 67195,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 67208,
+		"max_len": 56,
+		"original": "Parece que estão sendo tratados com remédios de ervas.",
+		"translation": "Parece que estão sendo tratados com remédios de ervas."
+	},
+	{
+		"offset": 67265,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 67280,
+		"max_len": 15,
+		"original": "AniEvUdegumiEnd",
+		"translation": "AniEvUdegumiEnd"
+	},
+	{
+		"offset": 67296,
+		"max_len": 9,
+		"original": "AniEvSian",
+		"translation": "AniEvSian"
+	},
+	{
+		"offset": 67306,
+		"max_len": 46,
+		"original": "Parecem primeiros socorros, só que com ervas?",
+		"translation": "Parecem primeiros socorros, só que com ervas?"
+	},
+	{
+		"offset": 67353,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 67368,
+		"max_len": 12,
+		"original": "AniEvSianEnd",
+		"translation": "AniEvSianEnd"
+	},
+	{
+		"offset": 67381,
+		"max_len": 16,
+		"original": "Oriente Central.",
+		"translation": "Oriente Central."
+	},
+	{
+		"offset": 67398,
+		"max_len": 41,
+		"original": "Entendo. Eles foram tratados com ervas do",
+		"translation": "Entendo. Eles foram tratados com ervas do"
+	},
+	{
+		"offset": 67440,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 67455,
+		"max_len": 39,
+		"original": "com a boa e velha medicina tradicional.",
+		"translation": "com a boa e velha medicina tradicional."
+	},
+	{
+		"offset": 67495,
+		"max_len": 52,
+		"original": "pra dor e higienização, e estancando sangramentos,",
+		"translation": "pra dor e higienização, e estancando sangramentos,"
+	},
+	{
+		"offset": 67548,
+		"max_len": 53,
+		"original": "Sim. Tenho feito tudo o que posso, oferecendo alívio",
+		"translation": "Sim. Tenho feito tudo o que posso, oferecendo alívio"
+	},
+	{
+		"offset": 67602,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 67618,
+		"max_len": 11,
+		"original": "AniEvTeburi",
+		"translation": "AniEvTeburi"
+	},
+	{
+		"offset": 67630,
+		"max_len": 33,
+		"original": "você pra lidar com as cirurgias.",
+		"translation": "você pra lidar com as cirurgias."
+	},
+	{
+		"offset": 67664,
+		"max_len": 49,
+		"original": "Embora eu não tenha certeza se posso depender de",
+		"translation": "Embora eu não tenha certeza se posso depender de"
+	},
+	{
+		"offset": 67714,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 67729,
+		"max_len": 16,
+		"original": "AniEvUdegumiFEnd",
+		"translation": "AniEvUdegumiFEnd"
+	},
+	{
+		"offset": 67746,
+		"max_len": 32,
+		"original": "beco, mas ainda sou uma médica.",
+		"translation": "beco, mas ainda sou uma médica."
+	},
+	{
+		"offset": 67779,
+		"max_len": 47,
+		"original": "Heh heh. Eu dou conta. Posso ser uma médica de",
+		"translation": "Heh heh. Eu dou conta. Posso ser uma médica de"
+	},
+	{
+		"offset": 67827,
+		"max_len": 14,
+		"original": "<#E_0#M_4#B_0>",
+		"translation": "<#E_0#M_4#B_0>"
+	},
+	{
+		"offset": 67842,
+		"max_len": 14,
+		"original": "AniEvTemuneEnd",
+		"translation": "AniEvTemuneEnd"
+	},
+	{
+		"offset": 67857,
+		"max_len": 14,
+		"original": "AniEvSquatLoop",
+		"translation": "AniEvSquatLoop"
+	},
+	{
+		"offset": 67872,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 67885,
+		"max_len": 37,
+		"original": "incrivelmente eficientes aos feridos.",
+		"translation": "incrivelmente eficientes aos feridos."
+	},
+	{
+		"offset": 67923,
+		"max_len": 47,
+		"original": "<C1>A Médica de Beco Isabelle prestou cuidados",
+		"translation": "<C1>A Médica de Beco Isabelle prestou cuidados"
+	},
+	{
+		"offset": 67971,
+		"max_len": 13,
+		"original": "AniEvSquatEnd",
+		"translation": "AniEvSquatEnd"
+	},
+	{
+		"offset": 67985,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 67998,
+		"max_len": 12,
+		"original": "#E_0#M_A#B_0",
+		"translation": "#E_0#M_A#B_0"
+	},
+	{
+		"offset": 68011,
+		"max_len": 31,
+		"original": "um pouco disso na próxima vez?",
+		"translation": "um pouco disso na próxima vez?"
+	},
+	{
+		"offset": 68043,
+		"max_len": 65,
+		"original": "Você é impressionante mesmo, Isabelle. Se importa de me ensinar",
+		"translation": "Você é impressionante mesmo, Isabelle. Se importa de me ensinar"
+	},
+	{
+		"offset": 68109,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 68124,
+		"max_len": 14,
+		"original": "AniEvTekosiEnd",
+		"translation": "AniEvTekosiEnd"
+	},
+	{
+		"offset": 68139,
+		"max_len": 22,
+		"original": "poder das ervas, hein?",
+		"translation": "poder das ervas, hein?"
+	},
+	{
+		"offset": 68162,
+		"max_len": 57,
+		"original": "Parece que o chi de todo mundo tá fluindo bem. Esse é o",
+		"translation": "Parece que o chi de todo mundo tá fluindo bem. Esse é o"
+	},
+	{
+		"offset": 68220,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 68235,
+		"max_len": 24,
+		"original": "fingir que não vi nada.",
+		"translation": "fingir que não vi nada."
+	},
+	{
+		"offset": 68260,
+		"max_len": 50,
+		"original": "Você não parece ter licença, doutora... Mas vou",
+		"translation": "Você não parece ter licença, doutora... Mas vou"
+	},
+	{
+		"offset": 68311,
+		"max_len": 24,
+		"original": "<#E[8888888881]#M_0#B_0>",
+		"translation": "<#E[8888888881]#M_0#B_0>"
+	},
+	{
+		"offset": 68336,
+		"max_len": 20,
+		"original": "Distrito Blacklight.",
+		"translation": "Distrito Blacklight."
+	},
+	{
+		"offset": 68357,
+		"max_len": 41,
+		"original": "Incluindo o fato de que está operando no",
+		"translation": "Incluindo o fato de que está operando no"
+	},
+	{
+		"offset": 68399,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 68414,
+		"max_len": 25,
+		"original": "é bem prático, não é?",
+		"translation": "é bem prático, não é?"
+	},
+	{
+		"offset": 68440,
+		"max_len": 59,
+		"original": "Obrigada por ser tão compreensível. Tenho que dizer, isso",
+		"translation": "Obrigada por ser tão compreensível. Tenho que dizer, isso"
+	},
+	{
+		"offset": 68500,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 68515,
+		"max_len": 11,
+		"original": "AniEvEnzetu",
+		"translation": "AniEvEnzetu"
+	},
+	{
+		"offset": 68527,
+		"max_len": 14,
+		"original": "sobreviventes.",
+		"translation": "sobreviventes."
+	},
+	{
+		"offset": 68542,
+		"max_len": 62,
+		"original": "É uma ótima maneira de ganhar dinheiro sem culpa em cima dos",
+		"translation": "É uma ótima maneira de ganhar dinheiro sem culpa em cima dos"
+	},
+	{
+		"offset": 68605,
+		"max_len": 14,
+		"original": "<#E_4#M_4#B_0>",
+		"translation": "<#E_4#M_4#B_0>"
+	},
+	{
+		"offset": 68620,
+		"max_len": 12,
+		"original": "AniEvHookaki",
+		"translation": "AniEvHookaki"
+	},
+	{
+		"offset": 68633,
+		"max_len": 10,
+		"original": "A-Ahaha...",
+		"translation": "A-Ahaha..."
+	},
+	{
+		"offset": 68644,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 68659,
+		"max_len": 35,
+		"original": "de confiança nessas situações...",
+		"translation": "de confiança nessas situações..."
+	},
+	{
+		"offset": 68695,
+		"max_len": 46,
+		"original": "as coisas, mas não nego que ajuda ter alguém",
+		"translation": "as coisas, mas não nego que ajuda ter alguém"
+	},
+	{
+		"offset": 68742,
+		"max_len": 45,
+		"original": "Não sei se concordo com o seu jeito de fazer",
+		"translation": "Não sei se concordo com o seu jeito de fazer"
+	},
+	{
+		"offset": 68788,
+		"max_len": 32,
+		"original": "<#E[999999999,[autoE8]]#M_A#B_0>",
+		"translation": "<#E[999999999,[autoE8]]#M_A#B_0>"
+	},
+	{
+		"offset": 68821,
+		"max_len": 14,
+		"original": "AniEvEnzetuEnd",
+		"translation": "AniEvEnzetuEnd"
+	},
+	{
+		"offset": 68836,
+		"max_len": 52,
+		"original": "Posso contar com você pra cuidar da clínica, Maja?",
+		"translation": "Posso contar com você pra cuidar da clínica, Maja?"
+	},
+	{
+		"offset": 68889,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 68904,
+		"max_len": 31,
+		"original": "spriggan e os assistentes dele?",
+		"translation": "spriggan e os assistentes dele?"
+	},
+	{
+		"offset": 68936,
+		"max_len": 40,
+		"original": "Eu... suponho que tudo bem. Vai ajudar o",
+		"translation": "Eu... suponho que tudo bem. Vai ajudar o"
+	},
+	{
+		"offset": 68977,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 68992,
+		"max_len": 11,
+		"original": "AniEvTeburi",
+		"translation": "AniEvTeburi"
+	},
+	{
+		"offset": 69004,
+		"max_len": 5,
+		"original": "sabe?",
+		"translation": "sabe?"
+	},
+	{
+		"offset": 69010,
+		"max_len": 67,
+		"original": "Sim. Achei que poderia lucrar com toda a diversão que eles atraem,",
+		"translation": "Sim. Achei que poderia lucrar com toda a diversão que eles atraem,"
+	},
+	{
+		"offset": 69078,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 69093,
+		"max_len": 22,
+		"original": "que conseguirmos aqui.",
+		"translation": "que conseguirmos aqui."
+	},
+	{
+		"offset": 69116,
+		"max_len": 66,
+		"original": "'Diversão', ela diz... Bom, tanto faz. Precisamos de toda a ajuda",
+		"translation": "'Diversão', ela diz... Bom, tanto faz. Precisamos de toda a ajuda"
+	},
+	{
+		"offset": 69183,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 69198,
+		"max_len": 15,
+		"original": "AniCampWait2End",
+		"translation": "AniCampWait2End"
+	},
+	{
+		"offset": 69214,
+		"max_len": 15,
+		"original": "AniDetachWeapon",
+		"translation": "AniDetachWeapon"
+	},
+	{
+		"offset": 69230,
+		"max_len": 19,
+		"original": "vamos nos apressar.",
+		"translation": "vamos nos apressar."
+	},
+	{
+		"offset": 69250,
+		"max_len": 57,
+		"original": "Com certeza há outros precisando de assistência, então",
+		"translation": "Com certeza há outros precisando de assistência, então"
+	},
+	{
+		"offset": 69308,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 69460,
+		"max_len": 10,
+		"original": "Gaya_A_110",
+		"translation": "Gaya_A_110"
+	},
+	{
+		"offset": 69471,
+		"max_len": 10,
+		"original": "Gaya_A_111",
+		"translation": "Gaya_A_111"
+	},
+	{
+		"offset": 69497,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 69502,
+		"max_len": 12,
+		"original": "LPST_setting",
+		"translation": "LPST_setting"
+	},
+	{
+		"offset": 69515,
+		"max_len": 14,
+		"original": "OBJECT_setting",
+		"translation": "OBJECT_setting"
+	},
+	{
+		"offset": 69570,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 69710,
+		"max_len": 19,
+		"original": "TK_mobnpc_setting_0",
+		"translation": "TK_mobnpc_setting_0"
+	},
+	{
+		"offset": 69730,
+		"max_len": 19,
+		"original": "TK_mobnpc_setting_1",
+		"translation": "TK_mobnpc_setting_1"
+	},
+	{
+		"offset": 69750,
+		"max_len": 22,
+		"original": "TK_npc_setting_ISABELL",
+		"translation": "TK_npc_setting_ISABELL"
+	},
+	{
+		"offset": 69773,
+		"max_len": 18,
+		"original": "TK_npc_setting_JOE",
+		"translation": "TK_npc_setting_JOE"
+	},
+	{
+		"offset": 69792,
+		"max_len": 19,
+		"original": "TK_npc_setting_MAJA",
+		"translation": "TK_npc_setting_MAJA"
+	},
+	{
+		"offset": 70315,
+		"max_len": 18,
+		"original": "sound_play_voice3D",
+		"translation": "sound_play_voice3D"
+	},
+	{
+		"offset": 70379,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 70586,
+		"max_len": 9,
+		"original": "door.Open",
+		"translation": "door.Open"
+	},
+	{
+		"offset": 70596,
+		"max_len": 10,
+		"original": "door.Close",
+		"translation": "door.Close"
+	},
+	{
+		"offset": 70626,
+		"max_len": 16,
+		"original": "AniCampWait2Loop",
+		"translation": "AniCampWait2Loop"
+	},
+	{
+		"offset": 70643,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 70654,
+		"max_len": 16,
+		"original": "AniEvSianSitLoop",
+		"translation": "AniEvSianSitLoop"
+	},
+	{
+		"offset": 70671,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 70692,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 70708,
+		"max_len": 48,
+		"original": "Seems I could make some good cash from this, but",
+		"translation": "Seems I could make some good cash from this, but"
+	},
+	{
+		"offset": 70757,
+		"max_len": 47,
+		"original": "without knowing exactly what's going on, ehh...",
+		"translation": "without knowing exactly what's going on, ehh..."
+	},
+	{
+		"offset": 70805,
+		"max_len": 11,
+		"original": "AniEvTeburi",
+		"translation": "AniEvTeburi"
+	},
+	{
+		"offset": 70817,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 70832,
+		"max_len": 42,
+		"original": "<K>'Sup, Isabelle. Somethin' on your mind?",
+		"translation": "<K>'Sup, Isabelle. Somethin' on your mind?"
+	},
+	{
+		"offset": 70875,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 70888,
+		"max_len": 15,
+		"original": "AniEvSianSitEnd",
+		"translation": "AniEvSianSitEnd"
+	},
+	{
+		"offset": 70904,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 70919,
+		"max_len": 52,
+		"original": "Ah, Arkride. A little birdie by the name of Bermotti",
+		"translation": "Ah, Arkride. A little birdie by the name of Bermotti"
+	},
+	{
+		"offset": 70972,
+		"max_len": 26,
+		"original": "mentioned you'd be coming.",
+		"translation": "mentioned you'd be coming."
+	},
+	{
+		"offset": 70999,
+		"max_len": 43,
+		"original": "<#E[11111111111111111111111111110]#M_4#B_0>",
+		"translation": "<#E[11111111111111111111111111110]#M_4#B_0>"
+	},
+	{
+		"offset": 71043,
+		"max_len": 42,
+		"original": "Sounds like you and the deliverywoman—or",
+		"translation": "Sounds like you and the deliverywoman—or"
+	},
+	{
+		"offset": 71086,
+		"max_len": 45,
+		"original": "astronaut, rather—finally met face-to-face?",
+		"translation": "astronaut, rather—finally met face-to-face?"
+	},
+	{
+		"offset": 71132,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 71147,
+		"max_len": 49,
+		"original": "<K>Word travels fast. Maybe a little TOO fast, in",
+		"translation": "<K>Word travels fast. Maybe a little TOO fast, in"
+	},
+	{
+		"offset": 71197,
+		"max_len": 10,
+		"original": "this case.",
+		"translation": "this case."
+	},
+	{
+		"offset": 71208,
+		"max_len": 14,
+		"original": "<#E_0#M_4#B_0>",
+		"translation": "<#E_0#M_4#B_0>"
+	},
+	{
+		"offset": 71223,
+		"max_len": 55,
+		"original": "<KR>What can I say? Bermotti's an old classmate from my",
+		"translation": "<KR>What can I say? Bermotti's an old classmate from my"
+	},
+	{
+		"offset": 71279,
+		"max_len": 40,
+		"original": "med school days. We keep in close touch.",
+		"translation": "med school days. We keep in close touch."
+	},
+	{
+		"offset": 71320,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 71335,
+		"max_len": 47,
+		"original": "<KR>(Ah. If I'm not mistaken, Mr. Bermotti also",
+		"translation": "<KR>(Ah. If I'm not mistaken, Mr. Bermotti also"
+	},
+	{
+		"offset": 71383,
+		"max_len": 47,
+		"original": "graduated from Remiferia Medical College, yes?)",
+		"translation": "graduated from Remiferia Medical College, yes?)"
+	},
+	{
+		"offset": 71431,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 71446,
+		"max_len": 51,
+		"original": "<KR>(That's right. Although, he pursued a degree in",
+		"translation": "<KR>(That's right. Although, he pursued a degree in"
+	},
+	{
+		"offset": 71498,
+		"max_len": 49,
+		"original": "pharmaceuticals rather than following the pre-med",
+		"translation": "pharmaceuticals rather than following the pre-med"
+	},
+	{
+		"offset": 71548,
+		"max_len": 7,
+		"original": "track.)",
+		"translation": "track.)"
+	},
+	{
+		"offset": 71556,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 71571,
+		"max_len": 55,
+		"original": "<K>That son of a gun. Must've figured we'd find our way",
+		"translation": "<K>That son of a gun. Must've figured we'd find our way"
+	},
+	{
+		"offset": 71627,
+		"max_len": 21,
+		"original": "over here eventually.",
+		"translation": "over here eventually."
+	},
+	{
+		"offset": 71649,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 71661,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 71676,
+		"max_len": 50,
+		"original": "<K>Well, anyway, I take it we're not the only ones",
+		"translation": "<K>Well, anyway, I take it we're not the only ones"
+	},
+	{
+		"offset": 71727,
+		"max_len": 54,
+		"original": "thinkin' something's off with the Blacklight District.",
+		"translation": "thinkin' something's off with the Blacklight District."
+	},
+	{
+		"offset": 71782,
+		"max_len": 15,
+		"original": "<#E[1]#M_A#B_0>",
+		"translation": "<#E[1]#M_A#B_0>"
+	},
+	{
+		"offset": 71798,
+		"max_len": 51,
+		"original": "<KR>You'd be right. Though I should preface that my",
+		"translation": "<KR>You'd be right. Though I should preface that my"
+	},
+	{
+		"offset": 71850,
+		"max_len": 46,
+		"original": "perspective's limited to what's in my purview.",
+		"translation": "perspective's limited to what's in my purview."
+	},
+	{
+		"offset": 71897,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 71912,
+		"max_len": 57,
+		"original": "<KR>Over the past few days, there's been an uptick in the",
+		"translation": "<KR>Over the past few days, there's been an uptick in the"
+	},
+	{
+		"offset": 71970,
+		"max_len": 43,
+		"original": "number of arena contestants showing up late",
+		"translation": "number of arena contestants showing up late"
+	},
+	{
+		"offset": 72014,
+		"max_len": 11,
+		"original": "for fights.",
+		"translation": "for fights."
+	},
+	{
+		"offset": 72026,
+		"max_len": 14,
+		"original": "<#E_A#M_A#B_0>",
+		"translation": "<#E_A#M_A#B_0>"
+	},
+	{
+		"offset": 72041,
+		"max_len": 55,
+		"original": "<KR>Their excuses for all these unpunctual arrivals are",
+		"translation": "<KR>Their excuses for all these unpunctual arrivals are"
+	},
+	{
+		"offset": 72097,
+		"max_len": 58,
+		"original": "never clear, and it's been causing a lot of, shall we say,",
+		"translation": "never clear, and it's been causing a lot of, shall we say,"
+	},
+	{
+		"offset": 72156,
+		"max_len": 11,
+		"original": "'disputes.'",
+		"translation": "'disputes.'"
+	},
+	{
+		"offset": 72168,
+		"max_len": 19,
+		"original": "AniEvTeburiRyoteSit",
+		"translation": "AniEvTeburiRyoteSit"
+	},
+	{
+		"offset": 72188,
+		"max_len": 15,
+		"original": "<#E[5]#M_4#B_0>",
+		"translation": "<#E[5]#M_4#B_0>"
+	},
+	{
+		"offset": 72204,
+		"max_len": 50,
+		"original": "<KR>Though you won't hear me complaining about it,",
+		"translation": "<KR>Though you won't hear me complaining about it,"
+	},
+	{
+		"offset": 72255,
+		"max_len": 52,
+		"original": "mind. Street brawls and scores of injuries are how I",
+		"translation": "mind. Street brawls and scores of injuries are how I"
+	},
+	{
+		"offset": 72308,
+		"max_len": 18,
+		"original": "rake in the dough.",
+		"translation": "rake in the dough."
+	},
+	{
+		"offset": 72327,
+		"max_len": 13,
+		"original": "AniEvSianFSit",
+		"translation": "AniEvSianFSit"
+	},
+	{
+		"offset": 72341,
+		"max_len": 15,
+		"original": "<#E[9]#M_4#B_0>",
+		"translation": "<#E[9]#M_4#B_0>"
+	},
+	{
+		"offset": 72357,
+		"max_len": 58,
+		"original": "<KR>That being said, the fact that this is getting to be a",
+		"translation": "<KR>That being said, the fact that this is getting to be a"
+	},
+	{
+		"offset": 72416,
+		"max_len": 27,
+		"original": "trend is worthy of concern.",
+		"translation": "trend is worthy of concern."
+	},
+	{
+		"offset": 72444,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 72459,
+		"max_len": 60,
+		"original": "<KR>I've tried probing the causes for their tardiness out of",
+		"translation": "<KR>I've tried probing the causes for their tardiness out of"
+	},
+	{
+		"offset": 72520,
+		"max_len": 47,
+		"original": "them during treatment, but their answers always",
+		"translation": "them during treatment, but their answers always"
+	},
+	{
+		"offset": 72568,
+		"max_len": 20,
+		"original": "wander off the mark.",
+		"translation": "wander off the mark."
+	},
+	{
+		"offset": 72589,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 72602,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 72618,
+		"max_len": 57,
+		"original": "<KR>If that has been a frequent occurrence, then there is",
+		"translation": "<KR>If that has been a frequent occurrence, then there is"
+	},
+	{
+		"offset": 72676,
+		"max_len": 34,
+		"original": "sure to be a reason behind it all.",
+		"translation": "sure to be a reason behind it all."
+	},
+	{
+		"offset": 72711,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 72726,
+		"max_len": 55,
+		"original": "<KR>Has anyone been investigating the matter apart from",
+		"translation": "<KR>Has anyone been investigating the matter apart from"
+	},
+	{
+		"offset": 72782,
+		"max_len": 16,
+		"original": "yourself, madam?",
+		"translation": "yourself, madam?"
+	},
+	{
+		"offset": 72799,
+		"max_len": 16,
+		"original": "AniEvSianFSitEnd",
+		"translation": "AniEvSianFSitEnd"
+	},
+	{
+		"offset": 72816,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 72831,
+		"max_len": 55,
+		"original": "<KR>The arena management, yeah, but they haven't turned",
+		"translation": "<KR>The arena management, yeah, but they haven't turned"
+	},
+	{
+		"offset": 72887,
+		"max_len": 16,
+		"original": "up anything yet.",
+		"translation": "up anything yet."
+	},
+	{
+		"offset": 72904,
+		"max_len": 14,
+		"original": "AniEvTemuneSit",
+		"translation": "AniEvTemuneSit"
+	},
+	{
+		"offset": 72919,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 72935,
+		"max_len": 29,
+		"original": "<KR>Other than them... Hmm...",
+		"translation": "<KR>Other than them... Hmm..."
+	},
+	{
+		"offset": 72965,
+		"max_len": 38,
+		"original": "I can think of one obvious likelihood.",
+		"translation": "I can think of one obvious likelihood."
+	},
+	{
+		"offset": 73004,
+		"max_len": 14,
+		"original": "AniEvTekosiEnd",
+		"translation": "AniEvTekosiEnd"
+	},
+	{
+		"offset": 73019,
+		"max_len": 18,
+		"original": "<#E[3332]#M_2#B_0>",
+		"translation": "<#E[3332]#M_2#B_0>"
+	},
+	{
+		"offset": 73038,
+		"max_len": 25,
+		"original": "<K>The kingpin, you mean?",
+		"translation": "<K>The kingpin, you mean?"
+	},
+	{
+		"offset": 73064,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 73079,
+		"max_len": 30,
+		"original": "<KR>There's that name again...",
+		"translation": "<KR>There's that name again..."
+	},
+	{
+		"offset": 73110,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 73125,
+		"max_len": 17,
+		"original": "<KR>The what now?",
+		"translation": "<KR>The what now?"
+	},
+	{
+		"offset": 73143,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 73159,
+		"max_len": 55,
+		"original": "<K>The Blacklight District's head honcho and liaison to",
+		"translation": "<K>The Blacklight District's head honcho and liaison to"
+	},
+	{
+		"offset": 73215,
+		"max_len": 46,
+		"original": "the outside world—a person everybody here is",
+		"translation": "the outside world—a person everybody here is"
+	},
+	{
+		"offset": 73262,
+		"max_len": 12,
+		"original": "indebted to.",
+		"translation": "indebted to."
+	},
+	{
+		"offset": 73275,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 73290,
+		"max_len": 52,
+		"original": "<K>Folks call 'em the 'kingpin,' but as for who they",
+		"translation": "<K>Folks call 'em the 'kingpin,' but as for who they"
+	},
+	{
+		"offset": 73343,
+		"max_len": 55,
+		"original": "actually are or what they're like, I couldn't tell you.",
+		"translation": "actually are or what they're like, I couldn't tell you."
+	},
+	{
+		"offset": 73399,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 73415,
+		"max_len": 49,
+		"original": "<KR>Even within the guild, all I've heard is word",
+		"translation": "<KR>Even within the guild, all I've heard is word"
+	},
+	{
+		"offset": 73465,
+		"max_len": 9,
+		"original": "of mouth.",
+		"translation": "of mouth."
+	},
+	{
+		"offset": 73475,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 73490,
+		"max_len": 52,
+		"original": "<KR>It's said that they played a pivotal role in the",
+		"translation": "<KR>It's said that they played a pivotal role in the"
+	},
+	{
+		"offset": 73543,
+		"max_len": 50,
+		"original": "development of what would eventually grow into the",
+		"translation": "development of what would eventually grow into the"
+	},
+	{
+		"offset": 73594,
+		"max_len": 20,
+		"original": "Blacklight District.",
+		"translation": "Blacklight District."
+	},
+	{
+		"offset": 73615,
+		"max_len": 17,
+		"original": "AniEvTemuneSitEnd",
+		"translation": "AniEvTemuneSitEnd"
+	},
+	{
+		"offset": 73633,
+		"max_len": 14,
+		"original": "<#E_0#M_4#B_0>",
+		"translation": "<#E_0#M_4#B_0>"
+	},
+	{
+		"offset": 73648,
+		"max_len": 52,
+		"original": "<KR>So, you're familiar with them, eh, Arkride? Heh.",
+		"translation": "<KR>So, you're familiar with them, eh, Arkride? Heh."
+	},
+	{
+		"offset": 73701,
+		"max_len": 23,
+		"original": "Why am I not surprised?",
+		"translation": "Why am I not surprised?"
+	},
+	{
+		"offset": 73725,
+		"max_len": 15,
+		"original": "<#E[1]#M_4#B_0>",
+		"translation": "<#E[1]#M_4#B_0>"
+	},
+	{
+		"offset": 73741,
+		"max_len": 56,
+		"original": "<KR>I also wouldn't be shocked if they were looking into",
+		"translation": "<KR>I also wouldn't be shocked if they were looking into"
+	},
+	{
+		"offset": 73798,
+		"max_len": 17,
+		"original": "this as we speak.",
+		"translation": "this as we speak."
+	},
+	{
+		"offset": 73816,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 73831,
+		"max_len": 55,
+		"original": "<K>Just to clarify, I've never actually met the kingpin",
+		"translation": "<K>Just to clarify, I've never actually met the kingpin"
+	},
+	{
+		"offset": 73887,
+		"max_len": 10,
+		"original": "in person.",
+		"translation": "in person."
+	},
+	{
+		"offset": 73898,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 73913,
+		"max_len": 57,
+		"original": "<K>But I wouldn't mind havin' a chat with 'em, if only to",
+		"translation": "<K>But I wouldn't mind havin' a chat with 'em, if only to"
+	},
+	{
+		"offset": 73971,
+		"max_len": 40,
+		"original": "do a lil' info swap. Mind hookin' us up?",
+		"translation": "do a lil' info swap. Mind hookin' us up?"
+	},
+	{
+		"offset": 74012,
+		"max_len": 14,
+		"original": "AniEvTeburiSit",
+		"translation": "AniEvTeburiSit"
+	},
+	{
+		"offset": 74027,
+		"max_len": 15,
+		"original": "<#E[9]#M_4#B_0>",
+		"translation": "<#E[9]#M_4#B_0>"
+	},
+	{
+		"offset": 74043,
+		"max_len": 50,
+		"original": "<KR>Oh, come on, now... You know better than that.",
+		"translation": "<KR>Oh, come on, now... You know better than that."
+	},
+	{
+		"offset": 74094,
+		"max_len": 15,
+		"original": "<#E[7]#M_2#B_0>",
+		"translation": "<#E[7]#M_2#B_0>"
+	},
+	{
+		"offset": 74110,
+		"max_len": 56,
+		"original": "<KR>I can't just tell you who the kingpin is or where to",
+		"translation": "<KR>I can't just tell you who the kingpin is or where to"
+	},
+	{
+		"offset": 74167,
+		"max_len": 26,
+		"original": "find them all willy-nilly.",
+		"translation": "find them all willy-nilly."
+	},
+	{
+		"offset": 74194,
+		"max_len": 14,
+		"original": "<#E_A#M_4#B_0>",
+		"translation": "<#E_A#M_4#B_0>"
+	},
+	{
+		"offset": 74209,
+		"max_len": 55,
+		"original": "<KR>Not without breaking the Blacklight District's code",
+		"translation": "<KR>Not without breaking the Blacklight District's code"
+	},
+	{
+		"offset": 74265,
+		"max_len": 17,
+		"original": "of honor, anyway.",
+		"translation": "of honor, anyway."
+	},
+	{
+		"offset": 74283,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 74299,
+		"max_len": 45,
+		"original": "<K>Damn it. Figured it wouldn't be that easy.",
+		"translation": "<K>Damn it. Figured it wouldn't be that easy."
+	},
+	{
+		"offset": 74345,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 74360,
+		"max_len": 55,
+		"original": "<K>Oh, well. You gave us some good stuff to chew on, so",
+		"translation": "<K>Oh, well. You gave us some good stuff to chew on, so"
+	},
+	{
+		"offset": 74416,
+		"max_len": 20,
+		"original": "thanks for the help.",
+		"translation": "thanks for the help."
+	},
+	{
+		"offset": 74437,
+		"max_len": 15,
+		"original": "<#E[5]#M_4#B_0>",
+		"translation": "<#E[5]#M_4#B_0>"
+	},
+	{
+		"offset": 74453,
+		"max_len": 24,
+		"original": "<KR>Think nothing of it.",
+		"translation": "<KR>Think nothing of it."
+	},
+	{
+		"offset": 74478,
+		"max_len": 14,
+		"original": "<#E_2#M_4#B_0>",
+		"translation": "<#E_2#M_4#B_0>"
+	},
+	{
+		"offset": 74493,
+		"max_len": 53,
+		"original": "<KR>I'll more than likely be needing your help in the",
+		"translation": "<KR>I'll more than likely be needing your help in the"
+	},
+	{
+		"offset": 74547,
+		"max_len": 56,
+		"original": "future, so you can consider this a small act of charity.",
+		"translation": "future, so you can consider this a small act of charity."
+	},
+	{
+		"offset": 74604,
+		"max_len": 15,
+		"original": "<#E[3]#M_4#B_0>",
+		"translation": "<#E[3]#M_4#B_0>"
+	},
+	{
+		"offset": 74620,
+		"max_len": 57,
+		"original": "<KR>Of course, cough up enough mira, and I'd be perfectly",
+		"translation": "<KR>Of course, cough up enough mira, and I'd be perfectly"
+	},
+	{
+		"offset": 74678,
+		"max_len": 38,
+		"original": "happy to loosen my lips a little more.",
+		"translation": "happy to loosen my lips a little more."
+	},
+	{
+		"offset": 74732,
+		"max_len": 12,
+		"original": "Joe Browning",
+		"translation": "Joe Browning"
+	},
+	{
+		"offset": 74745,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 74760,
+		"max_len": 55,
+		"original": "<K>Hey, Doc. So about that injury from the other day...",
+		"translation": "<K>Hey, Doc. So about that injury from the other day..."
+	},
+	{
+		"offset": 74817,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 74833,
+		"max_len": 55,
+		"original": "<K>Well, we'll let you get back to work. See you later.",
+		"translation": "<K>Well, we'll let you get back to work. See you later."
+	},
+	{
+		"offset": 74905,
+		"max_len": 16,
+		"original": "AniCampWait2Loop",
+		"translation": "AniCampWait2Loop"
+	},
+	{
+		"offset": 74922,
+		"max_len": 15,
+		"original": "AniDetachWeapon",
+		"translation": "AniDetachWeapon"
+	},
+	{
+		"offset": 74938,
+		"max_len": 17,
+		"original": "AniEvUdegumiFLoop",
+		"translation": "AniEvUdegumiFLoop"
+	},
+	{
+		"offset": 74956,
+		"max_len": 16,
+		"original": "AniMobSitSankaku",
+		"translation": "AniMobSitSankaku"
+	},
+	{
+		"offset": 74973,
+		"max_len": 11,
+		"original": "AniMobDead2",
+		"translation": "AniMobDead2"
+	},
+	{
+		"offset": 74985,
+		"max_len": 13,
+		"original": "#E[D]#M_6#B_0",
+		"translation": "#E[D]#M_6#B_0"
+	},
+	{
+		"offset": 74999,
+		"max_len": 12,
+		"original": "#E_8#M_8#B_0",
+		"translation": "#E_8#M_8#B_0"
+	},
+	{
+		"offset": 75012,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 75025,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 75038,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 75051,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 75064,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 75077,
+		"max_len": 12,
+		"original": "#E_2#M_2#B_0",
+		"translation": "#E_2#M_2#B_0"
+	},
+	{
+		"offset": 75090,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 75103,
+		"max_len": 12,
+		"original": "#E_0#M_2#B_0",
+		"translation": "#E_0#M_2#B_0"
+	},
+	{
+		"offset": 75116,
+		"max_len": 19,
+		"original": "sound.PortraitSound",
+		"translation": "sound.PortraitSound"
+	},
+	{
+		"offset": 75136,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 75157,
+		"max_len": 14,
+		"original": "Injured person",
+		"translation": "Injured person"
+	},
+	{
+		"offset": 75172,
+		"max_len": 15,
+		"original": "<#E[D]#M_6#B_0>",
+		"translation": "<#E[D]#M_6#B_0>"
+	},
+	{
+		"offset": 75188,
+		"max_len": 23,
+		"original": "Agh... *cough* *wheeze*",
+		"translation": "Agh... *cough* *wheeze*"
+	},
+	{
+		"offset": 75213,
+		"max_len": 14,
+		"original": "Injured person",
+		"translation": "Injured person"
+	},
+	{
+		"offset": 75228,
+		"max_len": 14,
+		"original": "<#E_8#M_8#B_0>",
+		"translation": "<#E_8#M_8#B_0>"
+	},
+	{
+		"offset": 75243,
+		"max_len": 19,
+		"original": "Aaah... My...arm...",
+		"translation": "Aaah... My...arm..."
+	},
+	{
+		"offset": 75264,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 75279,
+		"max_len": 16,
+		"original": "This is awful...",
+		"translation": "This is awful..."
+	},
+	{
+		"offset": 75296,
+		"max_len": 11,
+		"original": "AniEvTemune",
+		"translation": "AniEvTemune"
+	},
+	{
+		"offset": 75308,
+		"max_len": 14,
+		"original": "<#E_0#M_2#B_0>",
+		"translation": "<#E_0#M_2#B_0>"
+	},
+	{
+		"offset": 75323,
+		"max_len": 55,
+		"original": "With such a big uprising, it's not unexpected. Still...",
+		"translation": "With such a big uprising, it's not unexpected. Still..."
+	},
+	{
+		"offset": 75379,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 75391,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 75406,
+		"max_len": 48,
+		"original": "No fatalities so far. That counts for something.",
+		"translation": "No fatalities so far. That counts for something."
+	},
+	{
+		"offset": 75455,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 75470,
+		"max_len": 34,
+		"original": "What's this calming aroma I smell?",
+		"translation": "What's this calming aroma I smell?"
+	},
+	{
+		"offset": 75505,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 75518,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 75533,
+		"max_len": 54,
+		"original": "Looks like they're being treated with herbal remedies.",
+		"translation": "Looks like they're being treated with herbal remedies."
+	},
+	{
+		"offset": 75588,
+		"max_len": 15,
+		"original": "AniEvUdegumiEnd",
+		"translation": "AniEvUdegumiEnd"
+	},
+	{
+		"offset": 75604,
+		"max_len": 9,
+		"original": "AniEvSian",
+		"translation": "AniEvSian"
+	},
+	{
+		"offset": 75614,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 75629,
+		"max_len": 54,
+		"original": "It looks like some kind of first aid, just with herbs?",
+		"translation": "It looks like some kind of first aid, just with herbs?"
+	},
+	{
+		"offset": 75684,
+		"max_len": 12,
+		"original": "AniEvSianEnd",
+		"translation": "AniEvSianEnd"
+	},
+	{
+		"offset": 75697,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 75712,
+		"max_len": 49,
+		"original": "I see. They have been treated with herbs from the",
+		"translation": "I see. They have been treated with herbs from the"
+	},
+	{
+		"offset": 75762,
+		"max_len": 13,
+		"original": "Central East.",
+		"translation": "Central East."
+	},
+	{
+		"offset": 75776,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 75792,
+		"max_len": 52,
+		"original": "Yes. I've been doing everything I can, offering pain",
+		"translation": "Yes. I've been doing everything I can, offering pain"
+	},
+	{
+		"offset": 75845,
+		"max_len": 51,
+		"original": "relief and sanitation, and staunching any bleeding,",
+		"translation": "relief and sanitation, and staunching any bleeding,"
+	},
+	{
+		"offset": 75897,
+		"max_len": 35,
+		"original": "with good old traditional medicine.",
+		"translation": "with good old traditional medicine."
+	},
+	{
+		"offset": 75933,
+		"max_len": 11,
+		"original": "AniEvTeburi",
+		"translation": "AniEvTeburi"
+	},
+	{
+		"offset": 75945,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 75960,
+		"max_len": 50,
+		"original": "Though I'm not sure whether or not I can depend on",
+		"translation": "Though I'm not sure whether or not I can depend on"
+	},
+	{
+		"offset": 76011,
+		"max_len": 28,
+		"original": "you to handle the surgeries.",
+		"translation": "you to handle the surgeries."
+	},
+	{
+		"offset": 76040,
+		"max_len": 16,
+		"original": "AniEvUdegumiFEnd",
+		"translation": "AniEvUdegumiFEnd"
+	},
+	{
+		"offset": 76057,
+		"max_len": 14,
+		"original": "<#E_0#M_4#B_0>",
+		"translation": "<#E_0#M_4#B_0>"
+	},
+	{
+		"offset": 76072,
+		"max_len": 49,
+		"original": "Heh heh. I can handle it. I might be a back-alley",
+		"translation": "Heh heh. I can handle it. I might be a back-alley"
+	},
+	{
+		"offset": 76122,
+		"max_len": 31,
+		"original": "doctor, but I'm still a doctor.",
+		"translation": "doctor, but I'm still a doctor."
+	},
+	{
+		"offset": 76154,
+		"max_len": 14,
+		"original": "AniEvTemuneEnd",
+		"translation": "AniEvTemuneEnd"
+	},
+	{
+		"offset": 76169,
+		"max_len": 14,
+		"original": "AniEvSquatLoop",
+		"translation": "AniEvSquatLoop"
+	},
+	{
+		"offset": 76184,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 76197,
+		"max_len": 52,
+		"original": "<C1>Back-Alley Doctor Isabelle provided astoundingly",
+		"translation": "<C1>Back-Alley Doctor Isabelle provided astoundingly"
+	},
+	{
+		"offset": 76281,
+		"max_len": 13,
+		"original": "AniEvSquatEnd",
+		"translation": "AniEvSquatEnd"
+	},
+	{
+		"offset": 76295,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 76308,
+		"max_len": 12,
+		"original": "#E_0#M_A#B_0",
+		"translation": "#E_0#M_A#B_0"
+	},
+	{
+		"offset": 76321,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76336,
+		"max_len": 53,
+		"original": "You really are impressive, Isabelle. Mind teaching me",
+		"translation": "You really are impressive, Isabelle. Mind teaching me"
+	},
+	{
+		"offset": 76390,
+		"max_len": 23,
+		"original": "some of that next time?",
+		"translation": "some of that next time?"
+	},
+	{
+		"offset": 76414,
+		"max_len": 14,
+		"original": "AniEvTekosiEnd",
+		"translation": "AniEvTekosiEnd"
+	},
+	{
+		"offset": 76429,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76444,
+		"max_len": 52,
+		"original": "Seems everyone's chi is flowing smoothly. That's the",
+		"translation": "Seems everyone's chi is flowing smoothly. That's the"
+	},
+	{
+		"offset": 76497,
+		"max_len": 20,
+		"original": "power of herbs, huh?",
+		"translation": "power of herbs, huh?"
+	},
+	{
+		"offset": 76518,
+		"max_len": 24,
+		"original": "<#E[8888888881]#M_0#B_0>",
+		"translation": "<#E[8888888881]#M_0#B_0>"
+	},
+	{
+		"offset": 76543,
+		"max_len": 52,
+		"original": "You don't seem to have a license, doctor... But I'll",
+		"translation": "You don't seem to have a license, doctor... But I'll"
+	},
+	{
+		"offset": 76596,
+		"max_len": 30,
+		"original": "pretend I didn't see anything.",
+		"translation": "pretend I didn't see anything."
+	},
+	{
+		"offset": 76627,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76642,
+		"max_len": 47,
+		"original": "Including the fact that you're operating in the",
+		"translation": "Including the fact that you're operating in the"
+	},
+	{
+		"offset": 76690,
+		"max_len": 20,
+		"original": "Blacklight District.",
+		"translation": "Blacklight District."
+	},
+	{
+		"offset": 76711,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 76726,
+		"max_len": 50,
+		"original": "Thanks for being so accommodating. Gotta say, this",
+		"translation": "Thanks for being so accommodating. Gotta say, this"
+	},
+	{
+		"offset": 76777,
+		"max_len": 26,
+		"original": "is pretty handy, isn't it?",
+		"translation": "is pretty handy, isn't it?"
+	},
+	{
+		"offset": 76804,
+		"max_len": 11,
+		"original": "AniEvEnzetu",
+		"translation": "AniEvEnzetu"
+	},
+	{
+		"offset": 76816,
+		"max_len": 14,
+		"original": "<#E_4#M_4#B_0>",
+		"translation": "<#E_4#M_4#B_0>"
+	},
+	{
+		"offset": 76831,
+		"max_len": 54,
+		"original": "It's a great way to make some guilt-free money off the",
+		"translation": "It's a great way to make some guilt-free money off the"
+	},
+	{
+		"offset": 76886,
+		"max_len": 10,
+		"original": "survivors.",
+		"translation": "survivors."
+	},
+	{
+		"offset": 76897,
+		"max_len": 12,
+		"original": "AniEvHookaki",
+		"translation": "AniEvHookaki"
+	},
+	{
+		"offset": 76910,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 76925,
+		"max_len": 10,
+		"original": "A-Ahaha...",
+		"translation": "A-Ahaha..."
+	},
+	{
+		"offset": 76936,
+		"max_len": 32,
+		"original": "<#E[999999999,[autoE8]]#M_A#B_0>",
+		"translation": "<#E[999999999,[autoE8]]#M_A#B_0>"
+	},
+	{
+		"offset": 76969,
+		"max_len": 47,
+		"original": "I'm not sure I can agree with your way of doing",
+		"translation": "I'm not sure I can agree with your way of doing"
+	},
+	{
+		"offset": 77017,
+		"max_len": 48,
+		"original": "things, but I won't deny it helps having someone",
+		"translation": "things, but I won't deny it helps having someone"
+	},
+	{
+		"offset": 77066,
+		"max_len": 33,
+		"original": "dependable in these situations...",
+		"translation": "dependable in these situations..."
+	},
+	{
+		"offset": 77100,
+		"max_len": 14,
+		"original": "AniEvEnzetuEnd",
+		"translation": "AniEvEnzetuEnd"
+	},
+	{
+		"offset": 77115,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 77130,
+		"max_len": 46,
+		"original": "Can I count on you to handle the clinic, Maja?",
+		"translation": "Can I count on you to handle the clinic, Maja?"
+	},
+	{
+		"offset": 77177,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 77192,
+		"max_len": 48,
+		"original": "I...suppose that's fine. Are you helping out the",
+		"translation": "I...suppose that's fine. Are you helping out the"
+	},
+	{
+		"offset": 77241,
+		"max_len": 28,
+		"original": "spriggan and his assistants?",
+		"translation": "spriggan and his assistants?"
+	},
+	{
+		"offset": 77270,
+		"max_len": 11,
+		"original": "AniEvTeburi",
+		"translation": "AniEvTeburi"
+	},
+	{
+		"offset": 77282,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 77297,
+		"max_len": 53,
+		"original": "Yep. Figured I'd cash in on all the fun they attract,",
+		"translation": "Yep. Figured I'd cash in on all the fun they attract,"
+	},
+	{
+		"offset": 77351,
+		"max_len": 7,
+		"original": "y'know?",
+		"translation": "y'know?"
+	},
+	{
+		"offset": 77359,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 77374,
+		"max_len": 55,
+		"original": "'Fun,' she says... Well, whatever. We need all the help",
+		"translation": "'Fun,' she says... Well, whatever. We need all the help"
+	},
+	{
+		"offset": 77430,
+		"max_len": 16,
+		"original": "we can get here.",
+		"translation": "we can get here."
+	},
+	{
+		"offset": 77447,
+		"max_len": 15,
+		"original": "AniCampWait2End",
+		"translation": "AniCampWait2End"
+	},
+	{
+		"offset": 77463,
+		"max_len": 15,
+		"original": "AniDetachWeapon",
+		"translation": "AniDetachWeapon"
+	},
+	{
+		"offset": 77479,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 77494,
+		"max_len": 49,
+		"original": "There are surely others in need of assistance, so",
+		"translation": "There are surely others in need of assistance, so"
+	},
+	{
+		"offset": 77544,
+		"max_len": 12,
+		"original": "let's hurry.",
+		"translation": "let's hurry."
+	},
+	{
+		"offset": 77654,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 77669,
+		"max_len": 54,
+		"original": "Y'know, the kingpin and I actually like to share a few",
+		"translation": "Y'know, the kingpin and I actually like to share a few"
+	},
+	{
+		"offset": 77724,
+		"max_len": 19,
+		"original": "drinks on occasion.",
+		"translation": "drinks on occasion."
+	},
+	{
+		"offset": 77744,
+		"max_len": 14,
+		"original": "<#E_0#M_A#B_0>",
+		"translation": "<#E_0#M_A#B_0>"
+	},
+	{
+		"offset": 77759,
+		"max_len": 27,
+		"original": "Boy, can they put 'em down.",
+		"translation": "Boy, can they put 'em down."
+	},
+	{
+		"offset": 77787,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 77802,
+		"max_len": 45,
+		"original": "<k>You trying to give us a hint or something?",
+		"translation": "<k>You trying to give us a hint or something?"
+	},
+	{
+		"offset": 77848,
+		"max_len": 15,
+		"original": "<#E[1]#M_A#B_0>",
+		"translation": "<#E[1]#M_A#B_0>"
+	},
+	{
+		"offset": 77864,
+		"max_len": 53,
+		"original": "Just making small talk, is all. But they're a smoker,",
+		"translation": "Just making small talk, is all. But they're a smoker,"
+	},
+	{
+		"offset": 77918,
+		"max_len": 23,
+		"original": "too, if you're curious.",
+		"translation": "too, if you're curious."
+	},
+	{
+		"offset": 77942,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 77957,
+		"max_len": 53,
+		"original": "<k>(She's almost certainly taunting us. But maybe...)",
+		"translation": "<k>(She's almost certainly taunting us. But maybe...)"
+	},
+	{
+		"offset": 78011,
+		"max_len": 15,
+		"original": "<#E_0#M_A#B[7]>",
+		"translation": "<#E_0#M_A#B[7]>"
+	},
+	{
+		"offset": 78027,
+		"max_len": 49,
+		"original": "Speaking of my younger years, the Calvard Medical",
+		"translation": "Speaking of my younger years, the Calvard Medical"
+	},
+	{
+		"offset": 78077,
+		"max_len": 40,
+		"original": "Association's having a conference today.",
+		"translation": "Association's having a conference today."
+	},
+	{
+		"offset": 78118,
+		"max_len": 15,
+		"original": "<#E_0#M_A#B[0]>",
+		"translation": "<#E_0#M_A#B[0]>"
+	},
+	{
+		"offset": 78134,
+		"max_len": 49,
+		"original": "An old friend of mine's supposed to be attending.",
+		"translation": "An old friend of mine's supposed to be attending."
+	},
+	{
+		"offset": 78184,
+		"max_len": 46,
+		"original": "Whether we'll have a chance to catch up after,",
+		"translation": "Whether we'll have a chance to catch up after,"
+	},
+	{
+		"offset": 78231,
+		"max_len": 29,
+		"original": "though, is a different story.",
+		"translation": "though, is a different story."
+	},
+	{
+		"offset": 78261,
+		"max_len": 16,
+		"original": "<#E[1]#M_A#B[0]>",
+		"translation": "<#E[1]#M_A#B[0]>"
+	},
+	{
+		"offset": 78278,
+		"max_len": 51,
+		"original": "Must be tough working at such a big hospital. Maybe",
+		"translation": "Must be tough working at such a big hospital. Maybe"
+	},
+	{
+		"offset": 78330,
+		"max_len": 32,
+		"original": "I'll drop on by just to bug 'em.",
+		"translation": "I'll drop on by just to bug 'em."
+	},
+	{
+		"offset": 78363,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 78379,
+		"max_len": 52,
+		"original": "<k>Freakin' woman... All these months later, and the",
+		"translation": "<k>Freakin' woman... All these months later, and the"
+	},
+	{
+		"offset": 78432,
+		"max_len": 20,
+		"original": "wound STILL hurts...",
+		"translation": "wound STILL hurts..."
+	},
+	{
+		"offset": 78453,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 78468,
+		"max_len": 52,
+		"original": "You sure I'm clear to join the Ultra Match tomorrow?",
+		"translation": "You sure I'm clear to join the Ultra Match tomorrow?"
+	},
+	{
+		"offset": 78521,
+		"max_len": 15,
+		"original": "<#E[1]#M_A#B_0>",
+		"translation": "<#E[1]#M_A#B_0>"
+	},
+	{
+		"offset": 78537,
+		"max_len": 40,
+		"original": "<k>Dunno. Injury's looking good, though.",
+		"translation": "<k>Dunno. Injury's looking good, though."
+	},
+	{
+		"offset": 78578,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 78593,
+		"max_len": 54,
+		"original": "<k>That's all you gotta say?! The hell am I payin' you",
+		"translation": "<k>That's all you gotta say?! The hell am I payin' you"
+	},
+	{
+		"offset": 78648,
+		"max_len": 10,
+		"original": "for, Doc?!",
+		"translation": "for, Doc?!"
+	},
+	{
+		"offset": 78659,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 78674,
+		"max_len": 42,
+		"original": "Got stabbed some time ago down here in the",
+		"translation": "Got stabbed some time ago down here in the"
+	},
+	{
+		"offset": 78717,
+		"max_len": 20,
+		"original": "Blacklight District.",
+		"translation": "Blacklight District."
+	},
+	{
+		"offset": 78738,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 78753,
+		"max_len": 52,
+		"original": "Doc's sayin' it's all healed, but man...there's days",
+		"translation": "Doc's sayin' it's all healed, but man...there's days"
+	},
+	{
+		"offset": 78806,
+		"max_len": 34,
+		"original": "where it aches like no tomorrow...",
+		"translation": "where it aches like no tomorrow..."
+	},
+	{
+		"offset": 78841,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 78856,
+		"max_len": 54,
+		"original": "I'm the champ of the arena, though—I can't afford to",
+		"translation": "I'm the champ of the arena, though—I can't afford to"
+	},
+	{
+		"offset": 78911,
+		"max_len": 52,
+		"original": "look like a wimp out there. If I'm joining the Ultra",
+		"translation": "look like a wimp out there. If I'm joining the Ultra"
+	},
+	{
+		"offset": 78964,
+		"max_len": 35,
+		"original": "Match, I gotta be in tip-top shape.",
+		"translation": "Match, I gotta be in tip-top shape."
+	},
+	{
+		"offset": 79000,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79015,
+		"max_len": 47,
+		"original": "Phew. I hadn't expected to take care of so many",
+		"translation": "Phew. I hadn't expected to take care of so many"
+	},
+	{
+		"offset": 79063,
+		"max_len": 9,
+		"original": "people...",
+		"translation": "people..."
+	},
+	{
+		"offset": 79073,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79088,
+		"max_len": 45,
+		"original": "Honestly, when I first came to the Blacklight",
+		"translation": "Honestly, when I first came to the Blacklight"
+	},
+	{
+		"offset": 79134,
+		"max_len": 53,
+		"original": "District, I can't say I had any strong feelings about",
+		"translation": "District, I can't say I had any strong feelings about"
+	},
+	{
+		"offset": 79188,
+		"max_len": 42,
+		"original": "the place. Or its people, for that matter.",
+		"translation": "the place. Or its people, for that matter."
+	},
+	{
+		"offset": 79231,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79246,
+		"max_len": 54,
+		"original": "...After all, to build no ties, keep no debts—that's",
+		"translation": "...After all, to build no ties, keep no debts—that's"
+	},
+	{
+		"offset": 79301,
+		"max_len": 35,
+		"original": "how vagrants survive in this world.",
+		"translation": "how vagrants survive in this world."
+	},
+	{
+		"offset": 79337,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79352,
+		"max_len": 50,
+		"original": "But I guess things are a bit different now. Though",
+		"translation": "But I guess things are a bit different now. Though"
+	},
+	{
+		"offset": 79403,
+		"max_len": 48,
+		"original": "Isabelle offering to give me a cut of the profit",
+		"translation": "Isabelle offering to give me a cut of the profit"
+	},
+	{
+		"offset": 79452,
+		"max_len": 33,
+		"original": "certainly doesn't hurt, either...",
+		"translation": "certainly doesn't hurt, either..."
+	},
+	{
+		"offset": 79486,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79501,
+		"max_len": 51,
+		"original": "Speaking of which—purchase some of my herbs and I",
+		"translation": "Speaking of which—purchase some of my herbs and I"
+	},
+	{
+		"offset": 79553,
+		"max_len": 51,
+		"original": "might be willing to offer some first aid to Arkride",
+		"translation": "might be willing to offer some first aid to Arkride"
+	},
+	{
+		"offset": 79605,
+		"max_len": 18,
+		"original": "Solutions as well.",
+		"translation": "Solutions as well."
+	},
+	{
+		"offset": 79624,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79639,
+		"max_len": 47,
+		"original": "No need to worry about things here. The kingpin",
+		"translation": "No need to worry about things here. The kingpin"
+	},
+	{
+		"offset": 79687,
+		"max_len": 54,
+		"original": "trusted me enough to ask that I help with the injured,",
+		"translation": "trusted me enough to ask that I help with the injured,"
+	},
+	{
+		"offset": 79742,
+		"max_len": 29,
+		"original": "and I'll make sure I deliver.",
+		"translation": "and I'll make sure I deliver."
+	},
+	{
+		"offset": 79772,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79787,
+		"max_len": 53,
+		"original": "Isabelle even gave me few quick tips on administering",
+		"translation": "Isabelle even gave me few quick tips on administering"
+	},
+	{
+		"offset": 79841,
+		"max_len": 54,
+		"original": "some more specialized first aid. Let me know if you're",
+		"translation": "some more specialized first aid. Let me know if you're"
+	},
+	{
+		"offset": 79896,
+		"max_len": 22,
+		"original": "interested, all right?",
+		"translation": "interested, all right?"
+	},
+	{
+		"offset": 79919,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79934,
+		"max_len": 46,
+		"original": "The people here helped me escape the fighting.",
+		"translation": "The people here helped me escape the fighting."
+	},
+	{
+		"offset": 79981,
+		"max_len": 48,
+		"original": "Without them, I don't know if I would've made it",
+		"translation": "Without them, I don't know if I would've made it"
+	},
+	{
+		"offset": 80030,
+		"max_len": 12,
+		"original": "out alive...",
+		"translation": "out alive..."
+	},
+	{
+		"offset": 80043,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 80058,
+		"max_len": 51,
+		"original": "That's why I've been doing everything I can to ease",
+		"translation": "That's why I've been doing everything I can to ease"
+	},
+	{
+		"offset": 80110,
+		"max_len": 52,
+		"original": "their pain—even if only temporarily. One good turn",
+		"translation": "their pain—even if only temporarily. One good turn"
+	},
+	{
+		"offset": 80163,
+		"max_len": 25,
+		"original": "deserves another, y'know?",
+		"translation": "deserves another, y'know?"
+	},
+	{
+		"offset": 80189,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 80204,
+		"max_len": 54,
+		"original": "Guess it was a good idea to start stockpiling my herbs",
+		"translation": "Guess it was a good idea to start stockpiling my herbs"
+	},
+	{
+		"offset": 80259,
+		"max_len": 10,
+		"original": "after all.",
+		"translation": "after all."
+	},
+	{
+		"offset": 80270,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 80285,
+		"max_len": 54,
+		"original": "...Be careful out there, everyone. Those people aren't",
+		"translation": "...Be careful out there, everyone. Those people aren't"
+	},
+	{
+		"offset": 80340,
+		"max_len": 21,
+		"original": "in their right minds.",
+		"translation": "in their right minds."
+	}
+]

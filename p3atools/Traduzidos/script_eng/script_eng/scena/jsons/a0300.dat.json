@@ -1,0 +1,56 @@
+[
+	{
+		"offset": 2544,
+		"max_len": 28,
+		"original": "\rエフェクト部屋です",
+		"translation": "\rエフェクト部屋です"
+	},
+	{
+		"offset": 2575,
+		"max_len": 12,
+		"original": "SampleEffect",
+		"translation": "SampleEffect"
+	},
+	{
+		"offset": 2595,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 2607,
+		"max_len": 20,
+		"original": "sample/sample_noise1",
+		"translation": "sample/sample_noise1"
+	},
+	{
+		"offset": 2628,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 2633,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 2640,
+		"max_len": 12,
+		"original": "SampleEffect",
+		"translation": "SampleEffect"
+	},
+	{
+		"offset": 2789,
+		"max_len": 12,
+		"original": "SampleEffect",
+		"translation": "SampleEffect"
+	},
+	{
+		"offset": 2821,
+		"max_len": 20,
+		"original": "sample/sample_noise1",
+		"translation": "sample/sample_noise1"
+	}
+]

@@ -1,0 +1,5546 @@
+[
+	{
+		"offset": 38280,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 41792,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 57784,
+		"max_len": 4,
+		"original": "33Ï",
+		"translation": "33Ï"
+	},
+	{
+		"offset": 57928,
+		"max_len": 4,
+		"original": "=\n׏",
+		"translation": "=\n׏"
+	},
+	{
+		"offset": 58600,
+		"max_len": 4,
+		"original": "33Ï",
+		"translation": "33Ï"
+	},
+	{
+		"offset": 58944,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 59328,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 63776,
+		"max_len": 4,
+		"original": "33Ï",
+		"translation": "33Ï"
+	},
+	{
+		"offset": 63920,
+		"max_len": 4,
+		"original": "=\n׏",
+		"translation": "=\n׏"
+	},
+	{
+		"offset": 64592,
+		"max_len": 4,
+		"original": "33Ï",
+		"translation": "33Ï"
+	},
+	{
+		"offset": 64936,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 65320,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 70264,
+		"max_len": 4,
+		"original": "33Ï",
+		"translation": "33Ï"
+	},
+	{
+		"offset": 71120,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 75400,
+		"max_len": 4,
+		"original": "33Ï",
+		"translation": "33Ï"
+	},
+	{
+		"offset": 76256,
+		"max_len": 4,
+		"original": "ffƏ",
+		"translation": "ffƏ"
+	},
+	{
+		"offset": 127679,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 127687,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 127706,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 127726,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 127745,
+		"max_len": 13,
+		"original": "d5010.TKFront",
+		"translation": "d5010.TKFront"
+	},
+	{
+		"offset": 127797,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 127809,
+		"max_len": 28,
+		"original": "Lapis: sentada e esperando 1",
+		"translation": "Lapis: sentada e esperando 1"
+	},
+	{
+		"offset": 127838,
+		"max_len": 44,
+		"original": "Lapis: Sentada e esperando 2 (Pernas juntas)",
+		"translation": "Lapis: Sentada e esperando 2 (Pernas juntas)"
+	},
+	{
+		"offset": 127883,
+		"max_len": 41,
+		"original": "Lapis: sentada e esperando 3 (cochilando)",
+		"translation": "Lapis: sentada e esperando 3 (cochilando)"
+	},
+	{
+		"offset": 127925,
+		"max_len": 23,
+		"original": "Lapis: Início do gacha",
+		"translation": "Lapis: Início do gacha"
+	},
+	{
+		"offset": 127949,
+		"max_len": 27,
+		"original": "Altina: Sentada e esperando",
+		"translation": "Altina: Sentada e esperando"
+	},
+	{
+		"offset": 127977,
+		"max_len": 24,
+		"original": "Altina: Início do gacha",
+		"translation": "Altina: Início do gacha"
+	},
+	{
+		"offset": 128002,
+		"max_len": 26,
+		"original": "Lapis: Resultados do Gacha",
+		"translation": "Lapis: Resultados do Gacha"
+	},
+	{
+		"offset": 128029,
+		"max_len": 35,
+		"original": "Lapis: ação de sentar e esperar 1",
+		"translation": "Lapis: ação de sentar e esperar 1"
+	},
+	{
+		"offset": 128065,
+		"max_len": 35,
+		"original": "Lapis: ação de sentar e esperar 2",
+		"translation": "Lapis: ação de sentar e esperar 2"
+	},
+	{
+		"offset": 128101,
+		"max_len": 35,
+		"original": "Lapis: ação de sentar e esperar 3",
+		"translation": "Lapis: ação de sentar e esperar 3"
+	},
+	{
+		"offset": 128137,
+		"max_len": 38,
+		"original": "Lapis: Standby 1 -> Resultado do Gacha",
+		"translation": "Lapis: Standby 1 -> Resultado do Gacha"
+	},
+	{
+		"offset": 128176,
+		"max_len": 39,
+		"original": "Lapis: standby 3 -> resultados do gacha",
+		"translation": "Lapis: standby 3 -> resultados do gacha"
+	},
+	{
+		"offset": 128216,
+		"max_len": 39,
+		"original": "Lapis: Resultados do gacha -> Standby 1",
+		"translation": "Lapis: Resultados do gacha -> Standby 1"
+	},
+	{
+		"offset": 128256,
+		"max_len": 39,
+		"original": "Lapis: Resultados do gacha -> Standby 3",
+		"translation": "Lapis: Resultados do gacha -> Standby 3"
+	},
+	{
+		"offset": 128296,
+		"max_len": 54,
+		"original": "Lapis: standby 1 → resultados do gacha → standby 1",
+		"translation": "Lapis: standby 1 → resultados do gacha → standby 1"
+	},
+	{
+		"offset": 128351,
+		"max_len": 52,
+		"original": "Lapis: standby 3 -> resultados do gacha -> standby 3",
+		"translation": "Lapis: standby 3 -> resultados do gacha -> standby 3"
+	},
+	{
+		"offset": 128404,
+		"max_len": 30,
+		"original": "Troca de mapa com cenas filhas",
+		"translation": "Troca de mapa com cenas filhas"
+	},
+	{
+		"offset": 128435,
+		"max_len": 31,
+		"original": "Lapis: Início do gacha UR fixo",
+		"translation": "Lapis: Início do gacha UR fixo"
+	},
+	{
+		"offset": 128467,
+		"max_len": 35,
+		"original": "Lapis: ação de sentar e esperar 4",
+		"translation": "Lapis: ação de sentar e esperar 4"
+	},
+	{
+		"offset": 128503,
+		"max_len": 47,
+		"original": "Lapis: sentar e esperar 1 -> sentar e esperar 2",
+		"translation": "Lapis: sentar e esperar 1 -> sentar e esperar 2"
+	},
+	{
+		"offset": 128551,
+		"max_len": 24,
+		"original": "Altina: Ação Sentada 1",
+		"translation": "Altina: Ação Sentada 1"
+	},
+	{
+		"offset": 128576,
+		"max_len": 53,
+		"original": "Altina: Standby 1 -> Resultados do gacha -> Standby 1",
+		"translation": "Altina: Standby 1 -> Resultados do gacha -> Standby 1"
+	},
+	{
+		"offset": 128630,
+		"max_len": 52,
+		"original": "Lapis: Standby 2 -> Resultados do gacha -> Standby 2",
+		"translation": "Lapis: Standby 2 -> Resultados do gacha -> Standby 2"
+	},
+	{
+		"offset": 128683,
+		"max_len": 27,
+		"original": "Altina: Viradora de página",
+		"translation": "Altina: Viradora de página"
+	},
+	{
+		"offset": 128711,
+		"max_len": 28,
+		"original": "Altina: acenar com a cabeça",
+		"translation": "Altina: acenar com a cabeça"
+	},
+	{
+		"offset": 128740,
+		"max_len": 43,
+		"original": "Lapis: Movimento de introdução do Gacha 1",
+		"translation": "Lapis: Movimento de introdução do Gacha 1"
+	},
+	{
+		"offset": 128784,
+		"max_len": 43,
+		"original": "Lapis: Movimento de introdução do Gacha 2",
+		"translation": "Lapis: Movimento de introdução do Gacha 2"
+	},
+	{
+		"offset": 128828,
+		"max_len": 41,
+		"original": "Altina: Movimento 1 para introduzir gacha",
+		"translation": "Altina: Movimento 1 para introduzir gacha"
+	},
+	{
+		"offset": 128870,
+		"max_len": 44,
+		"original": "Altina: Movimento de introdução do gacha 2",
+		"translation": "Altina: Movimento de introdução do gacha 2"
+	},
+	{
+		"offset": 129002,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 129013,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 129041,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 129054,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 129071,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 129176,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 129187,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 129215,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 129229,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 129246,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 129351,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 129362,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 129390,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 129404,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 129421,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 129438,
+		"max_len": 10,
+		"original": "d5011.json",
+		"translation": "d5011.json"
+	},
+	{
+		"offset": 129667,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 129695,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 129723,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 129748,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 129778,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 129805,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 129833,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 129861,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 129891,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 129920,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 129949,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 129980,
+		"max_len": 31,
+		"original": "minigame/mg_gacha2_bookflare_ur",
+		"translation": "minigame/mg_gacha2_bookflare_ur"
+	},
+	{
+		"offset": 130012,
+		"max_len": 35,
+		"original": "minigame/mg_gacha2_bookpage_scrn_ur",
+		"translation": "minigame/mg_gacha2_bookpage_scrn_ur"
+	},
+	{
+		"offset": 130048,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_ryusen_ur",
+		"translation": "minigame/mg_gacha2_ryusen_ur"
+	},
+	{
+		"offset": 130077,
+		"max_len": 33,
+		"original": "minigame/mg_gacha2_bookpage_decal",
+		"translation": "minigame/mg_gacha2_bookpage_decal"
+	},
+	{
+		"offset": 130111,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_trans_light",
+		"translation": "minigame/mg_gacha2_trans_light"
+	},
+	{
+		"offset": 130142,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_start_wipe",
+		"translation": "minigame/mg_gacha2_start_wipe"
+	},
+	{
+		"offset": 130172,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_more_page",
+		"translation": "minigame/mg_gacha2_more_page"
+	},
+	{
+		"offset": 130210,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 130221,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 130246,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 130263,
+		"max_len": 16,
+		"original": "AniAttachEqu0271",
+		"translation": "AniAttachEqu0271"
+	},
+	{
+		"offset": 130280,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 130301,
+		"max_len": 14,
+		"original": "AniEvMgHonzoom",
+		"translation": "AniEvMgHonzoom"
+	},
+	{
+		"offset": 130330,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 130344,
+		"max_len": 15,
+		"original": "RightHand_Point",
+		"translation": "RightHand_Point"
+	},
+	{
+		"offset": 130360,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 130392,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 130406,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 130420,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 130434,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 130448,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 130462,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 130476,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 130490,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 130504,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 130518,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 130555,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 130620,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 130631,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 130659,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 130696,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 130709,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 130726,
+		"max_len": 10,
+		"original": "d5011.json",
+		"translation": "d5011.json"
+	},
+	{
+		"offset": 130899,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 130927,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 130955,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 130980,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 131010,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 131037,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 131065,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 131093,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 131123,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 131152,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 131181,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 131212,
+		"max_len": 31,
+		"original": "minigame/mg_gacha2_bookflare_ur",
+		"translation": "minigame/mg_gacha2_bookflare_ur"
+	},
+	{
+		"offset": 131244,
+		"max_len": 35,
+		"original": "minigame/mg_gacha2_bookpage_scrn_ur",
+		"translation": "minigame/mg_gacha2_bookpage_scrn_ur"
+	},
+	{
+		"offset": 131280,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_ryusen_ur",
+		"translation": "minigame/mg_gacha2_ryusen_ur"
+	},
+	{
+		"offset": 131309,
+		"max_len": 33,
+		"original": "minigame/mg_gacha2_bookpage_decal",
+		"translation": "minigame/mg_gacha2_bookpage_decal"
+	},
+	{
+		"offset": 131343,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_trans_light",
+		"translation": "minigame/mg_gacha2_trans_light"
+	},
+	{
+		"offset": 131383,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 131394,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 131419,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 131436,
+		"max_len": 16,
+		"original": "AniAttachEqu0271",
+		"translation": "AniAttachEqu0271"
+	},
+	{
+		"offset": 131453,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 131474,
+		"max_len": 14,
+		"original": "AniEvMgHonzoom",
+		"translation": "AniEvMgHonzoom"
+	},
+	{
+		"offset": 131503,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 131533,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 131547,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 131561,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 131575,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 131589,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 131603,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 131617,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 131631,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 131645,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 131659,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 131696,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 131759,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 131770,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 131797,
+		"max_len": 13,
+		"original": "AniEvMgResult",
+		"translation": "AniEvMgResult"
+	},
+	{
+		"offset": 131811,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 131836,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 131915,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 131926,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 131959,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 131981,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 131998,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 132019,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 132032,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 132049,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 132124,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 132135,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 132168,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction2",
+		"translation": "AniEvMgSitwaitAction2"
+	},
+	{
+		"offset": 132190,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 132207,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 132221,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 132292,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 132303,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 132336,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction3",
+		"translation": "AniEvMgSitwaitAction3"
+	},
+	{
+		"offset": 132358,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 132375,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 132388,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 132449,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 132460,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 132488,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 132507,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 132532,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 132601,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 132612,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 132640,
+		"max_len": 18,
+		"original": "AniEvMgWait2Result",
+		"translation": "AniEvMgWait2Result"
+	},
+	{
+		"offset": 132659,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 132684,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 132753,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 132764,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 132792,
+		"max_len": 20,
+		"original": "AniEvMgWait1_2result",
+		"translation": "AniEvMgWait1_2result"
+	},
+	{
+		"offset": 132813,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 132838,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 132863,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 132889,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 132902,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 132972,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 132983,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 133011,
+		"max_len": 20,
+		"original": "AniEvMgWait2_2result",
+		"translation": "AniEvMgWait2_2result"
+	},
+	{
+		"offset": 133032,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 133057,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 133082,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 133108,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 133122,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 133192,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 133203,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 133231,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 133248,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 133273,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 133286,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 133305,
+		"max_len": 15,
+		"original": "#M[#1c[autoM2]]",
+		"translation": "#M[#1c[autoM2]]"
+	},
+	{
+		"offset": 133321,
+		"max_len": 20,
+		"original": "AniEvMgWait1_2Result",
+		"translation": "AniEvMgWait1_2Result"
+	},
+	{
+		"offset": 133342,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 133359,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 133428,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 133439,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 133467,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 133484,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 133509,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 133523,
+		"max_len": 18,
+		"original": "AniEvMgWait2Result",
+		"translation": "AniEvMgWait2Result"
+	},
+	{
+		"offset": 133542,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 133558,
+		"max_len": 20,
+		"original": "AniEvMgWait2_2result",
+		"translation": "AniEvMgWait2_2result"
+	},
+	{
+		"offset": 133579,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 133596,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 133621,
+		"max_len": 54,
+		"original": "子シーンを使ったマップ切り替えテスト",
+		"translation": "子シーンを使ったマップ切り替えテスト"
+	},
+	{
+		"offset": 133894,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 133922,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 133950,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 133975,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 134005,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 134032,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 134060,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 134088,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 134118,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 134147,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 134176,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 134225,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 134236,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 134261,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 134298,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 134326,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 134356,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 134370,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 134384,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 134398,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 134412,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 134426,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 134440,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 134454,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 134468,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 134482,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 134519,
+		"max_len": 36,
+		"original": "AniDetachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniDetachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 134610,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 134621,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 134654,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction4",
+		"translation": "AniEvMgSitwaitAction4"
+	},
+	{
+		"offset": 134676,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 134693,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 134714,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 134728,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 134745,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 134820,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 134831,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 134864,
+		"max_len": 23,
+		"original": "AniEvMgSitwait1Sitwait3",
+		"translation": "AniEvMgSitwait1Sitwait3"
+	},
+	{
+		"offset": 134888,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 134905,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 134926,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 134940,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 134957,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 135032,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 135043,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 135055,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 135089,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 135115,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 135152,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 135174,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 135196,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 135253,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 135264,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 135292,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 135318,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 135331,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 135350,
+		"max_len": 18,
+		"original": "AniEvMgResultWait1",
+		"translation": "AniEvMgResultWait1"
+	},
+	{
+		"offset": 135369,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 135487,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 135498,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 135526,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 135543,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 135568,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 135582,
+		"max_len": 18,
+		"original": "AniEvMgWait3Result",
+		"translation": "AniEvMgWait3Result"
+	},
+	{
+		"offset": 135601,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 135617,
+		"max_len": 20,
+		"original": "AniEvMgWait3_2result",
+		"translation": "AniEvMgWait3_2result"
+	},
+	{
+		"offset": 135638,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 135655,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 135734,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 135745,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 135778,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction2",
+		"translation": "AniEvMgSitwaitAction2"
+	},
+	{
+		"offset": 135800,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 135826,
+		"max_len": 29,
+		"original": "AniAttachEf_obj_p002RightHand",
+		"translation": "AniAttachEf_obj_p002RightHand"
+	},
+	{
+		"offset": 135856,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 135869,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 135895,
+		"max_len": 29,
+		"original": "AniDetachEf_obj_p002RightHand",
+		"translation": "AniDetachEf_obj_p002RightHand"
+	},
+	{
+		"offset": 135979,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 135990,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 136024,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction3",
+		"translation": "AniEvMgSitwaitAction3"
+	},
+	{
+		"offset": 136046,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 136072,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 136171,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 136182,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 136210,
+		"max_len": 16,
+		"original": "AniMgSitwait_st1",
+		"translation": "AniMgSitwait_st1"
+	},
+	{
+		"offset": 136227,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 136244,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 136257,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 136360,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 136371,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 136399,
+		"max_len": 16,
+		"original": "AniMgSitwait_st2",
+		"translation": "AniMgSitwait_st2"
+	},
+	{
+		"offset": 136416,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 136433,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 136447,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 136550,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 136561,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 136589,
+		"max_len": 15,
+		"original": "AniMgSitwait_st",
+		"translation": "AniMgSitwait_st"
+	},
+	{
+		"offset": 136605,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 136622,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 136635,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 136738,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 136749,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 136777,
+		"max_len": 16,
+		"original": "AniMgSitwait_st2",
+		"translation": "AniMgSitwait_st2"
+	},
+	{
+		"offset": 136794,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 136811,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 136824,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 136841,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 136846,
+		"max_len": 8,
+		"original": "MenuTest",
+		"translation": "MenuTest"
+	},
+	{
+		"offset": 136855,
+		"max_len": 10,
+		"original": "MenuTest10",
+		"translation": "MenuTest10"
+	},
+	{
+		"offset": 136866,
+		"max_len": 10,
+		"original": "MenuTest11",
+		"translation": "MenuTest11"
+	},
+	{
+		"offset": 136877,
+		"max_len": 10,
+		"original": "MenuTest12",
+		"translation": "MenuTest12"
+	},
+	{
+		"offset": 136888,
+		"max_len": 10,
+		"original": "MenuTest13",
+		"translation": "MenuTest13"
+	},
+	{
+		"offset": 136899,
+		"max_len": 10,
+		"original": "MenuTest14",
+		"translation": "MenuTest14"
+	},
+	{
+		"offset": 136910,
+		"max_len": 10,
+		"original": "MenuTest15",
+		"translation": "MenuTest15"
+	},
+	{
+		"offset": 136921,
+		"max_len": 10,
+		"original": "MenuTest16",
+		"translation": "MenuTest16"
+	},
+	{
+		"offset": 136932,
+		"max_len": 10,
+		"original": "MenuTest17",
+		"translation": "MenuTest17"
+	},
+	{
+		"offset": 136943,
+		"max_len": 10,
+		"original": "MenuTest18",
+		"translation": "MenuTest18"
+	},
+	{
+		"offset": 136954,
+		"max_len": 10,
+		"original": "MenuTest19",
+		"translation": "MenuTest19"
+	},
+	{
+		"offset": 136965,
+		"max_len": 9,
+		"original": "MenuTest2",
+		"translation": "MenuTest2"
+	},
+	{
+		"offset": 136975,
+		"max_len": 10,
+		"original": "MenuTest20",
+		"translation": "MenuTest20"
+	},
+	{
+		"offset": 136986,
+		"max_len": 10,
+		"original": "MenuTest21",
+		"translation": "MenuTest21"
+	},
+	{
+		"offset": 136997,
+		"max_len": 10,
+		"original": "MenuTest22",
+		"translation": "MenuTest22"
+	},
+	{
+		"offset": 137008,
+		"max_len": 10,
+		"original": "MenuTest23",
+		"translation": "MenuTest23"
+	},
+	{
+		"offset": 137019,
+		"max_len": 10,
+		"original": "MenuTest24",
+		"translation": "MenuTest24"
+	},
+	{
+		"offset": 137030,
+		"max_len": 10,
+		"original": "MenuTest25",
+		"translation": "MenuTest25"
+	},
+	{
+		"offset": 137041,
+		"max_len": 10,
+		"original": "MenuTest26",
+		"translation": "MenuTest26"
+	},
+	{
+		"offset": 137052,
+		"max_len": 10,
+		"original": "MenuTest27",
+		"translation": "MenuTest27"
+	},
+	{
+		"offset": 137063,
+		"max_len": 10,
+		"original": "MenuTest28",
+		"translation": "MenuTest28"
+	},
+	{
+		"offset": 137074,
+		"max_len": 9,
+		"original": "MenuTest3",
+		"translation": "MenuTest3"
+	},
+	{
+		"offset": 137084,
+		"max_len": 9,
+		"original": "MenuTest4",
+		"translation": "MenuTest4"
+	},
+	{
+		"offset": 137094,
+		"max_len": 9,
+		"original": "MenuTest5",
+		"translation": "MenuTest5"
+	},
+	{
+		"offset": 137104,
+		"max_len": 9,
+		"original": "MenuTest6",
+		"translation": "MenuTest6"
+	},
+	{
+		"offset": 137114,
+		"max_len": 9,
+		"original": "MenuTest7",
+		"translation": "MenuTest7"
+	},
+	{
+		"offset": 137124,
+		"max_len": 9,
+		"original": "MenuTest8",
+		"translation": "MenuTest8"
+	},
+	{
+		"offset": 137134,
+		"max_len": 9,
+		"original": "MenuTest9",
+		"translation": "MenuTest9"
+	},
+	{
+		"offset": 137144,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 137171,
+		"max_len": 7,
+		"original": "TKFront",
+		"translation": "TKFront"
+	},
+	{
+		"offset": 138453,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 138464,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 138492,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 138505,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 138522,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 138625,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 138636,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 138664,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 138677,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 138694,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 138765,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 138776,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 138809,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction3",
+		"translation": "AniEvMgSitwaitAction3"
+	},
+	{
+		"offset": 138831,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 138848,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 138861,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 138932,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 138943,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 138976,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction3",
+		"translation": "AniEvMgSitwaitAction3"
+	},
+	{
+		"offset": 138998,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 139015,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 139028,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 139089,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 139100,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 139128,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 139147,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 139172,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 139241,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 139252,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 139280,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 139299,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 139324,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 139393,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 139404,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 139432,
+		"max_len": 18,
+		"original": "AniEvMgWait2Result",
+		"translation": "AniEvMgWait2Result"
+	},
+	{
+		"offset": 139451,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 139476,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 139545,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 139556,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 139584,
+		"max_len": 18,
+		"original": "AniEvMgWait2Result",
+		"translation": "AniEvMgWait2Result"
+	},
+	{
+		"offset": 139603,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 139628,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 139697,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 139708,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 139736,
+		"max_len": 20,
+		"original": "AniEvMgWait1_2result",
+		"translation": "AniEvMgWait1_2result"
+	},
+	{
+		"offset": 139757,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 139782,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 139807,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 139833,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 139846,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 139916,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 139927,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 139955,
+		"max_len": 20,
+		"original": "AniEvMgWait1_2result",
+		"translation": "AniEvMgWait1_2result"
+	},
+	{
+		"offset": 139976,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 140001,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 140026,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 140052,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 140065,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 140135,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 140146,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 140174,
+		"max_len": 20,
+		"original": "AniEvMgWait2_2result",
+		"translation": "AniEvMgWait2_2result"
+	},
+	{
+		"offset": 140195,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 140220,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 140245,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 140271,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 140285,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 140355,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 140366,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 140394,
+		"max_len": 20,
+		"original": "AniEvMgWait2_2result",
+		"translation": "AniEvMgWait2_2result"
+	},
+	{
+		"offset": 140415,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 140440,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 140465,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 140491,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 140505,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 140575,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 140586,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 140614,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 140631,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 140656,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 140669,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 140688,
+		"max_len": 15,
+		"original": "#M[#1c[autoM2]]",
+		"translation": "#M[#1c[autoM2]]"
+	},
+	{
+		"offset": 140704,
+		"max_len": 20,
+		"original": "AniEvMgWait1_2Result",
+		"translation": "AniEvMgWait1_2Result"
+	},
+	{
+		"offset": 140725,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 140742,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 140811,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 140822,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 140850,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 140867,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 140892,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 140905,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 140924,
+		"max_len": 15,
+		"original": "#M[#1c[autoM2]]",
+		"translation": "#M[#1c[autoM2]]"
+	},
+	{
+		"offset": 140940,
+		"max_len": 20,
+		"original": "AniEvMgWait1_2Result",
+		"translation": "AniEvMgWait1_2Result"
+	},
+	{
+		"offset": 140961,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 140978,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 141047,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 141058,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 141086,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 141103,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 141128,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 141142,
+		"max_len": 18,
+		"original": "AniEvMgWait2Result",
+		"translation": "AniEvMgWait2Result"
+	},
+	{
+		"offset": 141161,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 141177,
+		"max_len": 20,
+		"original": "AniEvMgWait2_2result",
+		"translation": "AniEvMgWait2_2result"
+	},
+	{
+		"offset": 141198,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 141215,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 141284,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 141295,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 141323,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 141340,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 141365,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 141379,
+		"max_len": 18,
+		"original": "AniEvMgWait2Result",
+		"translation": "AniEvMgWait2Result"
+	},
+	{
+		"offset": 141398,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 141414,
+		"max_len": 20,
+		"original": "AniEvMgWait2_2result",
+		"translation": "AniEvMgWait2_2result"
+	},
+	{
+		"offset": 141435,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 141452,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 141695,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 141723,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 141751,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 141776,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 141806,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 141833,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 141861,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 141889,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 141919,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 141948,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 141977,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 142026,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 142037,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 142062,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 142099,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 142127,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 142157,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 142171,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 142185,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 142199,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 142213,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 142227,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 142241,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 142255,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 142269,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 142283,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 142320,
+		"max_len": 36,
+		"original": "AniDetachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniDetachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 142575,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 142603,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 142631,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 142656,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 142686,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 142713,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 142741,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 142769,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 142799,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 142828,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 142857,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 142906,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 142917,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 142942,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 142979,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 143007,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 143037,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 143051,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 143065,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 143079,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 143093,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 143107,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 143121,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 143135,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 143149,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 143163,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 143200,
+		"max_len": 36,
+		"original": "AniDetachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniDetachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 143291,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 143302,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 143335,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction4",
+		"translation": "AniEvMgSitwaitAction4"
+	},
+	{
+		"offset": 143357,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 143374,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 143395,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 143409,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 143426,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 143501,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 143512,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 143545,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction4",
+		"translation": "AniEvMgSitwaitAction4"
+	},
+	{
+		"offset": 143567,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 143584,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 143605,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 143619,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 143636,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 143711,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 143722,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 143755,
+		"max_len": 23,
+		"original": "AniEvMgSitwait1Sitwait3",
+		"translation": "AniEvMgSitwait1Sitwait3"
+	},
+	{
+		"offset": 143779,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 143796,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 143817,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 143831,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 143848,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 143923,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 143934,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 143967,
+		"max_len": 23,
+		"original": "AniEvMgSitwait1Sitwait3",
+		"translation": "AniEvMgSitwait1Sitwait3"
+	},
+	{
+		"offset": 143991,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 144008,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 144029,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 144043,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 144060,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 144169,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 144180,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 144208,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 144222,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 144239,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 144344,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 144355,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 144383,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 144397,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 144414,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 144485,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 144496,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 144508,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 144542,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 144568,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 144605,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 144627,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 144649,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 144716,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 144727,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 144739,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 144773,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 144799,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 144836,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 144858,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 144880,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 144937,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 144948,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 144976,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 145002,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 145015,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 145034,
+		"max_len": 18,
+		"original": "AniEvMgResultWait1",
+		"translation": "AniEvMgResultWait1"
+	},
+	{
+		"offset": 145053,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 145123,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 145134,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 145162,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 145188,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 145201,
+		"max_len": 18,
+		"original": "AniEvMgWait1Result",
+		"translation": "AniEvMgWait1Result"
+	},
+	{
+		"offset": 145220,
+		"max_len": 18,
+		"original": "AniEvMgResultWait1",
+		"translation": "AniEvMgResultWait1"
+	},
+	{
+		"offset": 145239,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 145357,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 145368,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 145396,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 145413,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 145438,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 145452,
+		"max_len": 18,
+		"original": "AniEvMgWait3Result",
+		"translation": "AniEvMgWait3Result"
+	},
+	{
+		"offset": 145471,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 145487,
+		"max_len": 20,
+		"original": "AniEvMgWait3_2result",
+		"translation": "AniEvMgWait3_2result"
+	},
+	{
+		"offset": 145508,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 145525,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 145642,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 145653,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 145681,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 145698,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 145723,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 145737,
+		"max_len": 18,
+		"original": "AniEvMgWait3Result",
+		"translation": "AniEvMgWait3Result"
+	},
+	{
+		"offset": 145756,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 145772,
+		"max_len": 20,
+		"original": "AniEvMgWait3_2result",
+		"translation": "AniEvMgWait3_2result"
+	},
+	{
+		"offset": 145793,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 145810,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 145889,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 145900,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 145933,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction2",
+		"translation": "AniEvMgSitwaitAction2"
+	},
+	{
+		"offset": 145955,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 145981,
+		"max_len": 29,
+		"original": "AniAttachEf_obj_p002RightHand",
+		"translation": "AniAttachEf_obj_p002RightHand"
+	},
+	{
+		"offset": 146011,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 146024,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 146050,
+		"max_len": 29,
+		"original": "AniDetachEf_obj_p002RightHand",
+		"translation": "AniDetachEf_obj_p002RightHand"
+	},
+	{
+		"offset": 146134,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 146145,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 146178,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction2",
+		"translation": "AniEvMgSitwaitAction2"
+	},
+	{
+		"offset": 146200,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 146226,
+		"max_len": 29,
+		"original": "AniAttachEf_obj_p002RightHand",
+		"translation": "AniAttachEf_obj_p002RightHand"
+	},
+	{
+		"offset": 146256,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 146269,
+		"max_len": 25,
+		"original": "AniDetachEqu0270RightHand",
+		"translation": "AniDetachEqu0270RightHand"
+	},
+	{
+		"offset": 146295,
+		"max_len": 29,
+		"original": "AniDetachEf_obj_p002RightHand",
+		"translation": "AniDetachEf_obj_p002RightHand"
+	},
+	{
+		"offset": 146379,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 146390,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 146424,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction3",
+		"translation": "AniEvMgSitwaitAction3"
+	},
+	{
+		"offset": 146446,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 146472,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 146539,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 146550,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 146584,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction3",
+		"translation": "AniEvMgSitwaitAction3"
+	},
+	{
+		"offset": 146606,
+		"max_len": 25,
+		"original": "AniAttachEqu0270RightHand",
+		"translation": "AniAttachEqu0270RightHand"
+	},
+	{
+		"offset": 146632,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 146731,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 146742,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 146770,
+		"max_len": 16,
+		"original": "AniMgSitwait_st1",
+		"translation": "AniMgSitwait_st1"
+	},
+	{
+		"offset": 146787,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 146804,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 146817,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 146920,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 146931,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 146959,
+		"max_len": 16,
+		"original": "AniMgSitwait_st1",
+		"translation": "AniMgSitwait_st1"
+	},
+	{
+		"offset": 146976,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 146993,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 147006,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 147109,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 147120,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 147148,
+		"max_len": 16,
+		"original": "AniMgSitwait_st2",
+		"translation": "AniMgSitwait_st2"
+	},
+	{
+		"offset": 147165,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 147182,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 147196,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 147299,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 147310,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 147338,
+		"max_len": 16,
+		"original": "AniMgSitwait_st2",
+		"translation": "AniMgSitwait_st2"
+	},
+	{
+		"offset": 147355,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 147372,
+		"max_len": 13,
+		"original": "AniMgSitwait2",
+		"translation": "AniMgSitwait2"
+	},
+	{
+		"offset": 147386,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 147489,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 147500,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 147528,
+		"max_len": 15,
+		"original": "AniMgSitwait_st",
+		"translation": "AniMgSitwait_st"
+	},
+	{
+		"offset": 147544,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 147561,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 147574,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 147677,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 147688,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 147716,
+		"max_len": 15,
+		"original": "AniMgSitwait_st",
+		"translation": "AniMgSitwait_st"
+	},
+	{
+		"offset": 147732,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 147749,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 147762,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 147865,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 147876,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 147904,
+		"max_len": 16,
+		"original": "AniMgSitwait_st2",
+		"translation": "AniMgSitwait_st2"
+	},
+	{
+		"offset": 147921,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 147938,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 147951,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 148054,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 148065,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 148093,
+		"max_len": 16,
+		"original": "AniMgSitwait_st2",
+		"translation": "AniMgSitwait_st2"
+	},
+	{
+		"offset": 148110,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 148127,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 148140,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 148245,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 148256,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 148284,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 148298,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 148315,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 148420,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 148431,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 148459,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 148473,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 148490,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 148507,
+		"max_len": 10,
+		"original": "d5011.json",
+		"translation": "d5011.json"
+	},
+	{
+		"offset": 148736,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 148764,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 148792,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 148817,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 148847,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 148874,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 148902,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 148930,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 148960,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 148989,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 149018,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 149049,
+		"max_len": 31,
+		"original": "minigame/mg_gacha2_bookflare_ur",
+		"translation": "minigame/mg_gacha2_bookflare_ur"
+	},
+	{
+		"offset": 149081,
+		"max_len": 35,
+		"original": "minigame/mg_gacha2_bookpage_scrn_ur",
+		"translation": "minigame/mg_gacha2_bookpage_scrn_ur"
+	},
+	{
+		"offset": 149117,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_ryusen_ur",
+		"translation": "minigame/mg_gacha2_ryusen_ur"
+	},
+	{
+		"offset": 149146,
+		"max_len": 33,
+		"original": "minigame/mg_gacha2_bookpage_decal",
+		"translation": "minigame/mg_gacha2_bookpage_decal"
+	},
+	{
+		"offset": 149180,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_trans_light",
+		"translation": "minigame/mg_gacha2_trans_light"
+	},
+	{
+		"offset": 149211,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_start_wipe",
+		"translation": "minigame/mg_gacha2_start_wipe"
+	},
+	{
+		"offset": 149241,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_more_page",
+		"translation": "minigame/mg_gacha2_more_page"
+	},
+	{
+		"offset": 149279,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 149290,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 149315,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 149332,
+		"max_len": 16,
+		"original": "AniAttachEqu0271",
+		"translation": "AniAttachEqu0271"
+	},
+	{
+		"offset": 149349,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 149370,
+		"max_len": 14,
+		"original": "AniEvMgHonzoom",
+		"translation": "AniEvMgHonzoom"
+	},
+	{
+		"offset": 149399,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 149413,
+		"max_len": 15,
+		"original": "RightHand_Point",
+		"translation": "RightHand_Point"
+	},
+	{
+		"offset": 149429,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 149461,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 149475,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 149489,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 149503,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 149517,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 149531,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 149545,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 149559,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 149573,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 149587,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 149624,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 149645,
+		"max_len": 10,
+		"original": "d5011.json",
+		"translation": "d5011.json"
+	},
+	{
+		"offset": 149874,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 149902,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 149930,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 149955,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 149985,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 150012,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 150040,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 150068,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 150098,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 150127,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 150156,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 150187,
+		"max_len": 31,
+		"original": "minigame/mg_gacha2_bookflare_ur",
+		"translation": "minigame/mg_gacha2_bookflare_ur"
+	},
+	{
+		"offset": 150219,
+		"max_len": 35,
+		"original": "minigame/mg_gacha2_bookpage_scrn_ur",
+		"translation": "minigame/mg_gacha2_bookpage_scrn_ur"
+	},
+	{
+		"offset": 150255,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_ryusen_ur",
+		"translation": "minigame/mg_gacha2_ryusen_ur"
+	},
+	{
+		"offset": 150284,
+		"max_len": 33,
+		"original": "minigame/mg_gacha2_bookpage_decal",
+		"translation": "minigame/mg_gacha2_bookpage_decal"
+	},
+	{
+		"offset": 150318,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_trans_light",
+		"translation": "minigame/mg_gacha2_trans_light"
+	},
+	{
+		"offset": 150349,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_start_wipe",
+		"translation": "minigame/mg_gacha2_start_wipe"
+	},
+	{
+		"offset": 150379,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_more_page",
+		"translation": "minigame/mg_gacha2_more_page"
+	},
+	{
+		"offset": 150417,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 150428,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 150453,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 150470,
+		"max_len": 16,
+		"original": "AniAttachEqu0271",
+		"translation": "AniAttachEqu0271"
+	},
+	{
+		"offset": 150487,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 150508,
+		"max_len": 14,
+		"original": "AniEvMgHonzoom",
+		"translation": "AniEvMgHonzoom"
+	},
+	{
+		"offset": 150537,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 150551,
+		"max_len": 15,
+		"original": "RightHand_Point",
+		"translation": "RightHand_Point"
+	},
+	{
+		"offset": 150567,
+		"max_len": 15,
+		"original": "#M[#1c[autoM4]]",
+		"translation": "#M[#1c[autoM4]]"
+	},
+	{
+		"offset": 150599,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 150613,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 150627,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 150641,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 150655,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 150669,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 150683,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 150697,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 150711,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 150725,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 150762,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 150827,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 150838,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 150866,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 150903,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 150916,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 150977,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 150988,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 151016,
+		"max_len": 36,
+		"original": "AniAttachEqu0270Ef_obj_p002RightHand",
+		"translation": "AniAttachEqu0270Ef_obj_p002RightHand"
+	},
+	{
+		"offset": 151053,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 151066,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 151083,
+		"max_len": 10,
+		"original": "d5011.json",
+		"translation": "d5011.json"
+	},
+	{
+		"offset": 151256,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 151284,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 151312,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 151337,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 151367,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 151394,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 151422,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 151450,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 151480,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 151509,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 151538,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 151569,
+		"max_len": 31,
+		"original": "minigame/mg_gacha2_bookflare_ur",
+		"translation": "minigame/mg_gacha2_bookflare_ur"
+	},
+	{
+		"offset": 151601,
+		"max_len": 35,
+		"original": "minigame/mg_gacha2_bookpage_scrn_ur",
+		"translation": "minigame/mg_gacha2_bookpage_scrn_ur"
+	},
+	{
+		"offset": 151637,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_ryusen_ur",
+		"translation": "minigame/mg_gacha2_ryusen_ur"
+	},
+	{
+		"offset": 151666,
+		"max_len": 33,
+		"original": "minigame/mg_gacha2_bookpage_decal",
+		"translation": "minigame/mg_gacha2_bookpage_decal"
+	},
+	{
+		"offset": 151700,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_trans_light",
+		"translation": "minigame/mg_gacha2_trans_light"
+	},
+	{
+		"offset": 151740,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 151751,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 151776,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 151793,
+		"max_len": 16,
+		"original": "AniAttachEqu0271",
+		"translation": "AniAttachEqu0271"
+	},
+	{
+		"offset": 151810,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 151831,
+		"max_len": 14,
+		"original": "AniEvMgHonzoom",
+		"translation": "AniEvMgHonzoom"
+	},
+	{
+		"offset": 151860,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 151890,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 151904,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 151918,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 151932,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 151946,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 151960,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 151974,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 151988,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 152002,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 152016,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 152053,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 152074,
+		"max_len": 10,
+		"original": "d5011.json",
+		"translation": "d5011.json"
+	},
+	{
+		"offset": 152247,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_bookeff",
+		"translation": "test/test_mg_gacha2_bookeff"
+	},
+	{
+		"offset": 152275,
+		"max_len": 27,
+		"original": "test/test_mg_gacha2_itemeff",
+		"translation": "test/test_mg_gacha2_itemeff"
+	},
+	{
+		"offset": 152303,
+		"max_len": 24,
+		"original": "test/test_mg_gacha2_wipe",
+		"translation": "test/test_mg_gacha2_wipe"
+	},
+	{
+		"offset": 152328,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_ur",
+		"translation": "minigame/mg_gacha2_mvtrail_ur"
+	},
+	{
+		"offset": 152358,
+		"max_len": 26,
+		"original": "minigame/mg_gacha2_wipe_in",
+		"translation": "minigame/mg_gacha2_wipe_in"
+	},
+	{
+		"offset": 152385,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_wipe_out",
+		"translation": "minigame/mg_gacha2_wipe_out"
+	},
+	{
+		"offset": 152413,
+		"max_len": 27,
+		"original": "minigame/mg_gacha2_light_up",
+		"translation": "minigame/mg_gacha2_light_up"
+	},
+	{
+		"offset": 152441,
+		"max_len": 29,
+		"original": "minigame/mg_gacha2_mvtrail_sr",
+		"translation": "minigame/mg_gacha2_mvtrail_sr"
+	},
+	{
+		"offset": 152471,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_r",
+		"translation": "minigame/mg_gacha2_mvtrail_r"
+	},
+	{
+		"offset": 152500,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_mvtrail_n",
+		"translation": "minigame/mg_gacha2_mvtrail_n"
+	},
+	{
+		"offset": 152529,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_bookpage_up",
+		"translation": "minigame/mg_gacha2_bookpage_up"
+	},
+	{
+		"offset": 152560,
+		"max_len": 31,
+		"original": "minigame/mg_gacha2_bookflare_ur",
+		"translation": "minigame/mg_gacha2_bookflare_ur"
+	},
+	{
+		"offset": 152592,
+		"max_len": 35,
+		"original": "minigame/mg_gacha2_bookpage_scrn_ur",
+		"translation": "minigame/mg_gacha2_bookpage_scrn_ur"
+	},
+	{
+		"offset": 152628,
+		"max_len": 28,
+		"original": "minigame/mg_gacha2_ryusen_ur",
+		"translation": "minigame/mg_gacha2_ryusen_ur"
+	},
+	{
+		"offset": 152657,
+		"max_len": 33,
+		"original": "minigame/mg_gacha2_bookpage_decal",
+		"translation": "minigame/mg_gacha2_bookpage_decal"
+	},
+	{
+		"offset": 152691,
+		"max_len": 30,
+		"original": "minigame/mg_gacha2_trans_light",
+		"translation": "minigame/mg_gacha2_trans_light"
+	},
+	{
+		"offset": 152731,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 152742,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 152767,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 152784,
+		"max_len": 16,
+		"original": "AniAttachEqu0271",
+		"translation": "AniAttachEqu0271"
+	},
+	{
+		"offset": 152801,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 152822,
+		"max_len": 14,
+		"original": "AniEvMgHonzoom",
+		"translation": "AniEvMgHonzoom"
+	},
+	{
+		"offset": 152851,
+		"max_len": 12,
+		"original": "AniMgSitOpen",
+		"translation": "AniMgSitOpen"
+	},
+	{
+		"offset": 152881,
+		"max_len": 13,
+		"original": "Effect_Point1",
+		"translation": "Effect_Point1"
+	},
+	{
+		"offset": 152895,
+		"max_len": 13,
+		"original": "Effect_Point2",
+		"translation": "Effect_Point2"
+	},
+	{
+		"offset": 152909,
+		"max_len": 13,
+		"original": "Effect_Point3",
+		"translation": "Effect_Point3"
+	},
+	{
+		"offset": 152923,
+		"max_len": 13,
+		"original": "Effect_Point4",
+		"translation": "Effect_Point4"
+	},
+	{
+		"offset": 152937,
+		"max_len": 13,
+		"original": "Effect_Point5",
+		"translation": "Effect_Point5"
+	},
+	{
+		"offset": 152951,
+		"max_len": 13,
+		"original": "Effect_Point6",
+		"translation": "Effect_Point6"
+	},
+	{
+		"offset": 152965,
+		"max_len": 13,
+		"original": "Effect_Point7",
+		"translation": "Effect_Point7"
+	},
+	{
+		"offset": 152979,
+		"max_len": 13,
+		"original": "Effect_Point8",
+		"translation": "Effect_Point8"
+	},
+	{
+		"offset": 152993,
+		"max_len": 13,
+		"original": "Effect_Point9",
+		"translation": "Effect_Point9"
+	},
+	{
+		"offset": 153007,
+		"max_len": 14,
+		"original": "Effect_Point10",
+		"translation": "Effect_Point10"
+	},
+	{
+		"offset": 153044,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 153107,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 153118,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 153145,
+		"max_len": 13,
+		"original": "AniEvMgResult",
+		"translation": "AniEvMgResult"
+	},
+	{
+		"offset": 153159,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 153184,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 153251,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 153262,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 153289,
+		"max_len": 13,
+		"original": "AniEvMgResult",
+		"translation": "AniEvMgResult"
+	},
+	{
+		"offset": 153303,
+		"max_len": 24,
+		"original": "AniAttachEqu0270LeftHand",
+		"translation": "AniAttachEqu0270LeftHand"
+	},
+	{
+		"offset": 153328,
+		"max_len": 24,
+		"original": "AniDetachEqu0270LeftHand",
+		"translation": "AniDetachEqu0270LeftHand"
+	},
+	{
+		"offset": 153407,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 153418,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 153451,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 153473,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 153490,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 153511,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 153524,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 153541,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 153616,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 153627,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 153660,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction1",
+		"translation": "AniEvMgSitwaitAction1"
+	},
+	{
+		"offset": 153682,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 153699,
+		"max_len": 20,
+		"original": "AniAttachEf_obj_p002",
+		"translation": "AniAttachEf_obj_p002"
+	},
+	{
+		"offset": 153720,
+		"max_len": 12,
+		"original": "AniMgSitwait",
+		"translation": "AniMgSitwait"
+	},
+	{
+		"offset": 153733,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 153750,
+		"max_len": 20,
+		"original": "AniDetachEf_obj_p002",
+		"translation": "AniDetachEf_obj_p002"
+	},
+	{
+		"offset": 153825,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 153836,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 153869,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction2",
+		"translation": "AniEvMgSitwaitAction2"
+	},
+	{
+		"offset": 153891,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 153908,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 153922,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 153993,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 154004,
+		"max_len": 10,
+		"original": "Game_Point",
+		"translation": "Game_Point"
+	},
+	{
+		"offset": 154037,
+		"max_len": 21,
+		"original": "AniEvMgSitwaitAction2",
+		"translation": "AniEvMgSitwaitAction2"
+	},
+	{
+		"offset": 154059,
+		"max_len": 16,
+		"original": "AniAttachEqu0270",
+		"translation": "AniAttachEqu0270"
+	},
+	{
+		"offset": 154076,
+		"max_len": 13,
+		"original": "AniMgSitwait3",
+		"translation": "AniMgSitwait3"
+	},
+	{
+		"offset": 154090,
+		"max_len": 16,
+		"original": "AniDetachEqu0270",
+		"translation": "AniDetachEqu0270"
+	},
+	{
+		"offset": 154115,
+		"max_len": 13,
+		"original": "d5010.TKFront",
+		"translation": "d5010.TKFront"
+	},
+	{
+		"offset": 154232,
+		"max_len": 28,
+		"original": "Lapis: sitting and waiting 1",
+		"translation": "Lapis: sitting and waiting 1"
+	},
+	{
+		"offset": 154261,
+		"max_len": 44,
+		"original": "Lapis: Sitting and waiting 2 (Legs together)",
+		"translation": "Lapis: Sitting and waiting 2 (Legs together)"
+	},
+	{
+		"offset": 154306,
+		"max_len": 37,
+		"original": "Lapis: sitting and waiting 3 (dozing)",
+		"translation": "Lapis: sitting and waiting 3 (dozing)"
+	},
+	{
+		"offset": 154344,
+		"max_len": 21,
+		"original": "Lapis: Start of gacha",
+		"translation": "Lapis: Start of gacha"
+	},
+	{
+		"offset": 154366,
+		"max_len": 27,
+		"original": "Altina: Sitting and waiting",
+		"translation": "Altina: Sitting and waiting"
+	},
+	{
+		"offset": 154394,
+		"max_len": 22,
+		"original": "Altina: Start of gacha",
+		"translation": "Altina: Start of gacha"
+	},
+	{
+		"offset": 154417,
+		"max_len": 20,
+		"original": "Lapis: Gacha Results",
+		"translation": "Lapis: Gacha Results"
+	},
+	{
+		"offset": 154438,
+		"max_len": 28,
+		"original": "Lapis: sit-and-wait action 1",
+		"translation": "Lapis: sit-and-wait action 1"
+	},
+	{
+		"offset": 154467,
+		"max_len": 28,
+		"original": "Lapis: sit-and-wait action 2",
+		"translation": "Lapis: sit-and-wait action 2"
+	},
+	{
+		"offset": 154496,
+		"max_len": 28,
+		"original": "Lapis: sit-and-wait action 3",
+		"translation": "Lapis: sit-and-wait action 3"
+	},
+	{
+		"offset": 154525,
+		"max_len": 32,
+		"original": "Lapis: Standby 1 -> Gacha Result",
+		"translation": "Lapis: Standby 1 -> Gacha Result"
+	},
+	{
+		"offset": 154558,
+		"max_len": 33,
+		"original": "Lapis: standby 3 -> gacha results",
+		"translation": "Lapis: standby 3 -> gacha results"
+	},
+	{
+		"offset": 154592,
+		"max_len": 33,
+		"original": "Lapis: Gacha results -> Standby 1",
+		"translation": "Lapis: Gacha results -> Standby 1"
+	},
+	{
+		"offset": 154626,
+		"max_len": 33,
+		"original": "Lapis: Gacha results -> Standby 3",
+		"translation": "Lapis: Gacha results -> Standby 3"
+	},
+	{
+		"offset": 154660,
+		"max_len": 48,
+		"original": "Lapis: standby 1 → gacha results → standby 1",
+		"translation": "Lapis: standby 1 → gacha results → standby 1"
+	},
+	{
+		"offset": 154709,
+		"max_len": 46,
+		"original": "Lapis: standby 3 -> gacha results -> standby 3",
+		"translation": "Lapis: standby 3 -> gacha results -> standby 3"
+	},
+	{
+		"offset": 154756,
+		"max_len": 31,
+		"original": "Map switching with child scenes",
+		"translation": "Map switching with child scenes"
+	},
+	{
+		"offset": 154788,
+		"max_len": 30,
+		"original": "Lapis: Start of gacha UR fixed",
+		"translation": "Lapis: Start of gacha UR fixed"
+	},
+	{
+		"offset": 154819,
+		"max_len": 28,
+		"original": "Lapis: sit-and-wait action 4",
+		"translation": "Lapis: sit-and-wait action 4"
+	},
+	{
+		"offset": 154848,
+		"max_len": 39,
+		"original": "Lapis: sit-and-wait 1 -> sit-and-wait 2",
+		"translation": "Lapis: sit-and-wait 1 -> sit-and-wait 2"
+	},
+	{
+		"offset": 154888,
+		"max_len": 24,
+		"original": "Altina: Sitting Action 1",
+		"translation": "Altina: Sitting Action 1"
+	},
+	{
+		"offset": 154913,
+		"max_len": 47,
+		"original": "Altina: Standby 1 -> Gacha results -> Standby 1",
+		"translation": "Altina: Standby 1 -> Gacha results -> Standby 1"
+	},
+	{
+		"offset": 154961,
+		"max_len": 46,
+		"original": "Lapis: Standby 2 -> Gacha results -> Standby 2",
+		"translation": "Lapis: Standby 2 -> Gacha results -> Standby 2"
+	},
+	{
+		"offset": 155008,
+		"max_len": 19,
+		"original": "Altina: Page turner",
+		"translation": "Altina: Page turner"
+	},
+	{
+		"offset": 155028,
+		"max_len": 11,
+		"original": "Altina: nod",
+		"translation": "Altina: nod"
+	},
+	{
+		"offset": 155040,
+		"max_len": 34,
+		"original": "Lapis: Gacha introduction motion 1",
+		"translation": "Lapis: Gacha introduction motion 1"
+	},
+	{
+		"offset": 155075,
+		"max_len": 34,
+		"original": "Lapis: Gacha introduction motion 2",
+		"translation": "Lapis: Gacha introduction motion 2"
+	},
+	{
+		"offset": 155110,
+		"max_len": 35,
+		"original": "Altina: Motion 1 to introduce gacha",
+		"translation": "Altina: Motion 1 to introduce gacha"
+	},
+	{
+		"offset": 155146,
+		"max_len": 35,
+		"original": "Altina: Gacha introduction motion 2",
+		"translation": "Altina: Gacha introduction motion 2"
+	},
+	{
+		"offset": 155182,
+		"max_len": 11,
+		"original": "lastMenuSel",
+		"translation": "lastMenuSel"
+	}
+]

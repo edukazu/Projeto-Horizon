@@ -1,0 +1,1785 @@
+{
+	"headers": [
+		{
+			"name": "LookPointTableData",
+			"schema": "Kai"
+		}
+	],
+	"data": [
+		{
+			"name": "LookPointTableData",
+			"data": [
+				{
+					"text1": "a1027",
+					"text2": "LookPointTest00",
+					"text3": "Porta 1",
+					"long1": 11445,
+					"long2": 11446,
+					"long3": 0,
+					"long4": 11446,
+					"long5": 1
+				},
+				{
+					"text1": "a1027",
+					"text2": "EventTestLP00",
+					"text3": "Porta 2",
+					"long1": 11475,
+					"long2": 11476,
+					"long3": 1,
+					"long4": 11478,
+					"long5": 0
+				},
+				{
+					"text1": "d3550",
+					"text2": "LP_Billboard_Pond",
+					"text3": "Placa de Chão",
+					"long1": 11516,
+					"long2": 11518,
+					"long3": 0,
+					"long4": 11518,
+					"long5": 0
+				},
+				{
+					"text1": "d3550",
+					"text2": "LP_Billboard_GiantTree",
+					"text3": "Placa de Chão",
+					"long1": 11561,
+					"long2": 11562,
+					"long3": 0,
+					"long4": 11562,
+					"long5": 0
+				},
+				{
+					"text1": "g0210",
+					"text2": "LP_propeller1",
+					"text3": "Interruptor",
+					"long1": 11589,
+					"long2": 11590,
+					"long3": 1,
+					"long4": 11592,
+					"long5": 0
+				},
+				{
+					"text1": "g0210",
+					"text2": "LP_propeller2",
+					"text3": "Interruptor",
+					"long1": 11619,
+					"long2": 11620,
+					"long3": 1,
+					"long4": 11622,
+					"long5": 0
+				},
+				{
+					"text1": "m0100",
+					"text2": "LP_gimmick02",
+					"text3": "Cerca",
+					"long1": 11647,
+					"long2": 11648,
+					"long3": 0,
+					"long4": 11648,
+					"long5": 0
+				},
+				{
+					"text1": "m2100",
+					"text2": "LP_Boat2",
+					"text3": "Barco",
+					"long1": 11668,
+					"long2": 11670,
+					"long3": 0,
+					"long4": 11670,
+					"long5": 0
+				},
+				{
+					"text1": "m3000",
+					"text2": "LP_Statue",
+					"text3": "Estátua de Sheena Dirke",
+					"long1": 11706,
+					"long2": 11708,
+					"long3": 0,
+					"long4": 11708,
+					"long5": 0
+				},
+				{
+					"text1": "m3000",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 11743,
+					"long2": 11744,
+					"long3": 0,
+					"long4": 11744,
+					"long5": 0
+				},
+				{
+					"text1": "m3010",
+					"text2": "LP_Billboard_Entrance",
+					"text3": "Placa de Chão",
+					"long1": 11786,
+					"long2": 11788,
+					"long3": 0,
+					"long4": 11788,
+					"long5": 0
+				},
+				{
+					"text1": "m3010",
+					"text2": "LP_Billboard_FirstWaterfall",
+					"text3": "Placa de Chão",
+					"long1": 11836,
+					"long2": 11838,
+					"long3": 0,
+					"long4": 11838,
+					"long5": 0
+				},
+				{
+					"text1": "m3010",
+					"text2": "LP_Billboard_SecondWaterfall",
+					"text3": "Placa de Chão",
+					"long1": 11887,
+					"long2": 11888,
+					"long3": 0,
+					"long4": 11888,
+					"long5": 0
+				},
+				{
+					"text1": "m3010",
+					"text2": "LP_Billboard_Lake",
+					"text3": "Placa de Chão",
+					"long1": 11926,
+					"long2": 11928,
+					"long3": 0,
+					"long4": 11928,
+					"long5": 0
+				},
+				{
+					"text1": "d7100",
+					"text2": "LP_Billboard_Entrance",
+					"text3": "Placa de Chão",
+					"long1": 11970,
+					"long2": 11972,
+					"long3": 0,
+					"long4": 11972,
+					"long5": 0
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 12010,
+					"long2": 12012,
+					"long3": 0,
+					"long4": 12012,
+					"long5": 0
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Swallow",
+					"text3": "Ninho de Andorinha",
+					"long1": 12042,
+					"long2": 12044,
+					"long3": 0,
+					"long4": 12044,
+					"long5": 1
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Swallow",
+					"text3": "Ninho de Andorinha",
+					"long1": 12076,
+					"long2": 12078,
+					"long3": 1,
+					"long4": 12080,
+					"long5": 0
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Office_Desk",
+					"text3": "Mesa do Escritório",
+					"long1": 12113,
+					"long2": 12114,
+					"long3": 0,
+					"long4": 12114,
+					"long5": 0
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 12149,
+					"long2": 12150,
+					"long3": 0,
+					"long4": 12150,
+					"long5": 0
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_EV_01_33_00_01",
+					"text3": "Pegadas de Gato",
+					"long1": 12188,
+					"long2": 12190,
+					"long3": 1,
+					"long4": 12192,
+					"long5": 2
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_EV_01_33_00_01_2",
+					"text3": "Pegadas de Gato",
+					"long1": 12236,
+					"long2": 12238,
+					"long3": 1,
+					"long4": 12240,
+					"long5": 2
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_EV_01_33_00_01_3",
+					"text3": "Pegadas de Gato",
+					"long1": 12284,
+					"long2": 12286,
+					"long3": 2,
+					"long4": 12290,
+					"long5": 2
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_EV_01_33_00_01_4",
+					"text3": "Pegadas de Gato",
+					"long1": 12334,
+					"long2": 12336,
+					"long3": 1,
+					"long4": 12338,
+					"long5": 2
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Residential",
+					"text3": "Porta",
+					"long1": 12368,
+					"long2": 12370,
+					"long3": 1,
+					"long4": 12372,
+					"long5": 1
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Swallow_Parent",
+					"text3": "Andorinha",
+					"long1": 12406,
+					"long2": 12408,
+					"long3": 1,
+					"long4": 12410,
+					"long5": 1
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Swallow_Child1",
+					"text3": "Filhote de Andorinha",
+					"long1": 12450,
+					"long2": 12452,
+					"long3": 2,
+					"long4": 12456,
+					"long5": 2
+				},
+				{
+					"text1": "c0000",
+					"text2": "LP_Swallow_Child2",
+					"text3": "Filhote de Andorinha",
+					"long1": 12498,
+					"long2": 12500,
+					"long3": 2,
+					"long4": 12504,
+					"long5": 2
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 12546,
+					"long2": 12548,
+					"long3": 0,
+					"long4": 12548,
+					"long5": 0
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 12583,
+					"long2": 12584,
+					"long3": 0,
+					"long4": 12584,
+					"long5": 0
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_Door_BlackTown",
+					"text3": "Porta",
+					"long1": 12613,
+					"long2": 12614,
+					"long3": 1,
+					"long4": 12616,
+					"long5": 1
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_Door_BlackTown",
+					"text3": "Porta",
+					"long1": 12647,
+					"long2": 12648,
+					"long3": 1,
+					"long4": 12650,
+					"long5": 1
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_Door_BlackTown",
+					"text3": "Porta",
+					"long1": 12681,
+					"long2": 12682,
+					"long3": 1,
+					"long4": 12684,
+					"long5": 1
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_Door_LiveHouse",
+					"text3": "Porta",
+					"long1": 12715,
+					"long2": 12716,
+					"long3": 0,
+					"long4": 12716,
+					"long5": 2
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_Door_Underground",
+					"text3": "Porta",
+					"long1": 12751,
+					"long2": 12752,
+					"long3": 0,
+					"long4": 12752,
+					"long5": 0
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_TK_02C_2_01_RAFER_MUSICIAN",
+					"text3": "Palco",
+					"long1": 12794,
+					"long2": 12796,
+					"long3": 1,
+					"long4": 12798,
+					"long5": 1
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_QSV121_01_00",
+					"text3": "Pegadas de Gato",
+					"long1": 12836,
+					"long2": 12838,
+					"long3": 1,
+					"long4": 12840,
+					"long5": 2
+				},
+				{
+					"text1": "c0200",
+					"text2": "LP_QSV121_02_00",
+					"text3": "Pegadas de Gato",
+					"long1": 12880,
+					"long2": 12882,
+					"long3": 1,
+					"long4": 12884,
+					"long5": 2
+				},
+				{
+					"text1": "c0400",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 12926,
+					"long2": 12928,
+					"long3": 0,
+					"long4": 12928,
+					"long5": 0
+				},
+				{
+					"text1": "c0400",
+					"text2": "LP_UnderGround",
+					"text3": "Porta",
+					"long1": 12954,
+					"long2": 12956,
+					"long3": 0,
+					"long4": 12956,
+					"long5": 1
+				},
+				{
+					"text1": "c0400",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 12993,
+					"long2": 12994,
+					"long3": 0,
+					"long4": 12994,
+					"long5": 0
+				},
+				{
+					"text1": "c0600",
+					"text2": "LP_Monument_Crossing",
+					"text3": "Monumento",
+					"long1": 13030,
+					"long2": 13032,
+					"long3": 0,
+					"long4": 13032,
+					"long5": 0
+				},
+				{
+					"text1": "c0600",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 13070,
+					"long2": 13072,
+					"long3": 0,
+					"long4": 13072,
+					"long5": 0
+				},
+				{
+					"text1": "c0600",
+					"text2": "LP_UnderGround2",
+					"text3": "Porta",
+					"long1": 13099,
+					"long2": 13100,
+					"long3": 0,
+					"long4": 13100,
+					"long5": 0
+				},
+				{
+					"text1": "c0600",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 13135,
+					"long2": 13136,
+					"long3": 0,
+					"long4": 13136,
+					"long5": 0
+				},
+				{
+					"text1": "c0800",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 13174,
+					"long2": 13176,
+					"long3": 0,
+					"long4": 13176,
+					"long5": 0
+				},
+				{
+					"text1": "c0800",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 13211,
+					"long2": 13212,
+					"long3": 0,
+					"long4": 13212,
+					"long5": 0
+				},
+				{
+					"text1": "c0800",
+					"text2": "LP_Zihanki_1",
+					"text3": "Máquina de Vendas",
+					"long1": 13247,
+					"long2": 13248,
+					"long3": 0,
+					"long4": 13248,
+					"long5": 0
+				},
+				{
+					"text1": "c0800",
+					"text2": "LP_Water_Supply",
+					"text3": "Porta",
+					"long1": 13275,
+					"long2": 13276,
+					"long3": 0,
+					"long4": 13276,
+					"long5": 1
+				},
+				{
+					"text1": "c0800",
+					"text2": "LP_BasketBall",
+					"text3": "Arremessar Cestas",
+					"long1": 13310,
+					"long2": 13312,
+					"long3": 0,
+					"long4": 13312,
+					"long5": 0
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Shutter",
+					"text3": "Persiana",
+					"long1": 13337,
+					"long2": 13338,
+					"long3": 0,
+					"long4": 13338,
+					"long5": 0
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown",
+					"text3": "Porta",
+					"long1": 13367,
+					"long2": 13368,
+					"long3": 0,
+					"long4": 13368,
+					"long5": 1
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown_B1",
+					"text3": "Porta",
+					"long1": 13402,
+					"long2": 13404,
+					"long3": 0,
+					"long4": 13404,
+					"long5": 1
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown_B2",
+					"text3": "Porta",
+					"long1": 13438,
+					"long2": 13440,
+					"long3": 0,
+					"long4": 13440,
+					"long5": 1
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown_B3",
+					"text3": "Porta",
+					"long1": 13474,
+					"long2": 13476,
+					"long3": 0,
+					"long4": 13476,
+					"long5": 1
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown",
+					"text3": "Porta",
+					"long1": 13507,
+					"long2": 13508,
+					"long3": 1,
+					"long4": 13510,
+					"long5": 0
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown_B1",
+					"text3": "Porta",
+					"long1": 13542,
+					"long2": 13544,
+					"long3": 1,
+					"long4": 13546,
+					"long5": 0
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown_B2",
+					"text3": "Porta",
+					"long1": 13578,
+					"long2": 13580,
+					"long3": 1,
+					"long4": 13582,
+					"long5": 0
+				},
+				{
+					"text1": "c1200",
+					"text2": "LP_Door_BlackTown_B3",
+					"text3": "Porta",
+					"long1": 13614,
+					"long2": 13616,
+					"long3": 1,
+					"long4": 13618,
+					"long5": 0
+				},
+				{
+					"text1": "c1400",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 13656,
+					"long2": 13658,
+					"long3": 0,
+					"long4": 13658,
+					"long5": 0
+				},
+				{
+					"text1": "c1400",
+					"text2": "LP_UnderGround",
+					"text3": "Porta",
+					"long1": 13684,
+					"long2": 13686,
+					"long3": 0,
+					"long4": 13686,
+					"long5": 0
+				},
+				{
+					"text1": "c1400",
+					"text2": "LP_QSV112_02_00",
+					"text3": "Carro Preto do Outro Lado da Rua",
+					"long1": 13736,
+					"long2": 13738,
+					"long3": 1,
+					"long4": 13740,
+					"long5": 2
+				},
+				{
+					"text1": "c1401",
+					"text2": "LP_Door",
+					"text3": "Porta",
+					"long1": 13763,
+					"long2": 13764,
+					"long3": 1,
+					"long4": 13766,
+					"long5": 1
+				},
+				{
+					"text1": "c1800",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 13806,
+					"long2": 13808,
+					"long3": 0,
+					"long4": 13808,
+					"long5": 0
+				},
+				{
+					"text1": "c1800",
+					"text2": "LP_Tower",
+					"text3": "Porta",
+					"long1": 13828,
+					"long2": 13830,
+					"long3": 0,
+					"long4": 13830,
+					"long5": 1
+				},
+				{
+					"text1": "c1800",
+					"text2": "LP_Tower",
+					"text3": "Porta",
+					"long1": 13852,
+					"long2": 13854,
+					"long3": 1,
+					"long4": 13856,
+					"long5": 0
+				},
+				{
+					"text1": "c1900",
+					"text2": "LP_Control_Room",
+					"text3": "Porta",
+					"long1": 13883,
+					"long2": 13884,
+					"long3": 0,
+					"long4": 13884,
+					"long5": 1
+				},
+				{
+					"text1": "c1900",
+					"text2": "LP_Control_Room",
+					"text3": "Porta",
+					"long1": 13913,
+					"long2": 13914,
+					"long3": 1,
+					"long4": 13916,
+					"long5": 1
+				},
+				{
+					"text1": "c1900",
+					"text2": "LP_Control_Room",
+					"text3": "Porta",
+					"long1": 13945,
+					"long2": 13946,
+					"long3": 1,
+					"long4": 13948,
+					"long5": 0
+				},
+				{
+					"text1": "c1900",
+					"text2": "LP_To_C1800",
+					"text3": "Elevador",
+					"long1": 13975,
+					"long2": 13976,
+					"long3": 0,
+					"long4": 13976,
+					"long5": 0
+				},
+				{
+					"text1": "c2000",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 14014,
+					"long2": 14016,
+					"long3": 0,
+					"long4": 14016,
+					"long5": 0
+				},
+				{
+					"text1": "c2000",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 14051,
+					"long2": 14052,
+					"long3": 0,
+					"long4": 14052,
+					"long5": 0
+				},
+				{
+					"text1": "c2000",
+					"text2": "LP_UnderGround",
+					"text3": "Antigo Sistema de Esgoto ",
+					"long1": 14091,
+					"long2": 14092,
+					"long3": 0,
+					"long4": 14092,
+					"long5": 1
+				},
+				{
+					"text1": "c2000",
+					"text2": "LP_UnderGround",
+					"text3": "Antigo Sistema de Esgoto ",
+					"long1": 14133,
+					"long2": 14134,
+					"long3": 1,
+					"long4": 14136,
+					"long5": 1
+				},
+				{
+					"text1": "c2000",
+					"text2": "LP_UnderGround",
+					"text3": "Antigo Sistema de Esgoto ",
+					"long1": 14177,
+					"long2": 14178,
+					"long3": 1,
+					"long4": 14180,
+					"long5": 0
+				},
+				{
+					"text1": "c2200",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 14218,
+					"long2": 14220,
+					"long3": 0,
+					"long4": 14220,
+					"long5": 0
+				},
+				{
+					"text1": "c2200",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 14255,
+					"long2": 14256,
+					"long3": 0,
+					"long4": 14256,
+					"long5": 0
+				},
+				{
+					"text1": "c2200",
+					"text2": "LP_betty_ralph",
+					"text3": "Betty e Ralph",
+					"long1": 14291,
+					"long2": 14292,
+					"long3": 1,
+					"long4": 14294,
+					"long5": 1
+				},
+				{
+					"text1": "c2400",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 14334,
+					"long2": 14336,
+					"long3": 0,
+					"long4": 14336,
+					"long5": 0
+				},
+				{
+					"text1": "c2400",
+					"text2": "LP_Gramheart",
+					"text3": "Residência Gramheart",
+					"long1": 14375,
+					"long2": 14376,
+					"long3": 1,
+					"long4": 14378,
+					"long5": 1
+				},
+				{
+					"text1": "c2400",
+					"text2": "LP_BookShelf",
+					"text3": "Estante de Livros",
+					"long1": 14408,
+					"long2": 14410,
+					"long3": 0,
+					"long4": 14410,
+					"long5": 0
+				},
+				{
+					"text1": "c2400",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 14445,
+					"long2": 14446,
+					"long3": 0,
+					"long4": 14446,
+					"long5": 0
+				},
+				{
+					"text1": "c2400",
+					"text2": "QST211_01_00",
+					"text3": "Mãe Andorinha",
+					"long1": 14480,
+					"long2": 14482,
+					"long3": 0,
+					"long4": 14482,
+					"long5": 0
+				},
+				{
+					"text1": "c2400",
+					"text2": "QST211_02_00",
+					"text3": "Mãe Andorinha",
+					"long1": 14516,
+					"long2": 14518,
+					"long3": 0,
+					"long4": 14518,
+					"long5": 0
+				},
+				{
+					"text1": "c2600",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 14556,
+					"long2": 14558,
+					"long3": 0,
+					"long4": 14558,
+					"long5": 0
+				},
+				{
+					"text1": "c2600",
+					"text2": "LP_QSV211_00_00",
+					"text3": "Porta",
+					"long1": 14585,
+					"long2": 14586,
+					"long3": 1,
+					"long4": 14588,
+					"long5": 2
+				},
+				{
+					"text1": "c2600",
+					"text2": "LP_Arts1",
+					"text3": "Etiqueta da Arte de Kisara",
+					"long1": 14630,
+					"long2": 14632,
+					"long3": 0,
+					"long4": 14632,
+					"long5": 0
+				},
+				{
+					"text1": "c2600",
+					"text2": "LP_Arts2",
+					"text3": "Etiqueta da Arte de Felix",
+					"long1": 14669,
+					"long2": 14670,
+					"long3": 0,
+					"long4": 14670,
+					"long5": 0
+				},
+				{
+					"text1": "c2600",
+					"text2": "LP_Arts3",
+					"text3": "Etiqueta da Arte de Mehmed",
+					"long1": 14708,
+					"long2": 14710,
+					"long3": 0,
+					"long4": 14710,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 14748,
+					"long2": 14750,
+					"long3": 0,
+					"long4": 14750,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_Aero_Tram",
+					"text3": "Catraca",
+					"long1": 14781,
+					"long2": 14782,
+					"long3": 0,
+					"long4": 14782,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_Fence",
+					"text3": "Cerca",
+					"long1": 14803,
+					"long2": 14804,
+					"long3": 0,
+					"long4": 14804,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_Elavator",
+					"text3": "Elevador",
+					"long1": 14831,
+					"long2": 14832,
+					"long3": 1,
+					"long4": 14834,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_My_Room_Door",
+					"text3": "Porta",
+					"long1": 14861,
+					"long2": 14862,
+					"long3": 1,
+					"long4": 14864,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_Local_SPReport",
+					"text3": "Relatório de SP",
+					"long1": 14898,
+					"long2": 14900,
+					"long3": 1,
+					"long4": 14902,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_Zihanki_0",
+					"text3": "",
+					"long1": 14922,
+					"long2": 14924,
+					"long3": 0,
+					"long4": 14924,
+					"long5": 0
+				},
+				{
+					"text1": "t3000",
+					"text2": "LP_Zihanki_1",
+					"text3": "",
+					"long1": 14944,
+					"long2": 14946,
+					"long3": 0,
+					"long4": 14946,
+					"long5": 0
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 14984,
+					"long2": 14986,
+					"long3": 0,
+					"long4": 14986,
+					"long5": 0
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_Aero_Tram",
+					"text3": "Catraca",
+					"long1": 15017,
+					"long2": 15018,
+					"long3": 0,
+					"long4": 15018,
+					"long5": 0
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_BridgeGate",
+					"text3": "Portão",
+					"long1": 15043,
+					"long2": 15044,
+					"long3": 0,
+					"long4": 15044,
+					"long5": 0
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_RareMetal",
+					"text3": "Porta",
+					"long1": 15068,
+					"long2": 15070,
+					"long3": 1,
+					"long4": 15072,
+					"long5": 1
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_Door1",
+					"text3": "Sala de Estar",
+					"long1": 15102,
+					"long2": 15104,
+					"long3": 0,
+					"long4": 15104,
+					"long5": 0
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_Door2",
+					"text3": "Sala de Estar",
+					"long1": 15132,
+					"long2": 15134,
+					"long3": 0,
+					"long4": 15134,
+					"long5": 0
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_Hamilton_Door",
+					"text3": "Residência Hamilton",
+					"long1": 15176,
+					"long2": 15178,
+					"long3": 1,
+					"long4": 15180,
+					"long5": 0
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_Local_SPReport",
+					"text3": "Relatório de SP",
+					"long1": 15214,
+					"long2": 15216,
+					"long3": 0,
+					"long4": 15216,
+					"long5": 1
+				},
+				{
+					"text1": "t3200",
+					"text2": "LP_Zihanki_0",
+					"text3": "",
+					"long1": 15238,
+					"long2": 15240,
+					"long3": 0,
+					"long4": 15240,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 15278,
+					"long2": 15280,
+					"long3": 0,
+					"long4": 15280,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Aero_Tram",
+					"text3": "Catraca",
+					"long1": 15311,
+					"long2": 15312,
+					"long3": 0,
+					"long4": 15312,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Door_Observatory",
+					"text3": "Porta",
+					"long1": 15343,
+					"long2": 15344,
+					"long3": 1,
+					"long4": 15346,
+					"long5": 1
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Switch1",
+					"text3": "Painel",
+					"long1": 15371,
+					"long2": 15372,
+					"long3": 1,
+					"long4": 15374,
+					"long5": 1
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Switch2",
+					"text3": "Painel",
+					"long1": 15399,
+					"long2": 15400,
+					"long3": 1,
+					"long4": 15402,
+					"long5": 1
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_EV_02A_15_00_C",
+					"text3": "Painel",
+					"long1": 15434,
+					"long2": 15436,
+					"long3": 1,
+					"long4": 15438,
+					"long5": 1
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Telescope",
+					"text3": "Telescópio",
+					"long1": 15469,
+					"long2": 15470,
+					"long3": 1,
+					"long4": 15472,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Note",
+					"text3": "Notas de Pesquisa de A. Herschel",
+					"long1": 15515,
+					"long2": 15516,
+					"long3": 0,
+					"long4": 15516,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Manual",
+					"text3": "Manual do Telescópio",
+					"long1": 15549,
+					"long2": 15550,
+					"long3": 0,
+					"long4": 15550,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Zihanki_0",
+					"text3": "",
+					"long1": 15570,
+					"long2": 15572,
+					"long3": 0,
+					"long4": 15572,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Zihanki_1",
+					"text3": "",
+					"long1": 15592,
+					"long2": 15594,
+					"long3": 0,
+					"long4": 15594,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Zihanki_2",
+					"text3": "",
+					"long1": 15614,
+					"long2": 15616,
+					"long3": 0,
+					"long4": 15616,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Zihanki_3",
+					"text3": "",
+					"long1": 15636,
+					"long2": 15638,
+					"long3": 0,
+					"long4": 15638,
+					"long5": 0
+				},
+				{
+					"text1": "t3400",
+					"text2": "LP_Zihanki_4",
+					"text3": "",
+					"long1": 15658,
+					"long2": 15660,
+					"long3": 0,
+					"long4": 15660,
+					"long5": 0
+				},
+				{
+					"text1": "m3301",
+					"text2": "LP_Aurora_Aeon",
+					"text3": "Aurōra Ion",
+					"long1": 15693,
+					"long2": 15694,
+					"long3": 1,
+					"long4": 15696,
+					"long5": 1
+				},
+				{
+					"text1": "t4000",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 15736,
+					"long2": 15738,
+					"long3": 0,
+					"long4": 15738,
+					"long5": 0
+				},
+				{
+					"text1": "t4000",
+					"text2": "LP_Door",
+					"text3": "Porta",
+					"long1": 15757,
+					"long2": 15758,
+					"long3": 0,
+					"long4": 15758,
+					"long5": 0
+				},
+				{
+					"text1": "t4000",
+					"text2": "LP_Local_SPReport",
+					"text3": "Relatório de SP",
+					"long1": 15792,
+					"long2": 15794,
+					"long3": 0,
+					"long4": 15794,
+					"long5": 0
+				},
+				{
+					"text1": "t4000",
+					"text2": "LP_Spa",
+					"text3": "Entrar nas Fontes Termais",
+					"long1": 15825,
+					"long2": 15826,
+					"long3": 0,
+					"long4": 15826,
+					"long5": 0
+				},
+				{
+					"text1": "t4000",
+					"text2": "LP_Zihanki_0",
+					"text3": "",
+					"long1": 15846,
+					"long2": 15848,
+					"long3": 0,
+					"long4": 15848,
+					"long5": 0
+				},
+				{
+					"text1": "d5000",
+					"text2": "LP_Epstein",
+					"text3": "Epstein Workshop",
+					"long1": 15882,
+					"long2": 15884,
+					"long3": 1,
+					"long4": 15886,
+					"long5": 0
+				},
+				{
+					"text1": "d5000",
+					"text2": "LP_Exit",
+					"text3": "Sair",
+					"long1": 15905,
+					"long2": 15906,
+					"long3": 0,
+					"long4": 15906,
+					"long5": 0
+				},
+				{
+					"text1": "d5000",
+					"text2": "LP_Dungeon",
+					"text3": "Entrar na Masmorra",
+					"long1": 15937,
+					"long2": 15938,
+					"long3": 1,
+					"long4": 15940,
+					"long5": 0
+				},
+				{
+					"text1": "d5000",
+					"text2": "LP_Gacha",
+					"text3": "Descriptografia de Grimório",
+					"long1": 15975,
+					"long2": 15976,
+					"long3": 1,
+					"long4": 15978,
+					"long5": 0
+				},
+				{
+					"text1": "d5000",
+					"text2": "LP_Reminiscence",
+					"text3": "Pedestal de Reminiscência",
+					"long1": 16022,
+					"long2": 16024,
+					"long3": 1,
+					"long4": 16026,
+					"long5": 0
+				},
+				{
+					"text1": "d5000",
+					"text2": "LP_BulletinBoard",
+					"text3": "Pedestal de Subjugação",
+					"long1": 16070,
+					"long2": 16072,
+					"long3": 1,
+					"long4": 16074,
+					"long5": 0
+				},
+				{
+					"text1": "d5000",
+					"text2": "LP_Spa",
+					"text3": "Fonte do Espírito Sagrado",
+					"long1": 16106,
+					"long2": 16108,
+					"long3": 1,
+					"long4": 16110,
+					"long5": 0
+				},
+				{
+					"text1": "d7010",
+					"text2": "LP_serch_switch_1",
+					"text3": "Alavanca",
+					"long1": 16140,
+					"long2": 16142,
+					"long3": 0,
+					"long4": 16142,
+					"long5": 1
+				},
+				{
+					"text1": "d7010",
+					"text2": "LP_serch_switch_2",
+					"text3": "Alavanca",
+					"long1": 16174,
+					"long2": 16176,
+					"long3": 0,
+					"long4": 16176,
+					"long5": 1
+				},
+				{
+					"text1": "d7010",
+					"text2": "LP_switch_1",
+					"text3": "Alavanca",
+					"long1": 16202,
+					"long2": 16204,
+					"long3": 0,
+					"long4": 16204,
+					"long5": 1
+				},
+				{
+					"text1": "d7710",
+					"text2": "LP_swt_00",
+					"text3": "Interruptor",
+					"long1": 16229,
+					"long2": 16230,
+					"long3": 0,
+					"long4": 16230,
+					"long5": 0
+				},
+				{
+					"text1": "d7710",
+					"text2": "LP_swt_01",
+					"text3": "Interruptor",
+					"long1": 16253,
+					"long2": 16254,
+					"long3": 0,
+					"long4": 16254,
+					"long5": 0
+				},
+				{
+					"text1": "d7710",
+					"text2": "LP_swt_02",
+					"text3": "Interruptor",
+					"long1": 16277,
+					"long2": 16278,
+					"long3": 0,
+					"long4": 16278,
+					"long5": 0
+				},
+				{
+					"text1": "t7200",
+					"text2": "SB_03C_09_00",
+					"text3": "Duto de Ar do Teto",
+					"long1": 16313,
+					"long2": 16314,
+					"long3": 0,
+					"long4": 16314,
+					"long5": 1
+				},
+				{
+					"text1": "t7200",
+					"text2": "LP_Hidden_Passage",
+					"text3": "Entrada Secreta para Instalação Subterrânea",
+					"long1": 16380,
+					"long2": 16382,
+					"long3": 1,
+					"long4": 16384,
+					"long5": 0
+				},
+				{
+					"text1": "t7200",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 16419,
+					"long2": 16420,
+					"long3": 0,
+					"long4": 16420,
+					"long5": 0
+				},
+				{
+					"text1": "t7200",
+					"text2": "LP_Zihanki_1",
+					"text3": "Máquina de Vendas",
+					"long1": 16455,
+					"long2": 16456,
+					"long3": 0,
+					"long4": 16456,
+					"long5": 0
+				},
+				{
+					"text1": "t7200",
+					"text2": "LP_Consulting_Room",
+					"text3": "Sala de Exames",
+					"long1": 16498,
+					"long2": 16500,
+					"long3": 1,
+					"long4": 16502,
+					"long5": 1
+				},
+				{
+					"text1": "d7800",
+					"text2": "LP_Switch_1",
+					"text3": "Alavanca",
+					"long1": 16528,
+					"long2": 16530,
+					"long3": 0,
+					"long4": 16530,
+					"long5": 1
+				},
+				{
+					"text1": "d7800",
+					"text2": "LP_Switch_2",
+					"text3": "Alavanca",
+					"long1": 16556,
+					"long2": 16558,
+					"long3": 1,
+					"long4": 16560,
+					"long5": 1
+				},
+				{
+					"text1": "d7800",
+					"text2": "LP_Switch_3",
+					"text3": "Alavanca",
+					"long1": 16586,
+					"long2": 16588,
+					"long3": 0,
+					"long4": 16588,
+					"long5": 1
+				},
+				{
+					"text1": "d7800",
+					"text2": "LP_Switch_4",
+					"text3": "Alavanca",
+					"long1": 16614,
+					"long2": 16616,
+					"long3": 0,
+					"long4": 16616,
+					"long5": 1
+				},
+				{
+					"text1": "d7800",
+					"text2": "LP_Switch_5",
+					"text3": "Alavanca",
+					"long1": 16642,
+					"long2": 16644,
+					"long3": 0,
+					"long4": 16644,
+					"long5": 1
+				},
+				{
+					"text1": "t2000",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 16684,
+					"long2": 16686,
+					"long3": 0,
+					"long4": 16686,
+					"long5": 0
+				},
+				{
+					"text1": "t2000",
+					"text2": "LP_Zihanki_0",
+					"text3": "",
+					"long1": 16706,
+					"long2": 16708,
+					"long3": 0,
+					"long4": 16708,
+					"long5": 0
+				},
+				{
+					"text1": "t2200",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 16746,
+					"long2": 16748,
+					"long3": 0,
+					"long4": 16748,
+					"long5": 0
+				},
+				{
+					"text1": "t2200",
+					"text2": "LP_BasketBall",
+					"text3": "Arremessar Cestas",
+					"long1": 16780,
+					"long2": 16782,
+					"long3": 0,
+					"long4": 16782,
+					"long5": 0
+				},
+				{
+					"text1": "t2200",
+					"text2": "LP_Door_Watercourse",
+					"text3": "Porta",
+					"long1": 16813,
+					"long2": 16814,
+					"long3": 0,
+					"long4": 16814,
+					"long5": 0
+				},
+				{
+					"text1": "t2200",
+					"text2": "LP_Local_SPReport",
+					"text3": "Relatório de SP",
+					"long1": 16848,
+					"long2": 16850,
+					"long3": 0,
+					"long4": 16850,
+					"long5": 0
+				},
+				{
+					"text1": "d7700",
+					"text2": "LP_Terminal",
+					"text3": "Dispositivo Orbal",
+					"long1": 16881,
+					"long2": 16882,
+					"long3": 0,
+					"long4": 16882,
+					"long5": 0
+				},
+				{
+					"text1": "d7700",
+					"text2": "LP_Flower1",
+					"text3": "Agave",
+					"long1": 16905,
+					"long2": 16906,
+					"long3": 0,
+					"long4": 16906,
+					"long5": 0
+				},
+				{
+					"text1": "d7700",
+					"text2": "LP_Flower2",
+					"text3": "Agave",
+					"long1": 16929,
+					"long2": 16930,
+					"long3": 0,
+					"long4": 16930,
+					"long5": 0
+				},
+				{
+					"text1": "d7700",
+					"text2": "LP_Flower3",
+					"text3": "Agave",
+					"long1": 16953,
+					"long2": 16954,
+					"long3": 0,
+					"long4": 16954,
+					"long5": 0
+				},
+				{
+					"text1": "d7710",
+					"text2": "LP_Terminal",
+					"text3": "Dispositivo Orbal",
+					"long1": 16985,
+					"long2": 16986,
+					"long3": 0,
+					"long4": 16986,
+					"long5": 0
+				},
+				{
+					"text1": "t0002",
+					"text2": "LP_Car",
+					"text3": "Veículo de Transporte Destruído",
+					"long1": 17025,
+					"long2": 17026,
+					"long3": 0,
+					"long4": 17026,
+					"long5": 1
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_BulletinBoard",
+					"text3": "Quadro de Avisos",
+					"long1": 17066,
+					"long2": 17068,
+					"long3": 0,
+					"long4": 17068,
+					"long5": 0
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_BulletinBoard2",
+					"text3": "Quadro de Avisos",
+					"long1": 17107,
+					"long2": 17108,
+					"long3": 0,
+					"long4": 17108,
+					"long5": 0
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_Local_SPReport",
+					"text3": "Relatório de SP",
+					"long1": 17142,
+					"long2": 17144,
+					"long3": 0,
+					"long4": 17144,
+					"long5": 0
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_Giordano_Taxi",
+					"text3": "Táxi do Giordano",
+					"long1": 17183,
+					"long2": 17184,
+					"long3": 1,
+					"long4": 17186,
+					"long5": 2
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 17225,
+					"long2": 17226,
+					"long3": 0,
+					"long4": 17226,
+					"long5": 0
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_Zihanki_1",
+					"text3": "Máquina de Vendas",
+					"long1": 17261,
+					"long2": 17262,
+					"long3": 0,
+					"long4": 17262,
+					"long5": 0
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_Zihanki_2",
+					"text3": "Máquina de Vendas",
+					"long1": 17297,
+					"long2": 17298,
+					"long3": 0,
+					"long4": 17298,
+					"long5": 0
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_Zihanki_3",
+					"text3": "Máquina de Vendas",
+					"long1": 17333,
+					"long2": 17334,
+					"long3": 0,
+					"long4": 17334,
+					"long5": 0
+				},
+				{
+					"text1": "t7000",
+					"text2": "LP_Zihanki_4",
+					"text3": "Máquina de Vendas",
+					"long1": 17369,
+					"long2": 17370,
+					"long3": 0,
+					"long4": 17370,
+					"long5": 0
+				},
+				{
+					"text1": "f0010",
+					"text2": "LP_Door",
+					"text3": "Porta",
+					"long1": 17389,
+					"long2": 17390,
+					"long3": 1,
+					"long4": 17392,
+					"long5": 1
+				},
+				{
+					"text1": "d8000",
+					"text2": "LP_Switch",
+					"text3": "Console",
+					"long1": 17418,
+					"long2": 17420,
+					"long3": 0,
+					"long4": 17420,
+					"long5": 0
+				},
+				{
+					"text1": "d8010",
+					"text2": "LP_Switch00",
+					"text3": "Console",
+					"long1": 17446,
+					"long2": 17448,
+					"long3": 0,
+					"long4": 17448,
+					"long5": 0
+				},
+				{
+					"text1": "d8010",
+					"text2": "LP_Switch01",
+					"text3": "Console",
+					"long1": 17474,
+					"long2": 17476,
+					"long3": 0,
+					"long4": 17476,
+					"long5": 0
+				},
+				{
+					"text1": "d8020",
+					"text2": "LP_Switch",
+					"text3": "Console",
+					"long1": 17500,
+					"long2": 17502,
+					"long3": 0,
+					"long4": 17502,
+					"long5": 0
+				},
+				{
+					"text1": "d8020",
+					"text2": "LP_Zihanki_0",
+					"text3": "Máquina de Vendas",
+					"long1": 17537,
+					"long2": 17538,
+					"long3": 0,
+					"long4": 17538,
+					"long5": 0
+				},
+				{
+					"text1": "d8020",
+					"text2": "LP_Zihanki_1",
+					"text3": "Máquina de Vendas",
+					"long1": 17573,
+					"long2": 17574,
+					"long3": 0,
+					"long4": 17574,
+					"long5": 0
+				}
+			]
+		}
+	]
+}

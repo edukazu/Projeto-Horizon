@@ -1,0 +1,4700 @@
+[
+	{
+		"offset": 22180,
+		"max_len": 4,
+		"original": "ffޏ",
+		"translation": "ffޏ"
+	},
+	{
+		"offset": 27628,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 58281,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 58289,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 58309,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 58328,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 58347,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 58370,
+		"max_len": 11,
+		"original": "OnEventNext",
+		"translation": "OnEventNext"
+	},
+	{
+		"offset": 58382,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	},
+	{
+		"offset": 58420,
+		"max_len": 12,
+		"original": "OnConnectEnd",
+		"translation": "OnConnectEnd"
+	},
+	{
+		"offset": 58440,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 58465,
+		"max_len": 51,
+		"original": "<C1>O grupo do Van decidiu fazer uma pequena pausa.",
+		"translation": "<C1>O grupo do Van decidiu fazer uma pequena pausa."
+	},
+	{
+		"offset": 58517,
+		"max_len": 15,
+		"original": "como quisessem.",
+		"translation": "como quisessem."
+	},
+	{
+		"offset": 58533,
+		"max_len": 52,
+		"original": "<C1>Todos se separaram para aproveitar o tempo livre",
+		"translation": "<C1>Todos se separaram para aproveitar o tempo livre"
+	},
+	{
+		"offset": 58586,
+		"max_len": 8,
+		"original": "um 4SPG.",
+		"translation": "um 4SPG."
+	},
+	{
+		"offset": 58595,
+		"max_len": 48,
+		"original": "<C1>Durante o intervalo, Judith convocou Van com",
+		"translation": "<C1>Durante o intervalo, Judith convocou Van com"
+	},
+	{
+		"offset": 58644,
+		"max_len": 30,
+		"original": "deparou com algo inesperado...",
+		"translation": "deparou com algo inesperado..."
+	},
+	{
+		"offset": 58675,
+		"max_len": 57,
+		"original": "<C1>Ao chegar no apartamento dela no 3º Distrito, ele se",
+		"translation": "<C1>Ao chegar no apartamento dela no 3º Distrito, ele se"
+	},
+	{
+		"offset": 58733,
+		"max_len": 23,
+		"original": "<K>Uau. Isso é... uau.",
+		"translation": "<K>Uau. Isso é... uau."
+	},
+	{
+		"offset": 58757,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 58772,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 58785,
+		"max_len": 26,
+		"original": "foi tão desleixada assim?",
+		"translation": "foi tão desleixada assim?"
+	},
+	{
+		"offset": 58812,
+		"max_len": 51,
+		"original": "<KR>Deve ser o que chamam de \"lixão\". Você sempre",
+		"translation": "<KR>Deve ser o que chamam de \"lixão\". Você sempre"
+	},
+	{
+		"offset": 58864,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[7]>",
+		"translation": "<#E_8#M_2#B[7]>"
+	},
+	{
+		"offset": 58880,
+		"max_len": 13,
+		"original": "AniEvUdegumiF",
+		"translation": "AniEvUdegumiF"
+	},
+	{
+		"offset": 58894,
+		"max_len": 20,
+		"original": "<K>N-Não me julgue!",
+		"translation": "<K>N-Não me julgue!"
+	},
+	{
+		"offset": 58915,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 58930,
+		"max_len": 50,
+		"original": "destruiria a imagem que você tem de mim, tá bom?",
+		"translation": "destruiria a imagem que você tem de mim, tá bom?"
+	},
+	{
+		"offset": 58981,
+		"max_len": 53,
+		"original": "<K>Eu te chamei pra ajudar sabendo muito bem que isso",
+		"translation": "<K>Eu te chamei pra ajudar sabendo muito bem que isso"
+	},
+	{
+		"offset": 59035,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 59051,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 59063,
+		"max_len": 46,
+		"original": "que eu esperava que você precisasse de ajuda.",
+		"translation": "que eu esperava que você precisasse de ajuda."
+	},
+	{
+		"offset": 59110,
+		"max_len": 52,
+		"original": "com a imagem que tenho de você, a ponto de ser isso",
+		"translation": "com a imagem que tenho de você, a ponto de ser isso"
+	},
+	{
+		"offset": 59163,
+		"max_len": 59,
+		"original": "<KR>Ah, não, isso reforça, na verdade. Combina exatamente",
+		"translation": "<KR>Ah, não, isso reforça, na verdade. Combina exatamente"
+	},
+	{
+		"offset": 59223,
+		"max_len": 15,
+		"original": "<#E[N]#M_2#B_0>",
+		"translation": "<#E[N]#M_2#B_0>"
+	},
+	{
+		"offset": 59239,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 59254,
+		"max_len": 43,
+		"original": "<K>O q— O que você quer dizer com isso?!",
+		"translation": "<K>O q— O que você quer dizer com isso?!"
+	},
+	{
+		"offset": 59298,
+		"max_len": 36,
+		"original": "<K>E olha, isso não é culpa minha!",
+		"translation": "<K>E olha, isso não é culpa minha!"
+	},
+	{
+		"offset": 59335,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 59351,
+		"max_len": 61,
+		"original": "superocupada com minha carreira de atriz e o bico de Grimcat?",
+		"translation": "superocupada com minha carreira de atriz e o bico de Grimcat?"
+	},
+	{
+		"offset": 59413,
+		"max_len": 52,
+		"original": "<K>Quando diabos eu vou fazer faxina quando tô tão",
+		"translation": "<K>Quando diabos eu vou fazer faxina quando tô tão"
+	},
+	{
+		"offset": 59466,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 59481,
+		"max_len": 29,
+		"original": "né? Essa desculpa não cola.",
+		"translation": "né? Essa desculpa não cola."
+	},
+	{
+		"offset": 59511,
+		"max_len": 54,
+		"original": "equilibrar a carreira com as tarefas de casa numa boa,",
+		"translation": "equilibrar a carreira com as tarefas de casa numa boa,"
+	},
+	{
+		"offset": 59566,
+		"max_len": 47,
+		"original": "<KR>Aham. Sabe que tem muita gente que consegue",
+		"translation": "<KR>Aham. Sabe que tem muita gente que consegue"
+	},
+	{
+		"offset": 59614,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 59630,
+		"max_len": 7,
+		"original": "amigas?",
+		"translation": "amigas?"
+	},
+	{
+		"offset": 59638,
+		"max_len": 54,
+		"original": "seu apê? Não seria mais fácil pedir pra uma de suas",
+		"translation": "seu apê? Não seria mais fácil pedir pra uma de suas"
+	},
+	{
+		"offset": 59693,
+		"max_len": 60,
+		"original": "<KR>E além disso, por que pedir pra um cara ajudar a limpar",
+		"translation": "<KR>E além disso, por que pedir pra um cara ajudar a limpar"
+	},
+	{
+		"offset": 59754,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 59769,
+		"max_len": 39,
+		"original": "N-Normalmente a Nina me ajuda a limpar.",
+		"translation": "N-Normalmente a Nina me ajuda a limpar."
+	},
+	{
+		"offset": 59809,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 59825,
+		"max_len": 6,
+		"original": "Mas...",
+		"translation": "Mas..."
+	},
+	{
+		"offset": 59832,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 59848,
+		"max_len": 38,
+		"original": "<KR>Mas o quê? Ela desistiu de você?",
+		"translation": "<KR>Mas o quê? Ela desistiu de você?"
+	},
+	{
+		"offset": 59887,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 59903,
+		"max_len": 11,
+		"original": "AniEvMukkii",
+		"translation": "AniEvMukkii"
+	},
+	{
+		"offset": 59915,
+		"max_len": 53,
+		"original": "Não! Eu só não quero ficar dando trabalho pra ela!",
+		"translation": "Não! Eu só não quero ficar dando trabalho pra ela!"
+	},
+	{
+		"offset": 59969,
+		"max_len": 15,
+		"original": "<#E[H]#M_2#B_0>",
+		"translation": "<#E[H]#M_2#B_0>"
+	},
+	{
+		"offset": 59985,
+		"max_len": 35,
+		"original": "preciso correr e limpar este lugar.",
+		"translation": "preciso correr e limpar este lugar."
+	},
+	{
+		"offset": 60021,
+		"max_len": 58,
+		"original": "Além disso, a Mamãe e a Vovó talvez venham aqui, então",
+		"translation": "Além disso, a Mamãe e a Vovó talvez venham aqui, então"
+	},
+	{
+		"offset": 60080,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 60096,
+		"max_len": 14,
+		"original": "AniEvAtamakaki",
+		"translation": "AniEvAtamakaki"
+	},
+	{
+		"offset": 60111,
+		"max_len": 30,
+		"original": "<KR>Tá bom, beleza. Eu ajudo.",
+		"translation": "<KR>Tá bom, beleza. Eu ajudo."
+	},
+	{
+		"offset": 60142,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 60157,
+		"max_len": 12,
+		"original": "desse jeito.",
+		"translation": "desse jeito."
+	},
+	{
+		"offset": 60170,
+		"max_len": 40,
+		"original": "atriz famosa tão de perto. Ou que seria",
+		"translation": "atriz famosa tão de perto. Ou que seria"
+	},
+	{
+		"offset": 60211,
+		"max_len": 56,
+		"original": "<KR>Cara, nunca pensei que veria o estilo de vida de uma",
+		"translation": "<KR>Cara, nunca pensei que veria o estilo de vida de uma"
+	},
+	{
+		"offset": 60268,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 60284,
+		"max_len": 19,
+		"original": "pesado, tá legal?!",
+		"translation": "pesado, tá legal?!"
+	},
+	{
+		"offset": 60304,
+		"max_len": 50,
+		"original": "Argh, não fala desse jeito! Só cuida do trabalho",
+		"translation": "Argh, não fala desse jeito! Só cuida do trabalho"
+	},
+	{
+		"offset": 60355,
+		"max_len": 14,
+		"original": "<#E_K#M_2#B_0>",
+		"translation": "<#E_K#M_2#B_0>"
+	},
+	{
+		"offset": 60384,
+		"max_len": 64,
+		"original": "<C1>E assim os dois começaram a limpar o apartamento da Judith.",
+		"translation": "<C1>E assim os dois começaram a limpar o apartamento da Judith."
+	},
+	{
+		"offset": 60449,
+		"max_len": 26,
+		"original": "tesouro enquanto limpavam.",
+		"translation": "tesouro enquanto limpavam."
+	},
+	{
+		"offset": 60476,
+		"max_len": 55,
+		"original": "primeira linha, Van começou a desenterrar todo tipo de",
+		"translation": "primeira linha, Van começou a desenterrar todo tipo de"
+	},
+	{
+		"offset": 60532,
+		"max_len": 57,
+		"original": "<C1>Porém, considerando o status da Judith como atriz de",
+		"translation": "<C1>Porém, considerando o status da Judith como atriz de"
+	},
+	{
+		"offset": 60590,
+		"max_len": 32,
+		"original": "loucos pra botar as mãos nisso.",
+		"translation": "loucos pra botar as mãos nisso."
+	},
+	{
+		"offset": 60623,
+		"max_len": 58,
+		"original": "é a primeira edição? Aposto que colecionadores ficariam",
+		"translation": "é a primeira edição? Aposto que colecionadores ficariam"
+	},
+	{
+		"offset": 60682,
+		"max_len": 60,
+		"original": "<K>Esse é um dos álbuns da Dominique, né? Pera, essa não",
+		"translation": "<K>Esse é um dos álbuns da Dominique, né? Pera, essa não"
+	},
+	{
+		"offset": 60743,
+		"max_len": 14,
+		"original": "<#E_4#M_0#B_0>",
+		"translation": "<#E_4#M_0#B_0>"
+	},
+	{
+		"offset": 60758,
+		"max_len": 58,
+		"original": "de teatro da Chloe também não era uma primeira edição?",
+		"translation": "de teatro da Chloe também não era uma primeira edição?"
+	},
+	{
+		"offset": 60817,
+		"max_len": 59,
+		"original": "<K>E aquele quartzo de memória de vídeo da apresentação",
+		"translation": "<K>E aquele quartzo de memória de vídeo da apresentação"
+	},
+	{
+		"offset": 60877,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[3]>",
+		"translation": "<#E_0#M_0#B[3]>"
+	},
+	{
+		"offset": 60893,
+		"max_len": 35,
+		"original": "para todos da equipe de produção.",
+		"translation": "para todos da equipe de produção."
+	},
+	{
+		"offset": 60929,
+		"max_len": 57,
+		"original": "<KR>Ah, aquilo? Não, é uma amostra que foi distribuída",
+		"translation": "<KR>Ah, aquilo? Não, é uma amostra que foi distribuída"
+	},
+	{
+		"offset": 60987,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 61003,
+		"max_len": 28,
+		"original": "emprestado para referência.",
+		"translation": "emprestado para referência."
+	},
+	{
+		"offset": 61032,
+		"max_len": 49,
+		"original": "<KR>A Vovó e a Mamãe ganharam um, então peguei",
+		"translation": "<KR>A Vovó e a Mamãe ganharam um, então peguei"
+	},
+	{
+		"offset": 61082,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 61097,
+		"max_len": 31,
+		"original": "de artistas de primeira classe.",
+		"translation": "de artistas de primeira classe."
+	},
+	{
+		"offset": 61129,
+		"max_len": 57,
+		"original": "realmente reforça o fato de que vocês são uma família",
+		"translation": "realmente reforça o fato de que vocês são uma família"
+	},
+	{
+		"offset": 61187,
+		"max_len": 51,
+		"original": "Hã... Sabe, encontrar essas coisas jogadas por aí",
+		"translation": "Hã... Sabe, encontrar essas coisas jogadas por aí"
+	},
+	{
+		"offset": 61239,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 61254,
+		"max_len": 43,
+		"original": "que você deixa as coisas delas num lixão.",
+		"translation": "que você deixa as coisas delas num lixão."
+	},
+	{
+		"offset": 61298,
+		"max_len": 50,
+		"original": "Mas, fico pensando no que elas diriam se soubessem",
+		"translation": "Mas, fico pensando no que elas diriam se soubessem"
+	},
+	{
+		"offset": 61349,
+		"max_len": 15,
+		"original": "<#E_8#M_0#B[4]>",
+		"translation": "<#E_8#M_0#B[4]>"
+	},
+	{
+		"offset": 61365,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 61377,
+		"max_len": 28,
+		"original": "Pra que elas não descubram!",
+		"translation": "Pra que elas não descubram!"
+	},
+	{
+		"offset": 61406,
+		"max_len": 60,
+		"original": "<K>Urgh... B-Bem, é por isso que estamos limpando, não é?",
+		"translation": "<K>Urgh... B-Bem, é por isso que estamos limpando, não é?"
+	},
+	{
+		"offset": 61467,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 61483,
+		"max_len": 5,
+		"original": "aqui?",
+		"translation": "aqui?"
+	},
+	{
+		"offset": 61489,
+		"max_len": 59,
+		"original": "olhada naquele quartzo de memória, já que você veio até",
+		"translation": "olhada naquele quartzo de memória, já que você veio até"
+	},
+	{
+		"offset": 61549,
+		"max_len": 52,
+		"original": "<K>Enfim, acho que merecemos uma pausa. Quer dar uma",
+		"translation": "<K>Enfim, acho que merecemos uma pausa. Quer dar uma"
+	},
+	{
+		"offset": 61602,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 61617,
+		"max_len": 32,
+		"original": "respirar um pouco, a gente pode.",
+		"translation": "respirar um pouco, a gente pode."
+	},
+	{
+		"offset": 61650,
+		"max_len": 51,
+		"original": "Eu aguento continuar, mas acho que se você precisa",
+		"translation": "Eu aguento continuar, mas acho que se você precisa"
+	},
+	{
+		"offset": 61702,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 61717,
+		"max_len": 31,
+		"original": "Tudo bem, vamos dar uma olhada.",
+		"translation": "Tudo bem, vamos dar uma olhada."
+	},
+	{
+		"offset": 61749,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 61790,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 61801,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 61812,
+		"max_len": 10,
+		"original": "com você!",
+		"translation": "com você!"
+	},
+	{
+		"offset": 61823,
+		"max_len": 55,
+		"original": "<C1>Espere—Eu só... Eu teria sido feliz só de estar",
+		"translation": "<C1>Espere—Eu só... Eu teria sido feliz só de estar"
+	},
+	{
+		"offset": 61879,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 61894,
+		"max_len": 43,
+		"original": "talvez minha vida fosse minha para viver...",
+		"translation": "talvez minha vida fosse minha para viver..."
+	},
+	{
+		"offset": 61938,
+		"max_len": 58,
+		"original": "<C1>Se eu não tivesse esse sobrenome amaldiçoado, então",
+		"translation": "<C1>Se eu não tivesse esse sobrenome amaldiçoado, então"
+	},
+	{
+		"offset": 61997,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 62012,
+		"max_len": 16,
+		"original": "AniEvUdegumiFSit",
+		"translation": "AniEvUdegumiFSit"
+	},
+	{
+		"offset": 62029,
+		"max_len": 53,
+		"original": "Cara, a Mamãe é muito boa em expressar emoções...",
+		"translation": "Cara, a Mamãe é muito boa em expressar emoções..."
+	},
+	{
+		"offset": 62083,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 62098,
+		"max_len": 35,
+		"original": "tanta informação para o público.",
+		"translation": "tanta informação para o público."
+	},
+	{
+		"offset": 62134,
+		"max_len": 51,
+		"original": "Tipo, só o jeito que ela fala e se porta transmite",
+		"translation": "Tipo, só o jeito que ela fala e se porta transmite"
+	},
+	{
+		"offset": 62186,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 62201,
+		"max_len": 13,
+		"original": "papéis dela.",
+		"translation": "papéis dela."
+	},
+	{
+		"offset": 62215,
+		"max_len": 42,
+		"original": "um personagem, ou como a Nina mergulha nos",
+		"translation": "um personagem, ou como a Nina mergulha nos"
+	},
+	{
+		"offset": 62258,
+		"max_len": 52,
+		"original": "Ela tem umas diferenças sutis de como você encarna",
+		"translation": "Ela tem umas diferenças sutis de como você encarna"
+	},
+	{
+		"offset": 62311,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 62327,
+		"max_len": 11,
+		"original": "atuações.",
+		"translation": "atuações."
+	},
+	{
+		"offset": 62339,
+		"max_len": 58,
+		"original": "mãe têm uma presença surpreendentemente similar em suas",
+		"translation": "mãe têm uma presença surpreendentemente similar em suas"
+	},
+	{
+		"offset": 62398,
+		"max_len": 51,
+		"original": "Dito isso, depois de assistir, acho que você e sua",
+		"translation": "Dito isso, depois de assistir, acho que você e sua"
+	},
+	{
+		"offset": 62450,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 62466,
+		"max_len": 16,
+		"original": "Hã? Você acha?",
+		"translation": "Hã? Você acha?"
+	},
+	{
+		"offset": 62483,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 62498,
+		"max_len": 52,
+		"original": "referência, mas nunca parei muito pra pensar nisso.",
+		"translation": "referência, mas nunca parei muito pra pensar nisso."
+	},
+	{
+		"offset": 62551,
+		"max_len": 56,
+		"original": "Digo, eu assisti às apresentações de teatro dela como",
+		"translation": "Digo, eu assisti às apresentações de teatro dela como"
+	},
+	{
+		"offset": 62608,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 62623,
+		"max_len": 5,
+		"original": "nada.",
+		"translation": "nada."
+	},
+	{
+		"offset": 62629,
+		"max_len": 45,
+		"original": "você não tem seu próprio estilo único nem",
+		"translation": "você não tem seu próprio estilo único nem"
+	},
+	{
+		"offset": 62675,
+		"max_len": 53,
+		"original": "<KR>É. Mas não me entenda mal. Não tô dizendo que",
+		"translation": "<KR>É. Mas não me entenda mal. Não tô dizendo que"
+	},
+	{
+		"offset": 62729,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 62745,
+		"max_len": 15,
+		"original": "<#E_8#M_0#B[7]>",
+		"translation": "<#E_8#M_0#B[7]>"
+	},
+	{
+		"offset": 62761,
+		"max_len": 38,
+		"original": "<KR>E eu não sou nenhum profissional.",
+		"translation": "<KR>E eu não sou nenhum profissional."
+	},
+	{
+		"offset": 62800,
+		"max_len": 33,
+		"original": "parecidos pra chegar onde estão.",
+		"translation": "parecidos pra chegar onde estão."
+	},
+	{
+		"offset": 62834,
+		"max_len": 49,
+		"original": "<KR>Mas parece que vocês duas trilharam caminhos",
+		"translation": "<KR>Mas parece que vocês duas trilharam caminhos"
+	},
+	{
+		"offset": 62884,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 62899,
+		"max_len": 55,
+		"original": "E-Estou surpresa que você conseguiu ler tanto nisso...",
+		"translation": "E-Estou surpresa que você conseguiu ler tanto nisso..."
+	},
+	{
+		"offset": 62955,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 62970,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 62983,
+		"max_len": 51,
+		"original": "você constantemente quando você não tá atuando.",
+		"translation": "você constantemente quando você não tá atuando."
+	},
+	{
+		"offset": 63035,
+		"max_len": 49,
+		"original": "<KR>Ei, eu vi vários filmes seus, e tô perto de",
+		"translation": "<KR>Ei, eu vi vários filmes seus, e tô perto de"
+	},
+	{
+		"offset": 63085,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 63101,
+		"max_len": 39,
+		"original": "muda quando quer entrar num personagem.",
+		"translation": "muda quando quer entrar num personagem."
+	},
+	{
+		"offset": 63141,
+		"max_len": 46,
+		"original": "<KR>Então tenho uma boa ideia de quanto você",
+		"translation": "<KR>Então tenho uma boa ideia de quanto você"
+	},
+	{
+		"offset": 63188,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63203,
+		"max_len": 22,
+		"original": "AniEvUdegumiFTeburiSit",
+		"translation": "AniEvUdegumiFTeburiSit"
+	},
+	{
+		"offset": 63226,
+		"max_len": 13,
+		"original": "bem parecido.",
+		"translation": "bem parecido."
+	},
+	{
+		"offset": 63240,
+		"max_len": 62,
+		"original": "Bem... Acho que o jeito que construímos nossos personagens é",
+		"translation": "Bem... Acho que o jeito que construímos nossos personagens é"
+	},
+	{
+		"offset": 63303,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63318,
+		"max_len": 46,
+		"original": "a Mamãe falou coisas assim nos últimos anos.",
+		"translation": "a Mamãe falou coisas assim nos últimos anos."
+	},
+	{
+		"offset": 63365,
+		"max_len": 43,
+		"original": "Nunca pensei muito sobre isso, mas acho que",
+		"translation": "Nunca pensei muito sobre isso, mas acho que"
+	},
+	{
+		"offset": 63409,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63424,
+		"max_len": 28,
+		"original": "talvez só esteja no sangue.",
+		"translation": "talvez só esteja no sangue."
+	},
+	{
+		"offset": 63453,
+		"max_len": 63,
+		"original": "<KR>Tenho certeza que treinaram em ambientes diferentes, então",
+		"translation": "<KR>Tenho certeza que treinaram em ambientes diferentes, então"
+	},
+	{
+		"offset": 63517,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 63532,
+		"max_len": 32,
+		"original": "atuações dela de alguma forma.",
+		"translation": "atuações dela de alguma forma."
+	},
+	{
+		"offset": 63565,
+		"max_len": 54,
+		"original": "<KR>Isso, ou você tem perseguido inconscientemente as",
+		"translation": "<KR>Isso, ou você tem perseguido inconscientemente as"
+	},
+	{
+		"offset": 63620,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63635,
+		"max_len": 16,
+		"original": "importa pra mim.",
+		"translation": "importa pra mim."
+	},
+	{
+		"offset": 63652,
+		"max_len": 53,
+		"original": "Talvez... De qualquer jeito, o processo não é o que",
+		"translation": "Talvez... De qualquer jeito, o processo não é o que"
+	},
+	{
+		"offset": 63706,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 63722,
+		"max_len": 31,
+		"original": "pra mim. E tenho orgulho disso.",
+		"translation": "pra mim. E tenho orgulho disso."
+	},
+	{
+		"offset": 63754,
+		"max_len": 50,
+		"original": "eu ainda encontrei um jeito de atuar que é único",
+		"translation": "eu ainda encontrei um jeito de atuar que é único"
+	},
+	{
+		"offset": 63805,
+		"max_len": 50,
+		"original": "Não importa se minha mãe me influenciou ou não,",
+		"translation": "Não importa se minha mãe me influenciou ou não,"
+	},
+	{
+		"offset": 63856,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63871,
+		"max_len": 8,
+		"original": "pra mim.",
+		"translation": "pra mim."
+	},
+	{
+		"offset": 63880,
+		"max_len": 41,
+		"original": "atuar como Judith Lanster. E isso é tudo",
+		"translation": "atuar como Judith Lanster. E isso é tudo"
+	},
+	{
+		"offset": 63922,
+		"max_len": 47,
+		"original": "No mínimo, mostrei às pessoas o que significa",
+		"translation": "No mínimo, mostrei às pessoas o que significa"
+	},
+	{
+		"offset": 63970,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 63985,
+		"max_len": 46,
+		"original": "<KR>Hah... Tenho que dizer, isso é bem legal.",
+		"translation": "<KR>Hah... Tenho que dizer, isso é bem legal."
+	},
+	{
+		"offset": 64032,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 64048,
+		"max_len": 30,
+		"original": "ética de trabalho como atriz.",
+		"translation": "ética de trabalho como atriz."
+	},
+	{
+		"offset": 64079,
+		"max_len": 57,
+		"original": "<KR>Eu falo muita besteira, mas eu realmente gosto da sua",
+		"translation": "<KR>Eu falo muita besteira, mas eu realmente gosto da sua"
+	},
+	{
+		"offset": 64137,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 64152,
+		"max_len": 18,
+		"original": "Heh heh. Obrigada.",
+		"translation": "Heh heh. Obrigada."
+	},
+	{
+		"offset": 64171,
+		"max_len": 15,
+		"original": "<#E[5]#M_0#B_0>",
+		"translation": "<#E[5]#M_0#B_0>"
+	},
+	{
+		"offset": 64187,
+		"max_len": 15,
+		"original": "AniEvSitDownEnd",
+		"translation": "AniEvSitDownEnd"
+	},
+	{
+		"offset": 64203,
+		"max_len": 50,
+		"original": "<K>Agora, então. É melhor voltarmos ao trabalho.",
+		"translation": "<K>Agora, então. É melhor voltarmos ao trabalho."
+	},
+	{
+		"offset": 64254,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 64269,
+		"max_len": 15,
+		"original": "AniEvSitDownEnd",
+		"translation": "AniEvSitDownEnd"
+	},
+	{
+		"offset": 64285,
+		"max_len": 27,
+		"original": "<KR>Certo—ah, espera aí.",
+		"translation": "<KR>Certo—ah, espera aí."
+	},
+	{
+		"offset": 64313,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 64328,
+		"max_len": 12,
+		"original": "algo como...",
+		"translation": "algo como..."
+	},
+	{
+		"offset": 64341,
+		"max_len": 58,
+		"original": "<K>Esse roteiro não é de um filme bem antigo? Se chamava",
+		"translation": "<K>Esse roteiro não é de um filme bem antigo? Se chamava"
+	},
+	{
+		"offset": 64400,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 64415,
+		"max_len": 49,
+		"original": "<K>Ah, esse é o roteiro do meu filme de estreia!",
+		"translation": "<K>Ah, esse é o roteiro do meu filme de estreia!"
+	},
+	{
+		"offset": 64465,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 64480,
+		"max_len": 11,
+		"original": "algo assim.",
+		"translation": "algo assim."
+	},
+	{
+		"offset": 64492,
+		"max_len": 51,
+		"original": "séculos! Achei que tinha jogado fora sem querer ou",
+		"translation": "séculos! Achei que tinha jogado fora sem querer ou"
+	},
+	{
+		"offset": 64544,
+		"max_len": 55,
+		"original": "<KR>Graças a Deus... Não conseguia encontrar isso há",
+		"translation": "<KR>Graças a Deus... Não conseguia encontrar isso há"
+	},
+	{
+		"offset": 64600,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 64615,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 64630,
+		"max_len": 15,
+		"original": "bens preciosos.",
+		"translation": "bens preciosos."
+	},
+	{
+		"offset": 64646,
+		"max_len": 49,
+		"original": "<K>Você realmente precisa cuidar melhor dos seus",
+		"translation": "<K>Você realmente precisa cuidar melhor dos seus"
+	},
+	{
+		"offset": 64696,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 64711,
+		"max_len": 55,
+		"original": "<K>Digo, isso é tipo suas raízes como atriz, não é?",
+		"translation": "<K>Digo, isso é tipo suas raízes como atriz, não é?"
+	},
+	{
+		"offset": 64767,
+		"max_len": 12,
+		"original": "AniEvHookaki",
+		"translation": "AniEvHookaki"
+	},
+	{
+		"offset": 64780,
+		"max_len": 40,
+		"original": "olhar pra essa atuação. Foi tão crua.",
+		"translation": "olhar pra essa atuação. Foi tão crua."
+	},
+	{
+		"offset": 64821,
+		"max_len": 45,
+		"original": "É... Mas vou ser sincera, é meio vergonhoso",
+		"translation": "É... Mas vou ser sincera, é meio vergonhoso"
+	},
+	{
+		"offset": 64867,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 64883,
+		"max_len": 13,
+		"original": "novata total.",
+		"translation": "novata total."
+	},
+	{
+		"offset": 64897,
+		"max_len": 51,
+		"original": "Me sinto mal que deram um papel tão grande pra uma",
+		"translation": "Me sinto mal que deram um papel tão grande pra uma"
+	},
+	{
+		"offset": 64949,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 64964,
+		"max_len": 14,
+		"original": "atuasse agora.",
+		"translation": "atuasse agora."
+	},
+	{
+		"offset": 64979,
+		"max_len": 64,
+		"original": "<KR>Aposto que seria uma história totalmente diferente se você",
+		"translation": "<KR>Aposto que seria uma história totalmente diferente se você"
+	},
+	{
+		"offset": 65044,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 65060,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 65075,
+		"max_len": 26,
+		"original": "se sentir melhor com isso.",
+		"translation": "se sentir melhor com isso."
+	},
+	{
+		"offset": 65102,
+		"max_len": 62,
+		"original": "<KR>...Ei, por que não encena algumas falas? Pode te ajudar a",
+		"translation": "<KR>...Ei, por que não encena algumas falas? Pode te ajudar a"
+	},
+	{
+		"offset": 65165,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 65177,
+		"max_len": 48,
+		"original": "sobre a influência da minha mãe e tudo mais...",
+		"translation": "sobre a influência da minha mãe e tudo mais..."
+	},
+	{
+		"offset": 65226,
+		"max_len": 49,
+		"original": "Heehee. Tá bom. Digo, depois de todo aquele papo",
+		"translation": "Heehee. Tá bom. Digo, depois de todo aquele papo"
+	},
+	{
+		"offset": 65276,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 65292,
+		"max_len": 52,
+		"original": "Talvez seja hora de olhar pra trás, de onde eu vim!",
+		"translation": "Talvez seja hora de olhar pra trás, de onde eu vim!"
+	},
+	{
+		"offset": 65345,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 65360,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 65371,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 65381,
+		"max_len": 13,
+		"original": "#E[3]#M_2#B_0",
+		"translation": "#E[3]#M_2#B_0"
+	},
+	{
+		"offset": 65395,
+		"max_len": 15,
+		"original": "*respira fundo*",
+		"translation": "*respira fundo*"
+	},
+	{
+		"offset": 65411,
+		"max_len": 16,
+		"original": "<#E[1]#M[H]#B_0>",
+		"translation": "<#E[1]#M[H]#B_0>"
+	},
+	{
+		"offset": 65428,
+		"max_len": 18,
+		"original": "#L[7]#G[3]#M_2#B_0",
+		"translation": "#L[7]#G[3]#M_2#B_0"
+	},
+	{
+		"offset": 65447,
+		"max_len": 11,
+		"original": "AniEvTemune",
+		"translation": "AniEvTemune"
+	},
+	{
+		"offset": 65459,
+		"max_len": 44,
+		"original": "O que... O que VOCÊ acha que eu devo fazer?",
+		"translation": "O que... O que VOCÊ acha que eu devo fazer?"
+	},
+	{
+		"offset": 65504,
+		"max_len": 37,
+		"original": "Eu não tenho coragem de dizer adeus.",
+		"translation": "Eu não tenho coragem de dizer adeus."
+	},
+	{
+		"offset": 65542,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 65557,
+		"max_len": 34,
+		"original": "antes de nos encontrarmos de novo?",
+		"translation": "antes de nos encontrarmos de novo?"
+	},
+	{
+		"offset": 65592,
+		"max_len": 60,
+		"original": "O quê...? Você quer que nós dois realizemos nossos sonhos",
+		"translation": "O quê...? Você quer que nós dois realizemos nossos sonhos"
+	},
+	{
+		"offset": 65653,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 65668,
+		"max_len": 26,
+		"original": "até que essa hora chegue.",
+		"translation": "até que essa hora chegue."
+	},
+	{
+		"offset": 65695,
+		"max_len": 53,
+		"original": "Heehee. Tudo bem. Então isso será o que nos conecta",
+		"translation": "Heehee. Tudo bem. Então isso será o que nos conecta"
+	},
+	{
+		"offset": 65749,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 65765,
+		"max_len": 11,
+		"original": "AniEvEnzetu",
+		"translation": "AniEvEnzetu"
+	},
+	{
+		"offset": 65777,
+		"max_len": 37,
+		"original": "Quando o dia chegar, tenho certeza...",
+		"translation": "Quando o dia chegar, tenho certeza..."
+	},
+	{
+		"offset": 65815,
+		"max_len": 52,
+		"original": "Você é realmente incrível, não é? Nesse caso...",
+		"translation": "Você é realmente incrível, não é? Nesse caso..."
+	},
+	{
+		"offset": 65868,
+		"max_len": 47,
+		"original": "<#E[QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ9]#M_4#B_0>",
+		"translation": "<#E[QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ9]#M_4#B_0>"
+	},
+	{
+		"offset": 65916,
+		"max_len": 6,
+		"original": "Uau...",
+		"translation": "Uau..."
+	},
+	{
+		"offset": 65923,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 65938,
+		"max_len": 9,
+		"original": "AniEvHuan",
+		"translation": "AniEvHuan"
+	},
+	{
+		"offset": 65948,
+		"max_len": 19,
+		"original": "meu próprio sonho.",
+		"translation": "meu próprio sonho."
+	},
+	{
+		"offset": 65968,
+		"max_len": 60,
+		"original": "Foi só então que eu fui verdadeiramente capaz de encontrar",
+		"translation": "Foi só então que eu fui verdadeiramente capaz de encontrar"
+	},
+	{
+		"offset": 66029,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 66045,
+		"max_len": 30,
+		"original": "nos encontrássemos novamente.",
+		"translation": "nos encontrássemos novamente."
+	},
+	{
+		"offset": 66076,
+		"max_len": 63,
+		"original": "queria garantir que poderia manter minha cabeça erguida quando",
+		"translation": "queria garantir que poderia manter minha cabeça erguida quando"
+	},
+	{
+		"offset": 66140,
+		"max_len": 65,
+		"original": "Eu não consegui dizer adeus... Mas é exatamente por isso que eu",
+		"translation": "Eu não consegui dizer adeus... Mas é exatamente por isso que eu"
+	},
+	{
+		"offset": 66206,
+		"max_len": 48,
+		"original": "<#E[9999999999999999999999999999999998]#M_0#B_0>",
+		"translation": "<#E[9999999999999999999999999999999998]#M_0#B_0>"
+	},
+	{
+		"offset": 66255,
+		"max_len": 11,
+		"original": "AniEvTemune",
+		"translation": "AniEvTemune"
+	},
+	{
+		"offset": 66267,
+		"max_len": 31,
+		"original": "com nossos sonhos realizados...",
+		"translation": "com nossos sonhos realizados..."
+	},
+	{
+		"offset": 66299,
+		"max_len": 57,
+		"original": "Para que nós dois pudéssemos ficar lado a lado de novo,",
+		"translation": "Para que nós dois pudéssemos ficar lado a lado de novo,"
+	},
+	{
+		"offset": 66357,
+		"max_len": 93,
+		"original": "<#E[11111111111111111111111111111111111111111111111111111111111111111111111111#50s4]#M_4#B_0>",
+		"translation": "<#E[11111111111111111111111111111111111111111111111111111111111111111111111111#50s4]#M_4#B_0>"
+	},
+	{
+		"offset": 66451,
+		"max_len": 45,
+		"original": "(Judith, você realmente é uma baita atriz.)",
+		"translation": "(Judith, você realmente é uma baita atriz.)"
+	},
+	{
+		"offset": 66497,
+		"max_len": 15,
+		"original": "<#E_8#M[0]#B_0>",
+		"translation": "<#E_8#M[0]#B_0>"
+	},
+	{
+		"offset": 66519,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 66529,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 66539,
+		"max_len": 13,
+		"original": "#E[3]#M_2#B_0",
+		"translation": "#E[3]#M_2#B_0"
+	},
+	{
+		"offset": 66553,
+		"max_len": 13,
+		"original": "Ufa... E aí?",
+		"translation": "Ufa... E aí?"
+	},
+	{
+		"offset": 66567,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 66583,
+		"max_len": 12,
+		"original": "O que achou?",
+		"translation": "O que achou?"
+	},
+	{
+		"offset": 66596,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 66611,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 66624,
+		"max_len": 33,
+		"original": "filme quando estreou nos cinemas.",
+		"translation": "filme quando estreou nos cinemas."
+	},
+	{
+		"offset": 66658,
+		"max_len": 56,
+		"original": "<K>Excelente, como esperado. Sabe, na verdade eu vi esse",
+		"translation": "<K>Excelente, como esperado. Sabe, na verdade eu vi esse"
+	},
+	{
+		"offset": 66715,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 66730,
+		"max_len": 53,
+		"original": "pareceu viva de um jeito que não foi naquela época.",
+		"translation": "pareceu viva de um jeito que não foi naquela época."
+	},
+	{
+		"offset": 66784,
+		"max_len": 59,
+		"original": "<K>É difícil colocar em palavras, mas sua atuação agora",
+		"translation": "<K>É difícil colocar em palavras, mas sua atuação agora"
+	},
+	{
+		"offset": 66844,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 66860,
+		"max_len": 9,
+		"original": "ou atriz.",
+		"translation": "ou atriz."
+	},
+	{
+		"offset": 66870,
+		"max_len": 50,
+		"original": "<K>E de um jeito que nunca vi em nenhum outro ator",
+		"translation": "<K>E de um jeito que nunca vi em nenhum outro ator"
+	},
+	{
+		"offset": 66921,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 66936,
+		"max_len": 57,
+		"original": "dimensionalidade que eu realmente não tenho como pessoa.",
+		"translation": "dimensionalidade que eu realmente não tenho como pessoa."
+	},
+	{
+		"offset": 66994,
+		"max_len": 56,
+		"original": "Sério? Fico feliz em ouvir isso. A personagem tem muita",
+		"translation": "Sério? Fico feliz em ouvir isso. A personagem tem muita"
+	},
+	{
+		"offset": 67051,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 67066,
+		"max_len": 12,
+		"original": "quando atuo.",
+		"translation": "quando atuo."
+	},
+	{
+		"offset": 67079,
+		"max_len": 54,
+		"original": "já que coloco muito de mim mesma pra fora hoje em dia",
+		"translation": "já que coloco muito de mim mesma pra fora hoje em dia"
+	},
+	{
+		"offset": 67134,
+		"max_len": 67,
+		"original": "Não tinha certeza se conseguiria interpretá-la bem, especialmente",
+		"translation": "Não tinha certeza se conseguiria interpretá-la bem, especialmente"
+	},
+	{
+		"offset": 67202,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 67217,
+		"max_len": 34,
+		"original": "personagem um pouco mais 'Judith'.",
+		"translation": "personagem um pouco mais 'Judith'."
+	},
+	{
+		"offset": 67252,
+		"max_len": 45,
+		"original": "atuação tão eficaz foi como você deixou a",
+		"translation": "atuação tão eficaz foi como você deixou a"
+	},
+	{
+		"offset": 67298,
+		"max_len": 53,
+		"original": "<K>Não sei como descrever, mas parte do que tornou a",
+		"translation": "<K>Não sei como descrever, mas parte do que tornou a"
+	},
+	{
+		"offset": 67352,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 67368,
+		"max_len": 9,
+		"original": "surpreso.",
+		"translation": "surpreso."
+	},
+	{
+		"offset": 67378,
+		"max_len": 58,
+		"original": "seus papéis de sempre, mas você mandou muito bem. Fiquei",
+		"translation": "seus papéis de sempre, mas você mandou muito bem. Fiquei"
+	},
+	{
+		"offset": 67437,
+		"max_len": 49,
+		"original": "<K>Podem ter dimensões diferentes comparadas aos",
+		"translation": "<K>Podem ter dimensões diferentes comparadas aos"
+	},
+	{
+		"offset": 67487,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 67502,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 67513,
+		"max_len": 19,
+		"original": "diferente de antes.",
+		"translation": "diferente de antes."
+	},
+	{
+		"offset": 67533,
+		"max_len": 58,
+		"original": "personagens com minhas habilidades atuais. Talvez um pouco",
+		"translation": "personagens com minhas habilidades atuais. Talvez um pouco"
+	},
+	{
+		"offset": 67592,
+		"max_len": 42,
+		"original": "Hehe... Acho que dou conta desses tipos de",
+		"translation": "Hehe... Acho que dou conta desses tipos de"
+	},
+	{
+		"offset": 67635,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 67650,
+		"max_len": 31,
+		"original": "traz à tona o melhor de você.",
+		"translation": "traz à tona o melhor de você."
+	},
+	{
+		"offset": 67682,
+		"max_len": 63,
+		"original": "<K>Isso só mostra como seu estilo de atuação atual realmente",
+		"translation": "<K>Isso só mostra como seu estilo de atuação atual realmente"
+	},
+	{
+		"offset": 67746,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 67762,
+		"max_len": 15,
+		"original": "AniEvUdegumiEnd",
+		"translation": "AniEvUdegumiEnd"
+	},
+	{
+		"offset": 67778,
+		"max_len": 31,
+		"original": "então bora voltar ao trabalho.",
+		"translation": "então bora voltar ao trabalho."
+	},
+	{
+		"offset": 67810,
+		"max_len": 46,
+		"original": "<K>Beleza, acabou a pausa. Só fizemos metade,",
+		"translation": "<K>Beleza, acabou a pausa. Só fizemos metade,"
+	},
+	{
+		"offset": 67857,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 67872,
+		"max_len": 54,
+		"original": "Certo. Humm, vamos dividir aquela pilha de coisas ali.",
+		"translation": "Certo. Humm, vamos dividir aquela pilha de coisas ali."
+	},
+	{
+		"offset": 67927,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[3]>",
+		"translation": "<#E_0#M_0#B[3]>"
+	},
+	{
+		"offset": 67943,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 67956,
+		"max_len": 25,
+		"original": "Entendido... <w1000>Ahem.",
+		"translation": "Entendido... <w1000>Ahem."
+	},
+	{
+		"offset": 67982,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 67997,
+		"max_len": 13,
+		"original": "#E_N#M_2#B[3]",
+		"translation": "#E_N#M_2#B[3]"
+	},
+	{
+		"offset": 68011,
+		"max_len": 21,
+		"original": "cuido da estante ali.",
+		"translation": "cuido da estante ali."
+	},
+	{
+		"offset": 68033,
+		"max_len": 56,
+		"original": "Ah, foi mal, mas talvez você possa pegar essa parte. Eu",
+		"translation": "Ah, foi mal, mas talvez você possa pegar essa parte. Eu"
+	},
+	{
+		"offset": 68090,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 68105,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 68118,
+		"max_len": 13,
+		"original": "AniEvWait2End",
+		"translation": "AniEvWait2End"
+	},
+	{
+		"offset": 68132,
+		"max_len": 25,
+		"original": "<S5>ESPERA SÓ UM MINUTO.",
+		"translation": "<S5>ESPERA SÓ UM MINUTO."
+	},
+	{
+		"offset": 68158,
+		"max_len": 35,
+		"original": "Hã? Qual o problema com—?<w3500>",
+		"translation": "Hã? Qual o problema com—?<w3500>"
+	},
+	{
+		"offset": 68194,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 68209,
+		"max_len": 17,
+		"original": "#E_8#M_6#B_0#H[1]",
+		"translation": "#E_8#M_6#B_0#H[1]"
+	},
+	{
+		"offset": 68227,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 68241,
+		"max_len": 16,
+		"original": "AniEvOdorokiLoop",
+		"translation": "AniEvOdorokiLoop"
+	},
+	{
+		"offset": 68258,
+		"max_len": 26,
+		"original": "Nem tente fingir que não.",
+		"translation": "Nem tente fingir que não."
+	},
+	{
+		"offset": 68285,
+		"max_len": 34,
+		"original": "...Você viu, né? Deve ter visto.",
+		"translation": "...Você viu, né? Deve ter visto."
+	},
+	{
+		"offset": 68320,
+		"max_len": 15,
+		"original": "<#E[K]#M_2#B_0>",
+		"translation": "<#E[K]#M_2#B_0>"
+	},
+	{
+		"offset": 68336,
+		"max_len": 36,
+		"original": "só um vislumbre pelo canto do olho!",
+		"translation": "só um vislumbre pelo canto do olho!"
+	},
+	{
+		"offset": 68373,
+		"max_len": 47,
+		"original": "Juro que desviei o olhar assim que percebi! Foi",
+		"translation": "Juro que desviei o olhar assim que percebi! Foi"
+	},
+	{
+		"offset": 68421,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 68437,
+		"max_len": 13,
+		"original": "bem à vista?",
+		"translation": "bem à vista?"
+	},
+	{
+		"offset": 68451,
+		"max_len": 53,
+		"original": "ajudar quando tem preciosidades como essas espalhadas",
+		"translation": "ajudar quando tem preciosidades como essas espalhadas"
+	},
+	{
+		"offset": 68505,
+		"max_len": 64,
+		"original": "E além do mais, o que você tem na cabeça de pedir pra um cara",
+		"translation": "E além do mais, o que você tem na cabeça de pedir pra um cara"
+	},
+	{
+		"offset": 68570,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 68586,
+		"max_len": 14,
+		"original": "tudo pra fora!",
+		"translation": "tudo pra fora!"
+	},
+	{
+		"offset": 68601,
+		"max_len": 59,
+		"original": "E-Eu não consegui guardar no armário e esqueci que deixei",
+		"translation": "E-Eu não consegui guardar no armário e esqueci que deixei"
+	},
+	{
+		"offset": 68661,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[7]>",
+		"translation": "<#E_8#M_2#B[7]>"
+	},
+	{
+		"offset": 68677,
+		"max_len": 43,
+		"original": "M-Mas isso não significa que você pode—",
+		"translation": "M-Mas isso não significa que você pode—"
+	},
+	{
+		"offset": 68721,
+		"max_len": 15,
+		"original": "<#E[H]#M_2#B_0>",
+		"translation": "<#E[H]#M_2#B_0>"
+	},
+	{
+		"offset": 68737,
+		"max_len": 17,
+		"original": "#E_E#M_2#B_0#H[0]",
+		"translation": "#E_E#M_2#B_0#H[0]"
+	},
+	{
+		"offset": 68755,
+		"max_len": 17,
+		"original": "#E_E#M_2#B_0#H[0]",
+		"translation": "#E_E#M_2#B_0#H[0]"
+	},
+	{
+		"offset": 68808,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 68813,
+		"max_len": 15,
+		"original": "AniEvOdorokiEnd",
+		"translation": "AniEvOdorokiEnd"
+	},
+	{
+		"offset": 68838,
+		"max_len": 21,
+		"original": "Mulher de Cabelo Azul",
+		"translation": "Mulher de Cabelo Azul"
+	},
+	{
+		"offset": 68860,
+		"max_len": 11,
+		"original": "pra limpar.",
+		"translation": "pra limpar."
+	},
+	{
+		"offset": 68872,
+		"max_len": 43,
+		"original": "que faz cerca de um mês desde que vim aqui",
+		"translation": "que faz cerca de um mês desde que vim aqui"
+	},
+	{
+		"offset": 68916,
+		"max_len": 58,
+		"original": "<C1>Oi, Judith. É a Nina. Espero que esteja bem. Acredito",
+		"translation": "<C1>Oi, Judith. É a Nina. Espero que esteja bem. Acredito"
+	},
+	{
+		"offset": 68975,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 68991,
+		"max_len": 62,
+		"original": "<K>N-Nina?! Espera, isso é uma mensagem de vídeo programada?",
+		"translation": "<K>N-Nina?! Espera, isso é uma mensagem de vídeo programada?"
+	},
+	{
+		"offset": 69054,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 69069,
+		"max_len": 21,
+		"original": "Mulher de Cabelo Azul",
+		"translation": "Mulher de Cabelo Azul"
+	},
+	{
+		"offset": 69091,
+		"max_len": 28,
+		"original": "por causa da minha agenda...",
+		"translation": "por causa da minha agenda..."
+	},
+	{
+		"offset": 69120,
+		"max_len": 61,
+		"original": "<C1>Como te disse antes, não posso estar aí pra ajudar hoje",
+		"translation": "<C1>Como te disse antes, não posso estar aí pra ajudar hoje"
+	},
+	{
+		"offset": 69182,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 69197,
+		"max_len": 18,
+		"original": "não deveriam ver.",
+		"translation": "não deveriam ver."
+	},
+	{
+		"offset": 69216,
+		"max_len": 46,
+		"original": "Você tem muitas coisas aí que outras pessoas",
+		"translation": "Você tem muitas coisas aí que outras pessoas"
+	},
+	{
+		"offset": 69263,
+		"max_len": 79,
+		"original": "<C1>Mas por favor, não entre em pânico e faça algo de que vá se arrepender.",
+		"translation": "<C1>Mas por favor, não entre em pânico e faça algo de que vá se arrepender."
+	},
+	{
+		"offset": 69343,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 69359,
+		"max_len": 17,
+		"original": "o Van pra ajudar.",
+		"translation": "o Van pra ajudar."
+	},
+	{
+		"offset": 69377,
+		"max_len": 68,
+		"original": "<C1>Estou um pouco preocupada que você possa incomodar alguém como",
+		"translation": "<C1>Estou um pouco preocupada que você possa incomodar alguém como"
+	},
+	{
+		"offset": 69446,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 69462,
+		"max_len": 11,
+		"original": "direitinho.",
+		"translation": "direitinho."
+	},
+	{
+		"offset": 69474,
+		"max_len": 44,
+		"original": "<KR>Hah. Que timing perfeito. Ela te conhece",
+		"translation": "<KR>Hah. Que timing perfeito. Ela te conhece"
+	},
+	{
+		"offset": 69519,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 69534,
+		"max_len": 46,
+		"original": "<KR>Acho que você é previsível assim mesmo.",
+		"translation": "<KR>Acho que você é previsível assim mesmo."
+	},
+	{
+		"offset": 69581,
+		"max_len": 15,
+		"original": "<#E_A#M_0#B[7]>",
+		"translation": "<#E_A#M_0#B[7]>"
+	},
+	{
+		"offset": 69597,
+		"max_len": 19,
+		"original": "<K>B-Bom, desculpa!",
+		"translation": "<K>B-Bom, desculpa!"
+	},
+	{
+		"offset": 69617,
+		"max_len": 15,
+		"original": "<#E_N#M_2#B[3]>",
+		"translation": "<#E_N#M_2#B[3]>"
+	},
+	{
+		"offset": 69633,
+		"max_len": 21,
+		"original": "Mulher de Cabelo Azul",
+		"translation": "Mulher de Cabelo Azul"
+	},
+	{
+		"offset": 69655,
+		"max_len": 19,
+		"original": "te ajudar, tá bom?",
+		"translation": "te ajudar, tá bom?"
+	},
+	{
+		"offset": 69675,
+		"max_len": 59,
+		"original": "<C1>Devo conseguir um tempo na semana que vem, então venho",
+		"translation": "<C1>Devo conseguir um tempo na semana que vem, então venho"
+	},
+	{
+		"offset": 69735,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 69751,
+		"max_len": 34,
+		"original": "ficar à vontade pra falar comigo.",
+		"translation": "ficar à vontade pra falar comigo."
+	},
+	{
+		"offset": 69786,
+		"max_len": 56,
+		"original": "<C1>E se tiver qualquer outra preocupação, pode sempre",
+		"translation": "<C1>E se tiver qualquer outra preocupação, pode sempre"
+	},
+	{
+		"offset": 69843,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 69858,
+		"max_len": 27,
+		"original": "<C1>Certo, te vejo no show!",
+		"translation": "<C1>Certo, te vejo no show!"
+	},
+	{
+		"offset": 69886,
+		"max_len": 15,
+		"original": "<#E[5]#M_0#B_0>",
+		"translation": "<#E[5]#M_0#B_0>"
+	},
+	{
+		"offset": 69912,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 69925,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 69938,
+		"max_len": 25,
+		"original": "<K>Ahaha... Que tal isso?",
+		"translation": "<K>Ahaha... Que tal isso?"
+	},
+	{
+		"offset": 69964,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 69980,
+		"max_len": 9,
+		"original": "por hoje?",
+		"translation": "por hoje?"
+	},
+	{
+		"offset": 69990,
+		"max_len": 48,
+		"original": "<K>Bom, você ouviu a moça. Que tal encerrarmos",
+		"translation": "<K>Bom, você ouviu a moça. Que tal encerrarmos"
+	},
+	{
+		"offset": 70039,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 70054,
+		"max_len": 61,
+		"original": "roupa de baixo, este lugar deve ficar mais ou menos em ordem.",
+		"translation": "roupa de baixo, este lugar deve ficar mais ou menos em ordem."
+	},
+	{
+		"offset": 70116,
+		"max_len": 47,
+		"original": "C-Certo, boa ideia... Desde que eu guarde minha",
+		"translation": "C-Certo, boa ideia... Desde que eu guarde minha"
+	},
+	{
+		"offset": 70164,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 70180,
+		"max_len": 14,
+		"original": "com os outros.",
+		"translation": "com os outros."
+	},
+	{
+		"offset": 70195,
+		"max_len": 59,
+		"original": "Então, cuido do resto mais tarde. Vem, vamos nos encontrar",
+		"translation": "Então, cuido do resto mais tarde. Vem, vamos nos encontrar"
+	},
+	{
+		"offset": 70255,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 70270,
+		"max_len": 49,
+		"original": "tem algo rolando... Melhor manter isso em mente.)",
+		"translation": "tem algo rolando... Melhor manter isso em mente.)"
+	},
+	{
+		"offset": 70320,
+		"max_len": 53,
+		"original": "<K>(Elas vão se encontrar num 'show', é? Parece que",
+		"translation": "<K>(Elas vão se encontrar num 'show', é? Parece que"
+	},
+	{
+		"offset": 70374,
+		"max_len": 16,
+		"original": "<#E[8]#M[0]#B_0>",
+		"translation": "<#E[8]#M[0]#B_0>"
+	},
+	{
+		"offset": 70391,
+		"max_len": 28,
+		"original": "seus itens mais delicados...",
+		"translation": "seus itens mais delicados..."
+	},
+	{
+		"offset": 70420,
+		"max_len": 52,
+		"original": "<C1>E assim Judith decidiu pedir a ajuda da Nina com",
+		"translation": "<C1>E assim Judith decidiu pedir a ajuda da Nina com"
+	},
+	{
+		"offset": 70473,
+		"max_len": 30,
+		"original": "pronto para Dominique e Chloe.",
+		"translation": "pronto para Dominique e Chloe."
+	},
+	{
+		"offset": 70504,
+		"max_len": 55,
+		"original": "<C1>E colocou seu apartamento em ordem para que ficasse",
+		"translation": "<C1>E colocou seu apartamento em ordem para que ficasse"
+	},
+	{
+		"offset": 70566,
+		"max_len": 17,
+		"original": "EyecatchSoundStop",
+		"translation": "EyecatchSoundStop"
+	},
+	{
+		"offset": 70755,
+		"max_len": 10,
+		"original": "ConnectEnd",
+		"translation": "ConnectEnd"
+	},
+	{
+		"offset": 70848,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 70882,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 71719,
+		"max_len": 46,
+		"original": "<C1>Van's group decided to take a short break.",
+		"translation": "<C1>Van's group decided to take a short break."
+	},
+	{
+		"offset": 71766,
+		"max_len": 57,
+		"original": "<C1>Everyone split up so they could spend their free time",
+		"translation": "<C1>Everyone split up so they could spend their free time"
+	},
+	{
+		"offset": 71824,
+		"max_len": 16,
+		"original": "as they pleased.",
+		"translation": "as they pleased."
+	},
+	{
+		"offset": 71841,
+		"max_len": 46,
+		"original": "<C1>During the break, Judith summoned Van with",
+		"translation": "<C1>During the break, Judith summoned Van with"
+	},
+	{
+		"offset": 71888,
+		"max_len": 7,
+		"original": "a 4SPG.",
+		"translation": "a 4SPG."
+	},
+	{
+		"offset": 71896,
+		"max_len": 55,
+		"original": "<C1>Upon arriving at her 3rd District apartment, he was",
+		"translation": "<C1>Upon arriving at her 3rd District apartment, he was"
+	},
+	{
+		"offset": 71952,
+		"max_len": 32,
+		"original": "met with something unexpected...",
+		"translation": "met with something unexpected..."
+	},
+	{
+		"offset": 71985,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 72000,
+		"max_len": 22,
+		"original": "<K>Wow. This is...wow.",
+		"translation": "<K>Wow. This is...wow."
+	},
+	{
+		"offset": 72023,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 72036,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[7]>",
+		"translation": "<#E_8#M_2#B[7]>"
+	},
+	{
+		"offset": 72052,
+		"max_len": 55,
+		"original": "<KR>This must be what they call a 'dumpster fire.' Have",
+		"translation": "<KR>This must be what they call a 'dumpster fire.' Have"
+	},
+	{
+		"offset": 72108,
+		"max_len": 23,
+		"original": "you always been a slob?",
+		"translation": "you always been a slob?"
+	},
+	{
+		"offset": 72132,
+		"max_len": 13,
+		"original": "AniEvUdegumiF",
+		"translation": "AniEvUdegumiF"
+	},
+	{
+		"offset": 72146,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 72161,
+		"max_len": 20,
+		"original": "<K>D-Don't judge me!",
+		"translation": "<K>D-Don't judge me!"
+	},
+	{
+		"offset": 72182,
+		"max_len": 15,
+		"original": "<#E[3]#M_2#B_0>",
+		"translation": "<#E[3]#M_2#B_0>"
+	},
+	{
+		"offset": 72198,
+		"max_len": 51,
+		"original": "<K>I called you for help knowing full well it would",
+		"translation": "<K>I called you for help knowing full well it would"
+	},
+	{
+		"offset": 72250,
+		"max_len": 38,
+		"original": "destroy your mental image of me, okay?",
+		"translation": "destroy your mental image of me, okay?"
+	},
+	{
+		"offset": 72289,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 72301,
+		"max_len": 15,
+		"original": "<#E[N]#M_2#B_0>",
+		"translation": "<#E[N]#M_2#B_0>"
+	},
+	{
+		"offset": 72317,
+		"max_len": 58,
+		"original": "<KR>Oh, no, this reinforces it, if anything. It matches my",
+		"translation": "<KR>Oh, no, this reinforces it, if anything. It matches my"
+	},
+	{
+		"offset": 72376,
+		"max_len": 55,
+		"original": "image of you exactly, to the point that this was what I",
+		"translation": "image of you exactly, to the point that this was what I"
+	},
+	{
+		"offset": 72432,
+		"max_len": 30,
+		"original": "expected you'd need help with.",
+		"translation": "expected you'd need help with."
+	},
+	{
+		"offset": 72463,
+		"max_len": 40,
+		"original": "<K>Wha— What's that supposed to mean?!",
+		"translation": "<K>Wha— What's that supposed to mean?!"
+	},
+	{
+		"offset": 72504,
+		"max_len": 14,
+		"original": "<#E_2#M_2#B_0>",
+		"translation": "<#E_2#M_2#B_0>"
+	},
+	{
+		"offset": 72519,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 72535,
+		"max_len": 33,
+		"original": "<K>And look, this isn't my fault!",
+		"translation": "<K>And look, this isn't my fault!"
+	},
+	{
+		"offset": 72569,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 72584,
+		"max_len": 52,
+		"original": "<K>When the hell am I supposed to do chores when I'm",
+		"translation": "<K>When the hell am I supposed to do chores when I'm"
+	},
+	{
+		"offset": 72637,
+		"max_len": 52,
+		"original": "so super busy with my acting career and Grimcat gig?",
+		"translation": "so super busy with my acting career and Grimcat gig?"
+	},
+	{
+		"offset": 72690,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 72706,
+		"max_len": 51,
+		"original": "<KR>Uh huh. You know there are plenty of people who",
+		"translation": "<KR>Uh huh. You know there are plenty of people who"
+	},
+	{
+		"offset": 72758,
+		"max_len": 51,
+		"original": "can balance their careers with housework just fine,",
+		"translation": "can balance their careers with housework just fine,"
+	},
+	{
+		"offset": 72810,
+		"max_len": 31,
+		"original": "right? That excuse doesn't fly.",
+		"translation": "right? That excuse doesn't fly."
+	},
+	{
+		"offset": 72842,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 72857,
+		"max_len": 54,
+		"original": "<KR>And besides, why would you ask a guy to help clean",
+		"translation": "<KR>And besides, why would you ask a guy to help clean"
+	},
+	{
+		"offset": 72912,
+		"max_len": 52,
+		"original": "your place? Wouldn't it be easier to ask one of your",
+		"translation": "your place? Wouldn't it be easier to ask one of your"
+	},
+	{
+		"offset": 72965,
+		"max_len": 13,
+		"original": "girl friends?",
+		"translation": "girl friends?"
+	},
+	{
+		"offset": 72979,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 72995,
+		"max_len": 31,
+		"original": "N-Normally Nina helps me clean.",
+		"translation": "N-Normally Nina helps me clean."
+	},
+	{
+		"offset": 73027,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 73043,
+		"max_len": 6,
+		"original": "But...",
+		"translation": "But..."
+	},
+	{
+		"offset": 73050,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 73066,
+		"max_len": 36,
+		"original": "<KR>But what? She's given up on you?",
+		"translation": "<KR>But what? She's given up on you?"
+	},
+	{
+		"offset": 73103,
+		"max_len": 11,
+		"original": "AniEvMukkii",
+		"translation": "AniEvMukkii"
+	},
+	{
+		"offset": 73115,
+		"max_len": 15,
+		"original": "<#E[H]#M_2#B_0>",
+		"translation": "<#E[H]#M_2#B_0>"
+	},
+	{
+		"offset": 73131,
+		"max_len": 50,
+		"original": "No! I just don't want to keep causing her trouble!",
+		"translation": "No! I just don't want to keep causing her trouble!"
+	},
+	{
+		"offset": 73182,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 73198,
+		"max_len": 47,
+		"original": "Plus, Mom and Grammy might be coming over, so I",
+		"translation": "Plus, Mom and Grammy might be coming over, so I"
+	},
+	{
+		"offset": 73246,
+		"max_len": 41,
+		"original": "need to hurry and get this place cleaned.",
+		"translation": "need to hurry and get this place cleaned."
+	},
+	{
+		"offset": 73288,
+		"max_len": 14,
+		"original": "AniEvAtamakaki",
+		"translation": "AniEvAtamakaki"
+	},
+	{
+		"offset": 73303,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 73318,
+		"max_len": 31,
+		"original": "<KR>All right, fine. I'll help.",
+		"translation": "<KR>All right, fine. I'll help."
+	},
+	{
+		"offset": 73350,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 73366,
+		"max_len": 50,
+		"original": "<KR>Man, I never thought I'd see a famous actress'",
+		"translation": "<KR>Man, I never thought I'd see a famous actress'"
+	},
+	{
+		"offset": 73417,
+		"max_len": 54,
+		"original": "lifestyle up close and personal. Or that this would be",
+		"translation": "lifestyle up close and personal. Or that this would be"
+	},
+	{
+		"offset": 73472,
+		"max_len": 19,
+		"original": "what it looks like.",
+		"translation": "what it looks like."
+	},
+	{
+		"offset": 73492,
+		"max_len": 14,
+		"original": "<#E_K#M_2#B_0>",
+		"translation": "<#E_K#M_2#B_0>"
+	},
+	{
+		"offset": 73507,
+		"max_len": 51,
+		"original": "Argh, don't say it like that! Just handle the heavy",
+		"translation": "Argh, don't say it like that! Just handle the heavy"
+	},
+	{
+		"offset": 73559,
+		"max_len": 15,
+		"original": "lifting, okay?!",
+		"translation": "lifting, okay?!"
+	},
+	{
+		"offset": 73585,
+		"max_len": 56,
+		"original": "<C1>And so the two began to clean up Judith's apartment.",
+		"translation": "<C1>And so the two began to clean up Judith's apartment."
+	},
+	{
+		"offset": 73642,
+		"max_len": 56,
+		"original": "<C1>However, considering Judith's status as a first-rate",
+		"translation": "<C1>However, considering Judith's status as a first-rate"
+	},
+	{
+		"offset": 73699,
+		"max_len": 54,
+		"original": "actress, Van began to dig up all kinds of treasures as",
+		"translation": "actress, Van began to dig up all kinds of treasures as"
+	},
+	{
+		"offset": 73754,
+		"max_len": 13,
+		"original": "they cleaned.",
+		"translation": "they cleaned."
+	},
+	{
+		"offset": 73768,
+		"max_len": 14,
+		"original": "<#E_4#M_0#B_0>",
+		"translation": "<#E_4#M_0#B_0>"
+	},
+	{
+		"offset": 73783,
+		"max_len": 56,
+		"original": "<K>This is one of Dominique's albums, right? Wait, isn't",
+		"translation": "<K>This is one of Dominique's albums, right? Wait, isn't"
+	},
+	{
+		"offset": 73840,
+		"max_len": 55,
+		"original": "this a first edition? I bet collectors would go nuts to",
+		"translation": "this a first edition? I bet collectors would go nuts to"
+	},
+	{
+		"offset": 73896,
+		"max_len": 22,
+		"original": "get their hands on it.",
+		"translation": "get their hands on it."
+	},
+	{
+		"offset": 73919,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[3]>",
+		"translation": "<#E_0#M_0#B[3]>"
+	},
+	{
+		"offset": 73935,
+		"max_len": 49,
+		"original": "<K>And wasn't that video memory quartz of Chloe's",
+		"translation": "<K>And wasn't that video memory quartz of Chloe's"
+	},
+	{
+		"offset": 73985,
+		"max_len": 41,
+		"original": "theater performance also a first edition?",
+		"translation": "theater performance also a first edition?"
+	},
+	{
+		"offset": 74027,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 74043,
+		"max_len": 54,
+		"original": "<KR>Oh, that? No, it's a sample that was handed out to",
+		"translation": "<KR>Oh, that? No, it's a sample that was handed out to"
+	},
+	{
+		"offset": 74098,
+		"max_len": 32,
+		"original": "everyone on the production team.",
+		"translation": "everyone on the production team."
+	},
+	{
+		"offset": 74131,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 74146,
+		"max_len": 47,
+		"original": "<KR>Grammy and Mom got one, so I borrowed it to",
+		"translation": "<KR>Grammy and Mom got one, so I borrowed it to"
+	},
+	{
+		"offset": 74194,
+		"max_len": 10,
+		"original": "reference.",
+		"translation": "reference."
+	},
+	{
+		"offset": 74205,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 74220,
+		"max_len": 51,
+		"original": "Huh... Y'know, finding that stuff just lying around",
+		"translation": "Huh... Y'know, finding that stuff just lying around"
+	},
+	{
+		"offset": 74272,
+		"max_len": 56,
+		"original": "really drills home the fact that you ladies are a family",
+		"translation": "really drills home the fact that you ladies are a family"
+	},
+	{
+		"offset": 74329,
+		"max_len": 25,
+		"original": "of first-rate performers.",
+		"translation": "of first-rate performers."
+	},
+	{
+		"offset": 74355,
+		"max_len": 15,
+		"original": "<#E_8#M_0#B[4]>",
+		"translation": "<#E_8#M_0#B[4]>"
+	},
+	{
+		"offset": 74371,
+		"max_len": 49,
+		"original": "Though, I wonder what they would say if they knew",
+		"translation": "Though, I wonder what they would say if they knew"
+	},
+	{
+		"offset": 74421,
+		"max_len": 45,
+		"original": "you were leaving their stuff in a trash heap.",
+		"translation": "you were leaving their stuff in a trash heap."
+	},
+	{
+		"offset": 74467,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 74479,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 74495,
+		"max_len": 58,
+		"original": "<K>Urgh... W-Well, that's why we're cleaning up, isn't it?",
+		"translation": "<K>Urgh... W-Well, that's why we're cleaning up, isn't it?"
+	},
+	{
+		"offset": 74554,
+		"max_len": 28,
+		"original": "So that they don't find out!",
+		"translation": "So that they don't find out!"
+	},
+	{
+		"offset": 74583,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 74598,
+		"max_len": 53,
+		"original": "<K>Anyway, I think we're due for a break. Wanna check",
+		"translation": "<K>Anyway, I think we're due for a break. Wanna check"
+	},
+	{
+		"offset": 74652,
+		"max_len": 46,
+		"original": "out that memory quartz, since you came all the",
+		"translation": "out that memory quartz, since you came all the"
+	},
+	{
+		"offset": 74699,
+		"max_len": 9,
+		"original": "way here?",
+		"translation": "way here?"
+	},
+	{
+		"offset": 74709,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 74724,
+		"max_len": 51,
+		"original": "I can keep going, but I guess if you need to take a",
+		"translation": "I can keep going, but I guess if you need to take a"
+	},
+	{
+		"offset": 74776,
+		"max_len": 25,
+		"original": "quick breather, we could.",
+		"translation": "quick breather, we could."
+	},
+	{
+		"offset": 74802,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 74817,
+		"max_len": 29,
+		"original": "All right, let's take a look.",
+		"translation": "All right, let's take a look."
+	},
+	{
+		"offset": 74867,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 74878,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 74889,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 74904,
+		"max_len": 55,
+		"original": "<C1>Wait—I just... I would have been happy just being",
+		"translation": "<C1>Wait—I just... I would have been happy just being"
+	},
+	{
+		"offset": 74960,
+		"max_len": 9,
+		"original": "with you!",
+		"translation": "with you!"
+	},
+	{
+		"offset": 74970,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 74985,
+		"max_len": 57,
+		"original": "<C1>If only I didn't have this accursed family name, then",
+		"translation": "<C1>If only I didn't have this accursed family name, then"
+	},
+	{
+		"offset": 75043,
+		"max_len": 45,
+		"original": "maybe my life would have been mine to live...",
+		"translation": "maybe my life would have been mine to live..."
+	},
+	{
+		"offset": 75089,
+		"max_len": 16,
+		"original": "AniEvUdegumiFSit",
+		"translation": "AniEvUdegumiFSit"
+	},
+	{
+		"offset": 75106,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 75121,
+		"max_len": 49,
+		"original": "Man, Mom really is good at expressing emotions...",
+		"translation": "Man, Mom really is good at expressing emotions..."
+	},
+	{
+		"offset": 75171,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 75186,
+		"max_len": 54,
+		"original": "Like, just the way she speaks and holds herself relays",
+		"translation": "Like, just the way she speaks and holds herself relays"
+	},
+	{
+		"offset": 75241,
+		"max_len": 36,
+		"original": "so much information to the audience.",
+		"translation": "so much information to the audience."
+	},
+	{
+		"offset": 75278,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 75294,
+		"max_len": 51,
+		"original": "She's got some subtle differences from how you take",
+		"translation": "She's got some subtle differences from how you take"
+	},
+	{
+		"offset": 75346,
+		"max_len": 51,
+		"original": "over a character, or how Nina immerses herself into",
+		"translation": "over a character, or how Nina immerses herself into"
+	},
+	{
+		"offset": 75398,
+		"max_len": 10,
+		"original": "her roles.",
+		"translation": "her roles."
+	},
+	{
+		"offset": 75409,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[7]>",
+		"translation": "<#E_0#M_0#B[7]>"
+	},
+	{
+		"offset": 75425,
+		"max_len": 52,
+		"original": "That said, after watching this, I think you and your",
+		"translation": "That said, after watching this, I think you and your"
+	},
+	{
+		"offset": 75478,
+		"max_len": 51,
+		"original": "mother have a surprisingly similar presence in your",
+		"translation": "mother have a surprisingly similar presence in your"
+	},
+	{
+		"offset": 75530,
+		"max_len": 13,
+		"original": "performances.",
+		"translation": "performances."
+	},
+	{
+		"offset": 75544,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 75559,
+		"max_len": 15,
+		"original": "Huh? You think?",
+		"translation": "Huh? You think?"
+	},
+	{
+		"offset": 75575,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 75590,
+		"max_len": 49,
+		"original": "I mean, I've watched her theater performances for",
+		"translation": "I mean, I've watched her theater performances for"
+	},
+	{
+		"offset": 75640,
+		"max_len": 48,
+		"original": "reference, but I've never given it much thought.",
+		"translation": "reference, but I've never given it much thought."
+	},
+	{
+		"offset": 75689,
+		"max_len": 15,
+		"original": "<#E[1]#M_2#B_0>",
+		"translation": "<#E[1]#M_2#B_0>"
+	},
+	{
+		"offset": 75705,
+		"max_len": 55,
+		"original": "<KR>Yeah. Don't get me wrong, though. It's not like I'm",
+		"translation": "<KR>Yeah. Don't get me wrong, though. It's not like I'm"
+	},
+	{
+		"offset": 75761,
+		"max_len": 46,
+		"original": "saying you don't have your own unique style or",
+		"translation": "saying you don't have your own unique style or"
+	},
+	{
+		"offset": 75808,
+		"max_len": 9,
+		"original": "anything.",
+		"translation": "anything."
+	},
+	{
+		"offset": 75818,
+		"max_len": 28,
+		"original": "<KR>And I'm no professional.",
+		"translation": "<KR>And I'm no professional."
+	},
+	{
+		"offset": 75847,
+		"max_len": 15,
+		"original": "<#E_8#M_0#B[7]>",
+		"translation": "<#E_8#M_0#B[7]>"
+	},
+	{
+		"offset": 75863,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 75878,
+		"max_len": 61,
+		"original": "<KR>But it just feels like the both of you have tread similar",
+		"translation": "<KR>But it just feels like the both of you have tread similar"
+	},
+	{
+		"offset": 75940,
+		"max_len": 30,
+		"original": "paths to get to where you are.",
+		"translation": "paths to get to where you are."
+	},
+	{
+		"offset": 75971,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 75986,
+		"max_len": 51,
+		"original": "I-I'm surprised you could read into it that much...",
+		"translation": "I-I'm surprised you could read into it that much..."
+	},
+	{
+		"offset": 76038,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 76051,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 76067,
+		"max_len": 55,
+		"original": "<KR>Hey, I've seen plenty of your films, and I'm around",
+		"translation": "<KR>Hey, I've seen plenty of your films, and I'm around"
+	},
+	{
+		"offset": 76123,
+		"max_len": 38,
+		"original": "you constantly when you're not acting.",
+		"translation": "you constantly when you're not acting."
+	},
+	{
+		"offset": 76162,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76177,
+		"max_len": 50,
+		"original": "<KR>So I've got a pretty good idea of how much you",
+		"translation": "<KR>So I've got a pretty good idea of how much you"
+	},
+	{
+		"offset": 76228,
+		"max_len": 40,
+		"original": "change when you want to get into a role.",
+		"translation": "change when you want to get into a role."
+	},
+	{
+		"offset": 76269,
+		"max_len": 22,
+		"original": "AniEvUdegumiFTeburiSit",
+		"translation": "AniEvUdegumiFTeburiSit"
+	},
+	{
+		"offset": 76292,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76307,
+		"max_len": 50,
+		"original": "Well... I guess the way we build our characters is",
+		"translation": "Well... I guess the way we build our characters is"
+	},
+	{
+		"offset": 76358,
+		"max_len": 15,
+		"original": "pretty similar.",
+		"translation": "pretty similar."
+	},
+	{
+		"offset": 76374,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76389,
+		"max_len": 49,
+		"original": "I never really thought about it much, but I guess",
+		"translation": "I never really thought about it much, but I guess"
+	},
+	{
+		"offset": 76439,
+		"max_len": 49,
+		"original": "Mom's said stuff like that in the last few years.",
+		"translation": "Mom's said stuff like that in the last few years."
+	},
+	{
+		"offset": 76489,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 76504,
+		"max_len": 54,
+		"original": "<KR>I'm sure you trained in different environments, so",
+		"translation": "<KR>I'm sure you trained in different environments, so"
+	},
+	{
+		"offset": 76559,
+		"max_len": 33,
+		"original": "maybe it just runs in your blood.",
+		"translation": "maybe it just runs in your blood."
+	},
+	{
+		"offset": 76593,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76608,
+		"max_len": 50,
+		"original": "<KR>That, or you've been unconsciously chasing her",
+		"translation": "<KR>That, or you've been unconsciously chasing her"
+	},
+	{
+		"offset": 76659,
+		"max_len": 25,
+		"original": "performances in some way.",
+		"translation": "performances in some way."
+	},
+	{
+		"offset": 76685,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 76701,
+		"max_len": 45,
+		"original": "Maybe... Either way, the process isn't what's",
+		"translation": "Maybe... Either way, the process isn't what's"
+	},
+	{
+		"offset": 76747,
+		"max_len": 16,
+		"original": "important to me.",
+		"translation": "important to me."
+	},
+	{
+		"offset": 76764,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76779,
+		"max_len": 50,
+		"original": "It doesn't matter whether or not my Mom influenced",
+		"translation": "It doesn't matter whether or not my Mom influenced"
+	},
+	{
+		"offset": 76830,
+		"max_len": 54,
+		"original": "me, I've still found a way of performing that's unique",
+		"translation": "me, I've still found a way of performing that's unique"
+	},
+	{
+		"offset": 76885,
+		"max_len": 27,
+		"original": "to me. And I'm proud of it.",
+		"translation": "to me. And I'm proud of it."
+	},
+	{
+		"offset": 76913,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 76928,
+		"max_len": 53,
+		"original": "At the very least, I've shown people what it means to",
+		"translation": "At the very least, I've shown people what it means to"
+	},
+	{
+		"offset": 76982,
+		"max_len": 48,
+		"original": "perform as Judith Lanster. And that's everything",
+		"translation": "perform as Judith Lanster. And that's everything"
+	},
+	{
+		"offset": 77031,
+		"max_len": 6,
+		"original": "to me.",
+		"translation": "to me."
+	},
+	{
+		"offset": 77038,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 77054,
+		"max_len": 41,
+		"original": "<KR>Hah... Gotta say, that's pretty cool.",
+		"translation": "<KR>Hah... Gotta say, that's pretty cool."
+	},
+	{
+		"offset": 77096,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 77111,
+		"max_len": 57,
+		"original": "<KR>I talk a lot of smack, but I really do like your work",
+		"translation": "<KR>I talk a lot of smack, but I really do like your work"
+	},
+	{
+		"offset": 77169,
+		"max_len": 20,
+		"original": "ethic as an actress.",
+		"translation": "ethic as an actress."
+	},
+	{
+		"offset": 77190,
+		"max_len": 15,
+		"original": "<#E[5]#M_0#B_0>",
+		"translation": "<#E[5]#M_0#B_0>"
+	},
+	{
+		"offset": 77206,
+		"max_len": 16,
+		"original": "Heh heh. Thanks.",
+		"translation": "Heh heh. Thanks."
+	},
+	{
+		"offset": 77223,
+		"max_len": 15,
+		"original": "AniEvSitDownEnd",
+		"translation": "AniEvSitDownEnd"
+	},
+	{
+		"offset": 77239,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 77254,
+		"max_len": 43,
+		"original": "<K>Now, then. We'd better get back to work.",
+		"translation": "<K>Now, then. We'd better get back to work."
+	},
+	{
+		"offset": 77298,
+		"max_len": 15,
+		"original": "AniEvSitDownEnd",
+		"translation": "AniEvSitDownEnd"
+	},
+	{
+		"offset": 77314,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 77329,
+		"max_len": 24,
+		"original": "<KR>Right—ah, hold up.",
+		"translation": "<KR>Right—ah, hold up."
+	},
+	{
+		"offset": 77354,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 77369,
+		"max_len": 59,
+		"original": "<K>Isn't this script from a pretty old movie? It was called",
+		"translation": "<K>Isn't this script from a pretty old movie? It was called"
+	},
+	{
+		"offset": 77429,
+		"max_len": 17,
+		"original": "something like...",
+		"translation": "something like..."
+	},
+	{
+		"offset": 77447,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 77462,
+		"max_len": 44,
+		"original": "<K>Oh, that's the script from my debut film!",
+		"translation": "<K>Oh, that's the script from my debut film!"
+	},
+	{
+		"offset": 77507,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 77522,
+		"max_len": 56,
+		"original": "<KR>Thank goodness... I haven't been able to find it for",
+		"translation": "<KR>Thank goodness... I haven't been able to find it for"
+	},
+	{
+		"offset": 77579,
+		"max_len": 47,
+		"original": "ages! I thought I accidentally threw it away or",
+		"translation": "ages! I thought I accidentally threw it away or"
+	},
+	{
+		"offset": 77627,
+		"max_len": 10,
+		"original": "something.",
+		"translation": "something."
+	},
+	{
+		"offset": 77638,
+		"max_len": 49,
+		"original": "<K>You seriously need to take better care of your",
+		"translation": "<K>You seriously need to take better care of your"
+	},
+	{
+		"offset": 77688,
+		"max_len": 10,
+		"original": "valuables.",
+		"translation": "valuables."
+	},
+	{
+		"offset": 77699,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 77714,
+		"max_len": 59,
+		"original": "<K>I mean, this is like your roots as an actress, isn't it?",
+		"translation": "<K>I mean, this is like your roots as an actress, isn't it?"
+	},
+	{
+		"offset": 77774,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 77789,
+		"max_len": 12,
+		"original": "AniEvHookaki",
+		"translation": "AniEvHookaki"
+	},
+	{
+		"offset": 77802,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 77818,
+		"max_len": 54,
+		"original": "Yeah... But I'll be honest, it's kinda embarrassing to",
+		"translation": "Yeah... But I'll be honest, it's kinda embarrassing to"
+	},
+	{
+		"offset": 77873,
+		"max_len": 47,
+		"original": "look back on this performance. It was so crude.",
+		"translation": "look back on this performance. It was so crude."
+	},
+	{
+		"offset": 77921,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 77936,
+		"max_len": 52,
+		"original": "I feel bad that they gave such a big role to a total",
+		"translation": "I feel bad that they gave such a big role to a total"
+	},
+	{
+		"offset": 77989,
+		"max_len": 7,
+		"original": "newbie.",
+		"translation": "newbie."
+	},
+	{
+		"offset": 77997,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 78013,
+		"max_len": 56,
+		"original": "<KR>Bet it'd be a whole different story if you performed",
+		"translation": "<KR>Bet it'd be a whole different story if you performed"
+	},
+	{
+		"offset": 78070,
+		"max_len": 7,
+		"original": "it now.",
+		"translation": "it now."
+	},
+	{
+		"offset": 78078,
+		"max_len": 54,
+		"original": "<KR>...Hey, why not perform some lines? Might help you",
+		"translation": "<KR>...Hey, why not perform some lines? Might help you"
+	},
+	{
+		"offset": 78133,
+		"max_len": 21,
+		"original": "feel better about it.",
+		"translation": "feel better about it."
+	},
+	{
+		"offset": 78155,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 78170,
+		"max_len": 11,
+		"original": "AniEvTekosi",
+		"translation": "AniEvTekosi"
+	},
+	{
+		"offset": 78182,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 78198,
+		"max_len": 50,
+		"original": "Heehee. All right. I mean, after all that business",
+		"translation": "Heehee. All right. I mean, after all that business"
+	},
+	{
+		"offset": 78249,
+		"max_len": 42,
+		"original": "about my Mom's influence and everything...",
+		"translation": "about my Mom's influence and everything..."
+	},
+	{
+		"offset": 78292,
+		"max_len": 14,
+		"original": "<#E_2#M_0#B_0>",
+		"translation": "<#E_2#M_0#B_0>"
+	},
+	{
+		"offset": 78307,
+		"max_len": 50,
+		"original": "Maybe it's time to look back on where I came from!",
+		"translation": "Maybe it's time to look back on where I came from!"
+	},
+	{
+		"offset": 78358,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 78369,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 78379,
+		"max_len": 13,
+		"original": "#E[3]#M_2#B_0",
+		"translation": "#E[3]#M_2#B_0"
+	},
+	{
+		"offset": 78393,
+		"max_len": 16,
+		"original": "<#E[1]#M[H]#B_0>",
+		"translation": "<#E[1]#M[H]#B_0>"
+	},
+	{
+		"offset": 78410,
+		"max_len": 13,
+		"original": "*deep breath*",
+		"translation": "*deep breath*"
+	},
+	{
+		"offset": 78424,
+		"max_len": 18,
+		"original": "#L[7]#G[3]#M_2#B_0",
+		"translation": "#L[7]#G[3]#M_2#B_0"
+	},
+	{
+		"offset": 78443,
+		"max_len": 11,
+		"original": "AniEvTemune",
+		"translation": "AniEvTemune"
+	},
+	{
+		"offset": 78455,
+		"max_len": 14,
+		"original": "<#E_8#M_2#B_0>",
+		"translation": "<#E_8#M_2#B_0>"
+	},
+	{
+		"offset": 78470,
+		"max_len": 40,
+		"original": "I don't have the courage to say goodbye.",
+		"translation": "I don't have the courage to say goodbye."
+	},
+	{
+		"offset": 78511,
+		"max_len": 38,
+		"original": "What... What do YOU think I should do?",
+		"translation": "What... What do YOU think I should do?"
+	},
+	{
+		"offset": 78550,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 78565,
+		"max_len": 49,
+		"original": "What...? You want us both to make our dreams come",
+		"translation": "What...? You want us both to make our dreams come"
+	},
+	{
+		"offset": 78615,
+		"max_len": 26,
+		"original": "true before we meet again?",
+		"translation": "true before we meet again?"
+	},
+	{
+		"offset": 78642,
+		"max_len": 15,
+		"original": "<#E[9]#M_0#B_0>",
+		"translation": "<#E[9]#M_0#B_0>"
+	},
+	{
+		"offset": 78658,
+		"max_len": 53,
+		"original": "Heehee. All right. Then that will be what connects us",
+		"translation": "Heehee. All right. Then that will be what connects us"
+	},
+	{
+		"offset": 78712,
+		"max_len": 22,
+		"original": "until that time comes.",
+		"translation": "until that time comes."
+	},
+	{
+		"offset": 78735,
+		"max_len": 11,
+		"original": "AniEvEnzetu",
+		"translation": "AniEvEnzetu"
+	},
+	{
+		"offset": 78747,
+		"max_len": 47,
+		"original": "<#E[QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ9]#M_4#B_0>",
+		"translation": "<#E[QQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ9]#M_4#B_0>"
+	},
+	{
+		"offset": 78795,
+		"max_len": 51,
+		"original": "You really are amazing, aren't you? In that case...",
+		"translation": "You really are amazing, aren't you? In that case..."
+	},
+	{
+		"offset": 78847,
+		"max_len": 31,
+		"original": "When the day comes, I'm sure...",
+		"translation": "When the day comes, I'm sure..."
+	},
+	{
+		"offset": 78879,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 78894,
+		"max_len": 7,
+		"original": "Whoa...",
+		"translation": "Whoa..."
+	},
+	{
+		"offset": 78902,
+		"max_len": 9,
+		"original": "AniEvHuan",
+		"translation": "AniEvHuan"
+	},
+	{
+		"offset": 78912,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 78928,
+		"max_len": 53,
+		"original": "It was only then that I was truly able to find my own",
+		"translation": "It was only then that I was truly able to find my own"
+	},
+	{
+		"offset": 78982,
+		"max_len": 6,
+		"original": "dream.",
+		"translation": "dream."
+	},
+	{
+		"offset": 78989,
+		"max_len": 48,
+		"original": "<#E[9999999999999999999999999999999998]#M_0#B_0>",
+		"translation": "<#E[9999999999999999999999999999999998]#M_0#B_0>"
+	},
+	{
+		"offset": 79038,
+		"max_len": 50,
+		"original": "I couldn't say goodbye... But that's exactly why I",
+		"translation": "I couldn't say goodbye... But that's exactly why I"
+	},
+	{
+		"offset": 79089,
+		"max_len": 50,
+		"original": "wanted to ensure I could hold my head up high when",
+		"translation": "wanted to ensure I could hold my head up high when"
+	},
+	{
+		"offset": 79140,
+		"max_len": 12,
+		"original": "next we met.",
+		"translation": "next we met."
+	},
+	{
+		"offset": 79153,
+		"max_len": 11,
+		"original": "AniEvTemune",
+		"translation": "AniEvTemune"
+	},
+	{
+		"offset": 79165,
+		"max_len": 93,
+		"original": "<#E[11111111111111111111111111111111111111111111111111111111111111111111111111#50s4]#M_4#B_0>",
+		"translation": "<#E[11111111111111111111111111111111111111111111111111111111111111111111111111#50s4]#M_4#B_0>"
+	},
+	{
+		"offset": 79259,
+		"max_len": 53,
+		"original": "So that the two of us could stand side by side again,",
+		"translation": "So that the two of us could stand side by side again,"
+	},
+	{
+		"offset": 79313,
+		"max_len": 23,
+		"original": "our dreams come true...",
+		"translation": "our dreams come true..."
+	},
+	{
+		"offset": 79337,
+		"max_len": 15,
+		"original": "<#E_8#M[0]#B_0>",
+		"translation": "<#E_8#M[0]#B_0>"
+	},
+	{
+		"offset": 79353,
+		"max_len": 48,
+		"original": "(Judith, you really are one hell of an actress.)",
+		"translation": "(Judith, you really are one hell of an actress.)"
+	},
+	{
+		"offset": 79402,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 79412,
+		"max_len": 9,
+		"original": "AniEvWait",
+		"translation": "AniEvWait"
+	},
+	{
+		"offset": 79422,
+		"max_len": 13,
+		"original": "#E[3]#M_2#B_0",
+		"translation": "#E[3]#M_2#B_0"
+	},
+	{
+		"offset": 79436,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 79452,
+		"max_len": 13,
+		"original": "Phew... Well?",
+		"translation": "Phew... Well?"
+	},
+	{
+		"offset": 79466,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79481,
+		"max_len": 17,
+		"original": "What'd you think?",
+		"translation": "What'd you think?"
+	},
+	{
+		"offset": 79499,
+		"max_len": 12,
+		"original": "AniEvUdegumi",
+		"translation": "AniEvUdegumi"
+	},
+	{
+		"offset": 79512,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 79527,
+		"max_len": 54,
+		"original": "<K>Excellent, as expected. Y'know, I actually saw this",
+		"translation": "<K>Excellent, as expected. Y'know, I actually saw this"
+	},
+	{
+		"offset": 79582,
+		"max_len": 33,
+		"original": "movie when it first hit theaters.",
+		"translation": "movie when it first hit theaters."
+	},
+	{
+		"offset": 79616,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 79632,
+		"max_len": 57,
+		"original": "<K>It's hard to put into words, but your performance just",
+		"translation": "<K>It's hard to put into words, but your performance just"
+	},
+	{
+		"offset": 79690,
+		"max_len": 44,
+		"original": "now felt alive in a way it hadn't back then.",
+		"translation": "now felt alive in a way it hadn't back then."
+	},
+	{
+		"offset": 79735,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 79750,
+		"max_len": 52,
+		"original": "<K>And in a way I've never seen from any other actor",
+		"translation": "<K>And in a way I've never seen from any other actor"
+	},
+	{
+		"offset": 79803,
+		"max_len": 11,
+		"original": "or actress.",
+		"translation": "or actress."
+	},
+	{
+		"offset": 79815,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 79830,
+		"max_len": 54,
+		"original": "Really? I'm glad to hear that. The character has a lot",
+		"translation": "Really? I'm glad to hear that. The character has a lot"
+	},
+	{
+		"offset": 79885,
+		"max_len": 55,
+		"original": "of dimensionality that I don't really have as a person.",
+		"translation": "of dimensionality that I don't really have as a person."
+	},
+	{
+		"offset": 79941,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 79956,
+		"max_len": 57,
+		"original": "I wasn't sure if I'd be able to play her well, especially",
+		"translation": "I wasn't sure if I'd be able to play her well, especially"
+	},
+	{
+		"offset": 80014,
+		"max_len": 50,
+		"original": "since I put so much of myself out there these days",
+		"translation": "since I put so much of myself out there these days"
+	},
+	{
+		"offset": 80065,
+		"max_len": 11,
+		"original": "when I act.",
+		"translation": "when I act."
+	},
+	{
+		"offset": 80077,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 80093,
+		"max_len": 56,
+		"original": "<K>I dunno how to describe it, but part of what made the",
+		"translation": "<K>I dunno how to describe it, but part of what made the"
+	},
+	{
+		"offset": 80150,
+		"max_len": 45,
+		"original": "performance so effective was how you made the",
+		"translation": "performance so effective was how you made the"
+	},
+	{
+		"offset": 80196,
+		"max_len": 37,
+		"original": "character a little bit more 'Judith.'",
+		"translation": "character a little bit more 'Judith.'"
+	},
+	{
+		"offset": 80234,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 80249,
+		"max_len": 49,
+		"original": "<K>They may have different dimensions compared to",
+		"translation": "<K>They may have different dimensions compared to"
+	},
+	{
+		"offset": 80299,
+		"max_len": 54,
+		"original": "your usual roles, but you totally pulled it off. I was",
+		"translation": "your usual roles, but you totally pulled it off. I was"
+	},
+	{
+		"offset": 80354,
+		"max_len": 10,
+		"original": "surprised.",
+		"translation": "surprised."
+	},
+	{
+		"offset": 80365,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 80376,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 80391,
+		"max_len": 45,
+		"original": "Heehee... I guess I can handle these kinds of",
+		"translation": "Heehee... I guess I can handle these kinds of"
+	},
+	{
+		"offset": 80437,
+		"max_len": 52,
+		"original": "characters with my current skills. If maybe a little",
+		"translation": "characters with my current skills. If maybe a little"
+	},
+	{
+		"offset": 80490,
+		"max_len": 24,
+		"original": "differently than before.",
+		"translation": "differently than before."
+	},
+	{
+		"offset": 80515,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 80531,
+		"max_len": 57,
+		"original": "<K>Just goes to show how your current acting style really",
+		"translation": "<K>Just goes to show how your current acting style really"
+	},
+	{
+		"offset": 80589,
+		"max_len": 27,
+		"original": "brings out the best in you.",
+		"translation": "brings out the best in you."
+	},
+	{
+		"offset": 80617,
+		"max_len": 15,
+		"original": "AniEvUdegumiEnd",
+		"translation": "AniEvUdegumiEnd"
+	},
+	{
+		"offset": 80633,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 80648,
+		"max_len": 57,
+		"original": "<K>All right, break time's over. We're only halfway done,",
+		"translation": "<K>All right, break time's over. We're only halfway done,"
+	},
+	{
+		"offset": 80706,
+		"max_len": 26,
+		"original": "so let's get back to work.",
+		"translation": "so let's get back to work."
+	},
+	{
+		"offset": 80733,
+		"max_len": 15,
+		"original": "<#E_0#M_0#B[3]>",
+		"translation": "<#E_0#M_0#B[3]>"
+	},
+	{
+		"offset": 80749,
+		"max_len": 58,
+		"original": "All right. Umm, let's split that pile of stuff over there.",
+		"translation": "All right. Umm, let's split that pile of stuff over there."
+	},
+	{
+		"offset": 80808,
+		"max_len": 12,
+		"original": "#E_0#M_0#B_0",
+		"translation": "#E_0#M_0#B_0"
+	},
+	{
+		"offset": 80821,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 80836,
+		"max_len": 26,
+		"original": "Roger that... <w1000>Ahem.",
+		"translation": "Roger that... <w1000>Ahem."
+	},
+	{
+		"offset": 80863,
+		"max_len": 13,
+		"original": "#E_N#M_2#B[3]",
+		"translation": "#E_N#M_2#B[3]"
+	},
+	{
+		"offset": 80877,
+		"max_len": 14,
+		"original": "<#E_A#M_2#B_0>",
+		"translation": "<#E_A#M_2#B_0>"
+	},
+	{
+		"offset": 80892,
+		"max_len": 49,
+		"original": "Uh, sorry, but maybe you can take this part. I'll",
+		"translation": "Uh, sorry, but maybe you can take this part. I'll"
+	},
+	{
+		"offset": 80942,
+		"max_len": 28,
+		"original": "handle the shelf over there.",
+		"translation": "handle the shelf over there."
+	},
+	{
+		"offset": 80971,
+		"max_len": 12,
+		"original": "#E_E#M_2#B_0",
+		"translation": "#E_E#M_2#B_0"
+	},
+	{
+		"offset": 80984,
+		"max_len": 13,
+		"original": "AniEvWait2End",
+		"translation": "AniEvWait2End"
+	},
+	{
+		"offset": 80998,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 81013,
+		"max_len": 33,
+		"original": "Huh? What's wrong with—?<w3500>",
+		"translation": "Huh? What's wrong with—?<w3500>"
+	},
+	{
+		"offset": 81047,
+		"max_len": 28,
+		"original": "<S5>HOLD ON JUST ONE MINUTE.",
+		"translation": "<S5>HOLD ON JUST ONE MINUTE."
+	},
+	{
+		"offset": 81076,
+		"max_len": 17,
+		"original": "#E_8#M_6#B_0#H[1]",
+		"translation": "#E_8#M_6#B_0#H[1]"
+	},
+	{
+		"offset": 81094,
+		"max_len": 13,
+		"original": "#E[9]#M_2#B_0",
+		"translation": "#E[9]#M_2#B_0"
+	},
+	{
+		"offset": 81108,
+		"max_len": 16,
+		"original": "AniEvOdorokiLoop",
+		"translation": "AniEvOdorokiLoop"
+	},
+	{
+		"offset": 81125,
+		"max_len": 15,
+		"original": "<#E[K]#M_2#B_0>",
+		"translation": "<#E[K]#M_2#B_0>"
+	},
+	{
+		"offset": 81141,
+		"max_len": 43,
+		"original": "...You saw them, didn't you? You must have.",
+		"translation": "...You saw them, didn't you? You must have."
+	},
+	{
+		"offset": 81185,
+		"max_len": 26,
+		"original": "Don't even try to pretend.",
+		"translation": "Don't even try to pretend."
+	},
+	{
+		"offset": 81212,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[3]>",
+		"translation": "<#E_8#M_2#B[3]>"
+	},
+	{
+		"offset": 81228,
+		"max_len": 51,
+		"original": "I swear I looked away as soon as I realized! It was",
+		"translation": "I swear I looked away as soon as I realized! It was"
+	},
+	{
+		"offset": 81280,
+		"max_len": 42,
+		"original": "only a glimpse from the corner of my eyes!",
+		"translation": "only a glimpse from the corner of my eyes!"
+	},
+	{
+		"offset": 81323,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 81339,
+		"max_len": 51,
+		"original": "And besides, what are you thinking, asking a guy to",
+		"translation": "And besides, what are you thinking, asking a guy to"
+	},
+	{
+		"offset": 81391,
+		"max_len": 55,
+		"original": "help when you've got valuables like that stashed out in",
+		"translation": "help when you've got valuables like that stashed out in"
+	},
+	{
+		"offset": 81447,
+		"max_len": 9,
+		"original": "the open?",
+		"translation": "the open?"
+	},
+	{
+		"offset": 81457,
+		"max_len": 15,
+		"original": "<#E_8#M_2#B[7]>",
+		"translation": "<#E_8#M_2#B[7]>"
+	},
+	{
+		"offset": 81473,
+		"max_len": 53,
+		"original": "I-I couldn't fit them in the closet and forgot I left",
+		"translation": "I-I couldn't fit them in the closet and forgot I left"
+	},
+	{
+		"offset": 81527,
+		"max_len": 9,
+		"original": "them out!",
+		"translation": "them out!"
+	},
+	{
+		"offset": 81537,
+		"max_len": 15,
+		"original": "<#E[H]#M_2#B_0>",
+		"translation": "<#E[H]#M_2#B_0>"
+	},
+	{
+		"offset": 81553,
+		"max_len": 34,
+		"original": "B-But that doesn't mean you can—",
+		"translation": "B-But that doesn't mean you can—"
+	},
+	{
+		"offset": 81588,
+		"max_len": 17,
+		"original": "#E_E#M_2#B_0#H[0]",
+		"translation": "#E_E#M_2#B_0#H[0]"
+	},
+	{
+		"offset": 81606,
+		"max_len": 17,
+		"original": "#E_E#M_2#B_0#H[0]",
+		"translation": "#E_E#M_2#B_0#H[0]"
+	},
+	{
+		"offset": 81659,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 81664,
+		"max_len": 15,
+		"original": "AniEvOdorokiEnd",
+		"translation": "AniEvOdorokiEnd"
+	},
+	{
+		"offset": 81689,
+		"max_len": 17,
+		"original": "Blue-Haired Woman",
+		"translation": "Blue-Haired Woman"
+	},
+	{
+		"offset": 81707,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 81722,
+		"max_len": 55,
+		"original": "<C1>Hey, Judith. It's Nina. I hope you're doing well. I",
+		"translation": "<C1>Hey, Judith. It's Nina. I hope you're doing well. I"
+	},
+	{
+		"offset": 81778,
+		"max_len": 52,
+		"original": "believe it should be about a month since I last came",
+		"translation": "believe it should be about a month since I last came"
+	},
+	{
+		"offset": 81831,
+		"max_len": 12,
+		"original": "by to clean.",
+		"translation": "by to clean."
+	},
+	{
+		"offset": 81845,
+		"max_len": 14,
+		"original": "<#E_E#M_2#B_0>",
+		"translation": "<#E_E#M_2#B_0>"
+	},
+	{
+		"offset": 81860,
+		"max_len": 48,
+		"original": "<K>N-Nina?! Wait, is this a timed video message?",
+		"translation": "<K>N-Nina?! Wait, is this a timed video message?"
+	},
+	{
+		"offset": 81909,
+		"max_len": 17,
+		"original": "Blue-Haired Woman",
+		"translation": "Blue-Haired Woman"
+	},
+	{
+		"offset": 81927,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 81942,
+		"max_len": 55,
+		"original": "<C1>As I told you before, I can't be here to help today",
+		"translation": "<C1>As I told you before, I can't be here to help today"
+	},
+	{
+		"offset": 81998,
+		"max_len": 25,
+		"original": "because of my schedule...",
+		"translation": "because of my schedule..."
+	},
+	{
+		"offset": 82024,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 82040,
+		"max_len": 58,
+		"original": "<C1>But please don't panic and do something you'll regret.",
+		"translation": "<C1>But please don't panic and do something you'll regret."
+	},
+	{
+		"offset": 82099,
+		"max_len": 51,
+		"original": "You have a lot of things in there that other people",
+		"translation": "You have a lot of things in there that other people"
+	},
+	{
+		"offset": 82151,
+		"max_len": 20,
+		"original": "shouldn't be seeing.",
+		"translation": "shouldn't be seeing."
+	},
+	{
+		"offset": 82172,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 82187,
+		"max_len": 54,
+		"original": "<C1>I'm a little worried you might bother someone like",
+		"translation": "<C1>I'm a little worried you might bother someone like"
+	},
+	{
+		"offset": 82242,
+		"max_len": 13,
+		"original": "Van for help.",
+		"translation": "Van for help."
+	},
+	{
+		"offset": 82257,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 82272,
+		"max_len": 56,
+		"original": "<KR>Hah. Talk about perfect timing. She's got you pegged",
+		"translation": "<KR>Hah. Talk about perfect timing. She's got you pegged"
+	},
+	{
+		"offset": 82329,
+		"max_len": 14,
+		"original": "to the minute.",
+		"translation": "to the minute."
+	},
+	{
+		"offset": 82344,
+		"max_len": 15,
+		"original": "<#E_A#M_0#B[7]>",
+		"translation": "<#E_A#M_0#B[7]>"
+	},
+	{
+		"offset": 82360,
+		"max_len": 39,
+		"original": "<KR>Guess you're just that predictable.",
+		"translation": "<KR>Guess you're just that predictable."
+	},
+	{
+		"offset": 82400,
+		"max_len": 15,
+		"original": "<#E_N#M_2#B[3]>",
+		"translation": "<#E_N#M_2#B[3]>"
+	},
+	{
+		"offset": 82416,
+		"max_len": 17,
+		"original": "<K>W-Well, sorry!",
+		"translation": "<K>W-Well, sorry!"
+	},
+	{
+		"offset": 82434,
+		"max_len": 17,
+		"original": "Blue-Haired Woman",
+		"translation": "Blue-Haired Woman"
+	},
+	{
+		"offset": 82452,
+		"max_len": 15,
+		"original": "<#E[1]#M_0#B_0>",
+		"translation": "<#E[1]#M_0#B_0>"
+	},
+	{
+		"offset": 82468,
+		"max_len": 57,
+		"original": "<C1>I should be able to make time next week, so I'll come",
+		"translation": "<C1>I should be able to make time next week, so I'll come"
+	},
+	{
+		"offset": 82526,
+		"max_len": 23,
+		"original": "to help you then, okay?",
+		"translation": "to help you then, okay?"
+	},
+	{
+		"offset": 82550,
+		"max_len": 14,
+		"original": "<#E_0#M_0#B_0>",
+		"translation": "<#E_0#M_0#B_0>"
+	},
+	{
+		"offset": 82565,
+		"max_len": 54,
+		"original": "<C1>And if you have any other concerns, you can always",
+		"translation": "<C1>And if you have any other concerns, you can always"
+	},
+	{
+		"offset": 82620,
+		"max_len": 24,
+		"original": "feel free to talk to me.",
+		"translation": "feel free to talk to me."
+	},
+	{
+		"offset": 82645,
+		"max_len": 15,
+		"original": "<#E[5]#M_0#B_0>",
+		"translation": "<#E[5]#M_0#B_0>"
+	},
+	{
+		"offset": 82661,
+		"max_len": 40,
+		"original": "<C1>All right, I'll see you at the show!",
+		"translation": "<C1>All right, I'll see you at the show!"
+	},
+	{
+		"offset": 82712,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 82725,
+		"max_len": 12,
+		"original": "#E_8#M_2#B_0",
+		"translation": "#E_8#M_2#B_0"
+	},
+	{
+		"offset": 82738,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 82754,
+		"max_len": 27,
+		"original": "<K>Ahaha... How about that?",
+		"translation": "<K>Ahaha... How about that?"
+	},
+	{
+		"offset": 82782,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 82797,
+		"max_len": 55,
+		"original": "<K>Well, you heard the lady. Why don't we call it quits",
+		"translation": "<K>Well, you heard the lady. Why don't we call it quits"
+	},
+	{
+		"offset": 82853,
+		"max_len": 10,
+		"original": "for today?",
+		"translation": "for today?"
+	},
+	{
+		"offset": 82864,
+		"max_len": 15,
+		"original": "<#E[9]#M_2#B_0>",
+		"translation": "<#E[9]#M_2#B_0>"
+	},
+	{
+		"offset": 82880,
+		"max_len": 46,
+		"original": "R-Right, good idea... As long as I put away my",
+		"translation": "R-Right, good idea... As long as I put away my"
+	},
+	{
+		"offset": 82927,
+		"max_len": 44,
+		"original": "underwear, this place should mostly be okay.",
+		"translation": "underwear, this place should mostly be okay."
+	},
+	{
+		"offset": 82972,
+		"max_len": 14,
+		"original": "<#E_8#M_0#B_0>",
+		"translation": "<#E_8#M_0#B_0>"
+	},
+	{
+		"offset": 82987,
+		"max_len": 54,
+		"original": "Then, I'll handle the rest later. C'mon, let's go meet",
+		"translation": "Then, I'll handle the rest later. C'mon, let's go meet"
+	},
+	{
+		"offset": 83042,
+		"max_len": 19,
+		"original": "up with the others.",
+		"translation": "up with the others."
+	},
+	{
+		"offset": 83062,
+		"max_len": 16,
+		"original": "<#E[8]#M[0]#B_0>",
+		"translation": "<#E[8]#M[0]#B_0>"
+	},
+	{
+		"offset": 83079,
+		"max_len": 55,
+		"original": "<K>(They're going to meet at a 'show,' huh? Sounds like",
+		"translation": "<K>(They're going to meet at a 'show,' huh? Sounds like"
+	},
+	{
+		"offset": 83135,
+		"max_len": 50,
+		"original": "something's going on... Better keep that in mind.)",
+		"translation": "something's going on... Better keep that in mind.)"
+	},
+	{
+		"offset": 83186,
+		"max_len": 55,
+		"original": "<C1>And so Judith decided to get Nina's help concerning",
+		"translation": "<C1>And so Judith decided to get Nina's help concerning"
+	},
+	{
+		"offset": 83242,
+		"max_len": 26,
+		"original": "her more delicate items...",
+		"translation": "her more delicate items..."
+	},
+	{
+		"offset": 83269,
+		"max_len": 54,
+		"original": "<C1>And got her apartment in order so that it would be",
+		"translation": "<C1>And got her apartment in order so that it would be"
+	},
+	{
+		"offset": 83324,
+		"max_len": 30,
+		"original": "ready for Dominique and Chloe.",
+		"translation": "ready for Dominique and Chloe."
+	},
+	{
+		"offset": 83355,
+		"max_len": 23,
+		"original": "sound.EyecatchSoundStop",
+		"translation": "sound.EyecatchSoundStop"
+	},
+	{
+		"offset": 83527,
+		"max_len": 13,
+		"original": "sound.PlayBGM",
+		"translation": "sound.PlayBGM"
+	}
+]

@@ -1,0 +1,536 @@
+[
+	{
+		"offset": 7052,
+		"max_len": 4,
+		"original": "ff֯",
+		"translation": "ff֯"
+	},
+	{
+		"offset": 8700,
+		"max_len": 4,
+		"original": "ff֯",
+		"translation": "ff֯"
+	},
+	{
+		"offset": 8940,
+		"max_len": 4,
+		"original": "ff֯",
+		"translation": "ff֯"
+	},
+	{
+		"offset": 12064,
+		"max_len": 3,
+		"original": "\"tG",
+		"translation": "\"tG"
+	},
+	{
+		"offset": 12074,
+		"max_len": 3,
+		"original": "%9/",
+		"translation": "%9/"
+	},
+	{
+		"offset": 12097,
+		"max_len": 4,
+		"original": "\r%Q/",
+		"translation": "\r%Q/"
+	},
+	{
+		"offset": 18271,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 18279,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 18299,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 18318,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 18337,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 18360,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 18379,
+		"max_len": 11,
+		"original": "OnEventEnd2",
+		"translation": "OnEventEnd2"
+	},
+	{
+		"offset": 18410,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 18422,
+		"max_len": 29,
+		"original": "Aquele é o Secretário Cleo?",
+		"translation": "Aquele é o Secretário Cleo?"
+	},
+	{
+		"offset": 18452,
+		"max_len": 5,
+		"original": "Hmm? ",
+		"translation": "Hmm? "
+	},
+	{
+		"offset": 18458,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 18474,
+		"max_len": 24,
+		"original": "Estranho ver você aqui.",
+		"translation": "Estranho ver você aqui."
+	},
+	{
+		"offset": 18499,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 18515,
+		"max_len": 16,
+		"original": "Vou te seguir...",
+		"translation": "Vou te seguir..."
+	},
+	{
+		"offset": 18532,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 18548,
+		"max_len": 20,
+		"original": "map.TrackingFunction",
+		"translation": "map.TrackingFunction"
+	},
+	{
+		"offset": 18569,
+		"max_len": 13,
+		"original": "Path_Tracking",
+		"translation": "Path_Tracking"
+	},
+	{
+		"offset": 18583,
+		"max_len": 36,
+		"original": "<C1>Vamos seguir o Secretário Cleo.",
+		"translation": "<C1>Vamos seguir o Secretário Cleo."
+	},
+	{
+		"offset": 18620,
+		"max_len": 17,
+		"original": "ele vai te notar.",
+		"translation": "ele vai te notar."
+	},
+	{
+		"offset": 18638,
+		"max_len": 53,
+		"original": "<C1>Se você chegar muito perto do Secretário Cleo, ",
+		"translation": "<C1>Se você chegar muito perto do Secretário Cleo, "
+	},
+	{
+		"offset": 18692,
+		"max_len": 9,
+		"original": "de vista.",
+		"translation": "de vista."
+	},
+	{
+		"offset": 18702,
+		"max_len": 20,
+		"original": "você vai perdê-lo ",
+		"translation": "você vai perdê-lo "
+	},
+	{
+		"offset": 18723,
+		"max_len": 64,
+		"original": "<C1>Além disso, se você se afastar demais do Secretário Cleo,",
+		"translation": "<C1>Além disso, se você se afastar demais do Secretário Cleo,"
+	},
+	{
+		"offset": 18788,
+		"max_len": 17,
+		"original": "siga com cuidado.",
+		"translation": "siga com cuidado."
+	},
+	{
+		"offset": 18806,
+		"max_len": 39,
+		"original": "<C1>Para evitar ser notado ou perdido, ",
+		"translation": "<C1>Para evitar ser notado ou perdido, "
+	},
+	{
+		"offset": 18846,
+		"max_len": 18,
+		"original": "AniMobIdleSowasowa",
+		"translation": "AniMobIdleSowasowa"
+	},
+	{
+		"offset": 18865,
+		"max_len": 14,
+		"original": "AniMobIdleLook",
+		"translation": "AniMobIdleLook"
+	},
+	{
+		"offset": 18880,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 18888,
+		"max_len": 9,
+		"original": "AniEvSian",
+		"translation": "AniEvSian"
+	},
+	{
+		"offset": 18898,
+		"max_len": 12,
+		"original": "AniEvSianEnd",
+		"translation": "AniEvSianEnd"
+	},
+	{
+		"offset": 18911,
+		"max_len": 12,
+		"original": "AniEvOdoroki",
+		"translation": "AniEvOdoroki"
+	},
+	{
+		"offset": 18924,
+		"max_len": 38,
+		"original": "<C1>O Secretário Cleo fugiu de mim...",
+		"translation": "<C1>O Secretário Cleo fugiu de mim..."
+	},
+	{
+		"offset": 18963,
+		"max_len": 20,
+		"original": "map.TrackingFunction",
+		"translation": "map.TrackingFunction"
+	},
+	{
+		"offset": 18984,
+		"max_len": 13,
+		"original": "Path_Tracking",
+		"translation": "Path_Tracking"
+	},
+	{
+		"offset": 18998,
+		"max_len": 41,
+		"original": "<C1>Perdi o rastro do Secretário Cleo...",
+		"translation": "<C1>Perdi o rastro do Secretário Cleo..."
+	},
+	{
+		"offset": 19059,
+		"max_len": 20,
+		"original": "map.TrackingFunction",
+		"translation": "map.TrackingFunction"
+	},
+	{
+		"offset": 19080,
+		"max_len": 13,
+		"original": "Path_Tracking",
+		"translation": "Path_Tracking"
+	},
+	{
+		"offset": 19113,
+		"max_len": 18,
+		"original": "AniMobIdleSowasowa",
+		"translation": "AniMobIdleSowasowa"
+	},
+	{
+		"offset": 19132,
+		"max_len": 18,
+		"original": "AniMobIdleSowasowa",
+		"translation": "AniMobIdleSowasowa"
+	},
+	{
+		"offset": 19151,
+		"max_len": 19,
+		"original": "Secretário Cleo...",
+		"translation": "Secretário Cleo..."
+	},
+	{
+		"offset": 19171,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 19187,
+		"max_len": 49,
+		"original": "Vou fingir que não vi que você é o mesmo cara.",
+		"translation": "Vou fingir que não vi que você é o mesmo cara."
+	},
+	{
+		"offset": 19237,
+		"max_len": 41,
+		"original": "Você está se divertindo hoje à noite. ",
+		"translation": "Você está se divertindo hoje à noite. "
+	},
+	{
+		"offset": 19279,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 19380,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 19385,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 19518,
+		"max_len": 16,
+		"original": "TrackingFunction",
+		"translation": "TrackingFunction"
+	},
+	{
+		"offset": 20309,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 20325,
+		"max_len": 5,
+		"original": "Hmm? ",
+		"translation": "Hmm? "
+	},
+	{
+		"offset": 20331,
+		"max_len": 23,
+		"original": "Is that Secretary Cleo?",
+		"translation": "Is that Secretary Cleo?"
+	},
+	{
+		"offset": 20355,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 20371,
+		"max_len": 24,
+		"original": "Strange to see you here.",
+		"translation": "Strange to see you here."
+	},
+	{
+		"offset": 20396,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 20412,
+		"max_len": 18,
+		"original": "I'll follow you...",
+		"translation": "I'll follow you..."
+	},
+	{
+		"offset": 20431,
+		"max_len": 13,
+		"original": "Path_Tracking",
+		"translation": "Path_Tracking"
+	},
+	{
+		"offset": 20445,
+		"max_len": 20,
+		"original": "map.TrackingFunction",
+		"translation": "map.TrackingFunction"
+	},
+	{
+		"offset": 20466,
+		"max_len": 32,
+		"original": "<C1>Let's follow Secretary Cleo.",
+		"translation": "<C1>Let's follow Secretary Cleo."
+	},
+	{
+		"offset": 20499,
+		"max_len": 44,
+		"original": "<C1>If you get too close to Secretary Cleo, ",
+		"translation": "<C1>If you get too close to Secretary Cleo, "
+	},
+	{
+		"offset": 20544,
+		"max_len": 19,
+		"original": "he will notice you.",
+		"translation": "he will notice you."
+	},
+	{
+		"offset": 20564,
+		"max_len": 55,
+		"original": "<C1>Also, if you move too far away from Secretary Cleo,",
+		"translation": "<C1>Also, if you move too far away from Secretary Cleo,"
+	},
+	{
+		"offset": 20620,
+		"max_len": 14,
+		"original": "you will lose ",
+		"translation": "you will lose "
+	},
+	{
+		"offset": 20635,
+		"max_len": 13,
+		"original": "sight of him.",
+		"translation": "sight of him."
+	},
+	{
+		"offset": 20649,
+		"max_len": 35,
+		"original": "<C1>To avoid being noticed or lost ",
+		"translation": "<C1>To avoid being noticed or lost "
+	},
+	{
+		"offset": 20685,
+		"max_len": 17,
+		"original": "follow carefully.",
+		"translation": "follow carefully."
+	},
+	{
+		"offset": 20703,
+		"max_len": 18,
+		"original": "AniMobIdleSowasowa",
+		"translation": "AniMobIdleSowasowa"
+	},
+	{
+		"offset": 20722,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 20738,
+		"max_len": 17,
+		"original": "Secretary Cleo...",
+		"translation": "Secretary Cleo..."
+	},
+	{
+		"offset": 20756,
+		"max_len": 15,
+		"original": "<#E_2#M[2]#B_0>",
+		"translation": "<#E_2#M[2]#B_0>"
+	},
+	{
+		"offset": 20772,
+		"max_len": 27,
+		"original": "You're having fun tonight. ",
+		"translation": "You're having fun tonight. "
+	},
+	{
+		"offset": 20800,
+		"max_len": 46,
+		"original": "I'll pretend I didn't see you as the same guy.",
+		"translation": "I'll pretend I didn't see you as the same guy."
+	},
+	{
+		"offset": 20847,
+		"max_len": 18,
+		"original": "AniMobIdleSowasowa",
+		"translation": "AniMobIdleSowasowa"
+	},
+	{
+		"offset": 20866,
+		"max_len": 14,
+		"original": "AniMobIdleLook",
+		"translation": "AniMobIdleLook"
+	},
+	{
+		"offset": 20881,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 20889,
+		"max_len": 9,
+		"original": "AniEvSian",
+		"translation": "AniEvSian"
+	},
+	{
+		"offset": 20899,
+		"max_len": 12,
+		"original": "AniEvSianEnd",
+		"translation": "AniEvSianEnd"
+	},
+	{
+		"offset": 20912,
+		"max_len": 12,
+		"original": "AniEvOdoroki",
+		"translation": "AniEvOdoroki"
+	},
+	{
+		"offset": 20925,
+		"max_len": 42,
+		"original": "<C1>Secretary Cleo has run away from me...",
+		"translation": "<C1>Secretary Cleo has run away from me..."
+	},
+	{
+		"offset": 20968,
+		"max_len": 13,
+		"original": "Path_Tracking",
+		"translation": "Path_Tracking"
+	},
+	{
+		"offset": 20982,
+		"max_len": 20,
+		"original": "map.TrackingFunction",
+		"translation": "map.TrackingFunction"
+	},
+	{
+		"offset": 21003,
+		"max_len": 40,
+		"original": "<C1>I've lost track of Secretary Cleo...",
+		"translation": "<C1>I've lost track of Secretary Cleo..."
+	},
+	{
+		"offset": 21063,
+		"max_len": 13,
+		"original": "Path_Tracking",
+		"translation": "Path_Tracking"
+	},
+	{
+		"offset": 21077,
+		"max_len": 20,
+		"original": "map.TrackingFunction",
+		"translation": "map.TrackingFunction"
+	},
+	{
+		"offset": 21117,
+		"max_len": 18,
+		"original": "AniMobIdleSowasowa",
+		"translation": "AniMobIdleSowasowa"
+	}
+]

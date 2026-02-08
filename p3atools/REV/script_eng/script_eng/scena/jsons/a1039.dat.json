@@ -1,0 +1,4424 @@
+[
+	{
+		"offset": 31790,
+		"max_len": 3,
+		"original": "%=|",
+		"translation": "%=|"
+	},
+	{
+		"offset": 31810,
+		"max_len": 3,
+		"original": "%Q|",
+		"translation": "%Q|"
+	},
+	{
+		"offset": 49504,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 49523,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 49543,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 49565,
+		"max_len": 18,
+		"original": "小林部屋です",
+		"translation": "小林部屋です"
+	},
+	{
+		"offset": 49593,
+		"max_len": 13,
+		"original": "a1039.TKFront",
+		"translation": "a1039.TKFront"
+	},
+	{
+		"offset": 49630,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 49647,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 49664,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 49681,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 49698,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 49715,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 49732,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 49747,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 49759,
+		"max_len": 50,
+		"original": "Virem-se um para o outro e façam uma reverência.",
+		"translation": "Virem-se um para o outro e façam uma reverência."
+	},
+	{
+		"offset": 49810,
+		"max_len": 31,
+		"original": "Sinc. de Dados para 26 de Abril",
+		"translation": "Sinc. de Dados para 26 de Abril"
+	},
+	{
+		"offset": 49842,
+		"max_len": 25,
+		"original": "Dada Sink para 08 de Maio",
+		"translation": "Dada Sink para 08 de Maio"
+	},
+	{
+		"offset": 49868,
+		"max_len": 26,
+		"original": "Dada Sink para 03 de Junho",
+		"translation": "Dada Sink para 03 de Junho"
+	},
+	{
+		"offset": 49895,
+		"max_len": 26,
+		"original": "Dada Sink para 10 de Junho",
+		"translation": "Dada Sink para 10 de Junho"
+	},
+	{
+		"offset": 49922,
+		"max_len": 35,
+		"original": "Dada Sink para 19 de Agosto de 2008",
+		"translation": "Dada Sink para 19 de Agosto de 2008"
+	},
+	{
+		"offset": 49958,
+		"max_len": 30,
+		"original": "afagar a cabeça de uma pessoa",
+		"translation": "afagar a cabeça de uma pessoa"
+	},
+	{
+		"offset": 50250,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 50266,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 50289,
+		"max_len": 14,
+		"original": "<#E_0#B_0#M_0>",
+		"translation": "<#E_0#B_0#M_0>"
+	},
+	{
+		"offset": 50317,
+		"max_len": 8,
+		"original": "Próximo",
+		"translation": "Próximo"
+	},
+	{
+		"offset": 50326,
+		"max_len": 9,
+		"original": "Novamente",
+		"translation": "Novamente"
+	},
+	{
+		"offset": 50336,
+		"max_len": 6,
+		"original": "Voltar",
+		"translation": "Voltar"
+	},
+	{
+		"offset": 50343,
+		"max_len": 3,
+		"original": "Fim",
+		"translation": "Fim"
+	},
+	{
+		"offset": 50371,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 50382,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 50393,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 50404,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 50416,
+		"max_len": 104,
+		"original": " : イクス ： AniEv39120 ： ライフルを持ちながら左手で顔あたりを隠して震える",
+		"translation": " : イクス ： AniEv39120 ： ライフルを持ちながら左手で顔あたりを隠して震える"
+	},
+	{
+		"offset": 50527,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 50543,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 50554,
+		"max_len": 10,
+		"original": "AniEv39120",
+		"translation": "AniEv39120"
+	},
+	{
+		"offset": 50577,
+		"max_len": 95,
+		"original": " : イクス ： AniEv39121 ： ライフルを持ちつつ左手でフードを後ろにする",
+		"translation": " : イクス ： AniEv39121 ： ライフルを持ちつつ左手でフードを後ろにする"
+	},
+	{
+		"offset": 50679,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 50696,
+		"max_len": 10,
+		"original": "AniEv39121",
+		"translation": "AniEv39121"
+	},
+	{
+		"offset": 50719,
+		"max_len": 76,
+		"original": " : ヴァン ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : ヴァン ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 50801,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 50827,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 50854,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 50873,
+		"max_len": 76,
+		"original": " : ケビン ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : ケビン ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 50955,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 50981,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 51008,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 51027,
+		"max_len": 76,
+		"original": " : フェリ ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : フェリ ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 51109,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 51135,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 51162,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 51181,
+		"max_len": 103,
+		"original": " : ケビン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : ケビン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 51290,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 51316,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 51343,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 51362,
+		"max_len": 103,
+		"original": " : ヴァン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : ヴァン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 51471,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 51497,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 51524,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 51543,
+		"max_len": 103,
+		"original": " : フェリ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : フェリ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 51652,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 51678,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 51705,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 51724,
+		"max_len": 87,
+		"original": " : 一般女性 ： AniEv43545 ： ワゴンを運ぶ(chr5323 ロザリー開発主任)",
+		"translation": " : 一般女性 ： AniEv43545 ： ワゴンを運ぶ(chr5323 ロザリー開発主任)"
+	},
+	{
+		"offset": 51817,
+		"max_len": 21,
+		"original": "AniDetachE34evt03Game",
+		"translation": "AniDetachE34evt03Game"
+	},
+	{
+		"offset": 51839,
+		"max_len": 21,
+		"original": "AniAttachE34evt03Game",
+		"translation": "AniAttachE34evt03Game"
+	},
+	{
+		"offset": 51862,
+		"max_len": 10,
+		"original": "AniEv43545",
+		"translation": "AniEv43545"
+	},
+	{
+		"offset": 51881,
+		"max_len": 74,
+		"original": " : アルティナ ： AniEv44050 ： ボウルの生地をかき混ぜる",
+		"translation": " : アルティナ ： AniEv44050 ： ボウルの生地をかき混ぜる"
+	},
+	{
+		"offset": 51961,
+		"max_len": 25,
+		"original": "AniDetachE48eat02E48eat01",
+		"translation": "AniDetachE48eat02E48eat01"
+	},
+	{
+		"offset": 51987,
+		"max_len": 25,
+		"original": "AniAttachE48eat02E48eat01",
+		"translation": "AniAttachE48eat02E48eat01"
+	},
+	{
+		"offset": 52014,
+		"max_len": 10,
+		"original": "AniEv44050",
+		"translation": "AniEv44050"
+	},
+	{
+		"offset": 52033,
+		"max_len": 87,
+		"original": " : 一般男性 ： AniEv44535 ： タロットをめくる(chr0313 ベルモッティ)",
+		"translation": " : 一般男性 ： AniEv44535 ： タロットをめくる(chr0313 ベルモッティ)"
+	},
+	{
+		"offset": 52142,
+		"max_len": 17,
+		"original": "AniDetachE48evt06",
+		"translation": "AniDetachE48evt06"
+	},
+	{
+		"offset": 52160,
+		"max_len": 17,
+		"original": "AniAttachE48evt06",
+		"translation": "AniAttachE48evt06"
+	},
+	{
+		"offset": 52178,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 52189,
+		"max_len": 10,
+		"original": "AniEv44535",
+		"translation": "AniEv44535"
+	},
+	{
+		"offset": 52208,
+		"max_len": 74,
+		"original": " : ケビン ： AniEv50030 ： デッキチェアに寝そべっている",
+		"translation": " : ケビン ： AniEv50030 ： デッキチェアに寝そべっている"
+	},
+	{
+		"offset": 52299,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 52318,
+		"max_len": 92,
+		"original": " : ケビン ： AniEv50031 ： デッキチェアに寝そべった状態からツッコミ",
+		"translation": " : ケビン ： AniEv50031 ： デッキチェアに寝そべった状態からツッコミ"
+	},
+	{
+		"offset": 52427,
+		"max_len": 10,
+		"original": "AniEv50031",
+		"translation": "AniEv50031"
+	},
+	{
+		"offset": 52446,
+		"max_len": 132,
+		"original": " : 一般女性 ： AniEv50130 ： ヨルダが寝ているベッドの横でベッドに突っ伏して寝ている(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv50130 ： ヨルダが寝ているベッドの横でベッドに突っ伏して寝ている(chr5311 ユメ)"
+	},
+	{
+		"offset": 52595,
+		"max_len": 10,
+		"original": "AniEv50130",
+		"translation": "AniEv50130"
+	},
+	{
+		"offset": 52614,
+		"max_len": 77,
+		"original": " : アニエス ： AniEv50135 ： 手すりにそっと手を添えている",
+		"translation": " : アニエス ： AniEv50135 ： 手すりにそっと手を添えている"
+	},
+	{
+		"offset": 52700,
+		"max_len": 10,
+		"original": "AniEv50135",
+		"translation": "AniEv50135"
+	},
+	{
+		"offset": 52719,
+		"max_len": 104,
+		"original": " : ラピス ： AniEv50140 ： カペル＝オリジンと有線接続した状態で操作している",
+		"translation": " : ラピス ： AniEv50140 ： カペル＝オリジンと有線接続した状態で操作している"
+	},
+	{
+		"offset": 52829,
+		"max_len": 20,
+		"original": "AniDetachEqu0477Hips",
+		"translation": "AniDetachEqu0477Hips"
+	},
+	{
+		"offset": 52850,
+		"max_len": 20,
+		"original": "AniAttachEqu0477Hips",
+		"translation": "AniAttachEqu0477Hips"
+	},
+	{
+		"offset": 52872,
+		"max_len": 10,
+		"original": "AniEv50140",
+		"translation": "AniEv50140"
+	},
+	{
+		"offset": 52891,
+		"max_len": 101,
+		"original": " : カンパネルラ ： AniEv50180 ： 右前方の立体ウィンドウを右手でタッチする",
+		"translation": " : カンパネルラ ： AniEv50180 ： 右前方の立体ウィンドウを右手でタッチする"
+	},
+	{
+		"offset": 53009,
+		"max_len": 10,
+		"original": "AniEv50180",
+		"translation": "AniEv50180"
+	},
+	{
+		"offset": 53028,
+		"max_len": 93,
+		"original": " : リィン ： AniEv55205 ： ティルフィングSのコックピットに座っている",
+		"translation": " : リィン ： AniEv55205 ： ティルフィングSのコックピットに座っている"
+	},
+	{
+		"offset": 53135,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 53154,
+		"max_len": 93,
+		"original": " : クロウ ： AniEv55205 ： ティルフィングXのコックピットに座っている",
+		"translation": " : クロウ ： AniEv55205 ： ティルフィングXのコックピットに座っている"
+	},
+	{
+		"offset": 53261,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 53280,
+		"max_len": 124,
+		"original": " : 一般女性 ： AniEv55205 ： エクスキャリバーのコックピットに座っている(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv55205 ： エクスキャリバーのコックピットに座っている(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 53418,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 53441,
+		"max_len": 104,
+		"original": " : アニエス ： AniEv55220 ： ゲネシスを持って運転中の車のシートに座っている",
+		"translation": " : アニエス ： AniEv55220 ： ゲネシスを持って運転中の車のシートに座っている"
+	},
+	{
+		"offset": 53551,
+		"max_len": 16,
+		"original": "AniDetachEqu0301",
+		"translation": "AniDetachEqu0301"
+	},
+	{
+		"offset": 53568,
+		"max_len": 16,
+		"original": "AniAttachEqu0301",
+		"translation": "AniAttachEqu0301"
+	},
+	{
+		"offset": 53586,
+		"max_len": 10,
+		"original": "AniEv55220",
+		"translation": "AniEv55220"
+	},
+	{
+		"offset": 53611,
+		"max_len": 66,
+		"original": " : 一般男性 ： AniEv04100 ： 拳法構え(chr0320 ファン)",
+		"translation": " : 一般男性 ： AniEv04100 ： 拳法構え(chr0320 ファン)"
+	},
+	{
+		"offset": 53686,
+		"max_len": 10,
+		"original": "AniEv04100",
+		"translation": "AniEv04100"
+	},
+	{
+		"offset": 53705,
+		"max_len": 69,
+		"original": " : 一般男性 ： AniEv04101 ： 拳法の攻撃(chr0320 ファン)",
+		"translation": " : 一般男性 ： AniEv04101 ： 拳法の攻撃(chr0320 ファン)"
+	},
+	{
+		"offset": 53783,
+		"max_len": 10,
+		"original": "AniEv04101",
+		"translation": "AniEv04101"
+	},
+	{
+		"offset": 53802,
+		"max_len": 82,
+		"original": " : 一般男性 ： AniEv30160r ： ショットガン持ち走り(chr0660 警官)",
+		"translation": " : 一般男性 ： AniEv30160r ： ショットガン持ち走り(chr0660 警官)"
+	},
+	{
+		"offset": 53890,
+		"max_len": 16,
+		"original": "AniDetachEqu0212",
+		"translation": "AniDetachEqu0212"
+	},
+	{
+		"offset": 53907,
+		"max_len": 16,
+		"original": "AniAttachEqu0212",
+		"translation": "AniAttachEqu0212"
+	},
+	{
+		"offset": 53925,
+		"max_len": 11,
+		"original": "AniEv30160r",
+		"translation": "AniEv30160r"
+	},
+	{
+		"offset": 53945,
+		"max_len": 78,
+		"original": " : 一般男性 ： AniEv30161 ： ショットガンを撃つ(chr0660 警官)",
+		"translation": " : 一般男性 ： AniEv30161 ： ショットガンを撃つ(chr0660 警官)"
+	},
+	{
+		"offset": 54029,
+		"max_len": 16,
+		"original": "AniDetachEqu0212",
+		"translation": "AniDetachEqu0212"
+	},
+	{
+		"offset": 54046,
+		"max_len": 16,
+		"original": "AniAttachEqu0212",
+		"translation": "AniAttachEqu0212"
+	},
+	{
+		"offset": 54064,
+		"max_len": 10,
+		"original": "AniEv30161",
+		"translation": "AniEv30161"
+	},
+	{
+		"offset": 54083,
+		"max_len": 78,
+		"original": " : 一般男性 ： AniEv31135w ： 舞台上でサーベルを持って歩く",
+		"translation": " : 一般男性 ： AniEv31135w ： 舞台上でサーベルを持って歩く"
+	},
+	{
+		"offset": 54167,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 54184,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 54202,
+		"max_len": 11,
+		"original": "AniEv31135w",
+		"translation": "AniEv31135w"
+	},
+	{
+		"offset": 54222,
+		"max_len": 71,
+		"original": " : 大君 ： AniEv40825 ： 懐から白いレプリカを取り出す",
+		"translation": " : 大君 ： AniEv40825 ： 懐から白いレプリカを取り出す"
+	},
+	{
+		"offset": 54299,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 54316,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 54333,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 54341,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 54364,
+		"max_len": 77,
+		"original": " : アイーダ ： AniEv40825 ： 懐から白いレプリカを取り出す",
+		"translation": " : アイーダ ： AniEv40825 ： 懐から白いレプリカを取り出す"
+	},
+	{
+		"offset": 54447,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 54464,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 54481,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 54489,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 54512,
+		"max_len": 108,
+		"original": " : 一般女性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr5321 ハミルトン博士)",
+		"translation": " : 一般女性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr5321 ハミルトン博士)"
+	},
+	{
+		"offset": 54626,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 54643,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 54660,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 54668,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 54691,
+		"max_len": 133,
+		"original": " : 一般女性 ： AniEv40915 ： ザイファで通信しながらボトルドリンクを持っている(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv40915 ： ザイファで通信しながらボトルドリンクを持っている(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 54830,
+		"max_len": 27,
+		"original": "AniDetachEqu0468Equ0300_c07",
+		"translation": "AniDetachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 54858,
+		"max_len": 27,
+		"original": "AniAttachEqu0468Equ0300_c07",
+		"translation": "AniAttachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 54887,
+		"max_len": 10,
+		"original": "AniEv40915",
+		"translation": "AniEv40915"
+	},
+	{
+		"offset": 54910,
+		"max_len": 124,
+		"original": " : 一般女性 ： AniEv40916 ： ザイファで通信しながらボトルドリンクを飲む(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv40916 ： ザイファで通信しながらボトルドリンクを飲む(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 55040,
+		"max_len": 27,
+		"original": "AniDetachEqu0468Equ0300_c07",
+		"translation": "AniDetachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 55068,
+		"max_len": 27,
+		"original": "AniAttachEqu0468Equ0300_c07",
+		"translation": "AniAttachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 55097,
+		"max_len": 10,
+		"original": "AniEv40916",
+		"translation": "AniEv40916"
+	},
+	{
+		"offset": 55120,
+		"max_len": 86,
+		"original": " : リゼット ： AniEv40920 ： ザイファを持ちつつ弱った状態の待機",
+		"translation": " : リゼット ： AniEv40920 ： ザイファを持ちつつ弱った状態の待機"
+	},
+	{
+		"offset": 55212,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 55229,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 55247,
+		"max_len": 10,
+		"original": "AniEv40920",
+		"translation": "AniEv40920"
+	},
+	{
+		"offset": 55266,
+		"max_len": 87,
+		"original": " : リゼット ： AniEv40920w ： ザイファを持ちつつ弱った状態の歩き",
+		"translation": " : リゼット ： AniEv40920w ： ザイファを持ちつつ弱った状態の歩き"
+	},
+	{
+		"offset": 55359,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 55376,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 55394,
+		"max_len": 11,
+		"original": "AniEv40920w",
+		"translation": "AniEv40920w"
+	},
+	{
+		"offset": 55414,
+		"max_len": 98,
+		"original": " : リゼット ： AniEv40925 ： ザイファをしまいつつよろめいた体を立て直す",
+		"translation": " : リゼット ： AniEv40925 ： ザイファをしまいつつよろめいた体を立て直す"
+	},
+	{
+		"offset": 55518,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 55535,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 55553,
+		"max_len": 10,
+		"original": "AniEv40925",
+		"translation": "AniEv40925"
+	},
+	{
+		"offset": 55572,
+		"max_len": 111,
+		"original": " : 一般女性 ： AniEv40930 ： ザイファを持ちつつへたり込む(chr5319 エスメレー准教授)",
+		"translation": " : 一般女性 ： AniEv40930 ： ザイファを持ちつつへたり込む(chr5319 エスメレー准教授)"
+	},
+	{
+		"offset": 55689,
+		"max_len": 20,
+		"original": "AniDetachEqu0300_c07",
+		"translation": "AniDetachEqu0300_c07"
+	},
+	{
+		"offset": 55710,
+		"max_len": 20,
+		"original": "AniAttachEqu0300_c07",
+		"translation": "AniAttachEqu0300_c07"
+	},
+	{
+		"offset": 55732,
+		"max_len": 10,
+		"original": "AniEv40930",
+		"translation": "AniEv40930"
+	},
+	{
+		"offset": 55751,
+		"max_len": 81,
+		"original": " : 一般女性 ： AniEv41055 ： アルバムを持っている(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv41055 ： アルバムを持っている(chr5311 ユメ)"
+	},
+	{
+		"offset": 55838,
+		"max_len": 17,
+		"original": "AniDetachE48evt02",
+		"translation": "AniDetachE48evt02"
+	},
+	{
+		"offset": 55856,
+		"max_len": 17,
+		"original": "AniAttachE48evt02",
+		"translation": "AniAttachE48evt02"
+	},
+	{
+		"offset": 55874,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 55882,
+		"max_len": 10,
+		"original": "AniEv41055",
+		"translation": "AniEv41055"
+	},
+	{
+		"offset": 55901,
+		"max_len": 82,
+		"original": " : 一般女性 ： AniEv41055w ： アルバムを持って歩く(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv41055w ： アルバムを持って歩く(chr5311 ユメ)"
+	},
+	{
+		"offset": 55989,
+		"max_len": 17,
+		"original": "AniDetachE48evt02",
+		"translation": "AniDetachE48evt02"
+	},
+	{
+		"offset": 56007,
+		"max_len": 17,
+		"original": "AniAttachE48evt02",
+		"translation": "AniAttachE48evt02"
+	},
+	{
+		"offset": 56026,
+		"max_len": 11,
+		"original": "AniEv41055w",
+		"translation": "AniEv41055w"
+	},
+	{
+		"offset": 56046,
+		"max_len": 99,
+		"original": " : 一般女性 ： AniEv43575 ： コンパクトを開いて持っている(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43575 ： コンパクトを開いて持っている(chr5326 ドミニク)"
+	},
+	{
+		"offset": 56151,
+		"max_len": 20,
+		"original": "AniDetachEqu0452_c00",
+		"translation": "AniDetachEqu0452_c00"
+	},
+	{
+		"offset": 56172,
+		"max_len": 20,
+		"original": "AniAttachEqu0452_c00",
+		"translation": "AniAttachEqu0452_c00"
+	},
+	{
+		"offset": 56194,
+		"max_len": 10,
+		"original": "AniEv43575",
+		"translation": "AniEv43575"
+	},
+	{
+		"offset": 56213,
+		"max_len": 81,
+		"original": " : 一般女性 ： AniEv43576 ： コンパクトを畳む(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43576 ： コンパクトを畳む(chr5326 ドミニク)"
+	},
+	{
+		"offset": 56300,
+		"max_len": 20,
+		"original": "AniDetachEqu0452_c00",
+		"translation": "AniDetachEqu0452_c00"
+	},
+	{
+		"offset": 56321,
+		"max_len": 20,
+		"original": "AniAttachEqu0452_c00",
+		"translation": "AniAttachEqu0452_c00"
+	},
+	{
+		"offset": 56343,
+		"max_len": 10,
+		"original": "AniEv43576",
+		"translation": "AniEv43576"
+	},
+	{
+		"offset": 56362,
+		"max_len": 123,
+		"original": " : 一般女性 ： AniEv43577 ： コンパクトを持ちながら白いカードを壁に投げる(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43577 ： コンパクトを持ちながら白いカードを壁に投げる(chr5326 ドミニク)"
+	},
+	{
+		"offset": 56491,
+		"max_len": 27,
+		"original": "AniDetachEqu0452_c00Equ0038",
+		"translation": "AniDetachEqu0452_c00Equ0038"
+	},
+	{
+		"offset": 56519,
+		"max_len": 27,
+		"original": "AniAttachEqu0452_c00Equ0038",
+		"translation": "AniAttachEqu0452_c00Equ0038"
+	},
+	{
+		"offset": 56548,
+		"max_len": 10,
+		"original": "AniEv43577",
+		"translation": "AniEv43577"
+	},
+	{
+		"offset": 56567,
+		"max_len": 92,
+		"original": " : エグゼキューターの右腕 ： AniEvAPL10 ： 斬られた腕が転がっている",
+		"translation": " : エグゼキューターの右腕 ： AniEvAPL10 ： 斬られた腕が転がっている"
+	},
+	{
+		"offset": 56668,
+		"max_len": 10,
+		"original": "AniEvAPL10",
+		"translation": "AniEvAPL10"
+	},
+	{
+		"offset": 56691,
+		"max_len": 128,
+		"original": " : エグゼキューターの右腕 ： AniEvAPL11 ： ナノマシンが空中に解けるようなイメージで消滅する",
+		"translation": " : エグゼキューターの右腕 ： AniEvAPL11 ： ナノマシンが空中に解けるようなイメージで消滅する"
+	},
+	{
+		"offset": 56828,
+		"max_len": 10,
+		"original": "AniEvAPL11",
+		"translation": "AniEvAPL11"
+	},
+	{
+		"offset": 56853,
+		"max_len": 95,
+		"original": " : アーロン ： AniEv50120 ： アーロンがヴァンの部屋の窓をバンと開ける",
+		"translation": " : アーロン ： AniEv50120 ： アーロンがヴァンの部屋の窓をバンと開ける"
+	},
+	{
+		"offset": 56957,
+		"max_len": 10,
+		"original": "AniEv50120",
+		"translation": "AniEv50120"
+	},
+	{
+		"offset": 56978,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv31135 ： 舞台上でサーベルを持って立つ",
+		"translation": " : 一般男性 ： AniEv31135 ： 舞台上でサーベルを持って立つ"
+	},
+	{
+		"offset": 57061,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 57078,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 57096,
+		"max_len": 10,
+		"original": "AniEv31135",
+		"translation": "AniEv31135"
+	},
+	{
+		"offset": 57115,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv31136 ： 舞台上でサーベルを上に掲げる",
+		"translation": " : 一般男性 ： AniEv31136 ： 舞台上でサーベルを上に掲げる"
+	},
+	{
+		"offset": 57198,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 57215,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 57233,
+		"max_len": 10,
+		"original": "AniEv31136",
+		"translation": "AniEv31136"
+	},
+	{
+		"offset": 57252,
+		"max_len": 79,
+		"original": " : 一般男性 ： AniEv31136_2 ： 舞台上でサーベルを上に掲げる",
+		"translation": " : 一般男性 ： AniEv31136_2 ： 舞台上でサーベルを上に掲げる"
+	},
+	{
+		"offset": 57337,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 57354,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 57372,
+		"max_len": 12,
+		"original": "AniEv31136_2",
+		"translation": "AniEv31136_2"
+	},
+	{
+		"offset": 57393,
+		"max_len": 83,
+		"original": " : 一般男性 ： AniEv31140 ： 舞台上でマスケット銃を持って立つ",
+		"translation": " : 一般男性 ： AniEv31140 ： 舞台上でマスケット銃を持って立つ"
+	},
+	{
+		"offset": 57482,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 57499,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 57517,
+		"max_len": 10,
+		"original": "AniEv31140",
+		"translation": "AniEv31140"
+	},
+	{
+		"offset": 57536,
+		"max_len": 84,
+		"original": " : 一般男性 ： AniEv31140r ： 舞台上でマスケット銃を持って走る",
+		"translation": " : 一般男性 ： AniEv31140r ： 舞台上でマスケット銃を持って走る"
+	},
+	{
+		"offset": 57626,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 57643,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 57661,
+		"max_len": 11,
+		"original": "AniEv31140r",
+		"translation": "AniEv31140r"
+	},
+	{
+		"offset": 57681,
+		"max_len": 83,
+		"original": " : 一般男性 ： AniEv31141 ： 舞台上でマスケット銃を上に掲げる",
+		"translation": " : 一般男性 ： AniEv31141 ： 舞台上でマスケット銃を上に掲げる"
+	},
+	{
+		"offset": 57770,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 57787,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 57805,
+		"max_len": 10,
+		"original": "AniEv31141",
+		"translation": "AniEv31141"
+	},
+	{
+		"offset": 57824,
+		"max_len": 95,
+		"original": " : リィン ： AniEv40946 ： ザイファを左手で持ちつつ右手を上に突き出す",
+		"translation": " : リィン ： AniEv40946 ： ザイファを左手で持ちつつ右手を上に突き出す"
+	},
+	{
+		"offset": 57925,
+		"max_len": 22,
+		"original": "AniDetachPhoneLeftHand",
+		"translation": "AniDetachPhoneLeftHand"
+	},
+	{
+		"offset": 57948,
+		"max_len": 22,
+		"original": "AniAttachPhoneLeftHand",
+		"translation": "AniAttachPhoneLeftHand"
+	},
+	{
+		"offset": 57972,
+		"max_len": 10,
+		"original": "AniEv40946",
+		"translation": "AniEv40946"
+	},
+	{
+		"offset": 57991,
+		"max_len": 95,
+		"original": " : ヴァン ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る",
+		"translation": " : ヴァン ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る"
+	},
+	{
+		"offset": 58094,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 58105,
+		"max_len": 10,
+		"original": "AniEv71020",
+		"translation": "AniEv71020"
+	},
+	{
+		"offset": 58124,
+		"max_len": 114,
+		"original": " : 一般女性 ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る(chr5311 ユメ)"
+	},
+	{
+		"offset": 58246,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 58257,
+		"max_len": 10,
+		"original": "AniEv71020",
+		"translation": "AniEv71020"
+	},
+	{
+		"offset": 58276,
+		"max_len": 71,
+		"original": " : 一般男性 ： AniEv90104 ： パドルを下げて持っている",
+		"translation": " : 一般男性 ： AniEv90104 ： パドルを下げて持っている"
+	},
+	{
+		"offset": 58353,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 58370,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 58388,
+		"max_len": 10,
+		"original": "AniEv90104",
+		"translation": "AniEv90104"
+	},
+	{
+		"offset": 58407,
+		"max_len": 71,
+		"original": " : 一般女性 ： AniEv90104 ： パドルを下げて持っている",
+		"translation": " : 一般女性 ： AniEv90104 ： パドルを下げて持っている"
+	},
+	{
+		"offset": 58484,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 58501,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 58519,
+		"max_len": 10,
+		"original": "AniEv90104",
+		"translation": "AniEv90104"
+	},
+	{
+		"offset": 58538,
+		"max_len": 56,
+		"original": " : 一般男性 ： AniEv90105 ： パドルを上げる",
+		"translation": " : 一般男性 ： AniEv90105 ： パドルを上げる"
+	},
+	{
+		"offset": 58600,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 58617,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 58634,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 58642,
+		"max_len": 10,
+		"original": "AniEv90105",
+		"translation": "AniEv90105"
+	},
+	{
+		"offset": 58661,
+		"max_len": 56,
+		"original": " : 一般女性 ： AniEv90105 ： パドルを上げる",
+		"translation": " : 一般女性 ： AniEv90105 ： パドルを上げる"
+	},
+	{
+		"offset": 58723,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 58740,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 58757,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 58765,
+		"max_len": 10,
+		"original": "AniEv90105",
+		"translation": "AniEv90105"
+	},
+	{
+		"offset": 58784,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv90105End ： パドルを上げた状態から戻る",
+		"translation": " : 一般男性 ： AniEv90105End ： パドルを上げた状態から戻る"
+	},
+	{
+		"offset": 58867,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 58884,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 58902,
+		"max_len": 13,
+		"original": "AniEv90105End",
+		"translation": "AniEv90105End"
+	},
+	{
+		"offset": 58924,
+		"max_len": 77,
+		"original": " : 一般女性 ： AniEv90105End ： パドルを上げた状態から戻る",
+		"translation": " : 一般女性 ： AniEv90105End ： パドルを上げた状態から戻る"
+	},
+	{
+		"offset": 59007,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 59024,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 59042,
+		"max_len": 13,
+		"original": "AniEv90105End",
+		"translation": "AniEv90105End"
+	},
+	{
+		"offset": 59066,
+		"max_len": 83,
+		"original": " : リィン ： AniEv55285 ： アクセルを吹かし身をかがめて急加速",
+		"translation": " : リィン ： AniEv55285 ： アクセルを吹かし身をかがめて急加速"
+	},
+	{
+		"offset": 59158,
+		"max_len": 10,
+		"original": "AniEv55285",
+		"translation": "AniEv55285"
+	},
+	{
+		"offset": 59204,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 59215,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 59226,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 59237,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 59248,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 59259,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 59270,
+		"max_len": 12,
+		"original": "DadaPlay0426",
+		"translation": "DadaPlay0426"
+	},
+	{
+		"offset": 59283,
+		"max_len": 12,
+		"original": "DadaPlay0508",
+		"translation": "DadaPlay0508"
+	},
+	{
+		"offset": 59296,
+		"max_len": 12,
+		"original": "DadaPlay0603",
+		"translation": "DadaPlay0603"
+	},
+	{
+		"offset": 59309,
+		"max_len": 12,
+		"original": "DadaPlay0610",
+		"translation": "DadaPlay0610"
+	},
+	{
+		"offset": 59322,
+		"max_len": 12,
+		"original": "DadaPlay0819",
+		"translation": "DadaPlay0819"
+	},
+	{
+		"offset": 59335,
+		"max_len": 14,
+		"original": "DadaPlayMotion",
+		"translation": "DadaPlayMotion"
+	},
+	{
+		"offset": 59350,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 59355,
+		"max_len": 15,
+		"original": "PlayTestEv00000",
+		"translation": "PlayTestEv00000"
+	},
+	{
+		"offset": 59371,
+		"max_len": 15,
+		"original": "PlayTestEv00001",
+		"translation": "PlayTestEv00001"
+	},
+	{
+		"offset": 59387,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 59414,
+		"max_len": 7,
+		"original": "TKFront",
+		"translation": "TKFront"
+	},
+	{
+		"offset": 59825,
+		"max_len": 10,
+		"original": "motionTest",
+		"translation": "motionTest"
+	},
+	{
+		"offset": 59859,
+		"max_len": 8,
+		"original": "poseTest",
+		"translation": "poseTest"
+	},
+	{
+		"offset": 59898,
+		"max_len": 104,
+		"original": " : イクス ： AniEv39120 ： ライフルを持ちながら左手で顔あたりを隠して震える",
+		"translation": " : イクス ： AniEv39120 ： ライフルを持ちながら左手で顔あたりを隠して震える"
+	},
+	{
+		"offset": 60015,
+		"max_len": 10,
+		"original": "AniEv39120",
+		"translation": "AniEv39120"
+	},
+	{
+		"offset": 60026,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 60037,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 60059,
+		"max_len": 95,
+		"original": " : イクス ： AniEv39121 ： ライフルを持ちつつ左手でフードを後ろにする",
+		"translation": " : イクス ： AniEv39121 ： ライフルを持ちつつ左手でフードを後ろにする"
+	},
+	{
+		"offset": 60167,
+		"max_len": 10,
+		"original": "AniEv39121",
+		"translation": "AniEv39121"
+	},
+	{
+		"offset": 60179,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 60201,
+		"max_len": 76,
+		"original": " : ヴァン ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : ヴァン ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 60286,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 60298,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 60324,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 60355,
+		"max_len": 76,
+		"original": " : ケビン ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : ケビン ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 60440,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 60452,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 60478,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 60509,
+		"max_len": 76,
+		"original": " : フェリ ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : フェリ ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 60594,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 60606,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 60632,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 60663,
+		"max_len": 103,
+		"original": " : ケビン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : ケビン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 60775,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 60787,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 60813,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 60844,
+		"max_len": 103,
+		"original": " : ヴァン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : ヴァン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 60956,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 60968,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 60994,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 61025,
+		"max_len": 103,
+		"original": " : フェリ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : フェリ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 61137,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 61149,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 61175,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 61206,
+		"max_len": 87,
+		"original": " : 一般女性 ： AniEv43545 ： ワゴンを運ぶ(chr5323 ロザリー開発主任)",
+		"translation": " : 一般女性 ： AniEv43545 ： ワゴンを運ぶ(chr5323 ロザリー開発主任)"
+	},
+	{
+		"offset": 61302,
+		"max_len": 10,
+		"original": "AniEv43545",
+		"translation": "AniEv43545"
+	},
+	{
+		"offset": 61314,
+		"max_len": 21,
+		"original": "AniAttachE34evt03Game",
+		"translation": "AniAttachE34evt03Game"
+	},
+	{
+		"offset": 61336,
+		"max_len": 21,
+		"original": "AniDetachE34evt03Game",
+		"translation": "AniDetachE34evt03Game"
+	},
+	{
+		"offset": 61363,
+		"max_len": 74,
+		"original": " : アルティナ ： AniEv44050 ： ボウルの生地をかき混ぜる",
+		"translation": " : アルティナ ： AniEv44050 ： ボウルの生地をかき混ぜる"
+	},
+	{
+		"offset": 61446,
+		"max_len": 10,
+		"original": "AniEv44050",
+		"translation": "AniEv44050"
+	},
+	{
+		"offset": 61458,
+		"max_len": 25,
+		"original": "AniAttachE48eat02E48eat01",
+		"translation": "AniAttachE48eat02E48eat01"
+	},
+	{
+		"offset": 61484,
+		"max_len": 25,
+		"original": "AniDetachE48eat02E48eat01",
+		"translation": "AniDetachE48eat02E48eat01"
+	},
+	{
+		"offset": 61515,
+		"max_len": 87,
+		"original": " : 一般男性 ： AniEv44535 ： タロットをめくる(chr0313 ベルモッティ)",
+		"translation": " : 一般男性 ： AniEv44535 ： タロットをめくる(chr0313 ベルモッティ)"
+	},
+	{
+		"offset": 61611,
+		"max_len": 10,
+		"original": "AniEv44535",
+		"translation": "AniEv44535"
+	},
+	{
+		"offset": 61622,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 61633,
+		"max_len": 17,
+		"original": "AniAttachE48evt06",
+		"translation": "AniAttachE48evt06"
+	},
+	{
+		"offset": 61651,
+		"max_len": 17,
+		"original": "AniDetachE48evt06",
+		"translation": "AniDetachE48evt06"
+	},
+	{
+		"offset": 61690,
+		"max_len": 74,
+		"original": " : ケビン ： AniEv50030 ： デッキチェアに寝そべっている",
+		"translation": " : ケビン ： AniEv50030 ： デッキチェアに寝そべっている"
+	},
+	{
+		"offset": 61773,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 61800,
+		"max_len": 92,
+		"original": " : ケビン ： AniEv50031 ： デッキチェアに寝そべった状態からツッコミ",
+		"translation": " : ケビン ： AniEv50031 ： デッキチェアに寝そべった状態からツッコミ"
+	},
+	{
+		"offset": 61901,
+		"max_len": 10,
+		"original": "AniEv50031",
+		"translation": "AniEv50031"
+	},
+	{
+		"offset": 61928,
+		"max_len": 132,
+		"original": " : 一般女性 ： AniEv50130 ： ヨルダが寝ているベッドの横でベッドに突っ伏して寝ている(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv50130 ： ヨルダが寝ているベッドの横でベッドに突っ伏して寝ている(chr5311 ユメ)"
+	},
+	{
+		"offset": 62069,
+		"max_len": 10,
+		"original": "AniEv50130",
+		"translation": "AniEv50130"
+	},
+	{
+		"offset": 62096,
+		"max_len": 77,
+		"original": " : アニエス ： AniEv50135 ： 手すりにそっと手を添えている",
+		"translation": " : アニエス ： AniEv50135 ： 手すりにそっと手を添えている"
+	},
+	{
+		"offset": 62182,
+		"max_len": 10,
+		"original": "AniEv50135",
+		"translation": "AniEv50135"
+	},
+	{
+		"offset": 62201,
+		"max_len": 104,
+		"original": " : ラピス ： AniEv50140 ： カペル＝オリジンと有線接続した状態で操作している",
+		"translation": " : ラピス ： AniEv50140 ： カペル＝オリジンと有線接続した状態で操作している"
+	},
+	{
+		"offset": 62314,
+		"max_len": 10,
+		"original": "AniEv50140",
+		"translation": "AniEv50140"
+	},
+	{
+		"offset": 62326,
+		"max_len": 20,
+		"original": "AniAttachEqu0477Hips",
+		"translation": "AniAttachEqu0477Hips"
+	},
+	{
+		"offset": 62347,
+		"max_len": 20,
+		"original": "AniDetachEqu0477Hips",
+		"translation": "AniDetachEqu0477Hips"
+	},
+	{
+		"offset": 62373,
+		"max_len": 101,
+		"original": " : カンパネルラ ： AniEv50180 ： 右前方の立体ウィンドウを右手でタッチする",
+		"translation": " : カンパネルラ ： AniEv50180 ： 右前方の立体ウィンドウを右手でタッチする"
+	},
+	{
+		"offset": 62483,
+		"max_len": 10,
+		"original": "AniEv50180",
+		"translation": "AniEv50180"
+	},
+	{
+		"offset": 62510,
+		"max_len": 93,
+		"original": " : リィン ： AniEv55205 ： ティルフィングSのコックピットに座っている",
+		"translation": " : リィン ： AniEv55205 ： ティルフィングSのコックピットに座っている"
+	},
+	{
+		"offset": 62612,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 62636,
+		"max_len": 93,
+		"original": " : クロウ ： AniEv55205 ： ティルフィングXのコックピットに座っている",
+		"translation": " : クロウ ： AniEv55205 ： ティルフィングXのコックピットに座っている"
+	},
+	{
+		"offset": 62738,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 62762,
+		"max_len": 124,
+		"original": " : 一般女性 ： AniEv55205 ： エクスキャリバーのコックピットに座っている(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv55205 ： エクスキャリバーのコックピットに座っている(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 62899,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 62923,
+		"max_len": 104,
+		"original": " : アニエス ： AniEv55220 ： ゲネシスを持って運転中の車のシートに座っている",
+		"translation": " : アニエス ： AniEv55220 ： ゲネシスを持って運転中の車のシートに座っている"
+	},
+	{
+		"offset": 63040,
+		"max_len": 10,
+		"original": "AniEv55220",
+		"translation": "AniEv55220"
+	},
+	{
+		"offset": 63052,
+		"max_len": 16,
+		"original": "AniAttachEqu0301",
+		"translation": "AniAttachEqu0301"
+	},
+	{
+		"offset": 63069,
+		"max_len": 16,
+		"original": "AniDetachEqu0301",
+		"translation": "AniDetachEqu0301"
+	},
+	{
+		"offset": 63091,
+		"max_len": 104,
+		"original": " : イクス ： AniEv39120 ： ライフルを持ちながら左手で顔あたりを隠して震える",
+		"translation": " : イクス ： AniEv39120 ： ライフルを持ちながら左手で顔あたりを隠して震える"
+	},
+	{
+		"offset": 63208,
+		"max_len": 10,
+		"original": "AniEv39120",
+		"translation": "AniEv39120"
+	},
+	{
+		"offset": 63219,
+		"max_len": 10,
+		"original": "AniBtlWait",
+		"translation": "AniBtlWait"
+	},
+	{
+		"offset": 63230,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 63252,
+		"max_len": 95,
+		"original": " : イクス ： AniEv39121 ： ライフルを持ちつつ左手でフードを後ろにする",
+		"translation": " : イクス ： AniEv39121 ： ライフルを持ちつつ左手でフードを後ろにする"
+	},
+	{
+		"offset": 63360,
+		"max_len": 10,
+		"original": "AniEv39121",
+		"translation": "AniEv39121"
+	},
+	{
+		"offset": 63372,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 63394,
+		"max_len": 76,
+		"original": " : ヴァン ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : ヴァン ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 63479,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 63491,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 63517,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 63548,
+		"max_len": 76,
+		"original": " : ケビン ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : ケビン ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 63633,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 63645,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 63671,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 63702,
+		"max_len": 76,
+		"original": " : フェリ ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+		"translation": " : フェリ ： AniEv42740 ： 皿とフォークを持っている(立ち)"
+	},
+	{
+		"offset": 63787,
+		"max_len": 10,
+		"original": "AniEv42740",
+		"translation": "AniEv42740"
+	},
+	{
+		"offset": 63799,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 63825,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 63856,
+		"max_len": 103,
+		"original": " : ケビン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : ケビン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 63968,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 63980,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 64006,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 64037,
+		"max_len": 103,
+		"original": " : ヴァン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : ヴァン ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 64149,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 64161,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 64187,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 64218,
+		"max_len": 103,
+		"original": " : フェリ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+		"translation": " : フェリ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)"
+	},
+	{
+		"offset": 64330,
+		"max_len": 10,
+		"original": "AniEv42745",
+		"translation": "AniEv42745"
+	},
+	{
+		"offset": 64342,
+		"max_len": 25,
+		"original": "AniAttachE09eat11E30eat01",
+		"translation": "AniAttachE09eat11E30eat01"
+	},
+	{
+		"offset": 64368,
+		"max_len": 25,
+		"original": "AniDetachE09eat11E30eat01",
+		"translation": "AniDetachE09eat11E30eat01"
+	},
+	{
+		"offset": 64399,
+		"max_len": 87,
+		"original": " : 一般女性 ： AniEv43545 ： ワゴンを運ぶ(chr5323 ロザリー開発主任)",
+		"translation": " : 一般女性 ： AniEv43545 ： ワゴンを運ぶ(chr5323 ロザリー開発主任)"
+	},
+	{
+		"offset": 64495,
+		"max_len": 10,
+		"original": "AniEv43545",
+		"translation": "AniEv43545"
+	},
+	{
+		"offset": 64507,
+		"max_len": 21,
+		"original": "AniAttachE34evt03Game",
+		"translation": "AniAttachE34evt03Game"
+	},
+	{
+		"offset": 64529,
+		"max_len": 21,
+		"original": "AniDetachE34evt03Game",
+		"translation": "AniDetachE34evt03Game"
+	},
+	{
+		"offset": 64556,
+		"max_len": 74,
+		"original": " : アルティナ ： AniEv44050 ： ボウルの生地をかき混ぜる",
+		"translation": " : アルティナ ： AniEv44050 ： ボウルの生地をかき混ぜる"
+	},
+	{
+		"offset": 64639,
+		"max_len": 10,
+		"original": "AniEv44050",
+		"translation": "AniEv44050"
+	},
+	{
+		"offset": 64651,
+		"max_len": 25,
+		"original": "AniAttachE48eat02E48eat01",
+		"translation": "AniAttachE48eat02E48eat01"
+	},
+	{
+		"offset": 64677,
+		"max_len": 25,
+		"original": "AniDetachE48eat02E48eat01",
+		"translation": "AniDetachE48eat02E48eat01"
+	},
+	{
+		"offset": 64708,
+		"max_len": 87,
+		"original": " : 一般男性 ： AniEv44535 ： タロットをめくる(chr0313 ベルモッティ)",
+		"translation": " : 一般男性 ： AniEv44535 ： タロットをめくる(chr0313 ベルモッティ)"
+	},
+	{
+		"offset": 64804,
+		"max_len": 10,
+		"original": "AniEv44535",
+		"translation": "AniEv44535"
+	},
+	{
+		"offset": 64815,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 64826,
+		"max_len": 17,
+		"original": "AniAttachE48evt06",
+		"translation": "AniAttachE48evt06"
+	},
+	{
+		"offset": 64844,
+		"max_len": 17,
+		"original": "AniDetachE48evt06",
+		"translation": "AniDetachE48evt06"
+	},
+	{
+		"offset": 64883,
+		"max_len": 74,
+		"original": " : ケビン ： AniEv50030 ： デッキチェアに寝そべっている",
+		"translation": " : ケビン ： AniEv50030 ： デッキチェアに寝そべっている"
+	},
+	{
+		"offset": 64966,
+		"max_len": 10,
+		"original": "AniEv50030",
+		"translation": "AniEv50030"
+	},
+	{
+		"offset": 64993,
+		"max_len": 92,
+		"original": " : ケビン ： AniEv50031 ： デッキチェアに寝そべった状態からツッコミ",
+		"translation": " : ケビン ： AniEv50031 ： デッキチェアに寝そべった状態からツッコミ"
+	},
+	{
+		"offset": 65094,
+		"max_len": 10,
+		"original": "AniEv50031",
+		"translation": "AniEv50031"
+	},
+	{
+		"offset": 65121,
+		"max_len": 132,
+		"original": " : 一般女性 ： AniEv50130 ： ヨルダが寝ているベッドの横でベッドに突っ伏して寝ている(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv50130 ： ヨルダが寝ているベッドの横でベッドに突っ伏して寝ている(chr5311 ユメ)"
+	},
+	{
+		"offset": 65262,
+		"max_len": 10,
+		"original": "AniEv50130",
+		"translation": "AniEv50130"
+	},
+	{
+		"offset": 65289,
+		"max_len": 77,
+		"original": " : アニエス ： AniEv50135 ： 手すりにそっと手を添えている",
+		"translation": " : アニエス ： AniEv50135 ： 手すりにそっと手を添えている"
+	},
+	{
+		"offset": 65375,
+		"max_len": 10,
+		"original": "AniEv50135",
+		"translation": "AniEv50135"
+	},
+	{
+		"offset": 65394,
+		"max_len": 104,
+		"original": " : ラピス ： AniEv50140 ： カペル＝オリジンと有線接続した状態で操作している",
+		"translation": " : ラピス ： AniEv50140 ： カペル＝オリジンと有線接続した状態で操作している"
+	},
+	{
+		"offset": 65507,
+		"max_len": 10,
+		"original": "AniEv50140",
+		"translation": "AniEv50140"
+	},
+	{
+		"offset": 65519,
+		"max_len": 20,
+		"original": "AniAttachEqu0477Hips",
+		"translation": "AniAttachEqu0477Hips"
+	},
+	{
+		"offset": 65540,
+		"max_len": 20,
+		"original": "AniDetachEqu0477Hips",
+		"translation": "AniDetachEqu0477Hips"
+	},
+	{
+		"offset": 65566,
+		"max_len": 101,
+		"original": " : カンパネルラ ： AniEv50180 ： 右前方の立体ウィンドウを右手でタッチする",
+		"translation": " : カンパネルラ ： AniEv50180 ： 右前方の立体ウィンドウを右手でタッチする"
+	},
+	{
+		"offset": 65676,
+		"max_len": 10,
+		"original": "AniEv50180",
+		"translation": "AniEv50180"
+	},
+	{
+		"offset": 65703,
+		"max_len": 93,
+		"original": " : リィン ： AniEv55205 ： ティルフィングSのコックピットに座っている",
+		"translation": " : リィン ： AniEv55205 ： ティルフィングSのコックピットに座っている"
+	},
+	{
+		"offset": 65805,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 65829,
+		"max_len": 93,
+		"original": " : クロウ ： AniEv55205 ： ティルフィングXのコックピットに座っている",
+		"translation": " : クロウ ： AniEv55205 ： ティルフィングXのコックピットに座っている"
+	},
+	{
+		"offset": 65931,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 65955,
+		"max_len": 124,
+		"original": " : 一般女性 ： AniEv55205 ： エクスキャリバーのコックピットに座っている(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv55205 ： エクスキャリバーのコックピットに座っている(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 66092,
+		"max_len": 10,
+		"original": "AniEv55205",
+		"translation": "AniEv55205"
+	},
+	{
+		"offset": 66116,
+		"max_len": 104,
+		"original": " : アニエス ： AniEv55220 ： ゲネシスを持って運転中の車のシートに座っている",
+		"translation": " : アニエス ： AniEv55220 ： ゲネシスを持って運転中の車のシートに座っている"
+	},
+	{
+		"offset": 66233,
+		"max_len": 10,
+		"original": "AniEv55220",
+		"translation": "AniEv55220"
+	},
+	{
+		"offset": 66245,
+		"max_len": 16,
+		"original": "AniAttachEqu0301",
+		"translation": "AniAttachEqu0301"
+	},
+	{
+		"offset": 66262,
+		"max_len": 16,
+		"original": "AniDetachEqu0301",
+		"translation": "AniDetachEqu0301"
+	},
+	{
+		"offset": 66284,
+		"max_len": 66,
+		"original": " : 一般男性 ： AniEv04100 ： 拳法構え(chr0320 ファン)",
+		"translation": " : 一般男性 ： AniEv04100 ： 拳法構え(chr0320 ファン)"
+	},
+	{
+		"offset": 66359,
+		"max_len": 10,
+		"original": "AniEv04100",
+		"translation": "AniEv04100"
+	},
+	{
+		"offset": 66378,
+		"max_len": 69,
+		"original": " : 一般男性 ： AniEv04101 ： 拳法の攻撃(chr0320 ファン)",
+		"translation": " : 一般男性 ： AniEv04101 ： 拳法の攻撃(chr0320 ファン)"
+	},
+	{
+		"offset": 66456,
+		"max_len": 10,
+		"original": "AniEv04101",
+		"translation": "AniEv04101"
+	},
+	{
+		"offset": 66475,
+		"max_len": 82,
+		"original": " : 一般男性 ： AniEv30160r ： ショットガン持ち走り(chr0660 警官)",
+		"translation": " : 一般男性 ： AniEv30160r ： ショットガン持ち走り(chr0660 警官)"
+	},
+	{
+		"offset": 66566,
+		"max_len": 11,
+		"original": "AniEv30160r",
+		"translation": "AniEv30160r"
+	},
+	{
+		"offset": 66579,
+		"max_len": 16,
+		"original": "AniAttachEqu0212",
+		"translation": "AniAttachEqu0212"
+	},
+	{
+		"offset": 66596,
+		"max_len": 16,
+		"original": "AniDetachEqu0212",
+		"translation": "AniDetachEqu0212"
+	},
+	{
+		"offset": 66618,
+		"max_len": 78,
+		"original": " : 一般男性 ： AniEv30161 ： ショットガンを撃つ(chr0660 警官)",
+		"translation": " : 一般男性 ： AniEv30161 ： ショットガンを撃つ(chr0660 警官)"
+	},
+	{
+		"offset": 66705,
+		"max_len": 10,
+		"original": "AniEv30161",
+		"translation": "AniEv30161"
+	},
+	{
+		"offset": 66717,
+		"max_len": 16,
+		"original": "AniAttachEqu0212",
+		"translation": "AniAttachEqu0212"
+	},
+	{
+		"offset": 66734,
+		"max_len": 16,
+		"original": "AniDetachEqu0212",
+		"translation": "AniDetachEqu0212"
+	},
+	{
+		"offset": 66756,
+		"max_len": 78,
+		"original": " : 一般男性 ： AniEv31135w ： 舞台上でサーベルを持って歩く",
+		"translation": " : 一般男性 ： AniEv31135w ： 舞台上でサーベルを持って歩く"
+	},
+	{
+		"offset": 66843,
+		"max_len": 11,
+		"original": "AniEv31135w",
+		"translation": "AniEv31135w"
+	},
+	{
+		"offset": 66856,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 66873,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 66895,
+		"max_len": 71,
+		"original": " : 大君 ： AniEv40825 ： 懐から白いレプリカを取り出す",
+		"translation": " : 大君 ： AniEv40825 ： 懐から白いレプリカを取り出す"
+	},
+	{
+		"offset": 66979,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 66990,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 66998,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 67015,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 67037,
+		"max_len": 77,
+		"original": " : アイーダ ： AniEv40825 ： 懐から白いレプリカを取り出す",
+		"translation": " : アイーダ ： AniEv40825 ： 懐から白いレプリカを取り出す"
+	},
+	{
+		"offset": 67127,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 67138,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 67146,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 67163,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 67185,
+		"max_len": 108,
+		"original": " : 一般女性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr5321 ハミルトン博士)",
+		"translation": " : 一般女性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr5321 ハミルトン博士)"
+	},
+	{
+		"offset": 67306,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 67317,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 67325,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 67342,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 67364,
+		"max_len": 133,
+		"original": " : 一般女性 ： AniEv40915 ： ザイファで通信しながらボトルドリンクを持っている(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv40915 ： ザイファで通信しながらボトルドリンクを持っている(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 67510,
+		"max_len": 10,
+		"original": "AniEv40915",
+		"translation": "AniEv40915"
+	},
+	{
+		"offset": 67522,
+		"max_len": 27,
+		"original": "AniAttachEqu0468Equ0300_c07",
+		"translation": "AniAttachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 67550,
+		"max_len": 27,
+		"original": "AniDetachEqu0468Equ0300_c07",
+		"translation": "AniDetachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 67583,
+		"max_len": 124,
+		"original": " : 一般女性 ： AniEv40916 ： ザイファで通信しながらボトルドリンクを飲む(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv40916 ： ザイファで通信しながらボトルドリンクを飲む(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 67720,
+		"max_len": 10,
+		"original": "AniEv40916",
+		"translation": "AniEv40916"
+	},
+	{
+		"offset": 67732,
+		"max_len": 27,
+		"original": "AniAttachEqu0468Equ0300_c07",
+		"translation": "AniAttachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 67760,
+		"max_len": 27,
+		"original": "AniDetachEqu0468Equ0300_c07",
+		"translation": "AniDetachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 67793,
+		"max_len": 86,
+		"original": " : リゼット ： AniEv40920 ： ザイファを持ちつつ弱った状態の待機",
+		"translation": " : リゼット ： AniEv40920 ： ザイファを持ちつつ弱った状態の待機"
+	},
+	{
+		"offset": 67888,
+		"max_len": 10,
+		"original": "AniEv40920",
+		"translation": "AniEv40920"
+	},
+	{
+		"offset": 67900,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 67917,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 67939,
+		"max_len": 87,
+		"original": " : リゼット ： AniEv40920w ： ザイファを持ちつつ弱った状態の歩き",
+		"translation": " : リゼット ： AniEv40920w ： ザイファを持ちつつ弱った状態の歩き"
+	},
+	{
+		"offset": 68035,
+		"max_len": 11,
+		"original": "AniEv40920w",
+		"translation": "AniEv40920w"
+	},
+	{
+		"offset": 68048,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 68065,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 68087,
+		"max_len": 98,
+		"original": " : リゼット ： AniEv40925 ： ザイファをしまいつつよろめいた体を立て直す",
+		"translation": " : リゼット ： AniEv40925 ： ザイファをしまいつつよろめいた体を立て直す"
+	},
+	{
+		"offset": 68194,
+		"max_len": 10,
+		"original": "AniEv40925",
+		"translation": "AniEv40925"
+	},
+	{
+		"offset": 68206,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 68223,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 68245,
+		"max_len": 111,
+		"original": " : 一般女性 ： AniEv40930 ： ザイファを持ちつつへたり込む(chr5319 エスメレー准教授)",
+		"translation": " : 一般女性 ： AniEv40930 ： ザイファを持ちつつへたり込む(chr5319 エスメレー准教授)"
+	},
+	{
+		"offset": 68365,
+		"max_len": 10,
+		"original": "AniEv40930",
+		"translation": "AniEv40930"
+	},
+	{
+		"offset": 68377,
+		"max_len": 20,
+		"original": "AniAttachEqu0300_c07",
+		"translation": "AniAttachEqu0300_c07"
+	},
+	{
+		"offset": 68398,
+		"max_len": 20,
+		"original": "AniDetachEqu0300_c07",
+		"translation": "AniDetachEqu0300_c07"
+	},
+	{
+		"offset": 68424,
+		"max_len": 81,
+		"original": " : 一般女性 ： AniEv41055 ： アルバムを持っている(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv41055 ： アルバムを持っている(chr5311 ユメ)"
+	},
+	{
+		"offset": 68514,
+		"max_len": 10,
+		"original": "AniEv41055",
+		"translation": "AniEv41055"
+	},
+	{
+		"offset": 68525,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 68533,
+		"max_len": 17,
+		"original": "AniAttachE48evt02",
+		"translation": "AniAttachE48evt02"
+	},
+	{
+		"offset": 68551,
+		"max_len": 17,
+		"original": "AniDetachE48evt02",
+		"translation": "AniDetachE48evt02"
+	},
+	{
+		"offset": 68574,
+		"max_len": 82,
+		"original": " : 一般女性 ： AniEv41055w ： アルバムを持って歩く(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv41055w ： アルバムを持って歩く(chr5311 ユメ)"
+	},
+	{
+		"offset": 68665,
+		"max_len": 11,
+		"original": "AniEv41055w",
+		"translation": "AniEv41055w"
+	},
+	{
+		"offset": 68678,
+		"max_len": 17,
+		"original": "AniAttachE48evt02",
+		"translation": "AniAttachE48evt02"
+	},
+	{
+		"offset": 68696,
+		"max_len": 17,
+		"original": "AniDetachE48evt02",
+		"translation": "AniDetachE48evt02"
+	},
+	{
+		"offset": 68719,
+		"max_len": 99,
+		"original": " : 一般女性 ： AniEv43575 ： コンパクトを開いて持っている(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43575 ： コンパクトを開いて持っている(chr5326 ドミニク)"
+	},
+	{
+		"offset": 68827,
+		"max_len": 10,
+		"original": "AniEv43575",
+		"translation": "AniEv43575"
+	},
+	{
+		"offset": 68839,
+		"max_len": 20,
+		"original": "AniAttachEqu0452_c00",
+		"translation": "AniAttachEqu0452_c00"
+	},
+	{
+		"offset": 68860,
+		"max_len": 20,
+		"original": "AniDetachEqu0452_c00",
+		"translation": "AniDetachEqu0452_c00"
+	},
+	{
+		"offset": 68886,
+		"max_len": 81,
+		"original": " : 一般女性 ： AniEv43576 ： コンパクトを畳む(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43576 ： コンパクトを畳む(chr5326 ドミニク)"
+	},
+	{
+		"offset": 68976,
+		"max_len": 10,
+		"original": "AniEv43576",
+		"translation": "AniEv43576"
+	},
+	{
+		"offset": 68988,
+		"max_len": 20,
+		"original": "AniAttachEqu0452_c00",
+		"translation": "AniAttachEqu0452_c00"
+	},
+	{
+		"offset": 69009,
+		"max_len": 20,
+		"original": "AniDetachEqu0452_c00",
+		"translation": "AniDetachEqu0452_c00"
+	},
+	{
+		"offset": 69035,
+		"max_len": 123,
+		"original": " : 一般女性 ： AniEv43577 ： コンパクトを持ちながら白いカードを壁に投げる(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43577 ： コンパクトを持ちながら白いカードを壁に投げる(chr5326 ドミニク)"
+	},
+	{
+		"offset": 69167,
+		"max_len": 10,
+		"original": "AniEv43577",
+		"translation": "AniEv43577"
+	},
+	{
+		"offset": 69179,
+		"max_len": 27,
+		"original": "AniAttachEqu0452_c00Equ0038",
+		"translation": "AniAttachEqu0452_c00Equ0038"
+	},
+	{
+		"offset": 69207,
+		"max_len": 27,
+		"original": "AniDetachEqu0452_c00Equ0038",
+		"translation": "AniDetachEqu0452_c00Equ0038"
+	},
+	{
+		"offset": 69240,
+		"max_len": 92,
+		"original": " : エグゼキューターの右腕 ： AniEvAPL10 ： 斬られた腕が転がっている",
+		"translation": " : エグゼキューターの右腕 ： AniEvAPL10 ： 斬られた腕が転がっている"
+	},
+	{
+		"offset": 69345,
+		"max_len": 10,
+		"original": "AniEvAPL10",
+		"translation": "AniEvAPL10"
+	},
+	{
+		"offset": 69364,
+		"max_len": 128,
+		"original": " : エグゼキューターの右腕 ： AniEvAPL11 ： ナノマシンが空中に解けるようなイメージで消滅する",
+		"translation": " : エグゼキューターの右腕 ： AniEvAPL11 ： ナノマシンが空中に解けるようなイメージで消滅する"
+	},
+	{
+		"offset": 69505,
+		"max_len": 10,
+		"original": "AniEvAPL11",
+		"translation": "AniEvAPL11"
+	},
+	{
+		"offset": 69524,
+		"max_len": 66,
+		"original": " : 一般男性 ： AniEv04100 ： 拳法構え(chr0320 ファン)",
+		"translation": " : 一般男性 ： AniEv04100 ： 拳法構え(chr0320 ファン)"
+	},
+	{
+		"offset": 69599,
+		"max_len": 10,
+		"original": "AniEv04100",
+		"translation": "AniEv04100"
+	},
+	{
+		"offset": 69618,
+		"max_len": 69,
+		"original": " : 一般男性 ： AniEv04101 ： 拳法の攻撃(chr0320 ファン)",
+		"translation": " : 一般男性 ： AniEv04101 ： 拳法の攻撃(chr0320 ファン)"
+	},
+	{
+		"offset": 69696,
+		"max_len": 10,
+		"original": "AniEv04101",
+		"translation": "AniEv04101"
+	},
+	{
+		"offset": 69715,
+		"max_len": 82,
+		"original": " : 一般男性 ： AniEv30160r ： ショットガン持ち走り(chr0660 警官)",
+		"translation": " : 一般男性 ： AniEv30160r ： ショットガン持ち走り(chr0660 警官)"
+	},
+	{
+		"offset": 69806,
+		"max_len": 11,
+		"original": "AniEv30160r",
+		"translation": "AniEv30160r"
+	},
+	{
+		"offset": 69819,
+		"max_len": 16,
+		"original": "AniAttachEqu0212",
+		"translation": "AniAttachEqu0212"
+	},
+	{
+		"offset": 69836,
+		"max_len": 16,
+		"original": "AniDetachEqu0212",
+		"translation": "AniDetachEqu0212"
+	},
+	{
+		"offset": 69858,
+		"max_len": 78,
+		"original": " : 一般男性 ： AniEv30161 ： ショットガンを撃つ(chr0660 警官)",
+		"translation": " : 一般男性 ： AniEv30161 ： ショットガンを撃つ(chr0660 警官)"
+	},
+	{
+		"offset": 69945,
+		"max_len": 10,
+		"original": "AniEv30161",
+		"translation": "AniEv30161"
+	},
+	{
+		"offset": 69957,
+		"max_len": 16,
+		"original": "AniAttachEqu0212",
+		"translation": "AniAttachEqu0212"
+	},
+	{
+		"offset": 69974,
+		"max_len": 16,
+		"original": "AniDetachEqu0212",
+		"translation": "AniDetachEqu0212"
+	},
+	{
+		"offset": 69996,
+		"max_len": 78,
+		"original": " : 一般男性 ： AniEv31135w ： 舞台上でサーベルを持って歩く",
+		"translation": " : 一般男性 ： AniEv31135w ： 舞台上でサーベルを持って歩く"
+	},
+	{
+		"offset": 70083,
+		"max_len": 11,
+		"original": "AniEv31135w",
+		"translation": "AniEv31135w"
+	},
+	{
+		"offset": 70096,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 70113,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 70135,
+		"max_len": 71,
+		"original": " : 大君 ： AniEv40825 ： 懐から白いレプリカを取り出す",
+		"translation": " : 大君 ： AniEv40825 ： 懐から白いレプリカを取り出す"
+	},
+	{
+		"offset": 70219,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 70230,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 70238,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 70255,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 70277,
+		"max_len": 77,
+		"original": " : アイーダ ： AniEv40825 ： 懐から白いレプリカを取り出す",
+		"translation": " : アイーダ ： AniEv40825 ： 懐から白いレプリカを取り出す"
+	},
+	{
+		"offset": 70367,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 70378,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 70386,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 70403,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 70425,
+		"max_len": 108,
+		"original": " : 一般女性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr5321 ハミルトン博士)",
+		"translation": " : 一般女性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr5321 ハミルトン博士)"
+	},
+	{
+		"offset": 70546,
+		"max_len": 10,
+		"original": "AniEv40825",
+		"translation": "AniEv40825"
+	},
+	{
+		"offset": 70557,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 70565,
+		"max_len": 16,
+		"original": "AniAttachEqu0360",
+		"translation": "AniAttachEqu0360"
+	},
+	{
+		"offset": 70582,
+		"max_len": 16,
+		"original": "AniDetachEqu0360",
+		"translation": "AniDetachEqu0360"
+	},
+	{
+		"offset": 70604,
+		"max_len": 133,
+		"original": " : 一般女性 ： AniEv40915 ： ザイファで通信しながらボトルドリンクを持っている(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv40915 ： ザイファで通信しながらボトルドリンクを持っている(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 70750,
+		"max_len": 10,
+		"original": "AniEv40915",
+		"translation": "AniEv40915"
+	},
+	{
+		"offset": 70762,
+		"max_len": 27,
+		"original": "AniAttachEqu0468Equ0300_c07",
+		"translation": "AniAttachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 70790,
+		"max_len": 27,
+		"original": "AniDetachEqu0468Equ0300_c07",
+		"translation": "AniDetachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 70823,
+		"max_len": 124,
+		"original": " : 一般女性 ： AniEv40916 ： ザイファで通信しながらボトルドリンクを飲む(chr5401_c00 エミリア)",
+		"translation": " : 一般女性 ： AniEv40916 ： ザイファで通信しながらボトルドリンクを飲む(chr5401_c00 エミリア)"
+	},
+	{
+		"offset": 70960,
+		"max_len": 10,
+		"original": "AniEv40916",
+		"translation": "AniEv40916"
+	},
+	{
+		"offset": 70972,
+		"max_len": 27,
+		"original": "AniAttachEqu0468Equ0300_c07",
+		"translation": "AniAttachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 71000,
+		"max_len": 27,
+		"original": "AniDetachEqu0468Equ0300_c07",
+		"translation": "AniDetachEqu0468Equ0300_c07"
+	},
+	{
+		"offset": 71033,
+		"max_len": 86,
+		"original": " : リゼット ： AniEv40920 ： ザイファを持ちつつ弱った状態の待機",
+		"translation": " : リゼット ： AniEv40920 ： ザイファを持ちつつ弱った状態の待機"
+	},
+	{
+		"offset": 71128,
+		"max_len": 10,
+		"original": "AniEv40920",
+		"translation": "AniEv40920"
+	},
+	{
+		"offset": 71140,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 71157,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 71179,
+		"max_len": 87,
+		"original": " : リゼット ： AniEv40920w ： ザイファを持ちつつ弱った状態の歩き",
+		"translation": " : リゼット ： AniEv40920w ： ザイファを持ちつつ弱った状態の歩き"
+	},
+	{
+		"offset": 71275,
+		"max_len": 11,
+		"original": "AniEv40920w",
+		"translation": "AniEv40920w"
+	},
+	{
+		"offset": 71288,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 71305,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 71327,
+		"max_len": 98,
+		"original": " : リゼット ： AniEv40925 ： ザイファをしまいつつよろめいた体を立て直す",
+		"translation": " : リゼット ： AniEv40925 ： ザイファをしまいつつよろめいた体を立て直す"
+	},
+	{
+		"offset": 71434,
+		"max_len": 10,
+		"original": "AniEv40925",
+		"translation": "AniEv40925"
+	},
+	{
+		"offset": 71446,
+		"max_len": 16,
+		"original": "AniAttachEqu0300",
+		"translation": "AniAttachEqu0300"
+	},
+	{
+		"offset": 71463,
+		"max_len": 16,
+		"original": "AniDetachEqu0300",
+		"translation": "AniDetachEqu0300"
+	},
+	{
+		"offset": 71485,
+		"max_len": 111,
+		"original": " : 一般女性 ： AniEv40930 ： ザイファを持ちつつへたり込む(chr5319 エスメレー准教授)",
+		"translation": " : 一般女性 ： AniEv40930 ： ザイファを持ちつつへたり込む(chr5319 エスメレー准教授)"
+	},
+	{
+		"offset": 71605,
+		"max_len": 10,
+		"original": "AniEv40930",
+		"translation": "AniEv40930"
+	},
+	{
+		"offset": 71617,
+		"max_len": 20,
+		"original": "AniAttachEqu0300_c07",
+		"translation": "AniAttachEqu0300_c07"
+	},
+	{
+		"offset": 71638,
+		"max_len": 20,
+		"original": "AniDetachEqu0300_c07",
+		"translation": "AniDetachEqu0300_c07"
+	},
+	{
+		"offset": 71664,
+		"max_len": 81,
+		"original": " : 一般女性 ： AniEv41055 ： アルバムを持っている(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv41055 ： アルバムを持っている(chr5311 ユメ)"
+	},
+	{
+		"offset": 71754,
+		"max_len": 10,
+		"original": "AniEv41055",
+		"translation": "AniEv41055"
+	},
+	{
+		"offset": 71765,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 71773,
+		"max_len": 17,
+		"original": "AniAttachE48evt02",
+		"translation": "AniAttachE48evt02"
+	},
+	{
+		"offset": 71791,
+		"max_len": 17,
+		"original": "AniDetachE48evt02",
+		"translation": "AniDetachE48evt02"
+	},
+	{
+		"offset": 71814,
+		"max_len": 82,
+		"original": " : 一般女性 ： AniEv41055w ： アルバムを持って歩く(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv41055w ： アルバムを持って歩く(chr5311 ユメ)"
+	},
+	{
+		"offset": 71905,
+		"max_len": 11,
+		"original": "AniEv41055w",
+		"translation": "AniEv41055w"
+	},
+	{
+		"offset": 71918,
+		"max_len": 17,
+		"original": "AniAttachE48evt02",
+		"translation": "AniAttachE48evt02"
+	},
+	{
+		"offset": 71936,
+		"max_len": 17,
+		"original": "AniDetachE48evt02",
+		"translation": "AniDetachE48evt02"
+	},
+	{
+		"offset": 71959,
+		"max_len": 99,
+		"original": " : 一般女性 ： AniEv43575 ： コンパクトを開いて持っている(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43575 ： コンパクトを開いて持っている(chr5326 ドミニク)"
+	},
+	{
+		"offset": 72067,
+		"max_len": 10,
+		"original": "AniEv43575",
+		"translation": "AniEv43575"
+	},
+	{
+		"offset": 72079,
+		"max_len": 20,
+		"original": "AniAttachEqu0452_c00",
+		"translation": "AniAttachEqu0452_c00"
+	},
+	{
+		"offset": 72100,
+		"max_len": 20,
+		"original": "AniDetachEqu0452_c00",
+		"translation": "AniDetachEqu0452_c00"
+	},
+	{
+		"offset": 72126,
+		"max_len": 81,
+		"original": " : 一般女性 ： AniEv43576 ： コンパクトを畳む(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43576 ： コンパクトを畳む(chr5326 ドミニク)"
+	},
+	{
+		"offset": 72216,
+		"max_len": 10,
+		"original": "AniEv43576",
+		"translation": "AniEv43576"
+	},
+	{
+		"offset": 72228,
+		"max_len": 20,
+		"original": "AniAttachEqu0452_c00",
+		"translation": "AniAttachEqu0452_c00"
+	},
+	{
+		"offset": 72249,
+		"max_len": 20,
+		"original": "AniDetachEqu0452_c00",
+		"translation": "AniDetachEqu0452_c00"
+	},
+	{
+		"offset": 72275,
+		"max_len": 123,
+		"original": " : 一般女性 ： AniEv43577 ： コンパクトを持ちながら白いカードを壁に投げる(chr5326 ドミニク)",
+		"translation": " : 一般女性 ： AniEv43577 ： コンパクトを持ちながら白いカードを壁に投げる(chr5326 ドミニク)"
+	},
+	{
+		"offset": 72407,
+		"max_len": 10,
+		"original": "AniEv43577",
+		"translation": "AniEv43577"
+	},
+	{
+		"offset": 72419,
+		"max_len": 27,
+		"original": "AniAttachEqu0452_c00Equ0038",
+		"translation": "AniAttachEqu0452_c00Equ0038"
+	},
+	{
+		"offset": 72447,
+		"max_len": 27,
+		"original": "AniDetachEqu0452_c00Equ0038",
+		"translation": "AniDetachEqu0452_c00Equ0038"
+	},
+	{
+		"offset": 72480,
+		"max_len": 92,
+		"original": " : エグゼキューターの右腕 ： AniEvAPL10 ： 斬られた腕が転がっている",
+		"translation": " : エグゼキューターの右腕 ： AniEvAPL10 ： 斬られた腕が転がっている"
+	},
+	{
+		"offset": 72585,
+		"max_len": 10,
+		"original": "AniEvAPL10",
+		"translation": "AniEvAPL10"
+	},
+	{
+		"offset": 72604,
+		"max_len": 128,
+		"original": " : エグゼキューターの右腕 ： AniEvAPL11 ： ナノマシンが空中に解けるようなイメージで消滅する",
+		"translation": " : エグゼキューターの右腕 ： AniEvAPL11 ： ナノマシンが空中に解けるようなイメージで消滅する"
+	},
+	{
+		"offset": 72745,
+		"max_len": 10,
+		"original": "AniEvAPL11",
+		"translation": "AniEvAPL11"
+	},
+	{
+		"offset": 72764,
+		"max_len": 95,
+		"original": " : アーロン ： AniEv50120 ： アーロンがヴァンの部屋の窓をバンと開ける",
+		"translation": " : アーロン ： AniEv50120 ： アーロンがヴァンの部屋の窓をバンと開ける"
+	},
+	{
+		"offset": 72868,
+		"max_len": 10,
+		"original": "AniEv50120",
+		"translation": "AniEv50120"
+	},
+	{
+		"offset": 72887,
+		"max_len": 95,
+		"original": " : アーロン ： AniEv50120 ： アーロンがヴァンの部屋の窓をバンと開ける",
+		"translation": " : アーロン ： AniEv50120 ： アーロンがヴァンの部屋の窓をバンと開ける"
+	},
+	{
+		"offset": 72991,
+		"max_len": 10,
+		"original": "AniEv50120",
+		"translation": "AniEv50120"
+	},
+	{
+		"offset": 73010,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv31135 ： 舞台上でサーベルを持って立つ",
+		"translation": " : 一般男性 ： AniEv31135 ： 舞台上でサーベルを持って立つ"
+	},
+	{
+		"offset": 73096,
+		"max_len": 10,
+		"original": "AniEv31135",
+		"translation": "AniEv31135"
+	},
+	{
+		"offset": 73108,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 73125,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 73147,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv31136 ： 舞台上でサーベルを上に掲げる",
+		"translation": " : 一般男性 ： AniEv31136 ： 舞台上でサーベルを上に掲げる"
+	},
+	{
+		"offset": 73233,
+		"max_len": 10,
+		"original": "AniEv31136",
+		"translation": "AniEv31136"
+	},
+	{
+		"offset": 73245,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 73262,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 73284,
+		"max_len": 79,
+		"original": " : 一般男性 ： AniEv31136_2 ： 舞台上でサーベルを上に掲げる",
+		"translation": " : 一般男性 ： AniEv31136_2 ： 舞台上でサーベルを上に掲げる"
+	},
+	{
+		"offset": 73372,
+		"max_len": 12,
+		"original": "AniEv31136_2",
+		"translation": "AniEv31136_2"
+	},
+	{
+		"offset": 73386,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 73403,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 73425,
+		"max_len": 83,
+		"original": " : 一般男性 ： AniEv31140 ： 舞台上でマスケット銃を持って立つ",
+		"translation": " : 一般男性 ： AniEv31140 ： 舞台上でマスケット銃を持って立つ"
+	},
+	{
+		"offset": 73517,
+		"max_len": 10,
+		"original": "AniEv31140",
+		"translation": "AniEv31140"
+	},
+	{
+		"offset": 73529,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 73546,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 73568,
+		"max_len": 84,
+		"original": " : 一般男性 ： AniEv31140r ： 舞台上でマスケット銃を持って走る",
+		"translation": " : 一般男性 ： AniEv31140r ： 舞台上でマスケット銃を持って走る"
+	},
+	{
+		"offset": 73661,
+		"max_len": 11,
+		"original": "AniEv31140r",
+		"translation": "AniEv31140r"
+	},
+	{
+		"offset": 73674,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 73691,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 73713,
+		"max_len": 83,
+		"original": " : 一般男性 ： AniEv31141 ： 舞台上でマスケット銃を上に掲げる",
+		"translation": " : 一般男性 ： AniEv31141 ： 舞台上でマスケット銃を上に掲げる"
+	},
+	{
+		"offset": 73805,
+		"max_len": 10,
+		"original": "AniEv31141",
+		"translation": "AniEv31141"
+	},
+	{
+		"offset": 73817,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 73834,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 73856,
+		"max_len": 95,
+		"original": " : リィン ： AniEv40946 ： ザイファを左手で持ちつつ右手を上に突き出す",
+		"translation": " : リィン ： AniEv40946 ： ザイファを左手で持ちつつ右手を上に突き出す"
+	},
+	{
+		"offset": 73960,
+		"max_len": 10,
+		"original": "AniEv40946",
+		"translation": "AniEv40946"
+	},
+	{
+		"offset": 73972,
+		"max_len": 22,
+		"original": "AniAttachPhoneLeftHand",
+		"translation": "AniAttachPhoneLeftHand"
+	},
+	{
+		"offset": 73995,
+		"max_len": 22,
+		"original": "AniDetachPhoneLeftHand",
+		"translation": "AniDetachPhoneLeftHand"
+	},
+	{
+		"offset": 74023,
+		"max_len": 95,
+		"original": " : ヴァン ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る",
+		"translation": " : ヴァン ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る"
+	},
+	{
+		"offset": 74127,
+		"max_len": 10,
+		"original": "AniEv71020",
+		"translation": "AniEv71020"
+	},
+	{
+		"offset": 74138,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 74156,
+		"max_len": 114,
+		"original": " : 一般女性 ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る(chr5311 ユメ)"
+	},
+	{
+		"offset": 74279,
+		"max_len": 10,
+		"original": "AniEv71020",
+		"translation": "AniEv71020"
+	},
+	{
+		"offset": 74290,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 74308,
+		"max_len": 71,
+		"original": " : 一般男性 ： AniEv90104 ： パドルを下げて持っている",
+		"translation": " : 一般男性 ： AniEv90104 ： パドルを下げて持っている"
+	},
+	{
+		"offset": 74388,
+		"max_len": 10,
+		"original": "AniEv90104",
+		"translation": "AniEv90104"
+	},
+	{
+		"offset": 74400,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 74417,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 74439,
+		"max_len": 71,
+		"original": " : 一般女性 ： AniEv90104 ： パドルを下げて持っている",
+		"translation": " : 一般女性 ： AniEv90104 ： パドルを下げて持っている"
+	},
+	{
+		"offset": 74519,
+		"max_len": 10,
+		"original": "AniEv90104",
+		"translation": "AniEv90104"
+	},
+	{
+		"offset": 74531,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 74548,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 74570,
+		"max_len": 56,
+		"original": " : 一般男性 ： AniEv90105 ： パドルを上げる",
+		"translation": " : 一般男性 ： AniEv90105 ： パドルを上げる"
+	},
+	{
+		"offset": 74635,
+		"max_len": 10,
+		"original": "AniEv90105",
+		"translation": "AniEv90105"
+	},
+	{
+		"offset": 74646,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 74654,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 74671,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 74693,
+		"max_len": 56,
+		"original": " : 一般女性 ： AniEv90105 ： パドルを上げる",
+		"translation": " : 一般女性 ： AniEv90105 ： パドルを上げる"
+	},
+	{
+		"offset": 74758,
+		"max_len": 10,
+		"original": "AniEv90105",
+		"translation": "AniEv90105"
+	},
+	{
+		"offset": 74769,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 74777,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 74794,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 74816,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv90105End ： パドルを上げた状態から戻る",
+		"translation": " : 一般男性 ： AniEv90105End ： パドルを上げた状態から戻る"
+	},
+	{
+		"offset": 74902,
+		"max_len": 13,
+		"original": "AniEv90105End",
+		"translation": "AniEv90105End"
+	},
+	{
+		"offset": 74917,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 74934,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 74956,
+		"max_len": 77,
+		"original": " : 一般女性 ： AniEv90105End ： パドルを上げた状態から戻る",
+		"translation": " : 一般女性 ： AniEv90105End ： パドルを上げた状態から戻る"
+	},
+	{
+		"offset": 75042,
+		"max_len": 13,
+		"original": "AniEv90105End",
+		"translation": "AniEv90105End"
+	},
+	{
+		"offset": 75057,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 75074,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 75096,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv31135 ： 舞台上でサーベルを持って立つ",
+		"translation": " : 一般男性 ： AniEv31135 ： 舞台上でサーベルを持って立つ"
+	},
+	{
+		"offset": 75182,
+		"max_len": 10,
+		"original": "AniEv31135",
+		"translation": "AniEv31135"
+	},
+	{
+		"offset": 75194,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 75211,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 75233,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv31136 ： 舞台上でサーベルを上に掲げる",
+		"translation": " : 一般男性 ： AniEv31136 ： 舞台上でサーベルを上に掲げる"
+	},
+	{
+		"offset": 75319,
+		"max_len": 10,
+		"original": "AniEv31136",
+		"translation": "AniEv31136"
+	},
+	{
+		"offset": 75331,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 75348,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 75370,
+		"max_len": 79,
+		"original": " : 一般男性 ： AniEv31136_2 ： 舞台上でサーベルを上に掲げる",
+		"translation": " : 一般男性 ： AniEv31136_2 ： 舞台上でサーベルを上に掲げる"
+	},
+	{
+		"offset": 75458,
+		"max_len": 12,
+		"original": "AniEv31136_2",
+		"translation": "AniEv31136_2"
+	},
+	{
+		"offset": 75472,
+		"max_len": 16,
+		"original": "AniAttachEqu0461",
+		"translation": "AniAttachEqu0461"
+	},
+	{
+		"offset": 75489,
+		"max_len": 16,
+		"original": "AniDetachEqu0461",
+		"translation": "AniDetachEqu0461"
+	},
+	{
+		"offset": 75511,
+		"max_len": 83,
+		"original": " : 一般男性 ： AniEv31140 ： 舞台上でマスケット銃を持って立つ",
+		"translation": " : 一般男性 ： AniEv31140 ： 舞台上でマスケット銃を持って立つ"
+	},
+	{
+		"offset": 75603,
+		"max_len": 10,
+		"original": "AniEv31140",
+		"translation": "AniEv31140"
+	},
+	{
+		"offset": 75615,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 75632,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 75654,
+		"max_len": 84,
+		"original": " : 一般男性 ： AniEv31140r ： 舞台上でマスケット銃を持って走る",
+		"translation": " : 一般男性 ： AniEv31140r ： 舞台上でマスケット銃を持って走る"
+	},
+	{
+		"offset": 75747,
+		"max_len": 11,
+		"original": "AniEv31140r",
+		"translation": "AniEv31140r"
+	},
+	{
+		"offset": 75760,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 75777,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 75799,
+		"max_len": 83,
+		"original": " : 一般男性 ： AniEv31141 ： 舞台上でマスケット銃を上に掲げる",
+		"translation": " : 一般男性 ： AniEv31141 ： 舞台上でマスケット銃を上に掲げる"
+	},
+	{
+		"offset": 75891,
+		"max_len": 10,
+		"original": "AniEv31141",
+		"translation": "AniEv31141"
+	},
+	{
+		"offset": 75903,
+		"max_len": 16,
+		"original": "AniAttachEqu0236",
+		"translation": "AniAttachEqu0236"
+	},
+	{
+		"offset": 75920,
+		"max_len": 16,
+		"original": "AniDetachEqu0236",
+		"translation": "AniDetachEqu0236"
+	},
+	{
+		"offset": 75942,
+		"max_len": 95,
+		"original": " : リィン ： AniEv40946 ： ザイファを左手で持ちつつ右手を上に突き出す",
+		"translation": " : リィン ： AniEv40946 ： ザイファを左手で持ちつつ右手を上に突き出す"
+	},
+	{
+		"offset": 76046,
+		"max_len": 10,
+		"original": "AniEv40946",
+		"translation": "AniEv40946"
+	},
+	{
+		"offset": 76058,
+		"max_len": 22,
+		"original": "AniAttachPhoneLeftHand",
+		"translation": "AniAttachPhoneLeftHand"
+	},
+	{
+		"offset": 76081,
+		"max_len": 22,
+		"original": "AniDetachPhoneLeftHand",
+		"translation": "AniDetachPhoneLeftHand"
+	},
+	{
+		"offset": 76109,
+		"max_len": 95,
+		"original": " : ヴァン ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る",
+		"translation": " : ヴァン ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る"
+	},
+	{
+		"offset": 76213,
+		"max_len": 10,
+		"original": "AniEv71020",
+		"translation": "AniEv71020"
+	},
+	{
+		"offset": 76224,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 76242,
+		"max_len": 114,
+		"original": " : 一般女性 ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る(chr5311 ユメ)",
+		"translation": " : 一般女性 ： AniEv71020 ： ユメがヴァンの服の袖（または腕）を引っ張る(chr5311 ユメ)"
+	},
+	{
+		"offset": 76365,
+		"max_len": 10,
+		"original": "AniEv71020",
+		"translation": "AniEv71020"
+	},
+	{
+		"offset": 76376,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 76394,
+		"max_len": 71,
+		"original": " : 一般男性 ： AniEv90104 ： パドルを下げて持っている",
+		"translation": " : 一般男性 ： AniEv90104 ： パドルを下げて持っている"
+	},
+	{
+		"offset": 76474,
+		"max_len": 10,
+		"original": "AniEv90104",
+		"translation": "AniEv90104"
+	},
+	{
+		"offset": 76486,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 76503,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 76525,
+		"max_len": 71,
+		"original": " : 一般女性 ： AniEv90104 ： パドルを下げて持っている",
+		"translation": " : 一般女性 ： AniEv90104 ： パドルを下げて持っている"
+	},
+	{
+		"offset": 76605,
+		"max_len": 10,
+		"original": "AniEv90104",
+		"translation": "AniEv90104"
+	},
+	{
+		"offset": 76617,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 76634,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 76656,
+		"max_len": 56,
+		"original": " : 一般男性 ： AniEv90105 ： パドルを上げる",
+		"translation": " : 一般男性 ： AniEv90105 ： パドルを上げる"
+	},
+	{
+		"offset": 76721,
+		"max_len": 10,
+		"original": "AniEv90105",
+		"translation": "AniEv90105"
+	},
+	{
+		"offset": 76732,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 76740,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 76757,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 76779,
+		"max_len": 56,
+		"original": " : 一般女性 ： AniEv90105 ： パドルを上げる",
+		"translation": " : 一般女性 ： AniEv90105 ： パドルを上げる"
+	},
+	{
+		"offset": 76844,
+		"max_len": 10,
+		"original": "AniEv90105",
+		"translation": "AniEv90105"
+	},
+	{
+		"offset": 76855,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 76863,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 76880,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 76902,
+		"max_len": 77,
+		"original": " : 一般男性 ： AniEv90105End ： パドルを上げた状態から戻る",
+		"translation": " : 一般男性 ： AniEv90105End ： パドルを上げた状態から戻る"
+	},
+	{
+		"offset": 76988,
+		"max_len": 13,
+		"original": "AniEv90105End",
+		"translation": "AniEv90105End"
+	},
+	{
+		"offset": 77003,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 77020,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 77042,
+		"max_len": 77,
+		"original": " : 一般女性 ： AniEv90105End ： パドルを上げた状態から戻る",
+		"translation": " : 一般女性 ： AniEv90105End ： パドルを上げた状態から戻る"
+	},
+	{
+		"offset": 77128,
+		"max_len": 13,
+		"original": "AniEv90105End",
+		"translation": "AniEv90105End"
+	},
+	{
+		"offset": 77143,
+		"max_len": 16,
+		"original": "AniAttachEqu0482",
+		"translation": "AniAttachEqu0482"
+	},
+	{
+		"offset": 77160,
+		"max_len": 16,
+		"original": "AniDetachEqu0482",
+		"translation": "AniDetachEqu0482"
+	},
+	{
+		"offset": 77182,
+		"max_len": 83,
+		"original": " : リィン ： AniEv55285 ： アクセルを吹かし身をかがめて急加速",
+		"translation": " : リィン ： AniEv55285 ： アクセルを吹かし身をかがめて急加速"
+	},
+	{
+		"offset": 77274,
+		"max_len": 10,
+		"original": "AniEv55285",
+		"translation": "AniEv55285"
+	},
+	{
+		"offset": 77293,
+		"max_len": 83,
+		"original": " : リィン ： AniEv55285 ： アクセルを吹かし身をかがめて急加速",
+		"translation": " : リィン ： AniEv55285 ： アクセルを吹かし身をかがめて急加速"
+	},
+	{
+		"offset": 77385,
+		"max_len": 10,
+		"original": "AniEv55285",
+		"translation": "AniEv55285"
+	},
+	{
+		"offset": 77407,
+		"max_len": 4,
+		"original": "Next",
+		"translation": "Next"
+	},
+	{
+		"offset": 77412,
+		"max_len": 5,
+		"original": "Again",
+		"translation": "Again"
+	},
+	{
+		"offset": 77418,
+		"max_len": 4,
+		"original": "Back",
+		"translation": "Back"
+	},
+	{
+		"offset": 77423,
+		"max_len": 3,
+		"original": "End",
+		"translation": "End"
+	},
+	{
+		"offset": 77430,
+		"max_len": 4,
+		"original": "Next",
+		"translation": "Next"
+	},
+	{
+		"offset": 77435,
+		"max_len": 5,
+		"original": "Again",
+		"translation": "Again"
+	},
+	{
+		"offset": 77441,
+		"max_len": 4,
+		"original": "Back",
+		"translation": "Back"
+	},
+	{
+		"offset": 77446,
+		"max_len": 3,
+		"original": "End",
+		"translation": "End"
+	},
+	{
+		"offset": 77480,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77491,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77502,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77513,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77542,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77553,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77564,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77575,
+		"max_len": 10,
+		"original": "AniEvOzigi",
+		"translation": "AniEvOzigi"
+	},
+	{
+		"offset": 77612,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77623,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77634,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 77645,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 77656,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77667,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77704,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77715,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77726,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 77737,
+		"max_len": 10,
+		"original": "AniSitWait",
+		"translation": "AniSitWait"
+	},
+	{
+		"offset": 77748,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77759,
+		"max_len": 10,
+		"original": "AniEv71650",
+		"translation": "AniEv71650"
+	},
+	{
+		"offset": 77778,
+		"max_len": 13,
+		"original": "a1039.TKFront",
+		"translation": "a1039.TKFront"
+	},
+	{
+		"offset": 77813,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 77829,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 77845,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 77861,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 77877,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 77893,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 77909,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 77992,
+		"max_len": 33,
+		"original": "Turn towards one another and bow.",
+		"translation": "Turn towards one another and bow."
+	},
+	{
+		"offset": 78026,
+		"max_len": 22,
+		"original": "Dada Sink for April 26",
+		"translation": "Dada Sink for April 26"
+	},
+	{
+		"offset": 78049,
+		"max_len": 20,
+		"original": "Dada Sink for May 08",
+		"translation": "Dada Sink for May 08"
+	},
+	{
+		"offset": 78070,
+		"max_len": 21,
+		"original": "Dada sink for June 03",
+		"translation": "Dada sink for June 03"
+	},
+	{
+		"offset": 78092,
+		"max_len": 21,
+		"original": "Dada Sink for June 10",
+		"translation": "Dada Sink for June 10"
+	},
+	{
+		"offset": 78114,
+		"max_len": 29,
+		"original": "Dada Sink for August 19, 2008",
+		"translation": "Dada Sink for August 19, 2008"
+	},
+	{
+		"offset": 78144,
+		"max_len": 22,
+		"original": "stroke a person's head",
+		"translation": "stroke a person's head"
+	},
+	{
+		"offset": 78167,
+		"max_len": 14,
+		"original": "<#E_0#B_0#M_0>",
+		"translation": "<#E_0#B_0#M_0>"
+	},
+	{
+		"offset": 78439,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 78455,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 78477,
+		"max_len": 11,
+		"original": "lastMenuSel",
+		"translation": "lastMenuSel"
+	},
+	{
+		"offset": 78489,
+		"max_len": 8,
+		"original": "oldAsset",
+		"translation": "oldAsset"
+	},
+	{
+		"offset": 78498,
+		"max_len": 11,
+		"original": "lastDadaChr",
+		"translation": "lastDadaChr"
+	}
+]

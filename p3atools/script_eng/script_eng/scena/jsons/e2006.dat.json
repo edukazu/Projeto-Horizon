@@ -1,0 +1,422 @@
+[
+	{
+		"offset": 3516,
+		"max_len": 4,
+		"original": "n2",
+		"translation": "n2"
+	},
+	{
+		"offset": 7582,
+		"max_len": 3,
+		"original": "\"**",
+		"translation": "\"**"
+	},
+	{
+		"offset": 10765,
+		"max_len": 28,
+		"original": "\rタイトルマップです",
+		"translation": "\rタイトルマップです"
+	},
+	{
+		"offset": 10801,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 10884,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 10895,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 10913,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 10924,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 10935,
+		"max_len": 13,
+		"original": "AniEvRyoteMae",
+		"translation": "AniEvRyoteMae"
+	},
+	{
+		"offset": 10949,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 10967,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 10978,
+		"max_len": 10,
+		"original": "Ride_Point",
+		"translation": "Ride_Point"
+	},
+	{
+		"offset": 10989,
+		"max_len": 10,
+		"original": "Ride_Point",
+		"translation": "Ride_Point"
+	},
+	{
+		"offset": 11000,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11010,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11020,
+		"max_len": 8,
+		"original": "#E_0#M_A",
+		"translation": "#E_0#M_A"
+	},
+	{
+		"offset": 11029,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 11051,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 11069,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 11080,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 11098,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 11110,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 11115,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 11126,
+		"max_len": 13,
+		"original": "AniEvRyoteMae",
+		"translation": "AniEvRyoteMae"
+	},
+	{
+		"offset": 11140,
+		"max_len": 25,
+		"original": "#E[#20s[autoE0]]#M_0#B[3]",
+		"translation": "#E[#20s[autoE0]]#M_0#B[3]"
+	},
+	{
+		"offset": 11166,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11176,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11187,
+		"max_len": 9,
+		"original": "#E[3]#M_0",
+		"translation": "#E[3]#M_0"
+	},
+	{
+		"offset": 11197,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 11202,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 11211,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 11220,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 11225,
+		"max_len": 11,
+		"original": "OnTitleLoad",
+		"translation": "OnTitleLoad"
+	},
+	{
+		"offset": 11237,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 11244,
+		"max_len": 10,
+		"original": "TitleEvent",
+		"translation": "TitleEvent"
+	},
+	{
+		"offset": 11789,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 11800,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 11818,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 11829,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 11840,
+		"max_len": 13,
+		"original": "AniEvRyoteMae",
+		"translation": "AniEvRyoteMae"
+	},
+	{
+		"offset": 11854,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 11872,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 11883,
+		"max_len": 10,
+		"original": "Ride_Point",
+		"translation": "Ride_Point"
+	},
+	{
+		"offset": 11894,
+		"max_len": 10,
+		"original": "Ride_Point",
+		"translation": "Ride_Point"
+	},
+	{
+		"offset": 11905,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11915,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 11925,
+		"max_len": 8,
+		"original": "#E_0#M_A",
+		"translation": "#E_0#M_A"
+	},
+	{
+		"offset": 11934,
+		"max_len": 21,
+		"original": "AniAttachWeaponDisarm",
+		"translation": "AniAttachWeaponDisarm"
+	},
+	{
+		"offset": 11956,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 11974,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 11985,
+		"max_len": 17,
+		"original": "AniEvRideBikeWait",
+		"translation": "AniEvRideBikeWait"
+	},
+	{
+		"offset": 12003,
+		"max_len": 10,
+		"original": "AniEv82245",
+		"translation": "AniEv82245"
+	},
+	{
+		"offset": 12033,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 12038,
+		"max_len": 10,
+		"original": "AniEvWait2",
+		"translation": "AniEvWait2"
+	},
+	{
+		"offset": 12049,
+		"max_len": 13,
+		"original": "AniEvRyoteMae",
+		"translation": "AniEvRyoteMae"
+	},
+	{
+		"offset": 12063,
+		"max_len": 25,
+		"original": "#E[#20s[autoE0]]#M_0#B[3]",
+		"translation": "#E[#20s[autoE0]]#M_0#B[3]"
+	},
+	{
+		"offset": 12089,
+		"max_len": 9,
+		"original": "#E[1]#M_0",
+		"translation": "#E[1]#M_0"
+	},
+	{
+		"offset": 12099,
+		"max_len": 10,
+		"original": "AniEvArmed",
+		"translation": "AniEvArmed"
+	},
+	{
+		"offset": 12110,
+		"max_len": 9,
+		"original": "#E[3]#M_0",
+		"translation": "#E[3]#M_0"
+	},
+	{
+		"offset": 12120,
+		"max_len": 4,
+		"original": "Head",
+		"translation": "Head"
+	},
+	{
+		"offset": 12125,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 12134,
+		"max_len": 8,
+		"original": "#E_0#M_0",
+		"translation": "#E_0#M_0"
+	},
+	{
+		"offset": 12143,
+		"max_len": 7,
+		"original": "lastChr",
+		"translation": "lastChr"
+	},
+	{
+		"offset": 12151,
+		"max_len": 11,
+		"original": "lastMenuSel",
+		"translation": "lastMenuSel"
+	},
+	{
+		"offset": 12163,
+		"max_len": 6,
+		"original": "chrNum",
+		"translation": "chrNum"
+	},
+	{
+		"offset": 12170,
+		"max_len": 4,
+		"original": "chrX",
+		"translation": "chrX"
+	},
+	{
+		"offset": 12175,
+		"max_len": 4,
+		"original": "chrY",
+		"translation": "chrY"
+	},
+	{
+		"offset": 12180,
+		"max_len": 4,
+		"original": "chrZ",
+		"translation": "chrZ"
+	},
+	{
+		"offset": 12185,
+		"max_len": 9,
+		"original": "standardX",
+		"translation": "standardX"
+	},
+	{
+		"offset": 12195,
+		"max_len": 9,
+		"original": "standardZ",
+		"translation": "standardZ"
+	}
+]

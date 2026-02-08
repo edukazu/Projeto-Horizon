@@ -1,0 +1,278 @@
+[
+	{
+		"offset": 80,
+		"max_len": 6,
+		"original": ">b\t~N.",
+		"translation": ">b\t~N."
+	},
+	{
+		"offset": 9221,
+		"max_len": 3,
+		"original": "\"D,",
+		"translation": "\"D,"
+	},
+	{
+		"offset": 11227,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 11246,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 11266,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 11276,
+		"max_len": 31,
+		"original": "オープニング部屋8です",
+		"translation": "オープニング部屋8です"
+	},
+	{
+		"offset": 11317,
+		"max_len": 14,
+		"original": "a1209.TK_Front",
+		"translation": "a1209.TK_Front"
+	},
+	{
+		"offset": 11339,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 11351,
+		"max_len": 33,
+		"original": "Reprodução do corte de abertura",
+		"translation": "Reprodução do corte de abertura"
+	},
+	{
+		"offset": 11386,
+		"max_len": 53,
+		"original": "Corte 8, \"Dança das Sacerdotisas das Chamas da Feri\"",
+		"translation": "Corte 8, \"Dança das Sacerdotisas das Chamas da Feri\""
+	},
+	{
+		"offset": 11441,
+		"max_len": 42,
+		"original": "カット08_フェリの焔の巫女の舞",
+		"translation": "カット08_フェリの焔の巫女の舞"
+	},
+	{
+		"offset": 11497,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_01",
+		"translation": "AniEv_op_00_08_01"
+	},
+	{
+		"offset": 11515,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_02",
+		"translation": "AniEv_op_00_08_02"
+	},
+	{
+		"offset": 11613,
+		"max_len": 21,
+		"original": "event/evmy00_01_00_00",
+		"translation": "event/evmy00_01_00_00"
+	},
+	{
+		"offset": 11635,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 11706,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 11717,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 11730,
+		"max_len": 33,
+		"original": "01_フェリの焔の巫女の舞",
+		"translation": "01_フェリの焔の巫女の舞"
+	},
+	{
+		"offset": 11779,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_01",
+		"translation": "AniEv_op_00_08_01"
+	},
+	{
+		"offset": 11797,
+		"max_len": 18,
+		"original": "02_フェリの瞳",
+		"translation": "02_フェリの瞳"
+	},
+	{
+		"offset": 11831,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_02",
+		"translation": "AniEv_op_00_08_02"
+	},
+	{
+		"offset": 11849,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 11854,
+		"max_len": 16,
+		"original": "PlayTestOp_00_08",
+		"translation": "PlayTestOp_00_08"
+	},
+	{
+		"offset": 11871,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 11898,
+		"max_len": 8,
+		"original": "TK_Front",
+		"translation": "TK_Front"
+	},
+	{
+		"offset": 11907,
+		"max_len": 14,
+		"original": "TestMayaSelect",
+		"translation": "TestMayaSelect"
+	},
+	{
+		"offset": 12703,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_01",
+		"translation": "AniEv_op_00_08_01"
+	},
+	{
+		"offset": 12721,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_02",
+		"translation": "AniEv_op_00_08_02"
+	},
+	{
+		"offset": 12819,
+		"max_len": 21,
+		"original": "event/evmy00_01_00_00",
+		"translation": "event/evmy00_01_00_00"
+	},
+	{
+		"offset": 12841,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 12912,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 12923,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 12950,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_01",
+		"translation": "AniEv_op_00_08_01"
+	},
+	{
+		"offset": 12983,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_02",
+		"translation": "AniEv_op_00_08_02"
+	},
+	{
+		"offset": 13014,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_01",
+		"translation": "AniEv_op_00_08_01"
+	},
+	{
+		"offset": 13032,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_02",
+		"translation": "AniEv_op_00_08_02"
+	},
+	{
+		"offset": 13130,
+		"max_len": 21,
+		"original": "event/evmy00_01_00_00",
+		"translation": "event/evmy00_01_00_00"
+	},
+	{
+		"offset": 13152,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 13223,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 13234,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 13261,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_01",
+		"translation": "AniEv_op_00_08_01"
+	},
+	{
+		"offset": 13294,
+		"max_len": 17,
+		"original": "AniEv_op_00_08_02",
+		"translation": "AniEv_op_00_08_02"
+	},
+	{
+		"offset": 13320,
+		"max_len": 14,
+		"original": "a1209.TK_Front",
+		"translation": "a1209.TK_Front"
+	},
+	{
+		"offset": 13410,
+		"max_len": 20,
+		"original": "Opening cut playback",
+		"translation": "Opening cut playback"
+	},
+	{
+		"offset": 13431,
+		"max_len": 42,
+		"original": "Cut 8, \"Dance of Feri's Flame Priestesses\"",
+		"translation": "Cut 8, \"Dance of Feri's Flame Priestesses\""
+	},
+	{
+		"offset": 13474,
+		"max_len": 42,
+		"original": "Cut 8, \"Dance of Feri's Flame Priestesses\"",
+		"translation": "Cut 8, \"Dance of Feri's Flame Priestesses\""
+	}
+]

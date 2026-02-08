@@ -1,0 +1,254 @@
+[
+	{
+		"offset": 1072,
+		"max_len": 6,
+		"original": "k̡{,q",
+		"translation": "k̡{,q"
+	},
+	{
+		"offset": 8356,
+		"max_len": 4,
+		"original": "33ӏ",
+		"translation": "33ӏ"
+	},
+	{
+		"offset": 13732,
+		"max_len": 4,
+		"original": "loʰ",
+		"translation": "loʰ"
+	},
+	{
+		"offset": 14284,
+		"max_len": 4,
+		"original": "=\nǏ",
+		"translation": "=\nǏ"
+	},
+	{
+		"offset": 17750,
+		"max_len": 4,
+		"original": "\r%rE",
+		"translation": "\r%rE"
+	},
+	{
+		"offset": 17767,
+		"max_len": 4,
+		"original": "@\"qh",
+		"translation": "@\"qh"
+	},
+	{
+		"offset": 19041,
+		"max_len": 4,
+		"original": "\r%qJ",
+		"translation": "\r%qJ"
+	},
+	{
+		"offset": 24929,
+		"max_len": 3,
+		"original": "%va",
+		"translation": "%va"
+	},
+	{
+		"offset": 26156,
+		"max_len": 3,
+		"original": "%;f",
+		"translation": "%;f"
+	},
+	{
+		"offset": 26736,
+		"max_len": 7,
+		"original": "\rsystem",
+		"translation": "\rsystem"
+	},
+	{
+		"offset": 26744,
+		"max_len": 19,
+		"original": "OnGeneralEventBegin",
+		"translation": "OnGeneralEventBegin"
+	},
+	{
+		"offset": 26771,
+		"max_len": 17,
+		"original": "OnGeneralEventEnd",
+		"translation": "OnGeneralEventEnd"
+	},
+	{
+		"offset": 26796,
+		"max_len": 12,
+		"original": "OnEventBegin",
+		"translation": "OnEventBegin"
+	},
+	{
+		"offset": 26816,
+		"max_len": 15,
+		"original": "OnEventFinalize",
+		"translation": "OnEventFinalize"
+	},
+	{
+		"offset": 26839,
+		"max_len": 11,
+		"original": "OnEventNext",
+		"translation": "OnEventNext"
+	},
+	{
+		"offset": 26858,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 26870,
+		"max_len": 9,
+		"original": "LP_stage4",
+		"translation": "LP_stage4"
+	},
+	{
+		"offset": 26880,
+		"max_len": 13,
+		"original": "LP_propeller1",
+		"translation": "LP_propeller1"
+	},
+	{
+		"offset": 28300,
+		"max_len": 13,
+		"original": "SW_propeller1",
+		"translation": "SW_propeller1"
+	},
+	{
+		"offset": 28336,
+		"max_len": 14,
+		"original": "COL_propeller1",
+		"translation": "COL_propeller1"
+	},
+	{
+		"offset": 28355,
+		"max_len": 13,
+		"original": "SW_propeller1",
+		"translation": "SW_propeller1"
+	},
+	{
+		"offset": 28377,
+		"max_len": 14,
+		"original": "PlayEnvSeEvent",
+		"translation": "PlayEnvSeEvent"
+	},
+	{
+		"offset": 28404,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	},
+	{
+		"offset": 28419,
+		"max_len": 11,
+		"original": "OnEventEnd1",
+		"translation": "OnEventEnd1"
+	},
+	{
+		"offset": 28438,
+		"max_len": 23,
+		"original": "OnEventEndMiniGameStart",
+		"translation": "OnEventEndMiniGameStart"
+	},
+	{
+		"offset": 28664,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 28669,
+		"max_len": 13,
+		"original": "LP_propeller1",
+		"translation": "LP_propeller1"
+	},
+	{
+		"offset": 28683,
+		"max_len": 9,
+		"original": "LP_stage4",
+		"translation": "LP_stage4"
+	},
+	{
+		"offset": 28693,
+		"max_len": 18,
+		"original": "MG_FioSneakingGoal",
+		"translation": "MG_FioSneakingGoal"
+	},
+	{
+		"offset": 28712,
+		"max_len": 18,
+		"original": "MG_FioSneakingMiss",
+		"translation": "MG_FioSneakingMiss"
+	},
+	{
+		"offset": 28731,
+		"max_len": 27,
+		"original": "MG_FioSneakingOnTreasureGet",
+		"translation": "MG_FioSneakingOnTreasureGet"
+	},
+	{
+		"offset": 28759,
+		"max_len": 14,
+		"original": "OBJECT_setting",
+		"translation": "OBJECT_setting"
+	},
+	{
+		"offset": 28774,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 29786,
+		"max_len": 13,
+		"original": "SW_propeller1",
+		"translation": "SW_propeller1"
+	},
+	{
+		"offset": 29828,
+		"max_len": 14,
+		"original": "COL_propeller1",
+		"translation": "COL_propeller1"
+	},
+	{
+		"offset": 29843,
+		"max_len": 13,
+		"original": "SW_propeller1",
+		"translation": "SW_propeller1"
+	},
+	{
+		"offset": 30048,
+		"max_len": 9,
+		"original": "LP_stage4",
+		"translation": "LP_stage4"
+	},
+	{
+		"offset": 30058,
+		"max_len": 13,
+		"original": "LP_propeller1",
+		"translation": "LP_propeller1"
+	},
+	{
+		"offset": 31285,
+		"max_len": 9,
+		"original": "LP_stage4",
+		"translation": "LP_stage4"
+	},
+	{
+		"offset": 31295,
+		"max_len": 13,
+		"original": "LP_propeller1",
+		"translation": "LP_propeller1"
+	},
+	{
+		"offset": 32541,
+		"max_len": 20,
+		"original": "sound.PlayEnvSeEvent",
+		"translation": "sound.PlayEnvSeEvent"
+	},
+	{
+		"offset": 32574,
+		"max_len": 7,
+		"original": "AniWait",
+		"translation": "AniWait"
+	}
+]

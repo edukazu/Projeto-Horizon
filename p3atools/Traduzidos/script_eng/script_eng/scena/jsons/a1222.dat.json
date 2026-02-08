@@ -1,0 +1,446 @@
+[
+	{
+		"offset": 464,
+		"max_len": 6,
+		"original": "DTfl.7",
+		"translation": "DTfl.7"
+	},
+	{
+		"offset": 1296,
+		"max_len": 6,
+		"original": "\\]R} 9",
+		"translation": "\\]R} 9"
+	},
+	{
+		"offset": 9942,
+		"max_len": 3,
+		"original": "\"P3",
+		"translation": "\"P3"
+	},
+	{
+		"offset": 9962,
+		"max_len": 3,
+		"original": "\"d3",
+		"translation": "\"d3"
+	},
+	{
+		"offset": 13124,
+		"max_len": 11,
+		"original": "OnTalkBegin",
+		"translation": "OnTalkBegin"
+	},
+	{
+		"offset": 13143,
+		"max_len": 12,
+		"original": "OnTalkEndCam",
+		"translation": "OnTalkEndCam"
+	},
+	{
+		"offset": 13163,
+		"max_len": 9,
+		"original": "OnTalkEnd",
+		"translation": "OnTalkEnd"
+	},
+	{
+		"offset": 13173,
+		"max_len": 32,
+		"original": "オープニング部屋21です",
+		"translation": "オープニング部屋21です"
+	},
+	{
+		"offset": 13215,
+		"max_len": 14,
+		"original": "a1222.TK_Front",
+		"translation": "a1222.TK_Front"
+	},
+	{
+		"offset": 13237,
+		"max_len": 11,
+		"original": "OnMapReinit",
+		"translation": "OnMapReinit"
+	},
+	{
+		"offset": 13249,
+		"max_len": 33,
+		"original": "Reprodução do corte de abertura",
+		"translation": "Reprodução do corte de abertura"
+	},
+	{
+		"offset": 13284,
+		"max_len": 40,
+		"original": "Corte 24, \"Swin e Nadia vs. Gardenmaster",
+		"translation": "Corte 24, \"Swin e Nadia vs. Gardenmaster"
+	},
+	{
+		"offset": 13326,
+		"max_len": 42,
+		"original": "カット24_スウィンとナーディア",
+		"translation": "カット24_スウィンとナーディア"
+	},
+	{
+		"offset": 13400,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 13418,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 13436,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 13494,
+		"max_len": 21,
+		"original": "event/evmy00_01_00_00",
+		"translation": "event/evmy00_01_00_00"
+	},
+	{
+		"offset": 13516,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 13532,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 13548,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 13564,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 13635,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 13706,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 13777,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 13788,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 13800,
+		"max_len": 11,
+		"original": "Game_Point2",
+		"translation": "Game_Point2"
+	},
+	{
+		"offset": 13812,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 13827,
+		"max_len": 59,
+		"original": "01_スウィンとナーディアvsガーデンマスター",
+		"translation": "01_スウィンとナーディアvsガーデンマスター"
+	},
+	{
+		"offset": 13902,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 13920,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 13938,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 13956,
+		"max_len": 4,
+		"original": "Init",
+		"translation": "Init"
+	},
+	{
+		"offset": 13961,
+		"max_len": 16,
+		"original": "PlayTestOp_00_24",
+		"translation": "PlayTestOp_00_24"
+	},
+	{
+		"offset": 13978,
+		"max_len": 6,
+		"original": "Reinit",
+		"translation": "Reinit"
+	},
+	{
+		"offset": 14005,
+		"max_len": 8,
+		"original": "TK_Front",
+		"translation": "TK_Front"
+	},
+	{
+		"offset": 14014,
+		"max_len": 14,
+		"original": "TestMayaSelect",
+		"translation": "TestMayaSelect"
+	},
+	{
+		"offset": 14828,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 14846,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 14864,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 14922,
+		"max_len": 21,
+		"original": "event/evmy00_01_00_00",
+		"translation": "event/evmy00_01_00_00"
+	},
+	{
+		"offset": 14944,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 14960,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 14976,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 14992,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 15063,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 15134,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 15205,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 15216,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 15228,
+		"max_len": 11,
+		"original": "Game_Point2",
+		"translation": "Game_Point2"
+	},
+	{
+		"offset": 15240,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 15267,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15285,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15303,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15352,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15370,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15388,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15446,
+		"max_len": 21,
+		"original": "event/evmy00_01_00_00",
+		"translation": "event/evmy00_01_00_00"
+	},
+	{
+		"offset": 15468,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 15484,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 15500,
+		"max_len": 15,
+		"original": "AniAttachWeapon",
+		"translation": "AniAttachWeapon"
+	},
+	{
+		"offset": 15516,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 15587,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 15658,
+		"max_len": 70,
+		"original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+		"translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]"
+	},
+	{
+		"offset": 15729,
+		"max_len": 10,
+		"original": "gameCamera",
+		"translation": "gameCamera"
+	},
+	{
+		"offset": 15740,
+		"max_len": 11,
+		"original": "Game_Point1",
+		"translation": "Game_Point1"
+	},
+	{
+		"offset": 15752,
+		"max_len": 11,
+		"original": "Game_Point2",
+		"translation": "Game_Point2"
+	},
+	{
+		"offset": 15764,
+		"max_len": 11,
+		"original": "Game_Point0",
+		"translation": "Game_Point0"
+	},
+	{
+		"offset": 15791,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15809,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15827,
+		"max_len": 17,
+		"original": "AniEv_op_00_24_01",
+		"translation": "AniEv_op_00_24_01"
+	},
+	{
+		"offset": 15853,
+		"max_len": 14,
+		"original": "a1222.TK_Front",
+		"translation": "a1222.TK_Front"
+	},
+	{
+		"offset": 15943,
+		"max_len": 20,
+		"original": "Opening cut playback",
+		"translation": "Opening cut playback"
+	},
+	{
+		"offset": 15964,
+		"max_len": 41,
+		"original": "Cut 24, \"Swin and Nardia vs. Gardenmaster",
+		"translation": "Cut 24, \"Swin and Nardia vs. Gardenmaster"
+	},
+	{
+		"offset": 16006,
+		"max_len": 41,
+		"original": "Cut 24, \"Swin and Nardia vs. Gardenmaster",
+		"translation": "Cut 24, \"Swin and Nardia vs. Gardenmaster"
+	}
+]
