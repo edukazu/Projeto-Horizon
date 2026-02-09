@@ -194,3 +194,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.mode == "extract": extract(args.file)
     else: insert(args.file)
+    # python t_archive_hex_manager_v2.py extract nome_do_arquivo.tbl
+    # python t_archive_hex_manager_v2.py insert nome_do_arquivo.json
+    # O arquivo .heap é opcional para o insert, mas recomendado para preservar ponteiros originais quando possível.

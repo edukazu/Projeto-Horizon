@@ -1731,8 +1731,30 @@ def OP_24(instr, stream):
 
     instr.name = "RUNCMD"
     
-    instr.operands.append(operand(nb_args, False)) 
-    instr.operands.append(operand(commands_dict[(structID,command_op_code)], False)) #The user needs the number of arguments since it's not really apparent for the moment
+    instr.operands.append(operand(nb_args, False))
+ 
+    # KURO FIX: Check if key exists
+ 
+    if (structID, command_op_code) not in commands_dict:
+ 
+        # print(f"Skipping unknown command {structID}, {command_op_code}")
+ 
+        # Cria uma função dummy vazia
+ 
+        dummy_name = f"Cmd_Auto_Fix_{structID}_{command_op_code}"
+ 
+        commands_dict[(structID, command_op_code)] = dummy_name
+ 
+        def dummy_func(self, stream): pass
+ 
+        globals()[dummy_name] = dummy_func
+
+ 
+    # Original Call
+ 
+    instr.operands.append(operand(commands_dict[(structID,command_op_code)], False))
+ 
+     #The user needs the number of arguments since it's not really apparent for the moment
 
 def OP_25(instr, stream): #Not sure if it's a jump here, but it's pointing to some instruction, and we need to record that to update later
     global location_counter
@@ -1828,7 +1850,7 @@ class instruction(object):
             value = self.operands[operand_id].value
             if (type(value) == str):
                
-                result = result + "\"" + value + "\""
+                result = result + repr(value)
             else:
                 if self.operands[operand_id].MSB_encoded == True:
                     result = result + get_actual_value_str(stream, value)
@@ -1839,7 +1861,7 @@ class instruction(object):
             value = self.operands[len(self.operands)-1].value
             if (type(value) == str):
                 
-                result = result + "\"" + value + "\""
+                result = result + repr(value)
             else:
                 if self.operands[len(self.operands)-1].MSB_encoded == True:
                     result = result + get_actual_value_str(stream, value)
@@ -1851,3 +1873,21 @@ class instruction(object):
 
 
 
+
+
+def Cmd_system_00(self, stream):
+    self.name = "OP_00_TEXT"
+    # KURO FIX: Consumes 4 bytes (String ID)
+    self.operands.append(operand(stream, "int", 4))
+
+
+def Cmd_system_04(self, stream):
+    self.name = "OP_04_TEXT"
+    # KURO FIX: Consumes 4 bytes (String ID)
+    self.operands.append(operand(stream, "int", 4))
+
+
+def Cmd_system_40(self, stream):
+    self.name = "OP_40_DIALOGUE"
+    # KURO FIX: Consumes 4 bytes (String ID)
+    self.operands.append(operand(stream, "int", 4))
