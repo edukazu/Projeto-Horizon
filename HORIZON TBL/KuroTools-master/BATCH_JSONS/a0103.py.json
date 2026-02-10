@@ -1,0 +1,707 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0103.TK_Front2",
+    "translation": "a0103.TK_Front2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0103.TK_Front",
+    "translation": "a0103.TK_Front",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lip Synchronization Test",
+    "translation": "Lip Synchronization Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Motion test (no weapon)",
+    "translation": "Motion test (no weapon)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Motion test (with weapon)",
+    "translation": "Motion test (with weapon)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Attach local axis for testing",
+    "translation": "Attach local axis for testing",
+    "quote_type": "'"
+  },
+  {
+    "original": "Skin Check Motion",
+    "translation": "Skin Check Motion",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movement OFF in motion test",
+    "translation": "Movement OFF in motion test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Move ON in motion test",
+    "translation": "Move ON in motion test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Sincronia Labial",
+    "translation": "Teste de Sincronia Labial",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento (sem arma)",
+    "translation": "Teste de movimento (sem arma)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento (com arma)",
+    "translation": "Teste de movimento (com arma)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anexar eixo local para teste",
+    "translation": "Anexar eixo local para teste",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento de Checagem de Pele",
+    "translation": "Movimento de Checagem de Pele",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento DESLIGADO no teste de movimento",
+    "translation": "Movimento DESLIGADO no teste de movimento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento LIGADO no teste de movimento",
+    "translation": "Movimento LIGADO no teste de movimento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby 1",
+    "translation": "Standby 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby 2",
+    "translation": "Standby 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right",
+    "translation": "Turn right",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left",
+    "translation": "Turn left",
+    "quote_type": "'"
+  },
+  {
+    "original": "Damage (unarmed)",
+    "translation": "Damage (unarmed)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sitting in a chair",
+    "translation": "Sitting in a chair",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sitting in a chair (with desk)",
+    "translation": "Sitting in a chair (with desk)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right 35 degrees",
+    "translation": "Turn right 35 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left 35 degrees",
+    "translation": "Turn left 35 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right 140 degrees",
+    "translation": "Turn right 140 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left 140 degrees",
+    "translation": "Turn left 140 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Camera: Leaning",
+    "translation": "Camera: Leaning",
+    "quote_type": "'"
+  },
+  {
+    "original": "Camera: Normal",
+    "translation": "Camera: Normal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita",
+    "translation": "Virar à direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda",
+    "translation": "Virar à esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dano (desarmado)",
+    "translation": "Dano (desarmado)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sentando numa cadeira",
+    "translation": "Sentando numa cadeira",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sentando numa cadeira (com mesa)",
+    "translation": "Sentando numa cadeira (com mesa)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita 35 graus",
+    "translation": "Virar à direita 35 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda 35 graus",
+    "translation": "Virar à esquerda 35 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita 140 graus",
+    "translation": "Virar à direita 140 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda 140 graus",
+    "translation": "Virar à esquerda 140 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Câmera: Inclinando",
+    "translation": "Câmera: Inclinando",
+    "quote_type": "'"
+  },
+  {
+    "original": "Câmera: Normal",
+    "translation": "Câmera: Normal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Take out weapon",
+    "translation": "Take out weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat standby",
+    "translation": "Combat standby",
+    "quote_type": "'"
+  },
+  {
+    "original": "Store weapon",
+    "translation": "Store weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Store weapon (fast)",
+    "translation": "Store weapon (fast)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Action while waiting for battle",
+    "translation": "Action while waiting for battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carrying weapon",
+    "translation": "Carrying weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Retreat with weapon",
+    "translation": "Retreat with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Walk left with weapon",
+    "translation": "Walk left with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Walk right with weapon",
+    "translation": "Walk right with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 1",
+    "translation": "Field attack 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 2",
+    "translation": "Field attack 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 3",
+    "translation": "Field attack 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack charge",
+    "translation": "Field attack charge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack jump",
+    "translation": "Field attack jump",
+    "quote_type": "'"
+  },
+  {
+    "original": "Step back",
+    "translation": "Step back",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inability to fight",
+    "translation": "Inability to fight",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dying medium damage",
+    "translation": "Dying medium damage",
+    "quote_type": "'"
+  },
+  {
+    "original": "Being blown away",
+    "translation": "Being blown away",
+    "quote_type": "'"
+  },
+  {
+    "original": "Forward roll dodge",
+    "translation": "Forward roll dodge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Backflip dodge",
+    "translation": "Backflip dodge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Damage during casting",
+    "translation": "Damage during casting",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arts activation",
+    "translation": "Arts activation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Use item",
+    "translation": "Use item",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right with weapon",
+    "translation": "Turn right with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left with weapon",
+    "translation": "Turn left with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Run with weapon",
+    "translation": "Run with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dash with weapon",
+    "translation": "Dash with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stop running with weapon",
+    "translation": "Stop running with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Attack with weapon",
+    "translation": "Attack with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sacar arma",
+    "translation": "Sacar arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby de combate",
+    "translation": "Standby de combate",
+    "quote_type": "'"
+  },
+  {
+    "original": "Guardar arma",
+    "translation": "Guardar arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Guardar arma (rápido)",
+    "translation": "Guardar arma (rápido)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ação enquanto espera batalha",
+    "translation": "Ação enquanto espera batalha",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carregando arma",
+    "translation": "Carregando arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Recuar com arma",
+    "translation": "Recuar com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Andar pra esquerda com arma",
+    "translation": "Andar pra esquerda com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Andar pra direita com arma",
+    "translation": "Andar pra direita com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 1",
+    "translation": "Ataque de campo 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 2",
+    "translation": "Ataque de campo 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 3",
+    "translation": "Ataque de campo 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carga de ataque de campo",
+    "translation": "Carga de ataque de campo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pulo de ataque de campo",
+    "translation": "Pulo de ataque de campo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo pra trás",
+    "translation": "Passo pra trás",
+    "quote_type": "'"
+  },
+  {
+    "original": "Incapacidade de lutar",
+    "translation": "Incapacidade de lutar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Morrendo dano médio",
+    "translation": "Morrendo dano médio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sendo arremessado",
+    "translation": "Sendo arremessado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esquiva com rolamento pra frente",
+    "translation": "Esquiva com rolamento pra frente",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esquiva com mortal pra trás",
+    "translation": "Esquiva com mortal pra trás",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dano durante conjuração",
+    "translation": "Dano durante conjuração",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ativação de Arts",
+    "translation": "Ativação de Arts",
+    "quote_type": "'"
+  },
+  {
+    "original": "Usar item",
+    "translation": "Usar item",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita com arma",
+    "translation": "Virar à direita com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda com arma",
+    "translation": "Virar à esquerda com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Correr com arma",
+    "translation": "Correr com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Disparada com arma",
+    "translation": "Disparada com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parar de correr com arma",
+    "translation": "Parar de correr com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque com arma",
+    "translation": "Ataque com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whole Body Confirmation",
+    "translation": "Whole Body Confirmation",
+    "quote_type": "'"
+  },
+  {
+    "original": "left shoulder rotation",
+    "translation": "left shoulder rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Neck → arms → waist → legs",
+    "translation": "Neck → arms → waist → legs",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confirmação de Corpo Inteiro",
+    "translation": "Confirmação de Corpo Inteiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "rotação do ombro esquerdo",
+    "translation": "rotação do ombro esquerdo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pescoço → braços → cintura → pernas",
+    "translation": "Pescoço → braços → cintura → pernas",
+    "quote_type": "'"
+  },
+  {
+    "original": "standard expression",
+    "translation": "standard expression",
+    "quote_type": "'"
+  },
+  {
+    "original": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+    "translation": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+    "quote_type": "'"
+  },
+  {
+    "original": "wry smile",
+    "translation": "wry smile",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0><K>",
+    "translation": "<#E_0#M_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0><KR>",
+    "translation": "<#E_0#M_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2><K>",
+    "translation": "<#E_2#M_2><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2><KR>",
+    "translation": "<#E_2#M_2><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_4><K>",
+    "translation": "<#E[5]#M_4><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_4><KR>",
+    "translation": "<#E[5]#M_4><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6><K>",
+    "translation": "<#E_6#M_6><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6><KR>",
+    "translation": "<#E_6#M_6><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_8><K>",
+    "translation": "<#E_E#M_8><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_8><KR>",
+    "translation": "<#E_E#M_8><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_A><K>",
+    "translation": "<#E_4#M_A><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_A><KR>",
+    "translation": "<#E_4#M_A><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[G]#M_C><K>",
+    "translation": "<#E[G]#M_C><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[G]#M_C><KR>",
+    "translation": "<#E[G]#M_C><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[I]#M_E><K>",
+    "translation": "<#E[I]#M_E><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[I]#M_E><KR>",
+    "translation": "<#E[I]#M_E><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_G><K>",
+    "translation": "<#E[9]#M_G><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_G><KR>",
+    "translation": "<#E[9]#M_G><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "expressão padrão",
+    "translation": "expressão padrão",
+    "quote_type": "'"
+  },
+  {
+    "original": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)",
+    "translation": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)",
+    "quote_type": "'"
+  },
+  {
+    "original": "sorriso irônico",
+    "translation": "sorriso irônico",
+    "quote_type": "'"
+  },
+  {
+    "original": "where you eat where you sleep where you live bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush",
+    "translation": "where you eat where you sleep where you live bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush",
+    "quote_type": "'"
+  },
+  {
+    "original": "Schuringan's Gourindai, Gourindai's Pompocopy of Gourindai.",
+    "translation": "Schuringan's Gourindai, Gourindai's Pompocopy of Gourindai.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Pompoconer's Chokusuke of Chokusuke Life",
+    "translation": "Pompoconer's Chokusuke of Chokusuke Life",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ceccheccoli Cecchecorissa Lisa Samangan",
+    "translation": "Ceccheccoli Cecchecorissa Lisa Samangan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sansa manganese Houman chech",
+    "translation": "Sansa manganese Houman chech",
+    "quote_type": "'"
+  },
+  {
+    "original": "Patchon Bo Mooi Noi Noi Chakareta Patong Pangkoraketong",
+    "translation": "Patchon Bo Mooi Noi Noi Chakareta Patong Pangkoraketong",
+    "quote_type": "'"
+  },
+  {
+    "original": "nora lattu ture ley loton pola pola peton puro lattu tan tan",
+    "translation": "nora lattu ture ley loton pola pola peton puro lattu tan tan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Phap lak Moi Noi Noi Chakareta Patton Pangkoraket Thong",
+    "translation": "Phap lak Moi Noi Noi Chakareta Patton Pangkoraket Thong",
+    "quote_type": "'"
+  },
+  {
+    "original": "Auracco porchettino popolattanso.",
+    "translation": "Auracco porchettino popolattanso.",
+    "quote_type": "'"
+  }
+]

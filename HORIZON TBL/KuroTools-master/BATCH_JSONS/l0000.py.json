@@ -1,0 +1,732 @@
+[
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndMapChange",
+    "translation": "system.OnEventEndMapChange",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.MoveCar_2_2_Lane",
+    "translation": "system.MoveCar_2_2_Lane",
+    "quote_type": "'"
+  },
+  {
+    "original": "layout/ev_directing.lay",
+    "translation": "layout/ev_directing.lay",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PortraitSound",
+    "translation": "sound.PortraitSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#G[2]#M_2#B_0",
+    "translation": "#L_0#G[2]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C8>Heehee. Sounds awful suspicious to me. Though I",
+    "translation": "<C8>Heehee. Sounds awful suspicious to me. Though I",
+    "quote_type": "'"
+  },
+  {
+    "original": "might believe you if I'm allowed to help you twice a",
+    "translation": "might believe you if I'm allowed to help you twice a",
+    "quote_type": "\""
+  },
+  {
+    "original": "month at minimum!",
+    "translation": "month at minimum!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C8>Also...I've got a delicious Andalucía winter tart.",
+    "translation": "<C8>Also...I've got a delicious Andalucía winter tart.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Limited edition.",
+    "translation": "Limited edition.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C8>You can share it with Dad. I'll brew your coffee while",
+    "translation": "<C8>You can share it with Dad. I'll brew your coffee while",
+    "quote_type": "\""
+  },
+  {
+    "original": "you chat away.",
+    "translation": "you chat away.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9998]#M_0#B[3]",
+    "translation": "#E[9998]#M_0#B[3]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_0#B_0",
+    "translation": "#E[1]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C8>Hihi. Parece bem suspeito pra mim. Embora eu",
+    "translation": "<C8>Hihi. Parece bem suspeito pra mim. Embora eu",
+    "quote_type": "'"
+  },
+  {
+    "original": "possa acreditar em você se me deixar te ajudar duas",
+    "translation": "possa acreditar em você se me deixar te ajudar duas",
+    "quote_type": "'"
+  },
+  {
+    "original": "vezes por mês, no mínimo!",
+    "translation": "vezes por mês, no mínimo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C8>Além disso... tenho uma torta de inverno de Andalucía deliciosa.",
+    "translation": "<C8>Além disso... tenho uma torta de inverno de Andalucía deliciosa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Edição limitada.",
+    "translation": "Edição limitada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C8>Você pode dividir com o Papai. Vou passar seu café enquanto",
+    "translation": "<C8>Você pode dividir com o Papai. Vou passar seu café enquanto",
+    "quote_type": "'"
+  },
+  {
+    "original": "vocês conversam.",
+    "translation": "vocês conversam.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EvCarRunSe",
+    "translation": "sound.EvCarRunSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "Like I was sayin' before, since we've got an early day",
+    "translation": "Like I was sayin' before, since we've got an early day",
+    "quote_type": "\""
+  },
+  {
+    "original": "tomorrow, I'm just plannin' on takin' a quick spin",
+    "translation": "tomorrow, I'm just plannin' on takin' a quick spin",
+    "quote_type": "\""
+  },
+  {
+    "original": "around town.",
+    "translation": "around town.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll give the bulletin boards a look-see, but I don't",
+    "translation": "I'll give the bulletin boards a look-see, but I don't",
+    "quote_type": "\""
+  },
+  {
+    "original": "expect much of anything.",
+    "translation": "expect much of anything.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[#70s10[autoL0]]#G[2]#M_2#B[03]>",
+    "translation": "<#L[#70s10[autoL0]]#G[2]#M_2#B[03]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But, hey, you sure about this?",
+    "translation": "But, hey, you sure about this?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#70s10[autoE0]]#M_2#B[30[autoB0]]>",
+    "translation": "<#E[#70s10[autoE0]]#M_2#B[30[autoB0]]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Doesn't seem like much of a present to me.",
+    "translation": "Doesn't seem like much of a present to me.",
+    "quote_type": "\""
+  },
+  {
+    "original": "More like makin' you work the night shift.",
+    "translation": "More like makin' you work the night shift.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[9]#M_0#B_0>",
+    "translation": "<#E[9]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm sure. See, it's...rather than a physical item...",
+    "translation": "I'm sure. See, it's...rather than a physical item...",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_4#M_0#B_0",
+    "translation": "#E_4#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[P]#M_0#B_0#H[0]",
+    "translation": "#E[P]#M_0#B_0#H[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#60s4#250w#50s1]#M_0#B_0>",
+    "translation": "<#E[#60s4#250w#50s1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "The thing I wanted most from you...are good",
+    "translation": "The thing I wanted most from you...are good",
+    "quote_type": "'"
+  },
+  {
+    "original": "memories of the time we've spent together.",
+    "translation": "memories of the time we've spent together.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_4#M[2]#B[3]>",
+    "translation": "<#E_4#M[2]#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(...)",
+    "translation": "(...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M[G+5]#B_0",
+    "translation": "#E[1]#M[G+5]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M_0#B_0",
+    "translation": "#E[9]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9#100w0[autoE0]]#M_0#B_0>",
+    "translation": "<#E[9#100w0[autoE0]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, then. In that case, maybe I'll take this",
+    "translation": "Well, then. In that case, maybe I'll take this",
+    "quote_type": "\""
+  },
+  {
+    "original": "chance to demonstrate how an adult shows",
+    "translation": "chance to demonstrate how an adult shows",
+    "quote_type": "'"
+  },
+  {
+    "original": "his lady friend a night on the town.",
+    "translation": "his lady friend a night on the town.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It'll be a fair bit more stimulatin' than the typical",
+    "translation": "It'll be a fair bit more stimulatin' than the typical",
+    "quote_type": "\""
+  },
+  {
+    "original": "kinda dates you might have with your classmates.",
+    "translation": "kinda dates you might have with your classmates.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[E]#M[2]#B_0#H[2]",
+    "translation": "#E[E]#M[2]#B_0#H[2]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0#H[2]>",
+    "translation": "<#E_8#M_2#B_0#H[2]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "S-Stimulating...? Oh, but, umm, I've never even been",
+    "translation": "S-Stimulating...? Oh, but, umm, I've never even been",
+    "quote_type": "\""
+  },
+  {
+    "original": "on a date before, so...!",
+    "translation": "on a date before, so...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[10[autoL0]]#G[2]#M_2#B[3]>",
+    "translation": "<#L[10[autoL0]]#G[2]#M_2#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Huh? For real?",
+    "translation": "Huh? For real?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#70s10[autoE0]]#M_0#B_0>",
+    "translation": "<#E[#70s10[autoE0]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Think of this as practice, then. That way, when it",
+    "translation": "Think of this as practice, then. That way, when it",
+    "quote_type": "'"
+  },
+  {
+    "original": "really happens, you can act like you know what you're",
+    "translation": "really happens, you can act like you know what you're",
+    "quote_type": "\""
+  },
+  {
+    "original": "doin'.",
+    "translation": "doin'.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[9]#M_2#B_0#H[1]>",
+    "translation": "<#E[9]#M_2#B_0#H[1]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I think that's quite enough teasing from you!",
+    "translation": "I think that's quite enough teasing from you!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_A#M_2#B[3]#H[1]>",
+    "translation": "<#E_A#M_2#B[3]#H[1]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600><S3>...Besides, a date with you is a little too...different to be useful",
+    "translation": "<W600><S3>...Besides, a date with you is a little too...different to be useful",
+    "quote_type": "'"
+  },
+  {
+    "original": "as any kind of reference.",
+    "translation": "as any kind of reference.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#70s7M]#M_6#B[3]>",
+    "translation": "<#E[#70s7M]#M_6#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>What's that s'posed to mean?!",
+    "translation": "<S5>What's that s'posed to mean?!",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[#70s11J]#M[#60sW+4#70s00+501000#60sW+4#70s00+5010#60sW+4#70s0]#B_0",
+    "translation": "#E[#70s11J]#M[#60sW+4#70s00+501000#60sW+4#70s00+5010#60sW+4#70s0]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#70s998]#M[#60sW+4#70s00+501000#60sW+4#70s00+5010#60sW+4#70s00+5010]#B_0",
+    "translation": "#E[#70s998]#M[#60sW+4#70s00+501000#60sW+4#70s00+5010#60sW+4#70s00+5010]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como eu tava dizendo, já que a gente acorda cedo",
+    "translation": "Como eu tava dizendo, já que a gente acorda cedo",
+    "quote_type": "'"
+  },
+  {
+    "original": "amanhã, só tô planejando dar um rolê rápido",
+    "translation": "amanhã, só tô planejando dar um rolê rápido",
+    "quote_type": "'"
+  },
+  {
+    "original": "pela cidade.",
+    "translation": "pela cidade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou dar uma olhada nos quadros de avisos, mas não",
+    "translation": "Vou dar uma olhada nos quadros de avisos, mas não",
+    "quote_type": "'"
+  },
+  {
+    "original": "espero muita coisa.",
+    "translation": "espero muita coisa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas, ei, tem certeza disso?",
+    "translation": "Mas, ei, tem certeza disso?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não me parece muito um presente.",
+    "translation": "Não me parece muito um presente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece mais fazer você trabalhar no turno da noite.",
+    "translation": "Parece mais fazer você trabalhar no turno da noite.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tenho certeza. Veja, é que... em vez de um item físico...",
+    "translation": "Tenho certeza. Veja, é que... em vez de um item físico...",
+    "quote_type": "'"
+  },
+  {
+    "original": "O que eu mais queria de você... são boas",
+    "translation": "O que eu mais queria de você... são boas",
+    "quote_type": "'"
+  },
+  {
+    "original": "memórias do tempo que passamos juntos.",
+    "translation": "memórias do tempo que passamos juntos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, então. Nesse caso, talvez eu aproveite esta",
+    "translation": "Bom, então. Nesse caso, talvez eu aproveite esta",
+    "quote_type": "'"
+  },
+  {
+    "original": "chance para demonstrar como um adulto mostra",
+    "translation": "chance para demonstrar como um adulto mostra",
+    "quote_type": "'"
+  },
+  {
+    "original": "a noite na cidade para sua amiga.",
+    "translation": "a noite na cidade para sua amiga.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vai ser um pouco mais estimulante que o tipo típico",
+    "translation": "Vai ser um pouco mais estimulante que o tipo típico",
+    "quote_type": "'"
+  },
+  {
+    "original": "de encontros que você teria com seus colegas de classe.",
+    "translation": "de encontros que você teria com seus colegas de classe.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E-Estimulante...? Ah, mas, hum, eu nunca nem estive",
+    "translation": "E-Estimulante...? Ah, mas, hum, eu nunca nem estive",
+    "quote_type": "'"
+  },
+  {
+    "original": "num encontro antes, então...!",
+    "translation": "num encontro antes, então...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hã? Sério mesmo?",
+    "translation": "Hã? Sério mesmo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pense nisso como um treino, então. Assim, quando",
+    "translation": "Pense nisso como um treino, então. Assim, quando",
+    "quote_type": "'"
+  },
+  {
+    "original": "acontecer de verdade, você pode agir como se soubesse",
+    "translation": "acontecer de verdade, você pode agir como se soubesse",
+    "quote_type": "'"
+  },
+  {
+    "original": "o que tá fazendo.",
+    "translation": "o que tá fazendo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que já chega de provocação da sua parte!",
+    "translation": "Acho que já chega de provocação da sua parte!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600><S3>...Além do mais, um encontro com você é um pouco... diferente demais",
+    "translation": "<W600><S3>...Além do mais, um encontro com você é um pouco... diferente demais",
+    "quote_type": "'"
+  },
+  {
+    "original": "para servir de referência.",
+    "translation": "para servir de referência.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>O que isso quer dizer?!",
+    "translation": "<S5>O que isso quer dizer?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>With Agnès in tow, you will go around checking",
+    "translation": "<C1>With Agnès in tow, you will go around checking",
+    "quote_type": "'"
+  },
+  {
+    "original": "several districts in order.",
+    "translation": "several districts in order.",
+    "quote_type": "'"
+  },
+  {
+    "original": "(You may also return to previous districts.)",
+    "translation": "(You may also return to previous districts.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Com a Agnès junto, você irá verificar",
+    "translation": "<C1>Com a Agnès junto, você irá verificar",
+    "quote_type": "'"
+  },
+  {
+    "original": "vários distritos em ordem.",
+    "translation": "vários distritos em ordem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Você também pode retornar aos distritos anteriores.)",
+    "translation": "(Você também pode retornar aos distritos anteriores.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M[#60sW+4#70s00+50010#60sW+4#70s00+5010]#B_0",
+    "translation": "#E_2#M[#60sW+4#70s00+50010#60sW+4#70s00+5010]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M[#70sX2322X232X232X2]#B_0",
+    "translation": "#E_8#M[#70sX2322X232X232X2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_2#B_0",
+    "translation": "#E_0#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_2#B[3]",
+    "translation": "#E_0#M_2#B[3]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#70s3]#M_2#B[3]",
+    "translation": "#E[#70s3]#M_2#B[3]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[5]#M[4]#B_0",
+    "translation": "#E[5]#M[4]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B[3]>",
+    "translation": "<#E_0#M_0#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "So, where do you wanna start, Yumes?",
+    "translation": "So, where do you wanna start, Yumes?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_4#B_0>",
+    "translation": "<#E_4#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm... I wanna look at all kindsa stuff, so let's go",
+    "translation": "Hmmm... I wanna look at all kindsa stuff, so let's go",
+    "quote_type": "\""
+  },
+  {
+    "original": "to the Marché!",
+    "translation": "to the Marché!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Works for me! Heh. Reminds me of when we bought",
+    "translation": "Works for me! Heh. Reminds me of when we bought",
+    "quote_type": "'"
+  },
+  {
+    "original": "your bike.",
+    "translation": "your bike.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então, por onde você quer começar, Yumes?",
+    "translation": "Então, por onde você quer começar, Yumes?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm... eu quero ver todo tipo de coisa, então vamos",
+    "translation": "Hmmm... eu quero ver todo tipo de coisa, então vamos",
+    "quote_type": "'"
+  },
+  {
+    "original": "para o Marché!",
+    "translation": "para o Marché!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por mim beleza! Heh. Me lembra de quando compramos",
+    "translation": "Por mim beleza! Heh. Me lembra de quando compramos",
+    "quote_type": "'"
+  },
+  {
+    "original": "sua bicicleta.",
+    "translation": "sua bicicleta.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[0]#M[0]#B_0",
+    "translation": "#E[0]#M[0]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Never did end up buying anything in the Marché",
+    "translation": "Never did end up buying anything in the Marché",
+    "quote_type": "'"
+  },
+  {
+    "original": "back then...",
+    "translation": "back then...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B[4]>",
+    "translation": "<#E_0#M_0#B[4]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But I take it you've got an idea of what you're looking",
+    "translation": "But I take it you've got an idea of what you're looking",
+    "quote_type": "\""
+  },
+  {
+    "original": "for?",
+    "translation": "for?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_0#B_0>",
+    "translation": "<#E[5]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yup! After thinking a whole bunch about what Agnès",
+    "translation": "Yup! After thinking a whole bunch about what Agnès",
+    "quote_type": "'"
+  },
+  {
+    "original": "likes, I remembered something!",
+    "translation": "likes, I remembered something!",
+    "quote_type": "'"
+  },
+  {
+    "original": "A gente acabou nunca comprando nada no Marché",
+    "translation": "A gente acabou nunca comprando nada no Marché",
+    "quote_type": "'"
+  },
+  {
+    "original": "naquela época...",
+    "translation": "naquela época...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas imagino que você tenha uma ideia do que está",
+    "translation": "Mas imagino que você tenha uma ideia do que está",
+    "quote_type": "'"
+  },
+  {
+    "original": "procurando?",
+    "translation": "procurando?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim! Depois de pensar um montão sobre o que a Agnès",
+    "translation": "Sim! Depois de pensar um montão sobre o que a Agnès",
+    "quote_type": "'"
+  },
+  {
+    "original": "gosta, lembrei de uma coisa!",
+    "translation": "gosta, lembrei de uma coisa!",
+    "quote_type": "'"
+  }
+]

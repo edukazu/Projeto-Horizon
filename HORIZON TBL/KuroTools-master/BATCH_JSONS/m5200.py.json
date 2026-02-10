@@ -1,0 +1,772 @@
+[
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_6#M_2#B_0",
+    "translation": "#E_6#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_2#B_0>",
+    "translation": "<#E_6#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>They're here!",
+    "translation": "<S5>They're here!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_6#M_0#B_0>",
+    "translation": "<#E_6#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We've got company. I count 15...no, 16!",
+    "translation": "We've got company. I count 15...no, 16!",
+    "quote_type": "\""
+  },
+  {
+    "original": "They don't look like chumps, either!",
+    "translation": "They don't look like chumps, either!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Now isn't that something?",
+    "translation": "Now isn't that something?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<S5>Why not show me what you're made of?!",
+    "translation": "<S5>Why not show me what you're made of?!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<S5>Sorry, but we've got places to be!",
+    "translation": "<S5>Sorry, but we've got places to be!",
+    "quote_type": "\""
+  },
+  {
+    "original": "#L_7#G[1]#M_2#B_0#S_1",
+    "translation": "#L_7#G[1]#M_2#B_0#S_1",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_7#G[4]#M_2#B_0#S_1",
+    "translation": "#L_7#G[4]#M_2#B_0#S_1",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_7#G[7]#M_2#B_0#S_1",
+    "translation": "#L_7#G[7]#M_2#B_0#S_1",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_7#G[3]#M_2#B_0#S_1>",
+    "translation": "<#L_7#G[3]#M_2#B_0#S_1>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Allie!",
+    "translation": "<S5>Allie!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+    "translation": "#E[#1c#1C]#B[#1c#1C]#G[#1c#1C]#L[#1c#1C]#e[#1c#1C]#l[#1c#1C]#g[#1c#1C]#M[#1c#1C]#S[#1c#1C]#P[#1c#1C]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_7#G[3]#M_6#B_0#S_1>",
+    "translation": "<#L_7#G[3]#M_6#B_0#S_1>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Barrier, now!",
+    "translation": "<S5>Barrier, now!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_C#M_2#B_0>",
+    "translation": "<#E_C#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ngh...",
+    "translation": "Ngh...",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[I]#M_2#B_0",
+    "translation": "#E[I]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[I]#M_6#B_0>",
+    "translation": "<#E[I]#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Aaah!",
+    "translation": "<S5>Aaah!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Damn it...!",
+    "translation": "<S5>Damn it...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Leave this to me.",
+    "translation": "Leave this to me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_E#M_2#B_0",
+    "translation": "#E_E#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Hyah!",
+    "translation": "<S5>Hyah!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_A#B_0",
+    "translation": "#E_0#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_A#B_0",
+    "translation": "#E_8#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[110[autoE0]]#M_0#B_0",
+    "translation": "#E[110[autoE0]]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_0#B_0",
+    "translation": "#E_8#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Y-You saved me!",
+    "translation": "Y-You saved me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's the Flying Swallow for ya!",
+    "translation": "That's the Flying Swallow for ya!",
+    "quote_type": "\""
+  },
+  {
+    "original": "And Heiyue's own xiongshou!",
+    "translation": "And Heiyue's own xiongshou!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[110[autoE0]]#M_0#B_0>",
+    "translation": "<#E[110[autoE0]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm only sorry I can't do more to help. This is as far as",
+    "translation": "I'm only sorry I can't do more to help. This is as far as",
+    "quote_type": "\""
+  },
+  {
+    "original": "I can accompany you.",
+    "translation": "I can accompany you.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Time is of the essence. Go on ahead to Kunlun.",
+    "translation": "Time is of the essence. Go on ahead to Kunlun.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_0#B_0",
+    "translation": "#E_2#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Once we finish here, we shall follow. We leave the",
+    "translation": "Once we finish here, we shall follow. We leave the",
+    "quote_type": "'"
+  },
+  {
+    "original": "battles ahead to you.",
+    "translation": "battles ahead to you.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Roger that!",
+    "translation": "Roger that!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Much obliged!",
+    "translation": "Much obliged!",
+    "quote_type": "'"
+  },
+  {
+    "original": "That was barely an appetizer, but I guess I'm looking",
+    "translation": "That was barely an appetizer, but I guess I'm looking",
+    "quote_type": "\""
+  },
+  {
+    "original": "for something a little more substantial than these",
+    "translation": "for something a little more substantial than these",
+    "quote_type": "'"
+  },
+  {
+    "original": "small fry.",
+    "translation": "small fry.",
+    "quote_type": "'"
+  },
+  {
+    "original": "How pointless. You cannot possibly slip through",
+    "translation": "How pointless. You cannot possibly slip through",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ikaruga's grasp.",
+    "translation": "Ikaruga's grasp.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Especially not those like you, who have abandoned",
+    "translation": "Especially not those like you, who have abandoned",
+    "quote_type": "'"
+  },
+  {
+    "original": "their homeland and our sacred mission.",
+    "translation": "their homeland and our sacred mission.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Shall we put that to the test?",
+    "translation": "Shall we put that to the test?",
+    "quote_type": "'"
+  },
+  {
+    "original": "We've dedicated our lives to the hidden Gekka.",
+    "translation": "We've dedicated our lives to the hidden Gekka.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I hope you enjoy the results.",
+    "translation": "I hope you enjoy the results.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EvShinobiBattle_SE",
+    "translation": "sound.EvShinobiBattle_SE",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#60s3]#M_2#B_0",
+    "translation": "#E[#60s3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#60s2]#M[2]#B_0>",
+    "translation": "<#E[#60s2]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Zin, Walter... Support them however you can.)",
+    "translation": "(Zin, Walter... Support them however you can.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#60s3]#M[2]#B_0>",
+    "translation": "<#E[#60s3]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Not just for their sake, but for the future after the",
+    "translation": "(Not just for their sake, but for the future after the",
+    "quote_type": "'"
+  },
+  {
+    "original": "canopy is lifted...)",
+    "translation": "canopy is lifted...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Eles estão aqui!",
+    "translation": "<S5>Eles estão aqui!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Temos companhia. Eu conto 15... não, 16!",
+    "translation": "Temos companhia. Eu conto 15... não, 16!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eles não parecem ser fracotes também!",
+    "translation": "Eles não parecem ser fracotes também!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ora, se não é interessante?",
+    "translation": "Ora, se não é interessante?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Por que não me mostram do que são feitos?!",
+    "translation": "<S5>Por que não me mostram do que são feitos?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Desculpe, mas temos lugares para estar!",
+    "translation": "<S5>Desculpe, mas temos lugares para estar!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Barreira, agora!",
+    "translation": "<S5>Barreira, agora!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Droga...!",
+    "translation": "<S5>Droga...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Deixa isso comigo.",
+    "translation": "Deixa isso comigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Hya!",
+    "translation": "<S5>Hya!",
+    "quote_type": "'"
+  },
+  {
+    "original": "V-Você me salvou!",
+    "translation": "V-Você me salvou!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essa é a Andorinha Voadora pra você!",
+    "translation": "Essa é a Andorinha Voadora pra você!",
+    "quote_type": "'"
+  },
+  {
+    "original": "E o próprio xiongshou da Heiyue!",
+    "translation": "E o próprio xiongshou da Heiyue!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Só sinto muito não poder fazer mais para ajudar. Daqui é o máximo que",
+    "translation": "Só sinto muito não poder fazer mais para ajudar. Daqui é o máximo que",
+    "quote_type": "'"
+  },
+  {
+    "original": "posso acompanhar vocês.",
+    "translation": "posso acompanhar vocês.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O tempo é essencial. Vão em frente para Kunlun.",
+    "translation": "O tempo é essencial. Vão em frente para Kunlun.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Assim que terminarmos aqui, seguiremos vocês. Deixamos as",
+    "translation": "Assim que terminarmos aqui, seguiremos vocês. Deixamos as",
+    "quote_type": "'"
+  },
+  {
+    "original": "batalhas à frente com vocês.",
+    "translation": "batalhas à frente com vocês.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Entendido!",
+    "translation": "Entendido!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Muito obrigado!",
+    "translation": "Muito obrigado!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aquilo foi mal um aperitivo, mas acho que estou procurando",
+    "translation": "Aquilo foi mal um aperitivo, mas acho que estou procurando",
+    "quote_type": "'"
+  },
+  {
+    "original": "algo um pouco mais substancial do que essa",
+    "translation": "algo um pouco mais substancial do que essa",
+    "quote_type": "'"
+  },
+  {
+    "original": "arraia-miúda.",
+    "translation": "arraia-miúda.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Que inútil. Vocês não podem escapar das",
+    "translation": "Que inútil. Vocês não podem escapar das",
+    "quote_type": "'"
+  },
+  {
+    "original": "garras da Ikaruga.",
+    "translation": "garras da Ikaruga.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Especialmente aqueles como você, que abandonaram",
+    "translation": "Especialmente aqueles como você, que abandonaram",
+    "quote_type": "'"
+  },
+  {
+    "original": "sua terra natal e nossa missão sagrada.",
+    "translation": "sua terra natal e nossa missão sagrada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos colocar isso à prova?",
+    "translation": "Vamos colocar isso à prova?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dediscasmos nossas vidas ao Gekka oculto.",
+    "translation": "Dediscasmos nossas vidas ao Gekka oculto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Espero que apreciem os resultados.",
+    "translation": "Espero que apreciem os resultados.",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Zin, Walter... Apoiem eles como puderem.)",
+    "translation": "(Zin, Walter... Apoiem eles como puderem.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Não só pelo bem deles, mas pelo futuro depois que a",
+    "translation": "(Não só pelo bem deles, mas pelo futuro depois que a",
+    "quote_type": "'"
+  },
+  {
+    "original": "cúpula for removida...)",
+    "translation": "cúpula for removida...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B[7]>",
+    "translation": "<#E_0#M_0#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Looks like we made it past the first group.",
+    "translation": "Looks like we made it past the first group.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yep, and it's all thanks to Kilika and the xiongshou",
+    "translation": "Yep, and it's all thanks to Kilika and the xiongshou",
+    "quote_type": "\""
+  },
+  {
+    "original": "for taking their attention.",
+    "translation": "for taking their attention.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B[3]>",
+    "translation": "<#E_0#M_0#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Don't worry, Kilika'll make it back to town safe and",
+    "translation": "Don't worry, Kilika'll make it back to town safe and",
+    "quote_type": "\""
+  },
+  {
+    "original": "sound in no time.",
+    "translation": "sound in no time.",
+    "quote_type": "'"
+  },
+  {
+    "original": "As for us, we'll be climbing that road to the Ishgal",
+    "translation": "As for us, we'll be climbing that road to the Ishgal",
+    "quote_type": "\""
+  },
+  {
+    "original": "Mountains.",
+    "translation": "Mountains.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And straight to the land of Kunlun.",
+    "translation": "And straight to the land of Kunlun.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Did those cheeky bastards really think this'd scare",
+    "translation": "Did those cheeky bastards really think this'd scare",
+    "quote_type": "\""
+  },
+  {
+    "original": "us off?",
+    "translation": "us off?",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's Ikaruga's clan crest... The real battle is",
+    "translation": "That's Ikaruga's clan crest... The real battle is",
+    "quote_type": "\""
+  },
+  {
+    "original": "still ahead.",
+    "translation": "still ahead.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And unless we can get through, we won't be able to",
+    "translation": "And unless we can get through, we won't be able to",
+    "quote_type": "\""
+  },
+  {
+    "original": "make it to the land where the heavens turn...",
+    "translation": "make it to the land where the heavens turn...",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_0#B[3]",
+    "translation": "#E_2#M_0#B[3]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6#B_0>",
+    "translation": "<#E_6#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "All right, Thor's Military Academy—move out!",
+    "translation": "All right, Thor's Military Academy—move out!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Yes, sir!",
+    "translation": "Yes, sir!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aww, yeah!",
+    "translation": "Aww, yeah!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_6#B_0>",
+    "translation": "<#E_2#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ja!",
+    "translation": "Ja!",
+    "quote_type": "'"
+  },
+  {
+    "original": "We'll be counting on you two as well!",
+    "translation": "We'll be counting on you two as well!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ha! Works for me.",
+    "translation": "Ha! Works for me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1111111111111111112]#M_0#B_0>",
+    "translation": "<#E[1111111111111111112]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "These were my old stomping grounds. I know this",
+    "translation": "These were my old stomping grounds. I know this",
+    "quote_type": "'"
+  },
+  {
+    "original": "place like the back of my hand, so let's get movin'!",
+    "translation": "place like the back of my hand, so let's get movin'!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Parece que passamos pelo primeiro grupo.",
+    "translation": "Parece que passamos pelo primeiro grupo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É, e tudo graças à Kilika e aos xiongshou",
+    "translation": "É, e tudo graças à Kilika e aos xiongshou",
+    "quote_type": "'"
+  },
+  {
+    "original": "por chamarem a atenção deles.",
+    "translation": "por chamarem a atenção deles.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não esquenta, a Kilika vai voltar pra cidade sã e",
+    "translation": "Não esquenta, a Kilika vai voltar pra cidade sã e",
+    "quote_type": "'"
+  },
+  {
+    "original": "salva rapidinho.",
+    "translation": "salva rapidinho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quanto a nós, vamos subir aquela estrada para as",
+    "translation": "Quanto a nós, vamos subir aquela estrada para as",
+    "quote_type": "'"
+  },
+  {
+    "original": "Montanhas Ishgal.",
+    "translation": "Montanhas Ishgal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E direto para as terras de Kunlun.",
+    "translation": "E direto para as terras de Kunlun.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aqueles desgraçados acharam mesmo que isso ia",
+    "translation": "Aqueles desgraçados acharam mesmo que isso ia",
+    "quote_type": "'"
+  },
+  {
+    "original": "assustar a gente?",
+    "translation": "assustar a gente?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aquele é o brasão do clã Ikaruga... A batalha real",
+    "translation": "Aquele é o brasão do clã Ikaruga... A batalha real",
+    "quote_type": "'"
+  },
+  {
+    "original": "ainda está por vir.",
+    "translation": "ainda está por vir.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E a menos que a gente passe, não vamos conseguir",
+    "translation": "E a menos que a gente passe, não vamos conseguir",
+    "quote_type": "'"
+  },
+  {
+    "original": "chegar à terra onde os céus giram...",
+    "translation": "chegar à terra onde os céus giram...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Certo, Academia Militar Thors — avançar!",
+    "translation": "Certo, Academia Militar Thors — avançar!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim, senhor!",
+    "translation": "Sim, senhor!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aê, isso aí!",
+    "translation": "Aê, isso aí!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Certo!",
+    "translation": "Certo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos contar com vocês dois também!",
+    "translation": "Vamos contar com vocês dois também!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ha! Por mim, tudo bem.",
+    "translation": "Ha! Por mim, tudo bem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essa era minha antiga área. Conheço esse lugar como",
+    "translation": "Essa era minha antiga área. Conheço esse lugar como",
+    "quote_type": "'"
+  },
+  {
+    "original": "a palma da minha mão, então bora lá!",
+    "translation": "a palma da minha mão, então bora lá!",
+    "quote_type": "'"
+  }
+]

@@ -27,7 +27,7 @@ def is_dialogue(text):
     return False
 
 def extract_from_py(py_file):
-    print(f"🐢 [Manager v2] Extraindo de: {py_file}")
+    print(f"[Kuro] [Manager v2] Extraindo de: {py_file}")
     
     with open(py_file, "r", encoding="utf-8") as f:
         content = f.read()
@@ -56,15 +56,15 @@ def extract_from_py(py_file):
     with open(out_json, "w", encoding="utf-8") as f:
         json.dump(matches, f, indent=2, ensure_ascii=False)
         
-    print(f"✅ Extração concluída: {len(matches)} frases únicas.")
+    print(f"[OK] Extração concluída: {len(matches)} frases únicas.")
     print(f"   -> Edite o arquivo: {out_json}")
 
 def insert_into_py(py_file):
-    print(f"🐢 [Manager v2] Injetando em: {py_file}")
+    print(f"[Kuro] [Manager v2] Injetando em: {py_file}")
     
     json_file = py_file + ".json"
     if not os.path.exists(json_file):
-        return print("❌ JSON não encontrado.")
+        return print("[ERRO] JSON não encontrado.")
 
     with open(py_file, "r", encoding="utf-8") as f:
         content = f.read()
@@ -100,7 +100,7 @@ def insert_into_py(py_file):
         f.write(content)
         
     print("-" * 50)
-    print(f"✅ Script Modificado: {out_py}")
+    print(f"[OK] Script Modificado: {out_py}")
     print(f"   -> Frases traduzidas: {count}")
 
 if __name__ == "__main__":

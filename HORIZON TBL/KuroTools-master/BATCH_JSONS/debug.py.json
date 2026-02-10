@@ -1,0 +1,6832 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0000: Test Map >>",
+    "translation": "a0000: Test Map >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0000: Edith >>",
+    "translation": "c0000: Edith >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "t0000: Creil >>",
+    "translation": "t0000: Creil >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2000: Tharbad >>",
+    "translation": "t2000: Tharbad >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3000: Basel >>",
+    "translation": "t3000: Basel >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4000: Longlai >>",
+    "translation": "t4000: Longlai >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7000: Anchorville >>",
+    "translation": "t7000: Anchorville >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "f0000: Facilities >>",
+    "translation": "f0000: Facilities >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "m0000: DB1 Dungeons >>",
+    "translation": "m0000: DB1 Dungeons >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d0000: DB2 Dungeons >>",
+    "translation": "d0000: DB2 Dungeons >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d0000: DB2 Märchen Garten >>",
+    "translation": "d0000: DB2 Märchen Garten >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d6000: Horizon Dungeons >>",
+    "translation": "d6000: Horizon Dungeons >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5000: Horizon Grim Garten >>",
+    "translation": "d5000: Horizon Grim Garten >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "e0000: Event Map >>",
+    "translation": "e0000: Event Map >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "l0000: Looping Maps >>",
+    "translation": "l0000: Looping Maps >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0000: Minigame Maps >>",
+    "translation": "g0000: Minigame Maps >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0000: Mapa de Teste >>",
+    "translation": "a0000: Mapa de Teste >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "f0000: Instalações >>",
+    "translation": "f0000: Instalações >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "m0000: Masmorras DB1 >>",
+    "translation": "m0000: Masmorras DB1 >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d0000: Masmorras DB2 >>",
+    "translation": "d0000: Masmorras DB2 >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d0000: Märchen Garten DB2 >>",
+    "translation": "d0000: Märchen Garten DB2 >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d6000: Masmorras Horizon >>",
+    "translation": "d6000: Masmorras Horizon >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5000: Grim Garten Horizon >>",
+    "translation": "d5000: Grim Garten Horizon >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "e0000: Mapa de Evento >>",
+    "translation": "e0000: Mapa de Evento >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "l0000: Mapas em Loop >>",
+    "translation": "l0000: Mapas em Loop >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0000: Mapas de Minigame >>",
+    "translation": "g0000: Mapas de Minigame >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0000: Debug Map",
+    "translation": "a0000: Debug Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0100: Main Character Map",
+    "translation": "a0100: Main Character Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0101: Side Character Map - Male",
+    "translation": "a0101: Side Character Map - Male",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0103: Side Character Map - Female",
+    "translation": "a0103: Side Character Map - Female",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0102: Side Character Map - NPC Skeletons",
+    "translation": "a0102: Side Character Map - NPC Skeletons",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0105: Private NPC Map",
+    "translation": "a0105: Private NPC Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0110: General NPC Map - Male 1",
+    "translation": "a0110: General NPC Map - Male 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0111: General NPC Map - Male 2",
+    "translation": "a0111: General NPC Map - Male 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0115: General NPC Map - Female 1",
+    "translation": "a0115: General NPC Map - Female 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0116: General NPC Map - Female 2",
+    "translation": "a0116: General NPC Map - Female 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0120: Non-Human Map",
+    "translation": "a0120: Non-Human Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0130: Equipment Map",
+    "translation": "a0130: Equipment Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0200: Monster Map 1",
+    "translation": "a0200: Monster Map 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0201: Boss Monster Map",
+    "translation": "a0201: Boss Monster Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0202: Ported Monster Map",
+    "translation": "a0202: Ported Monster Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0203: New to Daybreak/Ported Monster Map",
+    "translation": "a0203: New to Daybreak/Ported Monster Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0204: New to Horizon/Ported Monster Map",
+    "translation": "a0204: New to Horizon/Ported Monster Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0205: E-Factor Monster Map",
+    "translation": "a0205: E-Factor Monster Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0206: E-Factor Monster Map 2",
+    "translation": "a0206: E-Factor Monster Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0207: E-Factor Monster Map 3",
+    "translation": "a0207: E-Factor Monster Map 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0300: Effect Map",
+    "translation": "a0300: Effect Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0301: Footstep Effect Map",
+    "translation": "a0301: Footstep Effect Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0400: Map Map",
+    "translation": "a0400: Map Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0401: Collision/Ladder Test",
+    "translation": "a0401: Collision/Ladder Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0402: Airflow Test",
+    "translation": "a0402: Airflow Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0403: Combat Terrain Test",
+    "translation": "a0403: Combat Terrain Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0404: Event Objects",
+    "translation": "a0404: Event Objects",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0405: Conal Box",
+    "translation": "a0405: Conal Box",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0410: Vehicle Map (Cars)",
+    "translation": "a0410: Vehicle Map (Cars)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0411: Vehicle Map (Boats, Trains, Airships)",
+    "translation": "a0411: Vehicle Map (Boats, Trains, Airships)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0496: Free Space 1 (Possible SVN conflict)",
+    "translation": "a0496: Free Space 1 (Possible SVN conflict)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0497: Free Space 2 (Possible SVN conflict)",
+    "translation": "a0497: Free Space 2 (Possible SVN conflict)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0498: Free Space 3 (Possible SVN conflict)",
+    "translation": "a0498: Free Space 3 (Possible SVN conflict)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0499: Free Space 4 (Possible SVN conflict)",
+    "translation": "a0499: Free Space 4 (Possible SVN conflict)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0602: ・Mob Motion Test",
+    "translation": "a0602: ・Mob Motion Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0603: Pop-Up Test Village",
+    "translation": "a0603: Pop-Up Test Village",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0604: ・General Test",
+    "translation": "a0604: ・General Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0700: Cutscene Test",
+    "translation": "a0700: Cutscene Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0701: Shard Search Test",
+    "translation": "a0701: Shard Search Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0702: Tailing Test",
+    "translation": "a0702: Tailing Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0703: FIO Balloon Test",
+    "translation": "a0703: FIO Balloon Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1000: Hirata Map",
+    "translation": "a1000: Hirata Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1001: Yamada Map",
+    "translation": "a1001: Yamada Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1002: Hioki Map",
+    "translation": "a1002: Hioki Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1003: Takai Map",
+    "translation": "a1003: Takai Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1004: Okada Map",
+    "translation": "a1004: Okada Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1005: Yamane Map",
+    "translation": "a1005: Yamane Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1006: Utsunomiya Map",
+    "translation": "a1006: Utsunomiya Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1007: Tanbara Map",
+    "translation": "a1007: Tanbara Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1008: Sawamura Map",
+    "translation": "a1008: Sawamura Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1009: Nakajima Map",
+    "translation": "a1009: Nakajima Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1010: East Map",
+    "translation": "a1010: East Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1011: Lee Map",
+    "translation": "a1011: Lee Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1012: Inoue Map",
+    "translation": "a1012: Inoue Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1012: Inoue Map 2",
+    "translation": "a1012: Inoue Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1013: Yoshida Map",
+    "translation": "a1013: Yoshida Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1014: Hirata Map",
+    "translation": "a1014: Hirata Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1015: Araki Map",
+    "translation": "a1015: Araki Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1016: Nagao Map",
+    "translation": "a1016: Nagao Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1017: Hayashi Map",
+    "translation": "a1017: Hayashi Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1018: Matsukawa Map",
+    "translation": "a1018: Matsukawa Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1019: Ito Map",
+    "translation": "a1019: Ito Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1020: Tanaka Ma Map",
+    "translation": "a1020: Tanaka Ma Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1021: Miyanishi Map",
+    "translation": "a1021: Miyanishi Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1022: Morishita Map",
+    "translation": "a1022: Morishita Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1023: Hoshida Map",
+    "translation": "a1023: Hoshida Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1024: Endo Map",
+    "translation": "a1024: Endo Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1025: Yabuki Map",
+    "translation": "a1025: Yabuki Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1026: Murakami Map",
+    "translation": "a1026: Murakami Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1027: Maekawa Map",
+    "translation": "a1027: Maekawa Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1028: Tanaka Ei Map",
+    "translation": "a1028: Tanaka Ei Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1029: Osaki Map",
+    "translation": "a1029: Osaki Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030: Kurihara Map",
+    "translation": "a1030: Kurihara Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1031: Yaguchi Map",
+    "translation": "a1031: Yaguchi Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1032: Shouji Map",
+    "translation": "a1032: Shouji Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1033: Okusa Map",
+    "translation": "a1033: Okusa Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1034: Miyazaki Map",
+    "translation": "a1034: Miyazaki Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1035: Sound Map",
+    "translation": "a1035: Sound Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1036: Honda Map",
+    "translation": "a1036: Honda Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1038: Asanuma Map",
+    "translation": "a1038: Asanuma Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1039: Kobayashi Map",
+    "translation": "a1039: Kobayashi Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1042: Race Test Map",
+    "translation": "a1042: Race Test Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1100: DWE Map 1",
+    "translation": "a1100: DWE Map 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1101: DWE Map 2",
+    "translation": "a1101: DWE Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1102: DWE Room 3_Single Motion Check Map",
+    "translation": "a1102: DWE Room 3_Single Motion Check Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1103: DWE Room 4_Mixed Motion Check Map",
+    "translation": "a1103: DWE Room 4_Mixed Motion Check Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1104: DWE Room 5_Game Space Motion Check Map",
+    "translation": "a1104: DWE Room 5_Game Space Motion Check Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1110: Event Motion Check Map",
+    "translation": "a1110: Event Motion Check Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1111: Multi Character Motion Check Map",
+    "translation": "a1111: Multi Character Motion Check Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1120: DAG Map 1",
+    "translation": "a1120: DAG Map 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1121: DAG Map 2",
+    "translation": "a1121: DAG Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1130: FH Map 1",
+    "translation": "a1130: FH Map 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1131: FH Map 2",
+    "translation": "a1131: FH Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1140: External S-Craft Check Map",
+    "translation": "a1140: External S-Craft Check Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1150: Charabans Map 1",
+    "translation": "a1150: Charabans Map 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1151: Charabans Map 2",
+    "translation": "a1151: Charabans Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1200: Movie Map >>",
+    "translation": "a1200: Movie Map >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "a4000: Battle Map",
+    "translation": "a4000: Battle Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0000: Mapa de Debug",
+    "translation": "a0000: Mapa de Debug",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0100: Mapa do Personagem Principal",
+    "translation": "a0100: Mapa do Personagem Principal",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0101: Mapa de Personagem Secundário - Masculino",
+    "translation": "a0101: Mapa de Personagem Secundário - Masculino",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0103: Mapa de Personagem Secundário - Feminino",
+    "translation": "a0103: Mapa de Personagem Secundário - Feminino",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0102: Mapa de Personagem Secundário - Esqueletos NPC",
+    "translation": "a0102: Mapa de Personagem Secundário - Esqueletos NPC",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0105: Mapa de NPC Privado",
+    "translation": "a0105: Mapa de NPC Privado",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0110: Mapa de NPC Geral - Masculino 1",
+    "translation": "a0110: Mapa de NPC Geral - Masculino 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0111: Mapa de NPC Geral - Masculino 2",
+    "translation": "a0111: Mapa de NPC Geral - Masculino 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0115: Mapa de NPC Geral - Feminino 1",
+    "translation": "a0115: Mapa de NPC Geral - Feminino 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0116: Mapa de NPC Geral - Feminino 2",
+    "translation": "a0116: Mapa de NPC Geral - Feminino 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0120: Mapa Não-Humano",
+    "translation": "a0120: Mapa Não-Humano",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0130: Mapa de Equipamento",
+    "translation": "a0130: Mapa de Equipamento",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0200: Mapa de Monstro 1",
+    "translation": "a0200: Mapa de Monstro 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0201: Mapa de Monstro Chefe",
+    "translation": "a0201: Mapa de Monstro Chefe",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0202: Mapa de Monstro Portado",
+    "translation": "a0202: Mapa de Monstro Portado",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0203: Novo em Daybreak/Mapa de Monstro Portado",
+    "translation": "a0203: Novo em Daybreak/Mapa de Monstro Portado",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0204: Novo em Horizon/Mapa de Monstro Portado",
+    "translation": "a0204: Novo em Horizon/Mapa de Monstro Portado",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0205: Mapa de Monstro Fator-E",
+    "translation": "a0205: Mapa de Monstro Fator-E",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0206: Mapa de Monstro Fator-E 2",
+    "translation": "a0206: Mapa de Monstro Fator-E 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0207: Mapa de Monstro Fator-E 3",
+    "translation": "a0207: Mapa de Monstro Fator-E 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0300: Mapa de Efeitos",
+    "translation": "a0300: Mapa de Efeitos",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0301: Mapa de Efeito de Passos",
+    "translation": "a0301: Mapa de Efeito de Passos",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0400: Mapa do Mapa",
+    "translation": "a0400: Mapa do Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0401: Teste de Colisão/Escada",
+    "translation": "a0401: Teste de Colisão/Escada",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0402: Teste de Fluxo de Ar",
+    "translation": "a0402: Teste de Fluxo de Ar",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0403: Teste de Terreno de Combate",
+    "translation": "a0403: Teste de Terreno de Combate",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0404: Objetos de Evento",
+    "translation": "a0404: Objetos de Evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0405: Caixa Cônica",
+    "translation": "a0405: Caixa Cônica",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0410: Mapa de Veículo (Carros)",
+    "translation": "a0410: Mapa de Veículo (Carros)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0411: Mapa de Veículo (Barcos, Trens, Aeronaves)",
+    "translation": "a0411: Mapa de Veículo (Barcos, Trens, Aeronaves)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0496: Espaço Livre 1 (Possível conflito SVN)",
+    "translation": "a0496: Espaço Livre 1 (Possível conflito SVN)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0497: Espaço Livre 2 (Possível conflito SVN)",
+    "translation": "a0497: Espaço Livre 2 (Possível conflito SVN)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0498: Espaço Livre 3 (Possível conflito SVN)",
+    "translation": "a0498: Espaço Livre 3 (Possível conflito SVN)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0499: Espaço Livre 4 (Possível conflito SVN)",
+    "translation": "a0499: Espaço Livre 4 (Possível conflito SVN)",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0602: ・Teste de Movimento de Mob",
+    "translation": "a0602: ・Teste de Movimento de Mob",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0603: Vila de Teste Pop-Up",
+    "translation": "a0603: Vila de Teste Pop-Up",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0604: ・Teste Geral",
+    "translation": "a0604: ・Teste Geral",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0700: Teste de Cutscene",
+    "translation": "a0700: Teste de Cutscene",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0701: Teste de Busca de Shard",
+    "translation": "a0701: Teste de Busca de Shard",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0702: Teste de Perseguição",
+    "translation": "a0702: Teste de Perseguição",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0703: Teste de Balão FIO",
+    "translation": "a0703: Teste de Balão FIO",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1000: Mapa Hirata",
+    "translation": "a1000: Mapa Hirata",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1001: Mapa Yamada",
+    "translation": "a1001: Mapa Yamada",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1002: Mapa Hioki",
+    "translation": "a1002: Mapa Hioki",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1003: Mapa Takai",
+    "translation": "a1003: Mapa Takai",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1004: Mapa Okada",
+    "translation": "a1004: Mapa Okada",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1005: Mapa Yamane",
+    "translation": "a1005: Mapa Yamane",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1006: Mapa Utsunomiya",
+    "translation": "a1006: Mapa Utsunomiya",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1007: Mapa Tanbara",
+    "translation": "a1007: Mapa Tanbara",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1008: Mapa Sawamura",
+    "translation": "a1008: Mapa Sawamura",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1009: Mapa Nakajima",
+    "translation": "a1009: Mapa Nakajima",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1010: Mapa Leste",
+    "translation": "a1010: Mapa Leste",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1011: Mapa Lee",
+    "translation": "a1011: Mapa Lee",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1012: Mapa Inoue",
+    "translation": "a1012: Mapa Inoue",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1012: Mapa Inoue 2",
+    "translation": "a1012: Mapa Inoue 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1013: Mapa Yoshida",
+    "translation": "a1013: Mapa Yoshida",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1014: Mapa Hirata",
+    "translation": "a1014: Mapa Hirata",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1015: Mapa Araki",
+    "translation": "a1015: Mapa Araki",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1016: Mapa Nagao",
+    "translation": "a1016: Mapa Nagao",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1017: Mapa Hayashi",
+    "translation": "a1017: Mapa Hayashi",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1018: Mapa Matsukawa",
+    "translation": "a1018: Mapa Matsukawa",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1019: Mapa Ito",
+    "translation": "a1019: Mapa Ito",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1020: Mapa Tanaka Ma",
+    "translation": "a1020: Mapa Tanaka Ma",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1021: Mapa Miyanishi",
+    "translation": "a1021: Mapa Miyanishi",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1022: Mapa Morishita",
+    "translation": "a1022: Mapa Morishita",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1023: Mapa Hoshida",
+    "translation": "a1023: Mapa Hoshida",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1024: Mapa Endo",
+    "translation": "a1024: Mapa Endo",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1025: Mapa Yabuki",
+    "translation": "a1025: Mapa Yabuki",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1026: Mapa Murakami",
+    "translation": "a1026: Mapa Murakami",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1027: Mapa Maekawa",
+    "translation": "a1027: Mapa Maekawa",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1028: Mapa Tanaka Ei",
+    "translation": "a1028: Mapa Tanaka Ei",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1029: Mapa Osaki",
+    "translation": "a1029: Mapa Osaki",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030: Mapa Kurihara",
+    "translation": "a1030: Mapa Kurihara",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1031: Mapa Yaguchi",
+    "translation": "a1031: Mapa Yaguchi",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1032: Mapa Shouji",
+    "translation": "a1032: Mapa Shouji",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1033: Mapa Okusa",
+    "translation": "a1033: Mapa Okusa",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1034: Mapa Miyazaki",
+    "translation": "a1034: Mapa Miyazaki",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1035: Mapa de Som",
+    "translation": "a1035: Mapa de Som",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1036: Mapa Honda",
+    "translation": "a1036: Mapa Honda",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1038: Mapa Asanuma",
+    "translation": "a1038: Mapa Asanuma",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1039: Mapa Kobayashi",
+    "translation": "a1039: Mapa Kobayashi",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1042: Mapa de Teste de Corrida",
+    "translation": "a1042: Mapa de Teste de Corrida",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1100: Mapa DWE 1",
+    "translation": "a1100: Mapa DWE 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1101: Mapa DWE 2",
+    "translation": "a1101: Mapa DWE 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1110: Mapa de Verificação de Movimento de Evento",
+    "translation": "a1110: Mapa de Verificação de Movimento de Evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1111: Mapa de Verificação de Movimento Multi Personagem",
+    "translation": "a1111: Mapa de Verificação de Movimento Multi Personagem",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1120: Mapa DAG 1",
+    "translation": "a1120: Mapa DAG 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1121: Mapa DAG 2",
+    "translation": "a1121: Mapa DAG 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1130: Mapa FH 1",
+    "translation": "a1130: Mapa FH 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1131: Mapa FH 2",
+    "translation": "a1131: Mapa FH 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1140: Mapa de Verificação Externa de S-Craft",
+    "translation": "a1140: Mapa de Verificação Externa de S-Craft",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1150: Mapa Charabans 1",
+    "translation": "a1150: Mapa Charabans 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1151: Mapa Charabans 2",
+    "translation": "a1151: Mapa Charabans 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1200: Mapa de Filme >>",
+    "translation": "a1200: Mapa de Filme >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "a4000: Mapa de Batalha",
+    "translation": "a4000: Mapa de Batalha",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1200: Teaser Map 1",
+    "translation": "a1200: Teaser Map 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1201: Teaser Map 2",
+    "translation": "a1201: Teaser Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1202： Opening Map 1: Grendel and Crimson Grendel, Mare and Altera",
+    "translation": "a1202： Opening Map 1: Grendel and Crimson Grendel, Mare and Altera",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1203: Opening Map 2: No Background Cut",
+    "translation": "a1203: Opening Map 2: No Background Cut",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1204: Opening Map 3: Entering by car, Van turns around",
+    "translation": "a1204: Opening Map 3: Entering by car, Van turns around",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1205: Opening Map 4: Agnès walking through the classroom",
+    "translation": "a1205: Opening Map 4: Agnès walking through the classroom",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1206: Opening Map 5: Elaine in the Back Alley",
+    "translation": "a1206: Opening Map 5: Elaine in the Back Alley",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1207: Opening Map 6: Kincaid Looking at the Tower",
+    "translation": "a1207: Opening Map 6: Kincaid Looking at the Tower",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1208: Opening Map 7: Nadia hugs Swin",
+    "translation": "a1208: Opening Map 7: Nadia hugs Swin",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1209: Opening Map 8: Dance of the Fire Maiden, Feri",
+    "translation": "a1209: Opening Map 8: Dance of the Fire Maiden, Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1210: Opening Map 9: Aaron, Cao, and Gaolang",
+    "translation": "a1210: Opening Map 9: Aaron, Cao, and Gaolang",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1211: Opening Map 10: Risette and Mirabel",
+    "translation": "a1211: Opening Map 10: Risette and Mirabel",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1212: Opening Map 11: Nina and Judith",
+    "translation": "a1212: Opening Map 11: Nina and Judith",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1213: Opening Map 12: Grimcat Running Under the Full Moon",
+    "translation": "a1213: Opening Map 12: Grimcat Running Under the Full Moon",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1214: Opening Map 13: Signs of Quatre becoming an angel",
+    "translation": "a1214: Opening Map 13: Signs of Quatre becoming an angel",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1215: Opening Map 14: Renne and her alternate personality",
+    "translation": "a1215: Opening Map 14: Renne and her alternate personality",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1216: Opening Map 15: Shizuna slashes",
+    "translation": "a1216: Opening Map 15: Shizuna slashes",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1217: Opening Map 16: Skyscrapers, Ixs and Yorda looking at the city",
+    "translation": "a1217: Opening Map 16: Skyscrapers, Ixs and Yorda looking at the city",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1218: Opening Map 17: Laughing Gardenmaster",
+    "translation": "a1218: Opening Map 17: Laughing Gardenmaster",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1219: Opening Map 18: Harwood and Nemeth Island",
+    "translation": "a1219: Opening Map 18: Harwood and Nemeth Island",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1220: Opening Map 19: Van and Rean vs. Celis",
+    "translation": "a1220: Opening Map 19: Van and Rean vs. Celis",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1221: Opening Map 20: Kasim vs. Shizuna",
+    "translation": "a1221: Opening Map 20: Kasim vs. Shizuna",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1222: Opening Map 21: Gardenmaster vs. Swin & Nadia",
+    "translation": "a1222: Opening Map 21: Gardenmaster vs. Swin & Nadia",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1223: Opening Map 22: Agnès holding Genesis in time and space",
+    "translation": "a1223: Opening Map 22: Agnès holding Genesis in time and space",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1224： Opening Map 23: Crimson Grendel vs. Van, Agnès, Elaine",
+    "translation": "a1224： Opening Map 23: Crimson Grendel vs. Van, Agnès, Elaine",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1300: Ending Map 1",
+    "translation": "a1300: Ending Map 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1301: Ending Map 2",
+    "translation": "a1301: Ending Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1200: Mapa de Teaser 1",
+    "translation": "a1200: Mapa de Teaser 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1201: Mapa de Teaser 2",
+    "translation": "a1201: Mapa de Teaser 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1202： Mapa de Abertura 1: Grendel e Grendel Carmesim, Mare e Altera",
+    "translation": "a1202： Mapa de Abertura 1: Grendel e Grendel Carmesim, Mare e Altera",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1203: Mapa de Abertura 2: Corte Sem Fundo",
+    "translation": "a1203: Mapa de Abertura 2: Corte Sem Fundo",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1204: Mapa de Abertura 3: Entrando de carro, Van se vira",
+    "translation": "a1204: Mapa de Abertura 3: Entrando de carro, Van se vira",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1205: Mapa de Abertura 4: Agnès andando pela sala de aula",
+    "translation": "a1205: Mapa de Abertura 4: Agnès andando pela sala de aula",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1206: Mapa de Abertura 5: Elaine no Beco",
+    "translation": "a1206: Mapa de Abertura 5: Elaine no Beco",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1207: Mapa de Abertura 6: Kincaid Olhando para a Torre",
+    "translation": "a1207: Mapa de Abertura 6: Kincaid Olhando para a Torre",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1208: Mapa de Abertura 7: Nadia abraça Swin",
+    "translation": "a1208: Mapa de Abertura 7: Nadia abraça Swin",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1209: Mapa de Abertura 8: Dança da Donzela de Fogo, Feri",
+    "translation": "a1209: Mapa de Abertura 8: Dança da Donzela de Fogo, Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1210: Mapa de Abertura 9: Aaron, Cao e Gaolang",
+    "translation": "a1210: Mapa de Abertura 9: Aaron, Cao e Gaolang",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1211: Mapa de Abertura 10: Risette e Mirabel",
+    "translation": "a1211: Mapa de Abertura 10: Risette e Mirabel",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1212: Mapa de Abertura 11: Nina e Judith",
+    "translation": "a1212: Mapa de Abertura 11: Nina e Judith",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1213: Mapa de Abertura 12: Grimcat Correndo Sob a Lua Cheia",
+    "translation": "a1213: Mapa de Abertura 12: Grimcat Correndo Sob a Lua Cheia",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1214: Mapa de Abertura 13: Sinais de Quatre se tornando um anjo",
+    "translation": "a1214: Mapa de Abertura 13: Sinais de Quatre se tornando um anjo",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1215: Mapa de Abertura 14: Renne e sua personalidade alternativa",
+    "translation": "a1215: Mapa de Abertura 14: Renne e sua personalidade alternativa",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1216: Mapa de Abertura 15: Shizuna corta",
+    "translation": "a1216: Mapa de Abertura 15: Shizuna corta",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1217: Mapa de Abertura 16: Arranha-céus, Ixs e Yorda olhando para a cidade",
+    "translation": "a1217: Mapa de Abertura 16: Arranha-céus, Ixs e Yorda olhando para a cidade",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1218: Mapa de Abertura 17: Gardenmaster Rindo",
+    "translation": "a1218: Mapa de Abertura 17: Gardenmaster Rindo",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1219: Mapa de Abertura 18: Harwood e Ilha Nemeth",
+    "translation": "a1219: Mapa de Abertura 18: Harwood e Ilha Nemeth",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1220: Mapa de Abertura 19: Van e Rean vs. Celis",
+    "translation": "a1220: Mapa de Abertura 19: Van e Rean vs. Celis",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1221: Mapa de Abertura 20: Kasim vs. Shizuna",
+    "translation": "a1221: Mapa de Abertura 20: Kasim vs. Shizuna",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1222: Mapa de Abertura 21: Gardenmaster vs. Swin & Nadia",
+    "translation": "a1222: Mapa de Abertura 21: Gardenmaster vs. Swin & Nadia",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1223: Mapa de Abertura 22: Agnès segurando Genesis no tempo e espaço",
+    "translation": "a1223: Mapa de Abertura 22: Agnès segurando Genesis no tempo e espaço",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1224： Mapa de Abertura 23: Grendel Carmesim vs. Van, Agnès, Elaine",
+    "translation": "a1224： Mapa de Abertura 23: Grendel Carmesim vs. Van, Agnès, Elaine",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1300: Mapa do Final 1",
+    "translation": "a1300: Mapa do Final 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1301: Mapa do Final 2",
+    "translation": "a1301: Mapa do Final 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0000: Old Town",
+    "translation": "c0000: Old Town",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0200: Riverside",
+    "translation": "c0200: Riverside",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0400: Station Street",
+    "translation": "c0400: Station Street",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0600: Tyrell District",
+    "translation": "c0600: Tyrell District",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0800: Seiden District",
+    "translation": "c0800: Seiden District",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1000: Vantail District",
+    "translation": "c1000: Vantail District",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1200: Blacklight District",
+    "translation": "c1200: Blacklight District",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1400: Auber District",
+    "translation": "c1400: Auber District",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1600: Subway Platform - Passage",
+    "translation": "c1600: Subway Platform - Passage",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1800: Trion Mall",
+    "translation": "c1800: Trion Mall",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2000: Centre Marché",
+    "translation": "c2000: Centre Marché",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2200: Grand Circuit",
+    "translation": "c2200: Grand Circuit",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2400: Lèvre District",
+    "translation": "c2400: Lèvre District",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2600: Chardin District",
+    "translation": "c2600: Chardin District",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0000: Cidade Velha",
+    "translation": "c0000: Cidade Velha",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0400: Rua da Estação",
+    "translation": "c0400: Rua da Estação",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0600: Distrito Tyrell",
+    "translation": "c0600: Distrito Tyrell",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0800: Distrito Seiden",
+    "translation": "c0800: Distrito Seiden",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1000: Distrito Vantail",
+    "translation": "c1000: Distrito Vantail",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1200: Distrito Blacklight",
+    "translation": "c1200: Distrito Blacklight",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1400: Distrito Auber",
+    "translation": "c1400: Distrito Auber",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1600: Plataforma do Metrô - Passagem",
+    "translation": "c1600: Plataforma do Metrô - Passagem",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1800: Shopping Trion",
+    "translation": "c1800: Shopping Trion",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2200: Grande Circuito",
+    "translation": "c2200: Grande Circuito",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2400: Distrito Lèvre",
+    "translation": "c2400: Distrito Lèvre",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2600: Distrito Chardin",
+    "translation": "c2600: Distrito Chardin",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0011: Montmart",
+    "translation": "c0011: Montmart",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0012: Arkride Solutions Office",
+    "translation": "c0012: Arkride Solutions Office",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0030: General Store",
+    "translation": "c0030: General Store",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0040: Orbal Factory",
+    "translation": "c0040: Orbal Factory",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0050: Public Bathhouse",
+    "translation": "c0050: Public Bathhouse",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0060: Chapel",
+    "translation": "c0060: Chapel",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0012: Escritório Soluções Arkride",
+    "translation": "c0012: Escritório Soluções Arkride",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0030: Loja de Departamentos",
+    "translation": "c0030: Loja de Departamentos",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0040: Fábrica Orbal",
+    "translation": "c0040: Fábrica Orbal",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0050: Banho Público",
+    "translation": "c0050: Banho Público",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0060: Capela",
+    "translation": "c0060: Capela",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0210: Bermotti",
+    "translation": "c0210: Bermotti",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0230: Used Car Repair Shop",
+    "translation": "c0230: Used Car Repair Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0240: Concert Hall",
+    "translation": "c0240: Concert Hall",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0250: Temple",
+    "translation": "c0250: Temple",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0230: Oficina de Carros Usados",
+    "translation": "c0230: Oficina de Carros Usados",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0240: Sala de Concertos",
+    "translation": "c0240: Sala de Concertos",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0250: Templo",
+    "translation": "c0250: Templo",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0420: Bracer Guild",
+    "translation": "c0420: Bracer Guild",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0440: Orbal Store",
+    "translation": "c0440: Orbal Store",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0450: General Store",
+    "translation": "c0450: General Store",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0420: Guilda dos Bracers",
+    "translation": "c0420: Guilda dos Bracers",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0440: Loja Orbal",
+    "translation": "c0440: Loja Orbal",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0450: Loja de Departamentos",
+    "translation": "c0450: Loja de Departamentos",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0620: McMillan Café",
+    "translation": "c0620: McMillan Café",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0620: Bookstore",
+    "translation": "c0620: Bookstore",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0640: Esprit Cinema",
+    "translation": "c0640: Esprit Cinema",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0650: Eastern Restaurant",
+    "translation": "c0650: Eastern Restaurant",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0660: Tyrell Times",
+    "translation": "c0660: Tyrell Times",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0670: Cinema Theater Room",
+    "translation": "c0670: Cinema Theater Room",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0620: Café McMillan",
+    "translation": "c0620: Café McMillan",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0620: Livraria",
+    "translation": "c0620: Livraria",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0640: Cinema Esprit",
+    "translation": "c0640: Cinema Esprit",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0650: Restaurante Oriental",
+    "translation": "c0650: Restaurante Oriental",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0670: Sala de Teatro do Cinema",
+    "translation": "c0670: Sala de Teatro do Cinema",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0810: Police Station",
+    "translation": "c0810: Police Station",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0820: Luxury City Hotel",
+    "translation": "c0820: Luxury City Hotel",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0830: Boutique",
+    "translation": "c0830: Boutique",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0810: Delegacia de Polícia",
+    "translation": "c0810: Delegacia de Polícia",
+    "quote_type": "'"
+  },
+  {
+    "original": "c0820: Hotel de Luxo da Cidade",
+    "translation": "c0820: Hotel de Luxo da Cidade",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1100: Presidential Office Back Alley",
+    "translation": "c1100: Presidential Office Back Alley",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1110: Presidential Office - Interior",
+    "translation": "c1110: Presidential Office - Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1110: Presidential Office - Press Center",
+    "translation": "c1110: Presidential Office - Press Center",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1110: Presidential Office - Office",
+    "translation": "c1110: Presidential Office - Office",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1100: Beco do Escritório Presidencial",
+    "translation": "c1100: Beco do Escritório Presidencial",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1110: Escritório Presidencial - Interior",
+    "translation": "c1110: Escritório Presidencial - Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1110: Escritório Presidencial - Centro de Imprensa",
+    "translation": "c1110: Escritório Presidencial - Centro de Imprensa",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1110: Escritório Presidencial - Escritório",
+    "translation": "c1110: Escritório Presidencial - Escritório",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1200: Blacklight District - Bar",
+    "translation": "c1200: Blacklight District - Bar",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1200: Blacklight District - Arena",
+    "translation": "c1200: Blacklight District - Arena",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1210: Back-Alley Doctor's Clinic",
+    "translation": "c1210: Back-Alley Doctor's Clinic",
+    "quote_type": "\""
+  },
+  {
+    "original": "c1200: Distrito Blacklight - Bar",
+    "translation": "c1200: Distrito Blacklight - Bar",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1200: Distrito Blacklight - Arena",
+    "translation": "c1200: Distrito Blacklight - Arena",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1210: Clínica do Médico do Beco",
+    "translation": "c1210: Clínica do Médico do Beco",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1410: Edith Cathedral",
+    "translation": "c1410: Edith Cathedral",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1420: Aramis Academy",
+    "translation": "c1420: Aramis Academy",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1430: Student Dorms",
+    "translation": "c1430: Student Dorms",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1440: Pâtisserie",
+    "translation": "c1440: Pâtisserie",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1401: Aramis Academy - Interior",
+    "translation": "c1401: Aramis Academy - Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1401: Aramis Academy - Student Council Room",
+    "translation": "c1401: Aramis Academy - Student Council Room",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1401: Aramis Academy - Auditorium",
+    "translation": "c1401: Aramis Academy - Auditorium",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1410: Catedral de Edith",
+    "translation": "c1410: Catedral de Edith",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1420: Academia Aramis",
+    "translation": "c1420: Academia Aramis",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1430: Dormitórios Estudantis",
+    "translation": "c1430: Dormitórios Estudantis",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1440: Confeitaria",
+    "translation": "c1440: Confeitaria",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1401: Academia Aramis - Interior",
+    "translation": "c1401: Academia Aramis - Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1401: Academia Aramis - Sala do Conselho Estudantil",
+    "translation": "c1401: Academia Aramis - Sala do Conselho Estudantil",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1401: Academia Aramis - Auditório",
+    "translation": "c1401: Academia Aramis - Auditório",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1600: Subway Platform",
+    "translation": "c1600: Subway Platform",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1600: Subway Route",
+    "translation": "c1600: Subway Route",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1600: Plataforma do Metrô",
+    "translation": "c1600: Plataforma do Metrô",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1600: Rota do Metrô",
+    "translation": "c1600: Rota do Metrô",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1810: Verne Store",
+    "translation": "c1810: Verne Store",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1820: Fast Fasion",
+    "translation": "c1820: Fast Fasion",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1830: Orbal Cinema",
+    "translation": "c1830: Orbal Cinema",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1850: Quincy Parlour",
+    "translation": "c1850: Quincy Parlour",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1860: Valis Investment Bank",
+    "translation": "c1860: Valis Investment Bank",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1870: Liberl Boutique",
+    "translation": "c1870: Liberl Boutique",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1900: Trion Tower Observation Deck",
+    "translation": "c1900: Trion Tower Observation Deck",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1910: Trion Tower Control Room",
+    "translation": "c1910: Trion Tower Control Room",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1920: Trion Tower Emergency Stairs",
+    "translation": "c1920: Trion Tower Emergency Stairs",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1810: Loja Verne",
+    "translation": "c1810: Loja Verne",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1820: Fast Fashion",
+    "translation": "c1820: Fast Fashion",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1830: Cinema Orbal",
+    "translation": "c1830: Cinema Orbal",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1860: Banco de Investimento Valis",
+    "translation": "c1860: Banco de Investimento Valis",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1870: Boutique Liberl",
+    "translation": "c1870: Boutique Liberl",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1900: Convés de Observação da Torre Trion",
+    "translation": "c1900: Convés de Observação da Torre Trion",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1910: Sala de Controle da Torre Trion",
+    "translation": "c1910: Sala de Controle da Torre Trion",
+    "quote_type": "'"
+  },
+  {
+    "original": "c1920: Escadas de Emergência da Torre Trion",
+    "translation": "c1920: Escadas de Emergência da Torre Trion",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2010: Record Shop",
+    "translation": "c2010: Record Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2020: Fishing Shop",
+    "translation": "c2020: Fishing Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2030: Coffee Shop",
+    "translation": "c2030: Coffee Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2040: Rest Area",
+    "translation": "c2040: Rest Area",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2060: Fountain",
+    "translation": "c2060: Fountain",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2010: Loja de Discos",
+    "translation": "c2010: Loja de Discos",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2020: Loja de Pesca",
+    "translation": "c2020: Loja de Pesca",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2030: Cafeteria",
+    "translation": "c2030: Cafeteria",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2040: Área de Descanso",
+    "translation": "c2040: Área de Descanso",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2060: Fonte",
+    "translation": "c2060: Fonte",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2210: Antenna Shop",
+    "translation": "c2210: Antenna Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2220: Grand Circuit - Interior",
+    "translation": "c2220: Grand Circuit - Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2230: Grand Circuit - Stands",
+    "translation": "c2230: Grand Circuit - Stands",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2210: Loja Conceito",
+    "translation": "c2210: Loja Conceito",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2220: Grande Circuito - Interior",
+    "translation": "c2220: Grande Circuito - Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2230: Grande Circuito - Arquibancadas",
+    "translation": "c2230: Grande Circuito - Arquibancadas",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2410: Gramheart Residence",
+    "translation": "c2410: Gramheart Residence",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2420: General Store",
+    "translation": "c2420: General Store",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2430: Cafe",
+    "translation": "c2430: Cafe",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2440: Chapel",
+    "translation": "c2440: Chapel",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2410: Residência Gramheart",
+    "translation": "c2410: Residência Gramheart",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2420: Loja de Departamentos",
+    "translation": "c2420: Loja de Departamentos",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2430: Café",
+    "translation": "c2430: Café",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2440: Capela",
+    "translation": "c2440: Capela",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2610: The Chardin",
+    "translation": "c2610: The Chardin",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2620: Hotel",
+    "translation": "c2620: Hotel",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2630: Casino",
+    "translation": "c2630: Casino",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2640: Modern Art Museum",
+    "translation": "c2640: Modern Art Museum",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2650： Bookmaker",
+    "translation": "c2650： Bookmaker",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2660: Club",
+    "translation": "c2660: Club",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2610: O Chardin",
+    "translation": "c2610: O Chardin",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2630: Cassino",
+    "translation": "c2630: Cassino",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2640: Museu de Arte Moderna",
+    "translation": "c2640: Museu de Arte Moderna",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2650： Casa de Apostas",
+    "translation": "c2650： Casa de Apostas",
+    "quote_type": "'"
+  },
+  {
+    "original": "c2660: Clube",
+    "translation": "c2660: Clube",
+    "quote_type": "'"
+  },
+  {
+    "original": "t0002: Creil Village - Ruins",
+    "translation": "t0002: Creil Village - Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "m1210: Creil Outskirts - Ruins",
+    "translation": "m1210: Creil Outskirts - Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "m1110: Hillside - Ruins",
+    "translation": "m1110: Hillside - Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "t0002: Vila Creil - Ruínas",
+    "translation": "t0002: Vila Creil - Ruínas",
+    "quote_type": "'"
+  },
+  {
+    "original": "m1210: Arredores de Creil - Ruínas",
+    "translation": "m1210: Arredores de Creil - Ruínas",
+    "quote_type": "'"
+  },
+  {
+    "original": "m1110: Encosta - Ruínas",
+    "translation": "m1110: Encosta - Ruínas",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1000: Langport - Uptown District",
+    "translation": "t1000: Langport - Uptown District",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1200: Eastern Quarter, First Ward",
+    "translation": "t1200: Eastern Quarter, First Ward",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1400: Port District",
+    "translation": "t1400: Port District",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1600: Eastern Quarter, Second Ward",
+    "translation": "t1600: Eastern Quarter, Second Ward",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1000: Langport - Distrito Alto",
+    "translation": "t1000: Langport - Distrito Alto",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1200: Distrito Leste, Ala 1",
+    "translation": "t1200: Distrito Leste, Ala 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1400: Distrito do Porto",
+    "translation": "t1400: Distrito do Porto",
+    "quote_type": "'"
+  },
+  {
+    "original": "t1600: Distrito Leste, Ala 2",
+    "translation": "t1600: Distrito Leste, Ala 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2000: Entrance Area, New Town",
+    "translation": "t2000: Entrance Area, New Town",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2010: Hotel",
+    "translation": "t2010: Hotel",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2020: Vegas Films",
+    "translation": "t2020: Vegas Films",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2030: Selection Shop",
+    "translation": "t2030: Selection Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2040: Nightclub",
+    "translation": "t2040: Nightclub",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2050: Casino",
+    "translation": "t2050: Casino",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2200: Cultural District",
+    "translation": "t2200: Cultural District",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2210: Inn",
+    "translation": "t2210: Inn",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2220: Temple",
+    "translation": "t2220: Temple",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2230: Bracer Guild",
+    "translation": "t2230: Bracer Guild",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2240: Hamam",
+    "translation": "t2240: Hamam",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2250: Sister House",
+    "translation": "t2250: Sister House",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2260: Plaza",
+    "translation": "t2260: Plaza",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2000: Área de Entrada, Cidade Nova",
+    "translation": "t2000: Área de Entrada, Cidade Nova",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2030: Loja de Variedades",
+    "translation": "t2030: Loja de Variedades",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2040: Boate",
+    "translation": "t2040: Boate",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2050: Cassino",
+    "translation": "t2050: Cassino",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2200: Distrito Cultural",
+    "translation": "t2200: Distrito Cultural",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2210: Pousada",
+    "translation": "t2210: Pousada",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2220: Templo",
+    "translation": "t2220: Templo",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2230: Guilda Bracer",
+    "translation": "t2230: Guilda Bracer",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2250: Casa das Irmãs",
+    "translation": "t2250: Casa das Irmãs",
+    "quote_type": "'"
+  },
+  {
+    "original": "t2260: Praça",
+    "translation": "t2260: Praça",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3000: New Town",
+    "translation": "t3000: New Town",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3010: Motor Pavilion",
+    "translation": "t3010: Motor Pavilion",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3020: Hotel",
+    "translation": "t3020: Hotel",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3030: Verne Company",
+    "translation": "t3030: Verne Company",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3040: Orbal Factory",
+    "translation": "t3040: Orbal Factory",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3041: Weapon Shop",
+    "translation": "t3041: Weapon Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3050: Drugstore",
+    "translation": "t3050: Drugstore",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3200: Artisanal District",
+    "translation": "t3200: Artisanal District",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3210: Inn",
+    "translation": "t3210: Inn",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3220: Giscard Workshop",
+    "translation": "t3220: Giscard Workshop",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3230: Hamilton Residence",
+    "translation": "t3230: Hamilton Residence",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3240: Bracer Guild",
+    "translation": "t3240: Bracer Guild",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3250: Chapel",
+    "translation": "t3250: Chapel",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3400: University Facilities",
+    "translation": "t3400: University Facilities",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3410: Lab",
+    "translation": "t3410: Lab",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3420: Observatory",
+    "translation": "t3420: Observatory",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3000: Cidade Nova",
+    "translation": "t3000: Cidade Nova",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3010: Pavilhão Automotivo",
+    "translation": "t3010: Pavilhão Automotivo",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3030: Empresa Verne",
+    "translation": "t3030: Empresa Verne",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3040: Fábrica Orbal",
+    "translation": "t3040: Fábrica Orbal",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3041: Loja de Armas",
+    "translation": "t3041: Loja de Armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3050: Farmácia",
+    "translation": "t3050: Farmácia",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3200: Distrito Artesanal",
+    "translation": "t3200: Distrito Artesanal",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3210: Pousada",
+    "translation": "t3210: Pousada",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3220: Oficina Giscard",
+    "translation": "t3220: Oficina Giscard",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3230: Residência Hamilton",
+    "translation": "t3230: Residência Hamilton",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3240: Guilda Bracer",
+    "translation": "t3240: Guilda Bracer",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3250: Capela",
+    "translation": "t3250: Capela",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3400: Instalações da Universidade",
+    "translation": "t3400: Instalações da Universidade",
+    "quote_type": "'"
+  },
+  {
+    "original": "t3420: Observatório",
+    "translation": "t3420: Observatório",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4000: Longlai",
+    "translation": "t4000: Longlai",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4020: Bishan Inn",
+    "translation": "t4020: Bishan Inn",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4030: Bracer Guild",
+    "translation": "t4030: Bracer Guild",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4040: Temple",
+    "translation": "t4040: Temple",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4050: Plaza",
+    "translation": "t4050: Plaza",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4060: Souvenir Shop",
+    "translation": "t4060: Souvenir Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4020: Pousada Bishan",
+    "translation": "t4020: Pousada Bishan",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4030: Guilda Bracer",
+    "translation": "t4030: Guilda Bracer",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4040: Templo",
+    "translation": "t4040: Templo",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4050: Praça",
+    "translation": "t4050: Praça",
+    "quote_type": "'"
+  },
+  {
+    "original": "t4060: Loja de Lembrancinhas",
+    "translation": "t4060: Loja de Lembrancinhas",
+    "quote_type": "'"
+  },
+  {
+    "original": "t5000: South Block",
+    "translation": "t5000: South Block",
+    "quote_type": "'"
+  },
+  {
+    "original": "t5200: East Block",
+    "translation": "t5200: East Block",
+    "quote_type": "'"
+  },
+  {
+    "original": "t5400: North Block",
+    "translation": "t5400: North Block",
+    "quote_type": "'"
+  },
+  {
+    "original": "t5000: Bloco Sul",
+    "translation": "t5000: Bloco Sul",
+    "quote_type": "'"
+  },
+  {
+    "original": "t5200: Bloco Leste",
+    "translation": "t5200: Bloco Leste",
+    "quote_type": "'"
+  },
+  {
+    "original": "t5400: Bloco Norte",
+    "translation": "t5400: Bloco Norte",
+    "quote_type": "'"
+  },
+  {
+    "original": "t6000: Messeldam",
+    "translation": "t6000: Messeldam",
+    "quote_type": "'"
+  },
+  {
+    "original": "t6091: ZA Company Building Monitoring Room",
+    "translation": "t6091: ZA Company Building Monitoring Room",
+    "quote_type": "'"
+  },
+  {
+    "original": "t6091: Sala de Monitoramento do Prédio da ZA",
+    "translation": "t6091: Sala de Monitoramento do Prédio da ZA",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7000: Anchorville",
+    "translation": "t7000: Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7010: La Nuit de Chat Noir",
+    "translation": "t7010: La Nuit de Chat Noir",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7020： City Hall",
+    "translation": "t7020： City Hall",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7030: Hotel",
+    "translation": "t7030: Hotel",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7040: News Agency",
+    "translation": "t7040: News Agency",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7050: Orbal Factory",
+    "translation": "t7050: Orbal Factory",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7100: Bracer Guild",
+    "translation": "t7100: Bracer Guild",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7110: Cathedral",
+    "translation": "t7110: Cathedral",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7120: Bank",
+    "translation": "t7120: Bank",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7200: Anchorville Central Hospital",
+    "translation": "t7200: Anchorville Central Hospital",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7400: Anchorville Logistics Warehouse Entrance",
+    "translation": "t7400: Anchorville Logistics Warehouse Entrance",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7020： Prefeitura",
+    "translation": "t7020： Prefeitura",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7040: Agência de Notícias",
+    "translation": "t7040: Agência de Notícias",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7050: Fábrica Orbal",
+    "translation": "t7050: Fábrica Orbal",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7100: Guilda Bracer",
+    "translation": "t7100: Guilda Bracer",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7110: Catedral",
+    "translation": "t7110: Catedral",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7120: Banco",
+    "translation": "t7120: Banco",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7200: Hospital Central de Anchorville",
+    "translation": "t7200: Hospital Central de Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "t7400: Entrada do Armazém Logístico de Anchorville",
+    "translation": "t7400: Entrada do Armazém Logístico de Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "f0000: MK HQ",
+    "translation": "f0000: MK HQ",
+    "quote_type": "'"
+  },
+  {
+    "original": "f0010: Reception Hall",
+    "translation": "f0010: Reception Hall",
+    "quote_type": "'"
+  },
+  {
+    "original": "f1000: Zeku Space Base",
+    "translation": "f1000: Zeku Space Base",
+    "quote_type": "'"
+  },
+  {
+    "original": "f1010: Command Center",
+    "translation": "f1010: Command Center",
+    "quote_type": "'"
+  },
+  {
+    "original": "f0000: QG da MK",
+    "translation": "f0000: QG da MK",
+    "quote_type": "'"
+  },
+  {
+    "original": "f0010: Salão de Recepção",
+    "translation": "f0010: Salão de Recepção",
+    "quote_type": "'"
+  },
+  {
+    "original": "f1000: Base Espacial Zeku",
+    "translation": "f1000: Base Espacial Zeku",
+    "quote_type": "'"
+  },
+  {
+    "original": "f1010: Centro de Comando",
+    "translation": "f1010: Centro de Comando",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d0500: Old Sewer System",
+    "translation": "Prologue d0500: Old Sewer System",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d0800: Military Facilities",
+    "translation": "Prologue d0800: Military Facilities",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d1000: Zecht Arms",
+    "translation": "Act 1 d1000: Zecht Arms",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d1100: Coastal Caves",
+    "translation": "Act 1 d1100: Coastal Caves",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d1500: Blacklight District/Deserted Sector",
+    "translation": "Act 1 d1500: Blacklight District/Deserted Sector",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2000: Pub",
+    "translation": "Act 2 d2000: Pub",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2100: Sea Cave (Alt)",
+    "translation": "Act 2 d2100: Sea Cave (Alt)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2200: Great Spire Interior",
+    "translation": "Act 2 d2200: Great Spire Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2500: Aramis Underground Auditorium",
+    "translation": "Act 2 d2500: Aramis Underground Auditorium",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fragments d3000: Nemeth Island",
+    "translation": "Fragments d3000: Nemeth Island",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fragments d3400: Nemeth Island Dungeon",
+    "translation": "Fragments d3400: Nemeth Island Dungeon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3500: Route End A",
+    "translation": "Act 3 d3500: Route End A",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3550: Route End B",
+    "translation": "Act 3 d3550: Route End B",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3600: Route End C",
+    "translation": "Act 3 d3600: Route End C",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3700: Route End D",
+    "translation": "Act 3 d3700: Route End D",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3650: Route End E",
+    "translation": "Act 3 d3650: Route End E",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3750: Route End F",
+    "translation": "Act 3 d3750: Route End F",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3800: Gardenmaster's Hideout",
+    "translation": "Act 3 d3800: Gardenmaster's Hideout",
+    "quote_type": "\""
+  },
+  {
+    "original": "Finale d4000: Back of Trion Tower",
+    "translation": "Finale d4000: Back of Trion Tower",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d4010: Back Trion Tower 2",
+    "translation": "Finale d4010: Back Trion Tower 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d4200: Creil Village Subspace",
+    "translation": "Finale d4200: Creil Village Subspace",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d0500: Sistema de Esgoto Antigo",
+    "translation": "Prologue d0500: Sistema de Esgoto Antigo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d0800: Instalações Militares",
+    "translation": "Prologue d0800: Instalações Militares",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d1100: Cavernas Costeiras",
+    "translation": "Act 1 d1100: Cavernas Costeiras",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d1500: Distrito Blacklight/Setor Deserto",
+    "translation": "Act 1 d1500: Distrito Blacklight/Setor Deserto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2000: Bar",
+    "translation": "Act 2 d2000: Bar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2100: Caverna Marinha (Alt)",
+    "translation": "Act 2 d2100: Caverna Marinha (Alt)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2200: Interior da Grande Espiral",
+    "translation": "Act 2 d2200: Interior da Grande Espiral",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d2500: Auditório Subterrâneo da Aramis",
+    "translation": "Act 2 d2500: Auditório Subterrâneo da Aramis",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fragments d3000: Ilha Nemeth",
+    "translation": "Fragments d3000: Ilha Nemeth",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fragments d3400: Masmorra da Ilha Nemeth",
+    "translation": "Fragments d3400: Masmorra da Ilha Nemeth",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3500: Fim da Rota A",
+    "translation": "Act 3 d3500: Fim da Rota A",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3550: Fim da Rota B",
+    "translation": "Act 3 d3550: Fim da Rota B",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3600: Fim da Rota C",
+    "translation": "Act 3 d3600: Fim da Rota C",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3700: Fim da Rota D",
+    "translation": "Act 3 d3700: Fim da Rota D",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3650: Fim da Rota E",
+    "translation": "Act 3 d3650: Fim da Rota E",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3750: Fim da Rota F",
+    "translation": "Act 3 d3750: Fim da Rota F",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d3800: Esconderijo do Gardenmaster",
+    "translation": "Act 3 d3800: Esconderijo do Gardenmaster",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d4000: Atrás da Torre Trion",
+    "translation": "Finale d4000: Atrás da Torre Trion",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d4010: Atrás da Torre Trion 2",
+    "translation": "Finale d4010: Atrás da Torre Trion 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d4200: Subespaço da Vila Creil",
+    "translation": "Finale d4200: Subespaço da Vila Creil",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0100: Garten 1 - Floating Isles 1",
+    "translation": "Free d0100: Garten 1 - Floating Isles 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0101: Garten 1 - Floating Isles (Alt) 1",
+    "translation": "Free d0101: Garten 1 - Floating Isles (Alt) 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0110: Garten 1 - Floating Isles 2",
+    "translation": "Free d0110: Garten 1 - Floating Isles 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0111: Garten 1 - Floating Isles (Alt) 2",
+    "translation": "Free d0111: Garten 1 - Floating Isles (Alt) 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0120: Garten 1 - Floating Isles 3",
+    "translation": "Free d0120: Garten 1 - Floating Isles 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0121: Garten 1 - Floating Isles (Alt) 3",
+    "translation": "Free d0121: Garten 1 - Floating Isles (Alt) 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0130: Garten 1 - Floating Isles 4",
+    "translation": "Free d0130: Garten 1 - Floating Isles 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0131: Garten 1 - Floating Isles (Alt) 4",
+    "translation": "Free d0131: Garten 1 - Floating Isles (Alt) 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0190: Garten 1 - Floating Isles - Midpoint",
+    "translation": "Free d0190: Garten 1 - Floating Isles - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0191: Garten 1 - Floating Isles (Alt) - Midpoint",
+    "translation": "Free d0191: Garten 1 - Floating Isles (Alt) - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0199: Garten 1 - Post-Clear Map",
+    "translation": "Free d0199: Garten 1 - Post-Clear Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0200: Garten 2 - Windswept Valley 1",
+    "translation": "Free d0200: Garten 2 - Windswept Valley 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0201: Garten 2 - Windswept Valley (Alt) 1",
+    "translation": "Free d0201: Garten 2 - Windswept Valley (Alt) 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0210: Garten 2 - Windswept Valley 2",
+    "translation": "Free d0210: Garten 2 - Windswept Valley 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0211: Garten 2 - Windswept Valley (Alt) 2",
+    "translation": "Free d0211: Garten 2 - Windswept Valley (Alt) 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0220: Garten 2 - Windswept Valley 3",
+    "translation": "Free d0220: Garten 2 - Windswept Valley 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0221: Garten 2 - Windswept Valley (Alt) 3",
+    "translation": "Free d0221: Garten 2 - Windswept Valley (Alt) 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0230: Garten 2 - Windswept Valley 4",
+    "translation": "Free d0230: Garten 2 - Windswept Valley 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0231: Garten 2 - Windswept Valley (Alt) 4",
+    "translation": "Free d0231: Garten 2 - Windswept Valley (Alt) 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0290: Garten 2 - Windswept Valley - Midpoint",
+    "translation": "Free d0290: Garten 2 - Windswept Valley - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0291: Garten 2 - Windswept Valley (Alt) - Midpoint",
+    "translation": "Free d0291: Garten 2 - Windswept Valley (Alt) - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0299: Copy Map (d0290)",
+    "translation": "Free d0299: Copy Map (d0290)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0300: Garten 3 - Coral Archipelago 1",
+    "translation": "Free d0300: Garten 3 - Coral Archipelago 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0301: Garten 3 - Submerged Terrace 1",
+    "translation": "Free d0301: Garten 3 - Submerged Terrace 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0310: Garten 3 - Coral Archipelago 2",
+    "translation": "Free d0310: Garten 3 - Coral Archipelago 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0311: Garten 3 - Submerged Terrace 2",
+    "translation": "Free d0311: Garten 3 - Submerged Terrace 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0320: Garten 3 - Coral Archipelago 3",
+    "translation": "Free d0320: Garten 3 - Coral Archipelago 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0321: Garten 3 - Submerged Terrace 3",
+    "translation": "Free d0321: Garten 3 - Submerged Terrace 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0330: Garten 3 - Coral Archipelago 4",
+    "translation": "Free d0330: Garten 3 - Coral Archipelago 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0331: Garten 3 - Submerged Terrace 4",
+    "translation": "Free d0331: Garten 3 - Submerged Terrace 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0390: Garten 3 - Coral Archipelago - Midpoint",
+    "translation": "Free d0390: Garten 3 - Coral Archipelago - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0391: Garten 3 - Submerged Terrace - Midpoint",
+    "translation": "Free d0391: Garten 3 - Submerged Terrace - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0309: Garten 3 - Copy Map (d0301)",
+    "translation": "Free d0309: Garten 3 - Copy Map (d0301)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0399: Garten 3 - Copy Map (d0301)",
+    "translation": "Free d0399: Garten 3 - Copy Map (d0301)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0400: Garten 4 - Hanging Gardens (Corridor) 1",
+    "translation": "Free d0400: Garten 4 - Hanging Gardens (Corridor) 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0401: Garten 4 - Hanging Gardens 1",
+    "translation": "Free d0401: Garten 4 - Hanging Gardens 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0410: Garten 4 - Hanging Gardens (Corridor) 2",
+    "translation": "Free d0410: Garten 4 - Hanging Gardens (Corridor) 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0411: Garten 4 - Hanging Gardens 2",
+    "translation": "Free d0411: Garten 4 - Hanging Gardens 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0420: Garten 4 - Hanging Gardens (Corridor) 3",
+    "translation": "Free d0420: Garten 4 - Hanging Gardens (Corridor) 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0421: Garten 4 - Hanging Gardens 3",
+    "translation": "Free d0421: Garten 4 - Hanging Gardens 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0430: Garten 4 - Hanging Gardens (Corridor) 4",
+    "translation": "Free d0430: Garten 4 - Hanging Gardens (Corridor) 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0431: Garten 4 - Hanging Gardens 4",
+    "translation": "Free d0431: Garten 4 - Hanging Gardens 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0490: Garten 4 - Hanging Gardens (Corridor) - Midpoint",
+    "translation": "Free d0490: Garten 4 - Hanging Gardens (Corridor) - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0491: Garten 4 - Hanging Gardens - Midpoint",
+    "translation": "Free d0491: Garten 4 - Hanging Gardens - Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0100: Garten 1 - Ilhas Flutuantes 1",
+    "translation": "Free d0100: Garten 1 - Ilhas Flutuantes 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0101: Garten 1 - Ilhas Flutuantes (Alt) 1",
+    "translation": "Free d0101: Garten 1 - Ilhas Flutuantes (Alt) 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0110: Garten 1 - Ilhas Flutuantes 2",
+    "translation": "Free d0110: Garten 1 - Ilhas Flutuantes 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0111: Garten 1 - Ilhas Flutuantes (Alt) 2",
+    "translation": "Free d0111: Garten 1 - Ilhas Flutuantes (Alt) 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0120: Garten 1 - Ilhas Flutuantes 3",
+    "translation": "Free d0120: Garten 1 - Ilhas Flutuantes 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0121: Garten 1 - Ilhas Flutuantes (Alt) 3",
+    "translation": "Free d0121: Garten 1 - Ilhas Flutuantes (Alt) 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0130: Garten 1 - Ilhas Flutuantes 4",
+    "translation": "Free d0130: Garten 1 - Ilhas Flutuantes 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0131: Garten 1 - Ilhas Flutuantes (Alt) 4",
+    "translation": "Free d0131: Garten 1 - Ilhas Flutuantes (Alt) 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0190: Garten 1 - Ilhas Flutuantes - Meio do Caminho",
+    "translation": "Free d0190: Garten 1 - Ilhas Flutuantes - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0191: Garten 1 - Ilhas Flutuantes (Alt) - Meio do Caminho",
+    "translation": "Free d0191: Garten 1 - Ilhas Flutuantes (Alt) - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0199: Garten 1 - Mapa Pós-Clear",
+    "translation": "Free d0199: Garten 1 - Mapa Pós-Clear",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0200: Garten 2 - Vale dos Ventos 1",
+    "translation": "Free d0200: Garten 2 - Vale dos Ventos 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0201: Garten 2 - Vale dos Ventos (Alt) 1",
+    "translation": "Free d0201: Garten 2 - Vale dos Ventos (Alt) 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0210: Garten 2 - Vale dos Ventos 2",
+    "translation": "Free d0210: Garten 2 - Vale dos Ventos 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0211: Garten 2 - Vale dos Ventos (Alt) 2",
+    "translation": "Free d0211: Garten 2 - Vale dos Ventos (Alt) 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0220: Garten 2 - Vale dos Ventos 3",
+    "translation": "Free d0220: Garten 2 - Vale dos Ventos 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0221: Garten 2 - Vale dos Ventos (Alt) 3",
+    "translation": "Free d0221: Garten 2 - Vale dos Ventos (Alt) 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0230: Garten 2 - Vale dos Ventos 4",
+    "translation": "Free d0230: Garten 2 - Vale dos Ventos 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0231: Garten 2 - Vale dos Ventos (Alt) 4",
+    "translation": "Free d0231: Garten 2 - Vale dos Ventos (Alt) 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0290: Garten 2 - Vale dos Ventos - Meio do Caminho",
+    "translation": "Free d0290: Garten 2 - Vale dos Ventos - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0291: Garten 2 - Vale dos Ventos (Alt) - Meio do Caminho",
+    "translation": "Free d0291: Garten 2 - Vale dos Ventos (Alt) - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0299: Mapa Cópia (d0290)",
+    "translation": "Free d0299: Mapa Cópia (d0290)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0300: Garten 3 - Arquipélago de Corais 1",
+    "translation": "Free d0300: Garten 3 - Arquipélago de Corais 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0301: Garten 3 - Terraço Submerso 1",
+    "translation": "Free d0301: Garten 3 - Terraço Submerso 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0310: Garten 3 - Arquipélago de Corais 2",
+    "translation": "Free d0310: Garten 3 - Arquipélago de Corais 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0311: Garten 3 - Terraço Submerso 2",
+    "translation": "Free d0311: Garten 3 - Terraço Submerso 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0320: Garten 3 - Arquipélago de Corais 3",
+    "translation": "Free d0320: Garten 3 - Arquipélago de Corais 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0321: Garten 3 - Terraço Submerso 3",
+    "translation": "Free d0321: Garten 3 - Terraço Submerso 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0330: Garten 3 - Arquipélago de Corais 4",
+    "translation": "Free d0330: Garten 3 - Arquipélago de Corais 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0331: Garten 3 - Terraço Submerso 4",
+    "translation": "Free d0331: Garten 3 - Terraço Submerso 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0390: Garten 3 - Arquipélago de Corais - Meio do Caminho",
+    "translation": "Free d0390: Garten 3 - Arquipélago de Corais - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0391: Garten 3 - Terraço Submerso - Meio do Caminho",
+    "translation": "Free d0391: Garten 3 - Terraço Submerso - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0309: Garten 3 - Mapa Cópia (d0301)",
+    "translation": "Free d0309: Garten 3 - Mapa Cópia (d0301)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0399: Garten 3 - Mapa Cópia (d0301)",
+    "translation": "Free d0399: Garten 3 - Mapa Cópia (d0301)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0400: Garten 4 - Jardins Suspensos (Corredor) 1",
+    "translation": "Free d0400: Garten 4 - Jardins Suspensos (Corredor) 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0401: Garten 4 - Jardins Suspensos 1",
+    "translation": "Free d0401: Garten 4 - Jardins Suspensos 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0410: Garten 4 - Jardins Suspensos (Corredor) 2",
+    "translation": "Free d0410: Garten 4 - Jardins Suspensos (Corredor) 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0411: Garten 4 - Jardins Suspensos 2",
+    "translation": "Free d0411: Garten 4 - Jardins Suspensos 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0420: Garten 4 - Jardins Suspensos (Corredor) 3",
+    "translation": "Free d0420: Garten 4 - Jardins Suspensos (Corredor) 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0421: Garten 4 - Jardins Suspensos 3",
+    "translation": "Free d0421: Garten 4 - Jardins Suspensos 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0430: Garten 4 - Jardins Suspensos (Corredor) 4",
+    "translation": "Free d0430: Garten 4 - Jardins Suspensos (Corredor) 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0431: Garten 4 - Jardins Suspensos 4",
+    "translation": "Free d0431: Garten 4 - Jardins Suspensos 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0490: Garten 4 - Jardins Suspensos (Corredor) - Meio do Caminho",
+    "translation": "Free d0490: Garten 4 - Jardins Suspensos (Corredor) - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free d0491: Garten 4 - Jardins Suspensos - Meio do Caminho",
+    "translation": "Free d0491: Garten 4 - Jardins Suspensos - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d6000: MK Tactical Training Facility - Before Switching",
+    "translation": "Prologue d6000: MK Tactical Training Facility - Before Switching",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d6010: MK Tactical Training Facility - After Switching",
+    "translation": "Prologue d6010: MK Tactical Training Facility - After Switching",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d6500: Western Outskirts of Edith",
+    "translation": "Act 1 d6500: Western Outskirts of Edith",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d6600: Blacklight District/Deserted Sector",
+    "translation": "Act 1 d6600: Blacklight District/Deserted Sector",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d6700: Beltway 3. Lèvre Underground Subway - Junction Area",
+    "translation": "Act 1 d6700: Beltway 3. Lèvre Underground Subway - Junction Area",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quest Act 1 m2000: Seiden Waterworks",
+    "translation": "Quest Act 1 m2000: Seiden Waterworks",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quest Act 1 m6000: Abandoned Subway Line",
+    "translation": "Quest Act 1 m6000: Abandoned Subway Line",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m4201: Oort Proving Ground",
+    "translation": "Act 2 m4201: Oort Proving Ground",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m4100: Auge Canyon",
+    "translation": "Act 2 m4100: Auge Canyon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m3200: Sandsea",
+    "translation": "Act 2 m3200: Sandsea",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m3101: Tharbad Underground Waterway",
+    "translation": "Act 2 m3101: Tharbad Underground Waterway",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d7010: Chardin Catacombs Haunted Mansion Style",
+    "translation": "Act 2 d7010: Chardin Catacombs Haunted Mansion Style",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m3000: Dirke Memorial Park - Entrance",
+    "translation": "Act 2 m3000: Dirke Memorial Park - Entrance",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d7100: Dirk Memorial Park Area C, Historic Preservation Area",
+    "translation": "Act 2 d7100: Dirk Memorial Park Area C, Historic Preservation Area",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m7200: Passage from Riverside to Blacklight District (subway)",
+    "translation": "Act 2 m7200: Passage from Riverside to Blacklight District (subway)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d7200: Astrological Workshop",
+    "translation": "Act 2 d7200: Astrological Workshop",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7500: Anchorville Outskirts",
+    "translation": "Act 3 d7500: Anchorville Outskirts",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7600: Anchorville Hospital Basement",
+    "translation": "Act 3 d7600: Anchorville Hospital Basement",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m3301: Vegas Film Underground",
+    "translation": "Act 3 m3301: Vegas Film Underground",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7700: Deepest part of the dunes, exterior of the ruins tower",
+    "translation": "Act 3 d7700: Deepest part of the dunes, exterior of the ruins tower",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7710: Antikythera Tower Ruins",
+    "translation": "Act 3 d7710: Antikythera Tower Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7800: Logistics Center",
+    "translation": "Act 3 d7800: Logistics Center",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7900: Anchorville City Hall, Future Ruins",
+    "translation": "Act 3 d7900: Anchorville City Hall, Future Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5100: Longlai Pubu Mountain Pass",
+    "translation": "Act 3 m5100: Longlai Pubu Mountain Pass",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5200: South Side Cliff Path",
+    "translation": "Act 3 m5200: South Side Cliff Path",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5210: The Path to the Ishgal Mountains",
+    "translation": "Act 3 m5210: The Path to the Ishgal Mountains",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5220: The Path to the Ishgal Mountains - Top",
+    "translation": "Act 3 m5220: The Path to the Ishgal Mountains - Top",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m1210: Creil Outskirts - Ruins",
+    "translation": "Act 3 m1210: Creil Outskirts - Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m1110: Hillside - Ruins",
+    "translation": "Act 3 m1110: Hillside - Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8000: Presidential Underground Control Center L1",
+    "translation": "Finale d8000: Presidential Underground Control Center L1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8010: Presidential Underground Control Center L2",
+    "translation": "Finale d8010: Presidential Underground Control Center L2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8020: Presidential Underground Control Center L3",
+    "translation": "Finale d8020: Presidential Underground Control Center L3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8030: Presidential Underground Control Center Loop Map",
+    "translation": "Finale d8030: Presidential Underground Control Center Loop Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d6000: Instalação de Treinamento Tático da MK - Antes da Troca",
+    "translation": "Prologue d6000: Instalação de Treinamento Tático da MK - Antes da Troca",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue d6010: Instalação de Treinamento Tático da MK - Depois da Troca",
+    "translation": "Prologue d6010: Instalação de Treinamento Tático da MK - Depois da Troca",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d6500: Arredores Oeste de Edith",
+    "translation": "Act 1 d6500: Arredores Oeste de Edith",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d6600: Distrito Blacklight/Setor Deserto",
+    "translation": "Act 1 d6600: Distrito Blacklight/Setor Deserto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 1 d6700: Via Expressa 3. Metrô Subterrâneo Lèvre - Área de Junção",
+    "translation": "Act 1 d6700: Via Expressa 3. Metrô Subterrâneo Lèvre - Área de Junção",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quest Act 1 m2000: Estação de Tratamento de Água Seiden",
+    "translation": "Quest Act 1 m2000: Estação de Tratamento de Água Seiden",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quest Act 1 m6000: Linha de Metrô Abandonada",
+    "translation": "Quest Act 1 m6000: Linha de Metrô Abandonada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m4201: Campo de Provas de Oort",
+    "translation": "Act 2 m4201: Campo de Provas de Oort",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m4100: Cânion Auge",
+    "translation": "Act 2 m4100: Cânion Auge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m3200: Mar de Areia",
+    "translation": "Act 2 m3200: Mar de Areia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m3101: Via Fluvial Subterrânea de Tharbad",
+    "translation": "Act 2 m3101: Via Fluvial Subterrânea de Tharbad",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d7010: Catacumbas de Chardin Estilo Mansão Assombrada",
+    "translation": "Act 2 d7010: Catacumbas de Chardin Estilo Mansão Assombrada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m3000: Parque Memorial Dirke - Entrada",
+    "translation": "Act 2 m3000: Parque Memorial Dirke - Entrada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d7100: Parque Memorial Dirke Área C, Área de Preservação Histórica",
+    "translation": "Act 2 d7100: Parque Memorial Dirke Área C, Área de Preservação Histórica",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m7200: Passagem de Riverside para o Distrito Blacklight (metrô)",
+    "translation": "Act 2 m7200: Passagem de Riverside para o Distrito Blacklight (metrô)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 d7200: Oficina Astrológica",
+    "translation": "Act 2 d7200: Oficina Astrológica",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7500: Arredores de Anchorville",
+    "translation": "Act 3 d7500: Arredores de Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7600: Porão do Hospital de Anchorville",
+    "translation": "Act 3 d7600: Porão do Hospital de Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m3301: Subterrâneo da Vegas Film",
+    "translation": "Act 3 m3301: Subterrâneo da Vegas Film",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7700: Parte mais profunda das dunas, exterior da torre das ruínas",
+    "translation": "Act 3 d7700: Parte mais profunda das dunas, exterior da torre das ruínas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7710: Ruínas da Torre Antikythera",
+    "translation": "Act 3 d7710: Ruínas da Torre Antikythera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7800: Centro Logístico",
+    "translation": "Act 3 d7800: Centro Logístico",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 d7900: Prefeitura de Anchorville, Ruínas Futuras",
+    "translation": "Act 3 d7900: Prefeitura de Anchorville, Ruínas Futuras",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5100: Passo da Montanha Longlai Pubu",
+    "translation": "Act 3 m5100: Passo da Montanha Longlai Pubu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5200: Caminho do Penhasco do Lado Sul",
+    "translation": "Act 3 m5200: Caminho do Penhasco do Lado Sul",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5210: O Caminho para as Montanhas Ishgal",
+    "translation": "Act 3 m5210: O Caminho para as Montanhas Ishgal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m5220: O Caminho para as Montanhas Ishgal - Topo",
+    "translation": "Act 3 m5220: O Caminho para as Montanhas Ishgal - Topo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m1210: Arredores de Creil - Ruínas",
+    "translation": "Act 3 m1210: Arredores de Creil - Ruínas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m1110: Encosta - Ruínas",
+    "translation": "Act 3 m1110: Encosta - Ruínas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8000: Centro de Controle Subterrâneo Presidencial N1",
+    "translation": "Finale d8000: Centro de Controle Subterrâneo Presidencial N1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8010: Centro de Controle Subterrâneo Presidencial N2",
+    "translation": "Finale d8010: Centro de Controle Subterrâneo Presidencial N2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8020: Centro de Controle Subterrâneo Presidencial N3",
+    "translation": "Finale d8020: Centro de Controle Subterrâneo Presidencial N3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale d8030: Mapa em Loop do Centro de Controle Subterrâneo Presidencial",
+    "translation": "Finale d8030: Mapa em Loop do Centro de Controle Subterrâneo Presidencial",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5000: Grim Garten Lobby",
+    "translation": "d5000: Grim Garten Lobby",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5010: Gacha Map",
+    "translation": "d5010: Gacha Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5020: Interstitial Sanctum",
+    "translation": "d5020: Interstitial Sanctum",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5100: First Domain 1",
+    "translation": "d5100: First Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5110: First Domain 2",
+    "translation": "d5110: First Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5120: First Domain 3",
+    "translation": "d5120: First Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5130: First Domain 4",
+    "translation": "d5130: First Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5190: First Domain Boss",
+    "translation": "d5190: First Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5200: Second Domain 1",
+    "translation": "d5200: Second Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5210: Second Domain 2",
+    "translation": "d5210: Second Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5220: Second Domain 3",
+    "translation": "d5220: Second Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5230: Second Domain 4",
+    "translation": "d5230: Second Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5290: Second Domain Boss",
+    "translation": "d5290: Second Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Third Domain 1",
+    "translation": "d5300: Third Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5301: Third Domain 1 / Start at Midpoint",
+    "translation": "d5301: Third Domain 1 / Start at Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Third Domain 2",
+    "translation": "d5300: Third Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Third Domain 3",
+    "translation": "d5300: Third Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Third Domain 4",
+    "translation": "d5300: Third Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5390: Third Domain Boss",
+    "translation": "d5390: Third Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5400: Fourth Domain 1",
+    "translation": "d5400: Fourth Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5410: Fourth Domain 2",
+    "translation": "d5410: Fourth Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5420: Fourth Domain 3",
+    "translation": "d5420: Fourth Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5430: Fourth Domain 4",
+    "translation": "d5430: Fourth Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5490: Fourth Domain Boss",
+    "translation": "d5490: Fourth Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5500: Fifth Domain 1",
+    "translation": "d5500: Fifth Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5510: Fifth Domain 2",
+    "translation": "d5510: Fifth Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5520: Fifth Domain 3",
+    "translation": "d5520: Fifth Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5530: Fifth Domain 4",
+    "translation": "d5530: Fifth Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5590: Fifth Domain Boss",
+    "translation": "d5590: Fifth Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5600: Sixth Domain 1",
+    "translation": "d5600: Sixth Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5610: Sixth Domain 2",
+    "translation": "d5610: Sixth Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5620: Sixth Domain 3",
+    "translation": "d5620: Sixth Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5630: Sixth Domain 4",
+    "translation": "d5630: Sixth Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5690: Sixth Domain Boss",
+    "translation": "d5690: Sixth Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5700: Seventh Domain 1",
+    "translation": "d5700: Seventh Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5710: Seventh Domain 2",
+    "translation": "d5710: Seventh Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5720: Seventh Domain 3",
+    "translation": "d5720: Seventh Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5730: Seventh Domain 4",
+    "translation": "d5730: Seventh Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5790: Seventh Domain Boss",
+    "translation": "d5790: Seventh Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5800: Eighth Domain 1",
+    "translation": "d5800: Eighth Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5810: Eighth Domain 2",
+    "translation": "d5810: Eighth Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5820: Eighth Domain 3",
+    "translation": "d5820: Eighth Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5830: Eighth Domain 4",
+    "translation": "d5830: Eighth Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5890: Eighth Domain Boss",
+    "translation": "d5890: Eighth Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5900: Ninth Domain 1",
+    "translation": "d5900: Ninth Domain 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5910: Ninth Domain 2",
+    "translation": "d5910: Ninth Domain 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5920: Ninth Domain 3",
+    "translation": "d5920: Ninth Domain 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5930: Ninth Domain 4",
+    "translation": "d5930: Ninth Domain 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5980: Ninth Domain Midpoint",
+    "translation": "d5980: Ninth Domain Midpoint",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5990: Ninth Domain Boss",
+    "translation": "d5990: Ninth Domain Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5000: Lobby do Grim Garten",
+    "translation": "d5000: Lobby do Grim Garten",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5010: Mapa do Gacha",
+    "translation": "d5010: Mapa do Gacha",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5020: Santuário Intersticial",
+    "translation": "d5020: Santuário Intersticial",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5100: Primeiro Domínio 1",
+    "translation": "d5100: Primeiro Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5110: Primeiro Domínio 2",
+    "translation": "d5110: Primeiro Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5120: Primeiro Domínio 3",
+    "translation": "d5120: Primeiro Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5130: Primeiro Domínio 4",
+    "translation": "d5130: Primeiro Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5190: Chefe do Primeiro Domínio",
+    "translation": "d5190: Chefe do Primeiro Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5200: Segundo Domínio 1",
+    "translation": "d5200: Segundo Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5210: Segundo Domínio 2",
+    "translation": "d5210: Segundo Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5220: Segundo Domínio 3",
+    "translation": "d5220: Segundo Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5230: Segundo Domínio 4",
+    "translation": "d5230: Segundo Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5290: Chefe do Segundo Domínio",
+    "translation": "d5290: Chefe do Segundo Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Terceiro Domínio 1",
+    "translation": "d5300: Terceiro Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5301: Terceiro Domínio 1 / Começar no Meio do Caminho",
+    "translation": "d5301: Terceiro Domínio 1 / Começar no Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Terceiro Domínio 2",
+    "translation": "d5300: Terceiro Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Terceiro Domínio 3",
+    "translation": "d5300: Terceiro Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5300: Terceiro Domínio 4",
+    "translation": "d5300: Terceiro Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5390: Chefe do Terceiro Domínio",
+    "translation": "d5390: Chefe do Terceiro Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5400: Quarto Domínio 1",
+    "translation": "d5400: Quarto Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5410: Quarto Domínio 2",
+    "translation": "d5410: Quarto Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5420: Quarto Domínio 3",
+    "translation": "d5420: Quarto Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5430: Quarto Domínio 4",
+    "translation": "d5430: Quarto Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5490: Chefe do Quarto Domínio",
+    "translation": "d5490: Chefe do Quarto Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5500: Quinto Domínio 1",
+    "translation": "d5500: Quinto Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5510: Quinto Domínio 2",
+    "translation": "d5510: Quinto Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5520: Quinto Domínio 3",
+    "translation": "d5520: Quinto Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5530: Quinto Domínio 4",
+    "translation": "d5530: Quinto Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5590: Chefe do Quinto Domínio",
+    "translation": "d5590: Chefe do Quinto Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5600: Sexto Domínio 1",
+    "translation": "d5600: Sexto Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5610: Sexto Domínio 2",
+    "translation": "d5610: Sexto Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5620: Sexto Domínio 3",
+    "translation": "d5620: Sexto Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5630: Sexto Domínio 4",
+    "translation": "d5630: Sexto Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5690: Chefe do Sexto Domínio",
+    "translation": "d5690: Chefe do Sexto Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5700: Sétimo Domínio 1",
+    "translation": "d5700: Sétimo Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5710: Sétimo Domínio 2",
+    "translation": "d5710: Sétimo Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5720: Sétimo Domínio 3",
+    "translation": "d5720: Sétimo Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5730: Sétimo Domínio 4",
+    "translation": "d5730: Sétimo Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5790: Chefe do Sétimo Domínio",
+    "translation": "d5790: Chefe do Sétimo Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5800: Oitavo Domínio 1",
+    "translation": "d5800: Oitavo Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5810: Oitavo Domínio 2",
+    "translation": "d5810: Oitavo Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5820: Oitavo Domínio 3",
+    "translation": "d5820: Oitavo Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5830: Oitavo Domínio 4",
+    "translation": "d5830: Oitavo Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5890: Chefe do Oitavo Domínio",
+    "translation": "d5890: Chefe do Oitavo Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5900: Nono Domínio 1",
+    "translation": "d5900: Nono Domínio 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5910: Nono Domínio 2",
+    "translation": "d5910: Nono Domínio 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5920: Nono Domínio 3",
+    "translation": "d5920: Nono Domínio 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5930: Nono Domínio 4",
+    "translation": "d5930: Nono Domínio 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5980: Nono Domínio - Meio do Caminho",
+    "translation": "d5980: Nono Domínio - Meio do Caminho",
+    "quote_type": "'"
+  },
+  {
+    "original": "d5990: Chefe do Nono Domínio",
+    "translation": "d5990: Chefe do Nono Domínio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue m0000: Riverside Underpass (Subway)",
+    "translation": "Prologue m0000: Riverside Underpass (Subway)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue ・ m0100 ： Central Station Plaza の地下道（中世遺跡）",
+    "translation": "Prologue ・ m0100 ： Central Station Plaza の地下道（中世遺跡）",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2000: Seiden District Water Supply (Water Supply)",
+    "translation": "Act 2 m2000: Seiden District Water Supply (Water Supply)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2100: Eroded Cave",
+    "translation": "Act 2 m2100: Eroded Cave",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2200: Storehouse",
+    "translation": "Act 2 m2200: Storehouse",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2299: Teaser Use",
+    "translation": "Act 2 m2299: Teaser Use",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2300: Heilong Cheng Zhai",
+    "translation": "Act 2 m2300: Heilong Cheng Zhai",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m3000: Dirke Memorial Park - Entrance",
+    "translation": "Act 3 m3000: Dirke Memorial Park - Entrance",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m3010: Dirke Memorial Park A",
+    "translation": "Act 3 m3010: Dirke Memorial Park A",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 4 m4000: Rare Metal Mine",
+    "translation": "Act 4 m4000: Rare Metal Mine",
+    "quote_type": "'"
+  },
+  {
+    "original": "Intermission m5000: Dirke Memorial Park",
+    "translation": "Intermission m5000: Dirke Memorial Park",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 5 m6000: Abandoned Subway Line (Subway)",
+    "translation": "Act 5 m6000: Abandoned Subway Line (Subway)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale m7100: Entering the water supply in Tyrell District",
+    "translation": "Finale m7100: Entering the water supply in Tyrell District",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale m7200: Passage from Riverside to Blacklight District (subway)",
+    "translation": "Finale m7200: Passage from Riverside to Blacklight District (subway)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue m0000: Passagem Subterrânea de Riverside (Metrô)",
+    "translation": "Prologue m0000: Passagem Subterrânea de Riverside (Metrô)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prologue ・ m0100 ： Passagem Subterrânea da Praça da Estação Central (Ruínas Medievais)",
+    "translation": "Prologue ・ m0100 ： Passagem Subterrânea da Praça da Estação Central (Ruínas Medievais)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2000: Abastecimento de Água do Distrito Seiden (Suprimento de Água)",
+    "translation": "Act 2 m2000: Abastecimento de Água do Distrito Seiden (Suprimento de Água)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2100: Caverna Erodida",
+    "translation": "Act 2 m2100: Caverna Erodida",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2200: Armazém",
+    "translation": "Act 2 m2200: Armazém",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2 m2299: Uso no Teaser",
+    "translation": "Act 2 m2299: Uso no Teaser",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m3000: Parque Memorial Dirke - Entrada",
+    "translation": "Act 3 m3000: Parque Memorial Dirke - Entrada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3 m3010: Parque Memorial Dirke A",
+    "translation": "Act 3 m3010: Parque Memorial Dirke A",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 4 m4000: Mina de Metais Raros",
+    "translation": "Act 4 m4000: Mina de Metais Raros",
+    "quote_type": "'"
+  },
+  {
+    "original": "Intermission m5000: Parque Memorial Dirke",
+    "translation": "Intermission m5000: Parque Memorial Dirke",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 5 m6000: Linha de Metrô Abandonada (Metrô)",
+    "translation": "Act 5 m6000: Linha de Metrô Abandonada (Metrô)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale m7100: Entrando no abastecimento de água no Distrito Tyrell",
+    "translation": "Finale m7100: Entrando no abastecimento de água no Distrito Tyrell",
+    "quote_type": "'"
+  },
+  {
+    "original": "Finale m7200: Passagem de Riverside para o Distrito Blacklight (metrô)",
+    "translation": "Finale m7200: Passagem de Riverside para o Distrito Blacklight (metrô)",
+    "quote_type": "'"
+  },
+  {
+    "original": "e0700: Underground Waterway Passageway",
+    "translation": "e0700: Underground Waterway Passageway",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2100: Harwood's Map",
+    "translation": "e2100: Harwood's Map",
+    "quote_type": "\""
+  },
+  {
+    "original": "e2300: Sky Map",
+    "translation": "e2300: Sky Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2400: Pure White Space",
+    "translation": "e2400: Pure White Space",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2600: Back Boss Map",
+    "translation": "e2600: Back Boss Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2700: Park With Lino Flowers in Full Bloom",
+    "translation": "e2700: Park With Lino Flowers in Full Bloom",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2800: Genesis Tower (Boss Time Leap)",
+    "translation": "e2800: Genesis Tower (Boss Time Leap)",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2900: Garten 1 Recycled Map ②",
+    "translation": "e2900: Garten 1 Recycled Map ②",
+    "quote_type": "'"
+  },
+  {
+    "original": "e3000: Aramis Academy - Auditorium",
+    "translation": "e3000: Aramis Academy - Auditorium",
+    "quote_type": "'"
+  },
+  {
+    "original": "e3100: Aramis Academy - Bonfire",
+    "translation": "e3100: Aramis Academy - Bonfire",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4000: Outer Space",
+    "translation": "e4000: Outer Space",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4001: Outer Space (Battle)",
+    "translation": "e4001: Outer Space (Battle)",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4100: Astral Subsystem's Virtual Space",
+    "translation": "e4100: Astral Subsystem's Virtual Space",
+    "quote_type": "\""
+  },
+  {
+    "original": "e4200: Sky Map",
+    "translation": "e4200: Sky Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4300: [Usage Forbidden in Event] Tyrfing Cockpit",
+    "translation": "e4300: [Usage Forbidden in Event] Tyrfing Cockpit",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4400: [Usage Forbidden in Event] Excalibur Cockpit",
+    "translation": "e4400: [Usage Forbidden in Event] Excalibur Cockpit",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4401: [Usage Forbidden in Event] Excalibur Cockpit (Space)",
+    "translation": "e4401: [Usage Forbidden in Event] Excalibur Cockpit (Space)",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4500: [Usage Forbidden in Event] Merkabah II Bridge",
+    "translation": "e4500: [Usage Forbidden in Event] Merkabah II Bridge",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4600: Hacking Map for Event",
+    "translation": "e4600: Hacking Map for Event",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4700: Judith's House",
+    "translation": "e4700: Judith's House",
+    "quote_type": "\""
+  },
+  {
+    "original": "e4800: Grim Garten Bug Domain",
+    "translation": "e4800: Grim Garten Bug Domain",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4810: Grim Garten Fishing Spot ①",
+    "translation": "e4810: Grim Garten Fishing Spot ①",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4820: Grim Garten Fishing Spot ②",
+    "translation": "e4820: Grim Garten Fishing Spot ②",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4900: Haurvatat Interior",
+    "translation": "e4900: Haurvatat Interior",
+    "quote_type": "'"
+  },
+  {
+    "original": "e5000: For Ending Map",
+    "translation": "e5000: For Ending Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "e5100: For Ending Map 2",
+    "translation": "e5100: For Ending Map 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "e0700: Corredor da Via Fluvial Subterrânea",
+    "translation": "e0700: Corredor da Via Fluvial Subterrânea",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2100: Mapa do Harwood",
+    "translation": "e2100: Mapa do Harwood",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2300: Mapa do Céu",
+    "translation": "e2300: Mapa do Céu",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2400: Espaço Branco Puro",
+    "translation": "e2400: Espaço Branco Puro",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2600: Mapa de Fundo do Chefe",
+    "translation": "e2600: Mapa de Fundo do Chefe",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2700: Parque com Flores de Lino Desabrochadas",
+    "translation": "e2700: Parque com Flores de Lino Desabrochadas",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2800: Torre Genesis (Salto no Tempo do Chefe)",
+    "translation": "e2800: Torre Genesis (Salto no Tempo do Chefe)",
+    "quote_type": "'"
+  },
+  {
+    "original": "e2900: Mapa Reciclado do Garten 1 ②",
+    "translation": "e2900: Mapa Reciclado do Garten 1 ②",
+    "quote_type": "'"
+  },
+  {
+    "original": "e3000: Academia Aramis - Auditório",
+    "translation": "e3000: Academia Aramis - Auditório",
+    "quote_type": "'"
+  },
+  {
+    "original": "e3100: Academia Aramis - Fogueira",
+    "translation": "e3100: Academia Aramis - Fogueira",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4000: Espaço Sideral",
+    "translation": "e4000: Espaço Sideral",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4001: Espaço Sideral (Batalha)",
+    "translation": "e4001: Espaço Sideral (Batalha)",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4100: Espaço Virtual do Subsistema Astral",
+    "translation": "e4100: Espaço Virtual do Subsistema Astral",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4200: Mapa do Céu",
+    "translation": "e4200: Mapa do Céu",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4300: [Uso Proibido em Evento] Cockpit do Tyrfing",
+    "translation": "e4300: [Uso Proibido em Evento] Cockpit do Tyrfing",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4400: [Uso Proibido em Evento] Cockpit da Excalibur",
+    "translation": "e4400: [Uso Proibido em Evento] Cockpit da Excalibur",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4401: [Uso Proibido em Evento] Cockpit da Excalibur (Espaço)",
+    "translation": "e4401: [Uso Proibido em Evento] Cockpit da Excalibur (Espaço)",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4500: [Uso Proibido em Evento] Ponte da Merkabah II",
+    "translation": "e4500: [Uso Proibido em Evento] Ponte da Merkabah II",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4600: Mapa de Hacking para Evento",
+    "translation": "e4600: Mapa de Hacking para Evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4700: Casa da Judith",
+    "translation": "e4700: Casa da Judith",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4800: Domínio de Bugs do Grim Garten",
+    "translation": "e4800: Domínio de Bugs do Grim Garten",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4810: Ponto de Pesca do Grim Garten ①",
+    "translation": "e4810: Ponto de Pesca do Grim Garten ①",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4820: Ponto de Pesca do Grim Garten ②",
+    "translation": "e4820: Ponto de Pesca do Grim Garten ②",
+    "quote_type": "'"
+  },
+  {
+    "original": "e4900: Interior da Haurvatat",
+    "translation": "e4900: Interior da Haurvatat",
+    "quote_type": "'"
+  },
+  {
+    "original": "e5000: Mapa para o Final",
+    "translation": "e5000: Mapa para o Final",
+    "quote_type": "'"
+  },
+  {
+    "original": "e5100: Mapa para o Final 2",
+    "translation": "e5100: Mapa para o Final 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "l0000: Normal City Road",
+    "translation": "l0000: Normal City Road",
+    "quote_type": "'"
+  },
+  {
+    "original": "l1000: Edith Expressway",
+    "translation": "l1000: Edith Expressway",
+    "quote_type": "'"
+  },
+  {
+    "original": "l1100: Autobahn Outskirts",
+    "translation": "l1100: Autobahn Outskirts",
+    "quote_type": "'"
+  },
+  {
+    "original": "l2100: Highway Outskirts",
+    "translation": "l2100: Highway Outskirts",
+    "quote_type": "'"
+  },
+  {
+    "original": "l3000: Desert",
+    "translation": "l3000: Desert",
+    "quote_type": "'"
+  },
+  {
+    "original": "l3100: Tunnel Road",
+    "translation": "l3100: Tunnel Road",
+    "quote_type": "'"
+  },
+  {
+    "original": "l3110: Expressway Tunnel",
+    "translation": "l3110: Expressway Tunnel",
+    "quote_type": "'"
+  },
+  {
+    "original": "l4000: Subway Route",
+    "translation": "l4000: Subway Route",
+    "quote_type": "'"
+  },
+  {
+    "original": "l5000: Grand Circuit Loop Map",
+    "translation": "l5000: Grand Circuit Loop Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "l6000: Lavance Outskirts",
+    "translation": "l6000: Lavance Outskirts",
+    "quote_type": "'"
+  },
+  {
+    "original": "l6100: Looping Map to International Airport",
+    "translation": "l6100: Looping Map to International Airport",
+    "quote_type": "'"
+  },
+  {
+    "original": "l6300: Looping Map to Anchorville Logistics Center",
+    "translation": "l6300: Looping Map to Anchorville Logistics Center",
+    "quote_type": "'"
+  },
+  {
+    "original": "l0000: Estrada Normal da Cidade",
+    "translation": "l0000: Estrada Normal da Cidade",
+    "quote_type": "'"
+  },
+  {
+    "original": "l1000: Via Expressa de Edith",
+    "translation": "l1000: Via Expressa de Edith",
+    "quote_type": "'"
+  },
+  {
+    "original": "l1100: Arredores da Autobahn",
+    "translation": "l1100: Arredores da Autobahn",
+    "quote_type": "'"
+  },
+  {
+    "original": "l2100: Arredores da Rodovia",
+    "translation": "l2100: Arredores da Rodovia",
+    "quote_type": "'"
+  },
+  {
+    "original": "l3000: Deserto",
+    "translation": "l3000: Deserto",
+    "quote_type": "'"
+  },
+  {
+    "original": "l3100: Estrada do Túnel",
+    "translation": "l3100: Estrada do Túnel",
+    "quote_type": "'"
+  },
+  {
+    "original": "l3110: Túnel da Via Expressa",
+    "translation": "l3110: Túnel da Via Expressa",
+    "quote_type": "'"
+  },
+  {
+    "original": "l4000: Rota do Metrô",
+    "translation": "l4000: Rota do Metrô",
+    "quote_type": "'"
+  },
+  {
+    "original": "l5000: Mapa do Loop do Grande Circuito",
+    "translation": "l5000: Mapa do Loop do Grande Circuito",
+    "quote_type": "'"
+  },
+  {
+    "original": "l6000: Arredores de Lavance",
+    "translation": "l6000: Arredores de Lavance",
+    "quote_type": "'"
+  },
+  {
+    "original": "l6100: Mapa em Loop para o Aeroporto Internacional",
+    "translation": "l6100: Mapa em Loop para o Aeroporto Internacional",
+    "quote_type": "'"
+  },
+  {
+    "original": "l6300: Mapa em Loop para o Centro Logístico de Anchorville",
+    "translation": "l6300: Mapa em Loop para o Centro Logístico de Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0000: Märchen Garten - Gacha",
+    "translation": "g0000: Märchen Garten - Gacha",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0100: Hacking Game Map",
+    "translation": "g0100: Hacking Game Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0200: フィオ操作・ゼクトアームズ",
+    "translation": "g0200: フィオ操作・ゼクトアームズ",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0210: フィオ操作・クエスト用",
+    "translation": "g0210: フィオ操作・クエスト用",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0220: FIO Control - Trails beyond the Horizon",
+    "translation": "g0220: FIO Control - Trails beyond the Horizon",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0300: Shuto Expressway Simulator",
+    "translation": "g0300: Shuto Expressway Simulator",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0100: Mapa do Jogo de Hacking",
+    "translation": "g0100: Mapa do Jogo de Hacking",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0200: Controle da Fio - Zekt Arms",
+    "translation": "g0200: Controle da Fio - Zekt Arms",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0210: Controle da Fio - Para Missão",
+    "translation": "g0210: Controle da Fio - Para Missão",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0220: Controle da FIO - Trails beyond the Horizon",
+    "translation": "g0220: Controle da FIO - Trails beyond the Horizon",
+    "quote_type": "'"
+  },
+  {
+    "original": "g0300: Simulador da Via Expressa Shuto",
+    "translation": "g0300: Simulador da Via Expressa Shuto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Party Select",
+    "translation": "Party Select",
+    "quote_type": "'"
+  },
+  {
+    "original": "Set Statuses",
+    "translation": "Set Statuses",
+    "quote_type": "'"
+  },
+  {
+    "original": "Map Jump",
+    "translation": "Map Jump",
+    "quote_type": "'"
+  },
+  {
+    "original": "Set General GF",
+    "translation": "Set General GF",
+    "quote_type": "'"
+  },
+  {
+    "original": "Complete Connect Top Page",
+    "translation": "Complete Connect Top Page",
+    "quote_type": "'"
+  },
+  {
+    "original": "Party Sort Test",
+    "translation": "Party Sort Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Seleção de Grupo",
+    "translation": "Seleção de Grupo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Definir Status",
+    "translation": "Definir Status",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pular Mapa",
+    "translation": "Pular Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Definir GF Geral",
+    "translation": "Definir GF Geral",
+    "quote_type": "'"
+  },
+  {
+    "original": "Página Principal do Complete Connect",
+    "translation": "Página Principal do Complete Connect",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Organização do Grupo",
+    "translation": "Teste de Organização do Grupo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Restores All HP",
+    "translation": "Restores All HP",
+    "quote_type": "'"
+  },
+  {
+    "original": "1 HP",
+    "translation": "1 HP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Restores All EP",
+    "translation": "Restores All EP",
+    "quote_type": "'"
+  },
+  {
+    "original": "0 EP",
+    "translation": "0 EP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gain All CP",
+    "translation": "Gain All CP",
+    "quote_type": "'"
+  },
+  {
+    "original": "0 CP",
+    "translation": "0 CP",
+    "quote_type": "'"
+  },
+  {
+    "original": "S-Boost Gauge+100",
+    "translation": "S-Boost Gauge+100",
+    "quote_type": "'"
+  },
+  {
+    "original": "S-Boost Gauge 0",
+    "translation": "S-Boost Gauge 0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Action Gauge 100",
+    "translation": "Action Gauge 100",
+    "quote_type": "'"
+  },
+  {
+    "original": "Opening Orbment Slots >>",
+    "translation": "Opening Orbment Slots >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Close All Orbment Slots",
+    "translation": "Close All Orbment Slots",
+    "quote_type": "'"
+  },
+  {
+    "original": "Open All Orbment Slots to LV1",
+    "translation": "Open All Orbment Slots to LV1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Open All Orbment Slots to LV2",
+    "translation": "Open All Orbment Slots to LV2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Restaurar Todo HP",
+    "translation": "Restaurar Todo HP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Restaurar Todo EP",
+    "translation": "Restaurar Todo EP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ganhar Todo CP",
+    "translation": "Ganhar Todo CP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Barra de S-Boost+100",
+    "translation": "Barra de S-Boost+100",
+    "quote_type": "'"
+  },
+  {
+    "original": "Barra de S-Boost 0",
+    "translation": "Barra de S-Boost 0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Barra de Ação 100",
+    "translation": "Barra de Ação 100",
+    "quote_type": "'"
+  },
+  {
+    "original": "Abrindo Slots de Orbment >>",
+    "translation": "Abrindo Slots de Orbment >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fechar Todos os Slots do Orbment",
+    "translation": "Fechar Todos os Slots do Orbment",
+    "quote_type": "'"
+  },
+  {
+    "original": "Abrir Todos os Slots do Orbment para NV1",
+    "translation": "Abrir Todos os Slots do Orbment para NV1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Abrir Todos os Slots do Orbment para NV2",
+    "translation": "Abrir Todos os Slots do Orbment para NV2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All Regions",
+    "translation": "Unlock All Regions",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock Capital",
+    "translation": "Unlock Capital",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock Messeldam",
+    "translation": "Unlock Messeldam",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock Langport",
+    "translation": "Unlock Langport",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock Nemeth Island",
+    "translation": "Unlock Nemeth Island",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock Outside Dungeon",
+    "translation": "Unlock Outside Dungeon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desbloquear Todas as Regiões",
+    "translation": "Desbloquear Todas as Regiões",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desbloquear Capital",
+    "translation": "Desbloquear Capital",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desbloquear Messeldam",
+    "translation": "Desbloquear Messeldam",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desbloquear Langport",
+    "translation": "Desbloquear Langport",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desbloquear Ilha Nemeth",
+    "translation": "Desbloquear Ilha Nemeth",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desbloquear Calabouço Externo",
+    "translation": "Desbloquear Calabouço Externo",
+    "quote_type": "'"
+  },
+  {
+    "original": "sys_event.BookMakerLottery",
+    "translation": "sys_event.BookMakerLottery",
+    "quote_type": "'"
+  },
+  {
+    "original": "Do you want to assume that you have cleared Kevin",
+    "translation": "Do you want to assume that you have cleared Kevin",
+    "quote_type": "'"
+  },
+  {
+    "original": "Route (1)?",
+    "translation": "Route (1)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Would you like to assume that you have cleared Van",
+    "translation": "Would you like to assume that you have cleared Van",
+    "quote_type": "'"
+  },
+  {
+    "original": "Would you like to assume that you have cleared Rean",
+    "translation": "Would you like to assume that you have cleared Rean",
+    "quote_type": "'"
+  },
+  {
+    "original": "Route 1)?",
+    "translation": "Route 1)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Route (2)?",
+    "translation": "Route (2)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Do you want to assume that you have cleared Rean",
+    "translation": "Do you want to assume that you have cleared Rean",
+    "quote_type": "'"
+  },
+  {
+    "original": "Would you like to assume that you have cleared Grim",
+    "translation": "Would you like to assume that you have cleared Grim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Garten to the latest level?",
+    "translation": "Garten to the latest level?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Route (4)?",
+    "translation": "Route (4)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Would you like to assume that you have cleared",
+    "translation": "Would you like to assume that you have cleared",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kevin Route (3)?",
+    "translation": "Kevin Route (3)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Route (6)?",
+    "translation": "Route (6)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Route (3)?",
+    "translation": "Route (3)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Would you like to assume that you have cleared the",
+    "translation": "Would you like to assume that you have cleared the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Grim Garten Ninth Region?",
+    "translation": "Grim Garten Ninth Region?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Choose which route you would like to take to enter",
+    "translation": "Choose which route you would like to take to enter",
+    "quote_type": "'"
+  },
+  {
+    "original": "the garden castle.",
+    "translation": "the garden castle.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2, Rean Route (2)",
+    "translation": "Act 2, Rean Route (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 2, Van Route (2)",
+    "translation": "Act 2, Van Route (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "After that (I'm using Act 2, Van Route (3), as appropriate)",
+    "translation": "After that (I'm using Act 2, Van Route (3), as appropriate)",
+    "quote_type": "\""
+  },
+  {
+    "original": "Act 2, Van Route (3)",
+    "translation": "Act 2, Van Route (3)",
+    "quote_type": "'"
+  },
+  {
+    "original": "After that (I'm using Act 3/Kevin route (2) as appropriate)",
+    "translation": "After that (I'm using Act 3/Kevin route (2) as appropriate)",
+    "quote_type": "\""
+  },
+  {
+    "original": "Act 3, Kevin Route (2)",
+    "translation": "Act 3, Kevin Route (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3, Van Route (4)",
+    "translation": "Act 3, Van Route (4)",
+    "quote_type": "'"
+  },
+  {
+    "original": "After that (I'm using Act 3 and Van Route (5) as appropriate)",
+    "translation": "After that (I'm using Act 3 and Van Route (5) as appropriate)",
+    "quote_type": "\""
+  },
+  {
+    "original": "Act 3, Van Route (5)",
+    "translation": "Act 3, Van Route (5)",
+    "quote_type": "'"
+  },
+  {
+    "original": "After that (I'm using Act 3, Rean route (3), as appropriate)",
+    "translation": "After that (I'm using Act 3, Rean route (3), as appropriate)",
+    "quote_type": "\""
+  },
+  {
+    "original": "Act 3, Rean Route (iii)",
+    "translation": "Act 3, Rean Route (iii)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3, Van Route (6)",
+    "translation": "Act 3, Van Route (6)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Act 3, Kevin Route (iii)",
+    "translation": "Act 3, Kevin Route (iii)",
+    "quote_type": "'"
+  },
+  {
+    "original": "After that (final act)",
+    "translation": "After that (final act)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Do you want it to be in a post-Yorda withdrawal",
+    "translation": "Do you want it to be in a post-Yorda withdrawal",
+    "quote_type": "'"
+  },
+  {
+    "original": "state?",
+    "translation": "state?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Shall we assume that by the time of the Mirabel",
+    "translation": "Shall we assume that by the time of the Mirabel",
+    "quote_type": "'"
+  },
+  {
+    "original": "battle middle of the ninth region had been",
+    "translation": "battle middle of the ninth region had been",
+    "quote_type": "'"
+  },
+  {
+    "original": "conquered?",
+    "translation": "conquered?",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.ShardTokenCheck",
+    "translation": "system.ShardTokenCheck",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quer assumir que você completou a",
+    "translation": "Quer assumir que você completou a",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Kevin (1)?",
+    "translation": "Rota do Kevin (1)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gostaria de assumir que você completou a",
+    "translation": "Gostaria de assumir que você completou a",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Van (1)?",
+    "translation": "Rota do Van (1)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Rean 1)?",
+    "translation": "Rota do Rean 1)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Van (2)?",
+    "translation": "Rota do Van (2)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Rean (2)?",
+    "translation": "Rota do Rean (2)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gostaria de assumir que você completou o Grim",
+    "translation": "Gostaria de assumir que você completou o Grim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Garten até o nível mais recente?",
+    "translation": "Garten até o nível mais recente?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Van (4)?",
+    "translation": "Rota do Van (4)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Kevin (2)?",
+    "translation": "Rota do Kevin (2)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Kevin (3)?",
+    "translation": "Rota do Kevin (3)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Van (6)?",
+    "translation": "Rota do Van (6)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rota do Rean (3)?",
+    "translation": "Rota do Rean (3)?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nona Região do Grim Garten?",
+    "translation": "Nona Região do Grim Garten?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Escolha qual rota você gostaria de seguir para entrar",
+    "translation": "Escolha qual rota você gostaria de seguir para entrar",
+    "quote_type": "'"
+  },
+  {
+    "original": "no castelo do jardim.",
+    "translation": "no castelo do jardim.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 2, Rota Rean (2)",
+    "translation": "Ato 2, Rota Rean (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 2, Rota Van (2)",
+    "translation": "Ato 2, Rota Van (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depois disso (usando Ato 2, Rota do Van (3), como apropriado)",
+    "translation": "Depois disso (usando Ato 2, Rota do Van (3), como apropriado)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 2, Rota Van (3)",
+    "translation": "Ato 2, Rota Van (3)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depois disso (usando Ato 3/Rota do Kevin (2) como apropriado)",
+    "translation": "Depois disso (usando Ato 3/Rota do Kevin (2) como apropriado)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 3, Rota Kevin (2)",
+    "translation": "Ato 3, Rota Kevin (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 3, Rota Van (4)",
+    "translation": "Ato 3, Rota Van (4)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depois disso (usando Ato 3 e Rota do Van (5) como apropriado)",
+    "translation": "Depois disso (usando Ato 3 e Rota do Van (5) como apropriado)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 3, Rota Van (5)",
+    "translation": "Ato 3, Rota Van (5)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depois disso (usando Ato 3, Rota do Rean (3), como apropriado)",
+    "translation": "Depois disso (usando Ato 3, Rota do Rean (3), como apropriado)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 3, Rota Rean (iii)",
+    "translation": "Ato 3, Rota Rean (iii)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 3, Rota Van (6)",
+    "translation": "Ato 3, Rota Van (6)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ato 3, Rota Kevin (iii)",
+    "translation": "Ato 3, Rota Kevin (iii)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depois disso (ato final)",
+    "translation": "Depois disso (ato final)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você quer que esteja em um estado pós-retirada",
+    "translation": "Você quer que esteja em um estado pós-retirada",
+    "quote_type": "'"
+  },
+  {
+    "original": "da Yorda?",
+    "translation": "da Yorda?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos assumir que na época da batalha da Mirabel",
+    "translation": "Vamos assumir que na época da batalha da Mirabel",
+    "quote_type": "'"
+  },
+  {
+    "original": "o meio da nona região já havia sido",
+    "translation": "o meio da nona região já havia sido",
+    "quote_type": "'"
+  },
+  {
+    "original": "conquistado?",
+    "translation": "conquistado?",
+    "quote_type": "'"
+  },
+  {
+    "original": "DEBUG: Please select one member to accompany",
+    "translation": "DEBUG: Please select one member to accompany",
+    "quote_type": "'"
+  },
+  {
+    "original": "you. ",
+    "translation": "you. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "(This character can be swapped out later.)",
+    "translation": "(This character can be swapped out later.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "DEBUG: Please select two accompanying members. ",
+    "translation": "DEBUG: Please select two accompanying members. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.SetMainParty",
+    "translation": "system.SetMainParty",
+    "quote_type": "'"
+  },
+  {
+    "original": "DEBUG: Please select three members to accompany",
+    "translation": "DEBUG: Please select three members to accompany",
+    "quote_type": "'"
+  },
+  {
+    "original": "DEBUG: Selecione um membro para acompanhar",
+    "translation": "DEBUG: Selecione um membro para acompanhar",
+    "quote_type": "'"
+  },
+  {
+    "original": "você. ",
+    "translation": "você. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Esse personagem pode ser trocado depois.)",
+    "translation": "(Esse personagem pode ser trocado depois.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "DEBUG: Por favor, selecione dois membros acompanhantes. ",
+    "translation": "DEBUG: Por favor, selecione dois membros acompanhantes. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "DEBUG: Por favor, selecione três membros para acompanhar",
+    "translation": "DEBUG: Por favor, selecione três membros para acompanhar",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.SetFreeDungeonParty",
+    "translation": "system.SetFreeDungeonParty",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acquire all book items",
+    "translation": "Acquire all book items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acquire all Tyrell Times issue items",
+    "translation": "Acquire all Tyrell Times issue items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acquire all Movie Brochures items",
+    "translation": "Acquire all Movie Brochures items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Adquirir todos os livros",
+    "translation": "Adquirir todos os livros",
+    "quote_type": "'"
+  },
+  {
+    "original": "Adquirir todas as edições do Tyrell Times",
+    "translation": "Adquirir todas as edições do Tyrell Times",
+    "quote_type": "'"
+  },
+  {
+    "original": "Adquirir todos os Panfletos de Filme",
+    "translation": "Adquirir todos os Panfletos de Filme",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_VAN",
+    "translation": "system2.ED9_3_SetAdd_VAN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_FERI",
+    "translation": "system2.ED9_3_SetAdd_FERI",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_BERGARD",
+    "translation": "system2.ED9_3_SetAdd_BERGARD",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_REAN",
+    "translation": "system2.ED9_3_SetAdd_REAN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_ALTINA",
+    "translation": "system2.ED9_3_SetAdd_ALTINA",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_KEVIN",
+    "translation": "system2.ED9_3_SetAdd_KEVIN",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.DebugJump_d1500_talk0",
+    "translation": "debug.DebugJump_d1500_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mr. Debug Jump",
+    "translation": "Mr. Debug Jump",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sr. Debug Jump",
+    "translation": "Sr. Debug Jump",
+    "quote_type": "'"
+  },
+  {
+    "original": "New area and starting point",
+    "translation": "New area and starting point",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nova área e ponto de partida",
+    "translation": "Nova área e ponto de partida",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_c0000_talk0",
+    "translation": "debug.ShopJump_c0000_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_c0200_talk0",
+    "translation": "debug.ShopJump_c0200_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_c0400_talk0",
+    "translation": "debug.ShopJump_c0400_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_c0600_talk0",
+    "translation": "debug.ShopJump_c0600_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_c0800_talk0",
+    "translation": "debug.ShopJump_c0800_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_c1200_talk0",
+    "translation": "debug.ShopJump_c1200_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_c1400_talk0",
+    "translation": "debug.ShopJump_c1400_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_t1200_talk0",
+    "translation": "debug.ShopJump_t1200_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_t1000_talk0",
+    "translation": "debug.ShopJump_t1000_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ShopJump_t1400_talk0",
+    "translation": "debug.ShopJump_t1400_talk0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mr. ShopJump",
+    "translation": "Mr. ShopJump",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sr. ShopJump",
+    "translation": "Sr. ShopJump",
+    "quote_type": "'"
+  },
+  {
+    "original": "Melrose Newspapers & Tobacco",
+    "translation": "Melrose Newspapers & Tobacco",
+    "quote_type": "'"
+  },
+  {
+    "original": "Montmart Bistro",
+    "translation": "Montmart Bistro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stanley's Repair & Replace",
+    "translation": "Stanley's Repair & Replace",
+    "quote_type": "\""
+  },
+  {
+    "original": "Newberry General Store",
+    "translation": "Newberry General Store",
+    "quote_type": "'"
+  },
+  {
+    "original": "Siete Florist",
+    "translation": "Siete Florist",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vending Machine",
+    "translation": "Vending Machine",
+    "quote_type": "'"
+  },
+  {
+    "original": "Jornais & Tabaco Melrose",
+    "translation": "Jornais & Tabaco Melrose",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bistrô Montmart",
+    "translation": "Bistrô Montmart",
+    "quote_type": "'"
+  },
+  {
+    "original": "Consertos & Trocas do Stanley",
+    "translation": "Consertos & Trocas do Stanley",
+    "quote_type": "'"
+  },
+  {
+    "original": "Armazém Newberry",
+    "translation": "Armazém Newberry",
+    "quote_type": "'"
+  },
+  {
+    "original": "Floricultura Siete",
+    "translation": "Floricultura Siete",
+    "quote_type": "'"
+  },
+  {
+    "original": "Máquina de Vendas",
+    "translation": "Máquina de Vendas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Café & Bar Bermotti",
+    "translation": "Café & Bar Bermotti",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bradley Maintenance",
+    "translation": "Bradley Maintenance",
+    "quote_type": "'"
+  },
+  {
+    "original": "Blue Score Concert Hall",
+    "translation": "Blue Score Concert Hall",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gordon's Tacos",
+    "translation": "Gordon's Tacos",
+    "quote_type": "\""
+  },
+  {
+    "original": "SHINO's BAR",
+    "translation": "SHINO's BAR",
+    "quote_type": "\""
+  },
+  {
+    "original": "Manutenção do Bradley",
+    "translation": "Manutenção do Bradley",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sala de Concertos Blue Score",
+    "translation": "Sala de Concertos Blue Score",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tacos do Gordon",
+    "translation": "Tacos do Gordon",
+    "quote_type": "'"
+  },
+  {
+    "original": "BAR da SHINO",
+    "translation": "BAR da SHINO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gun Shop Thunders",
+    "translation": "Gun Shop Thunders",
+    "quote_type": "'"
+  },
+  {
+    "original": "Jardin Boutique",
+    "translation": "Jardin Boutique",
+    "quote_type": "'"
+  },
+  {
+    "original": "Laurel Pharmacy",
+    "translation": "Laurel Pharmacy",
+    "quote_type": "'"
+  },
+  {
+    "original": "Holden Foods",
+    "translation": "Holden Foods",
+    "quote_type": "'"
+  },
+  {
+    "original": "Iota Workshop Counter",
+    "translation": "Iota Workshop Counter",
+    "quote_type": "'"
+  },
+  {
+    "original": "Iota General Counter",
+    "translation": "Iota General Counter",
+    "quote_type": "'"
+  },
+  {
+    "original": "Iota Café Counter",
+    "translation": "Iota Café Counter",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lyle's Refreshments",
+    "translation": "Lyle's Refreshments",
+    "quote_type": "\""
+  },
+  {
+    "original": "Milty's Ice Cream Stand",
+    "translation": "Milty's Ice Cream Stand",
+    "quote_type": "\""
+  },
+  {
+    "original": "Vending machine》1",
+    "translation": "Vending machine》1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Loja de Armas Thunders",
+    "translation": "Loja de Armas Thunders",
+    "quote_type": "'"
+  },
+  {
+    "original": "Boutique Jardin",
+    "translation": "Boutique Jardin",
+    "quote_type": "'"
+  },
+  {
+    "original": "Farmácia Laurel",
+    "translation": "Farmácia Laurel",
+    "quote_type": "'"
+  },
+  {
+    "original": "Comidas Holden",
+    "translation": "Comidas Holden",
+    "quote_type": "'"
+  },
+  {
+    "original": "Balcão da Oficina Iota",
+    "translation": "Balcão da Oficina Iota",
+    "quote_type": "'"
+  },
+  {
+    "original": "Balcão Geral Iota",
+    "translation": "Balcão Geral Iota",
+    "quote_type": "'"
+  },
+  {
+    "original": "Balcão do Café Iota",
+    "translation": "Balcão do Café Iota",
+    "quote_type": "'"
+  },
+  {
+    "original": "Refrescos do Lyle",
+    "translation": "Refrescos do Lyle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Barraca de Sorvete do Milty",
+    "translation": "Barraca de Sorvete do Milty",
+    "quote_type": "'"
+  },
+  {
+    "original": "Máquina de Vendas》1",
+    "translation": "Máquina de Vendas》1",
+    "quote_type": "'"
+  },
+  {
+    "original": "McMillan Café",
+    "translation": "McMillan Café",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stuart Bookstore",
+    "translation": "Stuart Bookstore",
+    "quote_type": "'"
+  },
+  {
+    "original": "Caiyunge Eastern Restaurant",
+    "translation": "Caiyunge Eastern Restaurant",
+    "quote_type": "'"
+  },
+  {
+    "original": "Porco's Refreshments",
+    "translation": "Porco's Refreshments",
+    "quote_type": "\""
+  },
+  {
+    "original": "Nami's Ice Cream Stand",
+    "translation": "Nami's Ice Cream Stand",
+    "quote_type": "\""
+  },
+  {
+    "original": "Café McMillan",
+    "translation": "Café McMillan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Livraria Stuart",
+    "translation": "Livraria Stuart",
+    "quote_type": "'"
+  },
+  {
+    "original": "Restaurante Oriental Caiyunge",
+    "translation": "Restaurante Oriental Caiyunge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Refrescos do Porco",
+    "translation": "Refrescos do Porco",
+    "quote_type": "'"
+  },
+  {
+    "original": "Barraca de Sorvete da Nami",
+    "translation": "Barraca de Sorvete da Nami",
+    "quote_type": "'"
+  },
+  {
+    "original": "Maserati Hotel",
+    "translation": "Maserati Hotel",
+    "quote_type": "'"
+  },
+  {
+    "original": "Erland Boutique",
+    "translation": "Erland Boutique",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kanza's Soba Stall",
+    "translation": "Kanza's Soba Stall",
+    "quote_type": "\""
+  },
+  {
+    "original": "Kanza's Kebab Stall",
+    "translation": "Kanza's Kebab Stall",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hotel Maserati",
+    "translation": "Hotel Maserati",
+    "quote_type": "'"
+  },
+  {
+    "original": "Boutique Erland",
+    "translation": "Boutique Erland",
+    "quote_type": "'"
+  },
+  {
+    "original": "Barraca de Soba do Kanza",
+    "translation": "Barraca de Soba do Kanza",
+    "quote_type": "'"
+  },
+  {
+    "original": "Barraca de Kebab do Kanza",
+    "translation": "Barraca de Kebab do Kanza",
+    "quote_type": "'"
+  },
+  {
+    "original": "Beckson's Bar",
+    "translation": "Beckson's Bar",
+    "quote_type": "\""
+  },
+  {
+    "original": "Gabriella's Pub",
+    "translation": "Gabriella's Pub",
+    "quote_type": "\""
+  },
+  {
+    "original": "Dynamite Bar",
+    "translation": "Dynamite Bar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Morgan's Weapons & Armor",
+    "translation": "Morgan's Weapons & Armor",
+    "quote_type": "\""
+  },
+  {
+    "original": "Yimai's Quartz & Antiques",
+    "translation": "Yimai's Quartz & Antiques",
+    "quote_type": "\""
+  },
+  {
+    "original": "Maja's Medicines",
+    "translation": "Maja's Medicines",
+    "quote_type": "\""
+  },
+  {
+    "original": "Lindsey's Books & Goods",
+    "translation": "Lindsey's Books & Goods",
+    "quote_type": "\""
+  },
+  {
+    "original": "Eden Adult Shop",
+    "translation": "Eden Adult Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bar do Beckson",
+    "translation": "Bar do Beckson",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pub da Gabriella",
+    "translation": "Pub da Gabriella",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bar Dynamite",
+    "translation": "Bar Dynamite",
+    "quote_type": "'"
+  },
+  {
+    "original": "Armas & Armaduras do Morgan",
+    "translation": "Armas & Armaduras do Morgan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quartzos & Antiguidades do Yimai",
+    "translation": "Quartzos & Antiguidades do Yimai",
+    "quote_type": "'"
+  },
+  {
+    "original": "Remédios da Maja",
+    "translation": "Remédios da Maja",
+    "quote_type": "'"
+  },
+  {
+    "original": "Livros & Artigos da Lindsey",
+    "translation": "Livros & Artigos da Lindsey",
+    "quote_type": "'"
+  },
+  {
+    "original": "Adult Shop Eden",
+    "translation": "Adult Shop Eden",
+    "quote_type": "'"
+  },
+  {
+    "original": "Andalucía Pâtisserie",
+    "translation": "Andalucía Pâtisserie",
+    "quote_type": "'"
+  },
+  {
+    "original": "Creative restaurant 《Andy》.",
+    "translation": "Creative restaurant 《Andy》.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confeitaria Andalucía",
+    "translation": "Confeitaria Andalucía",
+    "quote_type": "'"
+  },
+  {
+    "original": "Restaurante Criativo 《Andy》.",
+    "translation": "Restaurante Criativo 《Andy》.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Guihua Fandian",
+    "translation": "Guihua Fandian",
+    "quote_type": "'"
+  },
+  {
+    "original": "Langport Eastern Theater",
+    "translation": "Langport Eastern Theater",
+    "quote_type": "'"
+  },
+  {
+    "original": "Da'antang Antiques & Exchange",
+    "translation": "Da'antang Antiques & Exchange",
+    "quote_type": "\""
+  },
+  {
+    "original": "Gambit Bar",
+    "translation": "Gambit Bar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Longkai Therapy",
+    "translation": "Longkai Therapy",
+    "quote_type": "'"
+  },
+  {
+    "original": "La-Kau's Health Foods",
+    "translation": "La-Kau's Health Foods",
+    "quote_type": "\""
+  },
+  {
+    "original": "《Kinhwa Long-Cut Noodles》》",
+    "translation": "《Kinhwa Long-Cut Noodles》》",
+    "quote_type": "'"
+  },
+  {
+    "original": "Qintao's Fermented Foods",
+    "translation": "Qintao's Fermented Foods",
+    "quote_type": "\""
+  },
+  {
+    "original": "Baogui Books & Souvenirs",
+    "translation": "Baogui Books & Souvenirs",
+    "quote_type": "'"
+  },
+  {
+    "original": "Filenkov Junk Shop",
+    "translation": "Filenkov Junk Shop",
+    "quote_type": "'"
+  },
+  {
+    "original": "Curios & Sundries 《Jar-Fei",
+    "translation": "Curios & Sundries 《Jar-Fei",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teatro Oriental de Langport",
+    "translation": "Teatro Oriental de Langport",
+    "quote_type": "'"
+  },
+  {
+    "original": "Antiguidades & Câmbio Da'antang",
+    "translation": "Antiguidades & Câmbio Da'antang",
+    "quote_type": "\""
+  },
+  {
+    "original": "Bar Gambit",
+    "translation": "Bar Gambit",
+    "quote_type": "'"
+  },
+  {
+    "original": "Terapia Longkai",
+    "translation": "Terapia Longkai",
+    "quote_type": "'"
+  },
+  {
+    "original": "Comidas Saudáveis do La-Kau",
+    "translation": "Comidas Saudáveis do La-Kau",
+    "quote_type": "'"
+  },
+  {
+    "original": "《Macarrão Longo Kinhwa》》",
+    "translation": "《Macarrão Longo Kinhwa》》",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fermentados do Qintao",
+    "translation": "Fermentados do Qintao",
+    "quote_type": "'"
+  },
+  {
+    "original": "Livros & Lembrancinhas do Baogui",
+    "translation": "Livros & Lembrancinhas do Baogui",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ferro-Velho Filenkov",
+    "translation": "Ferro-Velho Filenkov",
+    "quote_type": "'"
+  },
+  {
+    "original": "Curiosidades & Variedades 《Jar-Fei",
+    "translation": "Curiosidades & Variedades 《Jar-Fei",
+    "quote_type": "'"
+  },
+  {
+    "original": "Baiji Workshop",
+    "translation": "Baiji Workshop",
+    "quote_type": "'"
+  },
+  {
+    "original": "Liu-Ho's Crafts & Souvenirs",
+    "translation": "Liu-Ho's Crafts & Souvenirs",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ziyao Accessories",
+    "translation": "Ziyao Accessories",
+    "quote_type": "'"
+  },
+  {
+    "original": "Cyprus Food Imports",
+    "translation": "Cyprus Food Imports",
+    "quote_type": "'"
+  },
+  {
+    "original": "Houraien Eastern Cuisine",
+    "translation": "Houraien Eastern Cuisine",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vittorino Refreshments",
+    "translation": "Vittorino Refreshments",
+    "quote_type": "'"
+  },
+  {
+    "original": "Suiran's Buns",
+    "translation": "Suiran's Buns",
+    "quote_type": "\""
+  },
+  {
+    "original": "Oficina Baiji",
+    "translation": "Oficina Baiji",
+    "quote_type": "'"
+  },
+  {
+    "original": "Artesanatos & Lembrancinhas do Liu-Ho",
+    "translation": "Artesanatos & Lembrancinhas do Liu-Ho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acessórios Ziyao",
+    "translation": "Acessórios Ziyao",
+    "quote_type": "'"
+  },
+  {
+    "original": "Importados Cyprus",
+    "translation": "Importados Cyprus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Culinária Oriental Houraien",
+    "translation": "Culinária Oriental Houraien",
+    "quote_type": "'"
+  },
+  {
+    "original": "Refrescos Vittorino",
+    "translation": "Refrescos Vittorino",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pães da Suiran",
+    "translation": "Pães da Suiran",
+    "quote_type": "'"
+  },
+  {
+    "original": "Guhan's Used Goods",
+    "translation": "Guhan's Used Goods",
+    "quote_type": "\""
+  },
+  {
+    "original": "Usados do Guhan",
+    "translation": "Usados do Guhan",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 1 (1)-1 (Day 1 Morning): Morning activities start",
+    "translation": "▼ Act 1 (1)-1 (Day 1 Morning): Morning activities start",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (1)-3 (Day 1 Morning): Head to the Lèvre District",
+    "translation": "▽ Act 1 (1)-3 (Day 1 Morning): Head to the Lèvre District",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 1 (2)-1 (Day 1 Afternoon): Afternoon activities start",
+    "translation": "▼ Act 1 (2)-1 (Day 1 Afternoon): Afternoon activities start",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 1 (3)-1 (Day 1 Night): Nighttime action start",
+    "translation": "▼ Act 1 (3)-1 (Day 1 Night): Nighttime action start",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 1 (3)-2 (Day 1 Night): Yorda accompanies us ~ Expore each block",
+    "translation": "▼ Act 1 (3)-2 (Day 1 Night): Yorda accompanies us ~ Expore each block",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 2 Van (1)-1 (Day 2 Morning/Light Rain): Morning activities start",
+    "translation": "▼ Act 2 Van (1)-1 (Day 2 Morning/Light Rain): Morning activities start",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 2 Van (2)-1 (Day 2 Afternoon): Afternoon activities start",
+    "translation": "▼ Act 2 Van (2)-1 (Day 2 Afternoon): Afternoon activities start",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (3)-1 (Day 2 Night): Explore Montmart",
+    "translation": "▽ Act 2 Van (3)-1 (Day 2 Night): Explore Montmart",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (3)-4 (Day 2 Night): Returning to Old Town with Agnès",
+    "translation": "▽ Act 2 Van (3)-4 (Day 2 Night): Returning to Old Town with Agnès",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (2)-2 (Day 2 Afternoon): Rushing to Blacklight District",
+    "translation": "▽ Act 2 Van (2)-2 (Day 2 Afternoon): Rushing to Blacklight District",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (2)-3 (Day 2 Afternoon): Rushing to Isabelle",
+    "translation": "▽ Act 2 Van (2)-3 (Day 2 Afternoon): Rushing to Isabelle",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 2 Van (3)-2 (Day 2 Night): Agnès and night patrol",
+    "translation": "▼ Act 2 Van (3)-2 (Day 2 Night): Agnès and night patrol",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (2)-4 (Day 2 Afternoon): Blacklight District under attack",
+    "translation": "▽ Act 2 Van (2)-4 (Day 2 Afternoon): Blacklight District under attack",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (2)-2 (Day 1 Afternoon): Dropped Towa off at the airport",
+    "translation": "▽ Act 1 (2)-2 (Day 1 Afternoon): Dropped Towa off at the airport",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (2)-1b (Day 1 Afternoon): Watch the GR test run",
+    "translation": "▽ Act 1 (2)-1b (Day 1 Afternoon): Watch the GR test run",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (3)-2b (Day 2 Night): Watch Maxim and Aslan race",
+    "translation": "▽ Act 2 Van (3)-2b (Day 2 Night): Watch Maxim and Aslan race",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 1 (1)-4 (Day 1 Morning): Explore the Lèvre District",
+    "translation": "▼ Act 1 (1)-4 (Day 1 Morning): Explore the Lèvre District",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 1 (3)-3 (Day 1 Night): Exploring the Lèvre district",
+    "translation": "▼ Act 1 (3)-3 (Day 1 Night): Exploring the Lèvre district",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (3)-4 (Day 1 Night): Start of tailing ~ Underground capture",
+    "translation": "▽ Act 1 (3)-4 (Day 1 Night): Start of tailing ~ Underground capture",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (2)-6 (Day 1 Evening): Explore the Chardin district",
+    "translation": "▽ Act 1 (2)-6 (Day 1 Evening): Explore the Chardin district",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (1)-2 (Day 2 Morning/Light Rain): Visiting the auction site",
+    "translation": "▽ Act 2 Van (1)-2 (Day 2 Morning/Light Rain): Visiting the auction site",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 2 Kevin (1)-1 (Day 2 Before Noon): Going around Tharbad",
+    "translation": "▼ Act 2 Kevin (1)-1 (Day 2 Before Noon): Going around Tharbad",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Kevin (1)-2 (Day 2 Afternoon): Conquering the Underground Waterway",
+    "translation": "▽ Act 2 Kevin (1)-2 (Day 2 Afternoon): Conquering the Underground Waterway",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 3 Kevin (2)-1 (Day 3 Before Noon): Investigate Professor Hamilton's footprints",
+    "translation": "▼ Act 3 Kevin (2)-1 (Day 3 Before Noon): Investigate Professor Hamilton's footprints",
+    "quote_type": "\""
+  },
+  {
+    "original": "▽ Act 3 Kevin (2)-2 (Day 3 Before Noon): After Saara & Shaheena's performance",
+    "translation": "▽ Act 3 Kevin (2)-2 (Day 3 Before Noon): After Saara & Shaheena's performance",
+    "quote_type": "\""
+  },
+  {
+    "original": "▼ Act 2 Rean (1) (Day 2 Morning): Exploring Basel",
+    "translation": "▼ Act 2 Rean (1) (Day 2 Morning): Exploring Basel",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 2 Rean (2)-1 (Day 2 Before Evening): Visiting Basel before leaving",
+    "translation": "▼ Act 2 Rean (2)-1 (Day 2 Before Evening): Visiting Basel before leaving",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 2 Rean (2)-4 (Day 2 Night): Head to the chapel in the Artisanal District",
+    "translation": "▼ Act 2 Rean (2)-4 (Day 2 Night): Head to the chapel in the Artisanal District",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Rean (2)-5 (Day 2 Night): Celis and Leon join",
+    "translation": "▽ Act 2 Rean (2)-5 (Day 2 Night): Celis and Leon join",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Rean (2)-2 (Day 2 Evening): Heading to the observatory",
+    "translation": "▽ Act 2 Rean (2)-2 (Day 2 Evening): Heading to the observatory",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 3 Van (4)-1 (Day 3 Afternoon): Visiting Anchorville",
+    "translation": "▼ Act 3 Van (4)-1 (Day 3 Afternoon): Visiting Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Van (4)-2 (Day 3 Afternoon): Research on the General Hospital",
+    "translation": "▽ Act 3 Van (4)-2 (Day 3 Afternoon): Research on the General Hospital",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 3 Van (5)-1 (Day 3 Night): Gathering info at night",
+    "translation": "▼ Act 3 Van (5)-1 (Day 3 Night): Gathering info at night",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Van (5)-2 (Day 3 night): Anchorville in red mist",
+    "translation": "▽ Act 3 Van (5)-2 (Day 3 night): Anchorville in red mist",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 3 Van (6)-1 (Day 4 Morning): Search for the masked men's hiding place",
+    "translation": "▼ Act 3 Van (6)-1 (Day 4 Morning): Search for the masked men's hiding place",
+    "quote_type": "\""
+  },
+  {
+    "original": "▽ Act 3 Van (6)-2 (Day 4 Morning): General demonization ~ Heading for the city hall",
+    "translation": "▽ Act 3 Van (6)-2 (Day 4 Morning): General demonization ~ Heading for the city hall",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Van (6)-3 (Day 4 Morning): Conquering the ruins of the town hall",
+    "translation": "▽ Act 3 Van (6)-3 (Day 4 Morning): Conquering the ruins of the town hall",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Van (4)-3 (Day 3 Afternoon): Inquiry at the hospital entrance",
+    "translation": "▽ Act 3 Van (4)-3 (Day 3 Afternoon): Inquiry at the hospital entrance",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Van (4)-4 (Day 3 Afternoon): Chasing the suspicious doctor ~ Underground floor strategy",
+    "translation": "▽ Act 3 Van (4)-4 (Day 3 Afternoon): Chasing the suspicious doctor ~ Underground floor strategy",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (2)-5 (Day 2 Afternoon): Conquer the Historic Preservation Area",
+    "translation": "▽ Act 2 Van (2)-5 (Day 2 Afternoon): Conquer the Historic Preservation Area",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Prologue-1: MK Company Actual Test Strategy, First Half (X Team)",
+    "translation": "▽ Prologue-1: MK Company Actual Test Strategy, First Half (X Team)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Prologue-2: MK Company Actual Test Strategy, Second Half (X Team)",
+    "translation": "▽ Prologue-2: MK Company Actual Test Strategy, Second Half (X Team)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Prologue-3: MK Company practical test strategy, after joining (XY team)",
+    "translation": "▽ Prologue-3: MK Company practical test strategy, after joining (XY team)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Prologue 4: Visiting the social gatherings at MK Company",
+    "translation": "▼ Prologue 4: Visiting the social gatherings at MK Company",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Prologue 5: Additional food is brought out (second half)",
+    "translation": "▼ Prologue 5: Additional food is brought out (second half)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (1)-2 (Day 1 Morning): Exploring the Western Outskirts of the Capital",
+    "translation": "▽ Act 1 (1)-2 (Day 1 Morning): Exploring the Western Outskirts of the Capital",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (1)-5 (Day 1 Morning): Explore the Gramheart residence",
+    "translation": "▽ Act 1 (1)-5 (Day 1 Morning): Explore the Gramheart residence",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 1 (2)-3 (Day 1 Afternoon): Ask around in the Blacklight District",
+    "translation": "▼ Act 1 (2)-3 (Day 1 Afternoon): Ask around in the Blacklight District",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (2)-4 (Day 1 Afternoon): Conquering the Underground Culvert",
+    "translation": "▽ Act 1 (2)-4 (Day 1 Afternoon): Conquering the Underground Culvert",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (2)-5 (Day 1 Afternoon): Ask around in the Blacklight District again",
+    "translation": "▽ Act 1 (2)-5 (Day 1 Afternoon): Ask around in the Blacklight District again",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 1 (3)-5 (Day 1 Night): Renne and Rixia join",
+    "translation": "▽ Act 1 (3)-5 (Day 1 Night): Renne and Rixia join",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (1)-3 (Day 2 Morning/Light Rain): Underground theater - Conquering the haunted basement",
+    "translation": "▽ Act 2 Van (1)-3 (Day 2 Morning/Light Rain): Underground theater - Conquering the haunted basement",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 2 Intermisson: Conquer the second half of the third area",
+    "translation": "▼ Act 2 Intermisson: Conquer the second half of the third area",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Rean (2)-3 (Day 2 Night): Looking through the telescope",
+    "translation": "▽ Act 2 Rean (2)-3 (Day 2 Night): Looking through the telescope",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Rean (2)-6 (Day 2 Night): Unlock the secret door ~ Capture the Astrological Workshop Ruins",
+    "translation": "▽ Act 2 Rean (2)-6 (Day 2 Night): Unlock the secret door ~ Capture the Astrological Workshop Ruins",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 2 Van (3)-3 (Day 2 Evening): After the dress rehearsal of The Chardin",
+    "translation": "▽ Act 2 Van (3)-3 (Day 2 Evening): After the dress rehearsal of The Chardin",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Kevin (2)-3 (Day 3 Afternoon): Conquer the Vegas Company basement",
+    "translation": "▽ Act 3 Kevin (2)-3 (Day 3 Afternoon): Conquer the Vegas Company basement",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Kevin (2)-4 (Day 3 Afternoon): Nightclub backstage",
+    "translation": "▽ Act 3 Kevin (2)-4 (Day 3 Afternoon): Nightclub backstage",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Kevin (2)-5 (Day 3 Afternoon): Heat haze dunes - ancient ruins capture",
+    "translation": "▽ Act 3 Kevin (2)-5 (Day 3 Afternoon): Heat haze dunes - ancient ruins capture",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Van (5)-3 (Day 3 Night): Conquering the Logistics Warehouse",
+    "translation": "▽ Act 3 Van (5)-3 (Day 3 Night): Conquering the Logistics Warehouse",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 3 Rean (3)-1 (Day 4 Morning): Getting ready in Longlai",
+    "translation": "▼ Act 3 Rean (3)-1 (Day 4 Morning): Getting ready in Longlai",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Rean (3)-2 (Day 4 Afternoon): Ishgal Mountains Conquest",
+    "translation": "▽ Act 3 Rean (3)-2 (Day 4 Afternoon): Ishgal Mountains Conquest",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Kevin (3)-1 (Day 4 Morning): Proceed along the old Creil road",
+    "translation": "▽ Act 3 Kevin (3)-1 (Day 4 Morning): Proceed along the old Creil road",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Act 3 Kevin (3)-2 (Day 4 Noon): Visit the ruins of Creil village",
+    "translation": "▼ Act 3 Kevin (3)-2 (Day 4 Noon): Visit the ruins of Creil village",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Act 3 Kevin (3)-3 (Day 4 Afternoon): Conquer the Creil hills",
+    "translation": "▽ Act 3 Kevin (3)-3 (Day 4 Afternoon): Conquer the Creil hills",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Finale-1 (Day 4 Noon): Heading to the Presidential Palace",
+    "translation": "▼ Finale-1 (Day 4 Noon): Heading to the Presidential Palace",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Finale-2 (Day 4 Afternoon): Attack on the Presidential Palace",
+    "translation": "▽ Finale-2 (Day 4 Afternoon): Attack on the Presidential Palace",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Finale-3 (Day 4 Afternoon): Attacking the Presidential Palace CC",
+    "translation": "▽ Finale-3 (Day 4 Afternoon): Attacking the Presidential Palace CC",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 1 (1)-1 (Dia 1 Manhã): Início das atividades matinais",
+    "translation": "▼ Ato 1 (1)-1 (Dia 1 Manhã): Início das atividades matinais",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (1)-3 (Dia 1 Manhã): Indo para o Distrito Lèvre",
+    "translation": "▽ Ato 1 (1)-3 (Dia 1 Manhã): Indo para o Distrito Lèvre",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 1 (2)-1 (Dia 1 Tarde): Início das atividades vespertinas",
+    "translation": "▼ Ato 1 (2)-1 (Dia 1 Tarde): Início das atividades vespertinas",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 1 (3)-1 (Dia 1 Noite): Início da ação noturna",
+    "translation": "▼ Ato 1 (3)-1 (Dia 1 Noite): Início da ação noturna",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 1 (3)-2 (Dia 1 Noite): Yorda nos acompanha ~ Explorar cada quadra",
+    "translation": "▼ Ato 1 (3)-2 (Dia 1 Noite): Yorda nos acompanha ~ Explorar cada quadra",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Van (1)-1 (Dia 2 Manhã/Chuva Leve): Início das atividades matinais",
+    "translation": "▼ Ato 2 Van (1)-1 (Dia 2 Manhã/Chuva Leve): Início das atividades matinais",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Van (2)-1 (Dia 2 Tarde): Início das atividades vespertinas",
+    "translation": "▼ Ato 2 Van (2)-1 (Dia 2 Tarde): Início das atividades vespertinas",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (3)-1 (Dia 2 Noite): Explorar Montmart",
+    "translation": "▽ Ato 2 Van (3)-1 (Dia 2 Noite): Explorar Montmart",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (3)-4 (Dia 2 Noite): Voltando à Cidade Velha com a Agnès",
+    "translation": "▽ Ato 2 Van (3)-4 (Dia 2 Noite): Voltando à Cidade Velha com a Agnès",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (2)-2 (Dia 2 Tarde): Correndo para o Distrito Blacklight",
+    "translation": "▽ Ato 2 Van (2)-2 (Dia 2 Tarde): Correndo para o Distrito Blacklight",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (2)-3 (Dia 2 Tarde): Correndo para a Isabelle",
+    "translation": "▽ Ato 2 Van (2)-3 (Dia 2 Tarde): Correndo para a Isabelle",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Van (3)-2 (Dia 2 Noite): Agnès e a patrulha noturna",
+    "translation": "▼ Ato 2 Van (3)-2 (Dia 2 Noite): Agnès e a patrulha noturna",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (2)-4 (Dia 2 Tarde): Distrito Blacklight sob ataque",
+    "translation": "▽ Ato 2 Van (2)-4 (Dia 2 Tarde): Distrito Blacklight sob ataque",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (2)-2 (Dia 1 Tarde): Deixamos a Towa no aeroporto",
+    "translation": "▽ Ato 1 (2)-2 (Dia 1 Tarde): Deixamos a Towa no aeroporto",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (2)-1b (Dia 1 Tarde): Assistir ao teste de corrida do GR",
+    "translation": "▽ Ato 1 (2)-1b (Dia 1 Tarde): Assistir ao teste de corrida do GR",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (3)-2b (Dia 2 Noite): Assistir à corrida do Maxim e Aslan",
+    "translation": "▽ Ato 2 Van (3)-2b (Dia 2 Noite): Assistir à corrida do Maxim e Aslan",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 1 (1)-4 (Dia 1 Manhã): Explorar o Distrito Lèvre",
+    "translation": "▼ Ato 1 (1)-4 (Dia 1 Manhã): Explorar o Distrito Lèvre",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 1 (3)-3 (Dia 1 Noite): Explorando o Distrito Lèvre",
+    "translation": "▼ Ato 1 (3)-3 (Dia 1 Noite): Explorando o Distrito Lèvre",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (3)-4 (Dia 1 Noite): Início da perseguição ~ Captura no subterrâneo",
+    "translation": "▽ Ato 1 (3)-4 (Dia 1 Noite): Início da perseguição ~ Captura no subterrâneo",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (2)-6 (Dia 1 Entardecer): Explorar o distrito Chardin",
+    "translation": "▽ Ato 1 (2)-6 (Dia 1 Entardecer): Explorar o distrito Chardin",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (1)-2 (Dia 2 Manhã/Chuva Leve): Visitando o local do leilão",
+    "translation": "▽ Ato 2 Van (1)-2 (Dia 2 Manhã/Chuva Leve): Visitando o local do leilão",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Kevin (1)-1 (Dia 2 Antes do Meio-Dia): Dando uma volta em Tharbad",
+    "translation": "▼ Ato 2 Kevin (1)-1 (Dia 2 Antes do Meio-Dia): Dando uma volta em Tharbad",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Kevin (1)-2 (Dia 2 Tarde): Conquistando o Canal Subterrâneo",
+    "translation": "▽ Ato 2 Kevin (1)-2 (Dia 2 Tarde): Conquistando o Canal Subterrâneo",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 3 Kevin (2)-1 (Dia 3 Antes do Meio-Dia): Investigar os rastros da Professora Hamilton",
+    "translation": "▼ Ato 3 Kevin (2)-1 (Dia 3 Antes do Meio-Dia): Investigar os rastros da Professora Hamilton",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Kevin (2)-2 (Dia 3 Antes do Meio-Dia): Após a apresentação de Saara e Shaheena",
+    "translation": "▽ Ato 3 Kevin (2)-2 (Dia 3 Antes do Meio-Dia): Após a apresentação de Saara e Shaheena",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Rean (1) (Dia 2 Manhã): Explorando Basel",
+    "translation": "▼ Ato 2 Rean (1) (Dia 2 Manhã): Explorando Basel",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Rean (2)-1 (Dia 2 Antes do Entardecer): Visitando Basel antes de partir",
+    "translation": "▼ Ato 2 Rean (2)-1 (Dia 2 Antes do Entardecer): Visitando Basel antes de partir",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Rean (2)-4 (Dia 2 Noite): Ir para a capela no Distrito Artesanal",
+    "translation": "▼ Ato 2 Rean (2)-4 (Dia 2 Noite): Ir para a capela no Distrito Artesanal",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Rean (2)-5 (Dia 2 Noite): Celis e Leon se juntam",
+    "translation": "▽ Ato 2 Rean (2)-5 (Dia 2 Noite): Celis e Leon se juntam",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Rean (2)-2 (Dia 2 Entardecer): Indo para o observatório",
+    "translation": "▽ Ato 2 Rean (2)-2 (Dia 2 Entardecer): Indo para o observatório",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 3 Van (4)-1 (Dia 3 Tarde): Visitando Anchorville",
+    "translation": "▼ Ato 3 Van (4)-1 (Dia 3 Tarde): Visitando Anchorville",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Van (4)-2 (Dia 3 Tarde): Pesquisa sobre o Hospital Geral",
+    "translation": "▽ Ato 3 Van (4)-2 (Dia 3 Tarde): Pesquisa sobre o Hospital Geral",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 3 Van (5)-1 (Dia 3 Noite): Coletando informações à noite",
+    "translation": "▼ Ato 3 Van (5)-1 (Dia 3 Noite): Coletando informações à noite",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Van (5)-2 (Dia 3 Noite): Anchorville na névoa vermelha",
+    "translation": "▽ Ato 3 Van (5)-2 (Dia 3 Noite): Anchorville na névoa vermelha",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 3 Van (6)-1 (Dia 4 Manhã): Busca pelo esconderijo dos mascarados",
+    "translation": "▼ Ato 3 Van (6)-1 (Dia 4 Manhã): Busca pelo esconderijo dos mascarados",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Van (6)-2 (Dia 4 Manhã): Demonização geral ~ Indo para a prefeitura",
+    "translation": "▽ Ato 3 Van (6)-2 (Dia 4 Manhã): Demonização geral ~ Indo para a prefeitura",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Van (6)-3 (Dia 4 Manhã): Conquistando as ruínas da prefeitura",
+    "translation": "▽ Ato 3 Van (6)-3 (Dia 4 Manhã): Conquistando as ruínas da prefeitura",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Van (4)-3 (Dia 3 Tarde): Investigação na entrada do hospital",
+    "translation": "▽ Ato 3 Van (4)-3 (Dia 3 Tarde): Investigação na entrada do hospital",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Van (4)-4 (Dia 3 Tarde): Perseguindo o médico suspeito ~ Estratégia no subsolo",
+    "translation": "▽ Ato 3 Van (4)-4 (Dia 3 Tarde): Perseguindo o médico suspeito ~ Estratégia no subsolo",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (2)-5 (Dia 2 Tarde): Conquistar a Área de Preservação Histórica",
+    "translation": "▽ Ato 2 Van (2)-5 (Dia 2 Tarde): Conquistar a Área de Preservação Histórica",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Prólogo-1: Estratégia de Teste Real da Empresa MK, Primeira Metade (Equipe X)",
+    "translation": "▽ Prólogo-1: Estratégia de Teste Real da Empresa MK, Primeira Metade (Equipe X)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Prólogo-2: Estratégia de Teste Real da Empresa MK, Segunda Metade (Equipe X)",
+    "translation": "▽ Prólogo-2: Estratégia de Teste Real da Empresa MK, Segunda Metade (Equipe X)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Prólogo-3: Estratégia de teste prático da Empresa MK, após união (Equipe XY)",
+    "translation": "▽ Prólogo-3: Estratégia de teste prático da Empresa MK, após união (Equipe XY)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Prólogo 4: Visitando as reuniões sociais na Empresa MK",
+    "translation": "▼ Prólogo 4: Visitando as reuniões sociais na Empresa MK",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Prólogo 5: Comida adicional é trazida (segunda metade)",
+    "translation": "▼ Prólogo 5: Comida adicional é trazida (segunda metade)",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (1)-2 (Dia 1 Manhã): Explorando os Arredores Oeste da Capital",
+    "translation": "▽ Ato 1 (1)-2 (Dia 1 Manhã): Explorando os Arredores Oeste da Capital",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (1)-5 (Dia 1 Manhã): Explore a residência Gramheart",
+    "translation": "▽ Ato 1 (1)-5 (Dia 1 Manhã): Explore a residência Gramheart",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 1 (2)-3 (Dia 1 Tarde): Pergunte por aí no Distrito Blacklight",
+    "translation": "▼ Ato 1 (2)-3 (Dia 1 Tarde): Pergunte por aí no Distrito Blacklight",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (2)-4 (Dia 1 Tarde): Conquistando a Galeria Subterrânea",
+    "translation": "▽ Ato 1 (2)-4 (Dia 1 Tarde): Conquistando a Galeria Subterrânea",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (2)-5 (Dia 1 Tarde): Pergunte por aí no Distrito Blacklight novamente",
+    "translation": "▽ Ato 1 (2)-5 (Dia 1 Tarde): Pergunte por aí no Distrito Blacklight novamente",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 1 (3)-5 (Dia 1 Noite): Renne e Rixia se juntam",
+    "translation": "▽ Ato 1 (3)-5 (Dia 1 Noite): Renne e Rixia se juntam",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (1)-3 (Dia 2 Manhã/Chuva Leve): Teatro subterrâneo - Conquistando o porão assombrado",
+    "translation": "▽ Ato 2 Van (1)-3 (Dia 2 Manhã/Chuva Leve): Teatro subterrâneo - Conquistando o porão assombrado",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 2 Intermissão: Conquiste a segunda metade da terceira área",
+    "translation": "▼ Ato 2 Intermissão: Conquiste a segunda metade da terceira área",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Rean (2)-3 (Dia 2 Noite): Olhando através do telescópio",
+    "translation": "▽ Ato 2 Rean (2)-3 (Dia 2 Noite): Olhando através do telescópio",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Rean (2)-6 (Dia 2 Noite): Destranque a porta secreta ~ Captura das Ruínas da Oficina Astrológica",
+    "translation": "▽ Ato 2 Rean (2)-6 (Dia 2 Noite): Destranque a porta secreta ~ Captura das Ruínas da Oficina Astrológica",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 2 Van (3)-3 (Dia 2 Noite): Após o ensaio geral de O Chardin",
+    "translation": "▽ Ato 2 Van (3)-3 (Dia 2 Noite): Após o ensaio geral de O Chardin",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Kevin (2)-3 (Dia 3 Tarde): Conquiste o porão da Vegas Company",
+    "translation": "▽ Ato 3 Kevin (2)-3 (Dia 3 Tarde): Conquiste o porão da Vegas Company",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Kevin (2)-4 (Dia 3 Tarde): Bastidores da boate",
+    "translation": "▽ Ato 3 Kevin (2)-4 (Dia 3 Tarde): Bastidores da boate",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Kevin (2)-5 (Dia 3 Tarde): Dunas de neblina de calor - captura das ruínas antigas",
+    "translation": "▽ Ato 3 Kevin (2)-5 (Dia 3 Tarde): Dunas de neblina de calor - captura das ruínas antigas",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Van (5)-3 (Dia 3 Noite): Conquistando o Armazém Logístico",
+    "translation": "▽ Ato 3 Van (5)-3 (Dia 3 Noite): Conquistando o Armazém Logístico",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 3 Rean (3)-1 (Dia 4 Manhã): Se preparando em Longlai",
+    "translation": "▼ Ato 3 Rean (3)-1 (Dia 4 Manhã): Se preparando em Longlai",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Rean (3)-2 (Dia 4 Tarde): Conquista das Montanhas Ishgal",
+    "translation": "▽ Ato 3 Rean (3)-2 (Dia 4 Tarde): Conquista das Montanhas Ishgal",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Kevin (3)-1 (Dia 4 Manhã): Siga pela antiga estrada de Creil",
+    "translation": "▽ Ato 3 Kevin (3)-1 (Dia 4 Manhã): Siga pela antiga estrada de Creil",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Ato 3 Kevin (3)-2 (Dia 4 Meio-dia): Visite as ruínas da vila de Creil",
+    "translation": "▼ Ato 3 Kevin (3)-2 (Dia 4 Meio-dia): Visite as ruínas da vila de Creil",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Ato 3 Kevin (3)-3 (Dia 4 Tarde): Conquiste as colinas de Creil",
+    "translation": "▽ Ato 3 Kevin (3)-3 (Dia 4 Tarde): Conquiste as colinas de Creil",
+    "quote_type": "'"
+  },
+  {
+    "original": "▼ Final-1 (Dia 4 Meio-dia): Indo para o Palácio Presidencial",
+    "translation": "▼ Final-1 (Dia 4 Meio-dia): Indo para o Palácio Presidencial",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Final-2 (Dia 4 Tarde): Ataque ao Palácio Presidencial",
+    "translation": "▽ Final-2 (Dia 4 Tarde): Ataque ao Palácio Presidencial",
+    "quote_type": "'"
+  },
+  {
+    "original": "▽ Final-3 (Dia 4 Tarde): Atacando o CC do Palácio Presidencial",
+    "translation": "▽ Final-3 (Dia 4 Tarde): Atacando o CC do Palácio Presidencial",
+    "quote_type": "'"
+  }
+]

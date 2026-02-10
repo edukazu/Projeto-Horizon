@@ -4,18 +4,40 @@ import struct
 import argparse
 import hashlib
 
-# --- CONFIGURAÇÃO UNIVERSAL ---
-# Adicionamos novas tabelas aqui conforme descobrimos com o Scanner
+# --- CONFIGURAÇÃO UNIVERSAL V3 ---
 STRUCT_MAP = {
-    # Tabelas do t_archive.tbl
-    "CharactorContents": {"format": "<QQQ", "fields": ["id", "ptr_name", "ptr_desc"]},
-    "GlossaryContents": {"format": "<QQQQQ", "fields": ["id", "ptr_name", "ptr_desc", "ptr_extra1", "ptr_extra2"]},
-    "SeriesContents": {"format": "<QQQQ", "fields": ["id", "ptr_title", "ptr_text", "ptr_extra"]},
-    "LogContents": {"format": "<QQQQ", "fields": ["id", "ptr_title", "ptr_text", "ptr_extra"]},
-    "PreStoryMainContents": {"format": "<QQQ", "fields": ["id", "ptr_title", "ptr_text"]},
-    
-    # Tabelas do t_text.tbl (NOVO!)
-    "TextTableData": {"format": "<QQ", "fields": ["ptr_key", "ptr_text"]}
+    # --- t_archive.tbl ---
+    "CharactorContents": {
+        "format": "<QQQ", 
+        "fields": ["id", "ptr_name", "ptr_desc"]
+    },
+    "GlossaryContents": {
+        "format": "<QQQQQ", 
+        "fields": ["id", "ptr_name", "ptr_desc", "ptr_extra1", "ptr_extra2"]
+    },
+    "SeriesContents": {
+        "format": "<QQQQ", 
+        "fields": ["id", "ptr_title", "ptr_text", "ptr_extra"]
+    },
+    "LogContents": {
+        "format": "<QQQQ", 
+        "fields": ["id", "ptr_title", "ptr_text", "ptr_extra"]
+    },
+    "PreStoryMainContents": {
+        "format": "<QQQ", 
+        "fields": ["id", "ptr_title", "ptr_text"]
+    },
+    # ADICIONADO AGORA: Tabela dos Digests
+    "PreStoryList": {
+        "format": "<QQQQQQQQ", 
+        "fields": ["id", "ptr_title", "ptr_res1", "ptr_res2", "ptr_extra1", "ptr_extra2", "data1", "data2"]
+    },
+
+    # --- t_text.tbl ---
+    "TextTableData": {
+        "format": "<QQ", 
+        "fields": ["ptr_key", "ptr_text"]
+    }
 }
 
 def readint(f, size): return int.from_bytes(f.read(size), 'little')
@@ -64,15 +86,10 @@ def extract(filename):
             if header["name"] in STRUCT_MAP:
                 block["type"] = "struct"
                 schema = STRUCT_MAP[header["name"]]
-                
-                # Verificação de segurança de tamanho
                 expected_size = struct.calcsize(schema["format"])
-                if expected_size != header["length"]:
-                    print(f"⚠️  Aviso: Tamanho da tabela {header['name']} ({header['length']}) difere do esquema ({expected_size}). Tentando adaptar...")
                 
                 for _ in range(header["count"]):
                     raw = f.read(header["length"])
-                    # Lê apenas os bytes que cabem no formato conhecido
                     vals = struct.unpack(schema["format"], raw[:expected_size])
                     entry = {}
                     for i, field in enumerate(schema["fields"]):
@@ -102,14 +119,10 @@ def insert(json_filename):
     
     base_name = json_filename.replace(".json", "")
     heap_name = base_name + ".heap"
-    
-    # Lógica de fallback para encontrar o heap
     if not os.path.exists(heap_name):
-         if ".tbl" in base_name:
-             heap_name = base_name.replace(".tbl", "") + ".tbl.heap" # t_text.tbl.heap
+         if ".tbl" in base_name: heap_name = base_name.replace(".tbl", "") + ".tbl.heap"
     
-    if not os.path.exists(heap_name):
-        return print(f"❌ Erro: Heap não encontrado ({heap_name})")
+    if not os.path.exists(heap_name): return print(f"❌ Erro: Heap não encontrado ({heap_name})")
 
     with open(json_filename, "r", encoding="utf-8") as f: data = json.load(f)
     with open(heap_name, "rb") as f: original_heap = f.read()
@@ -178,7 +191,6 @@ def insert(json_filename):
 
     print(f"✅ Arquivo Criado: {out_name}")
     
-    # Validação
     orig_file = base_name if os.path.exists(base_name) else base_name.replace("_NEW", "")
     if os.path.exists(orig_file):
         print(f"   MD5 Original: {calculate_md5(orig_file)}")

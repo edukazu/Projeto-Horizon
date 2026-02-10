@@ -1,0 +1,2277 @@
+[
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.SetMonoToneFilterPresetParam",
+    "translation": "system.SetMonoToneFilterPresetParam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headno",
+    "translation": "system.FC_Headno",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_look_dir_AroundL",
+    "translation": "system.FC_look_dir_AroundL",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_look_dir_AroundR",
+    "translation": "system.FC_look_dir_AroundR",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1034.onecamEvTest",
+    "translation": "a1034.onecamEvTest",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "layout/ev_directing.lay",
+    "translation": "layout/ev_directing.lay",
+    "quote_type": "'"
+  },
+  {
+    "original": "???",
+    "translation": "???",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_0#B_0",
+    "translation": "#E[1]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Excuse me, you must be Towa Hershel.",
+    "translation": "<C1>Excuse me, you must be Towa Hershel.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>I was asked to contact ",
+    "translation": "<C1>I was asked to contact ",
+    "quote_type": "'"
+  },
+  {
+    "original": "to take over from Director Poisson.",
+    "translation": "to take over from Director Poisson.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>About northern immigrants. ...... ",
+    "translation": "<K>About northern immigrants. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I guess I can certainly understand that to some extent.",
+    "translation": "I guess I can certainly understand that to some extent.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>We're Remiferian, but we have a lot of common",
+    "translation": "<K>We're Remiferian, but we have a lot of common",
+    "quote_type": "\""
+  },
+  {
+    "original": "culture and ",
+    "translation": "culture and ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Northumbria and the frontier people come in their",
+    "translation": "Northumbria and the frontier people come in their",
+    "quote_type": "'"
+  },
+  {
+    "original": "own way.",
+    "translation": "own way.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>That's what your grandparents and Mom, my",
+    "translation": "<K>That's what your grandparents and Mom, my",
+    "quote_type": "\""
+  },
+  {
+    "original": "mothers, ",
+    "translation": "mothers, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "are also consulting with us on many things!",
+    "translation": "are also consulting with us on many things!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I'm sure there are ",
+    "translation": "<K>I'm sure there are ",
+    "quote_type": "\""
+  },
+  {
+    "original": "not a few opportunities to hear from migrant workers.",
+    "translation": "not a few opportunities to hear from migrant workers.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Bingo.",
+    "translation": "<K>Bingo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>But still, it's amazing that you can even go along with",
+    "translation": "<K>But still, it's amazing that you can even go along with",
+    "quote_type": "\""
+  },
+  {
+    "original": "a story like this by yourself ",
+    "translation": "a story like this by yourself ",
+    "quote_type": "'"
+  },
+  {
+    "original": "or ......",
+    "translation": "or ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Well, okay - so let me ask the northerners ",
+    "translation": "<K>Well, okay - so let me ask the northerners ",
+    "quote_type": "'"
+  },
+  {
+    "original": "if they've noticed anything unusual.",
+    "translation": "if they've noticed anything unusual.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KL>Hmmm, yeah. ...... ",
+    "translation": "<KL>Hmmm, yeah. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's not the first time I've seen this. ......",
+    "translation": "It's not the first time I've seen this. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KL>I wonder if there have been a few more people",
+    "translation": "<KL>I wonder if there have been a few more people",
+    "quote_type": "'"
+  },
+  {
+    "original": "complaining ",
+    "translation": "complaining ",
+    "quote_type": "'"
+  },
+  {
+    "original": "about their treatment lately.",
+    "translation": "about their treatment lately.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Complaints about treatment, or ......? ",
+    "translation": "<K>Complaints about treatment, or ......? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Does that mean there is some discrimination?",
+    "translation": "Does that mean there is some discrimination?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>I think it's a little different.",
+    "translation": "<KL>I think it's a little different.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KL>See, even though they are immigrants, ",
+    "translation": "<KL>See, even though they are immigrants, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Northerners are of Caucasian descent, right?",
+    "translation": "Northerners are of Caucasian descent, right?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Maybe that's why I don't stand out so much in the",
+    "translation": "<KL>Maybe that's why I don't stand out so much in the",
+    "quote_type": "\""
+  },
+  {
+    "original": "immigration issue ",
+    "translation": "immigration issue ",
+    "quote_type": "'"
+  },
+  {
+    "original": "compared to people from the Central East and the",
+    "translation": "compared to people from the Central East and the",
+    "quote_type": "'"
+  },
+  {
+    "original": "East. ......",
+    "translation": "East. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>There's certainly a section of the ...... movement for",
+    "translation": "<K>There's certainly a section of the ...... movement for",
+    "quote_type": "\""
+  },
+  {
+    "original": "reconciliation with immigrants that also emphasizes ",
+    "translation": "reconciliation with immigrants that also emphasizes ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Central East and Eastern descent.",
+    "translation": "Central East and Eastern descent.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_0#B_0>",
+    "translation": "<#E[1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I'm sure it's just a result of the emphasis on visual",
+    "translation": "<K>I'm sure it's just a result of the emphasis on visual",
+    "quote_type": "\""
+  },
+  {
+    "original": "clarity ",
+    "translation": "clarity ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", but ......",
+    "translation": ", but ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>It's also possible ...... that this will lead to the relative ",
+    "translation": "<K>It's also possible ...... that this will lead to the relative ",
+    "quote_type": "\""
+  },
+  {
+    "original": "cold treatment of northern immigrants.",
+    "translation": "cold treatment of northern immigrants.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Compared to Eastern and Central East types, ",
+    "translation": "<K>Compared to Eastern and Central East types, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "it's harder to get sympathy and such. ......",
+    "translation": "it's harder to get sympathy and such. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hah ...... we feel like we're the only ones being left",
+    "translation": "<K>Hah ...... we feel like we're the only ones being left",
+    "quote_type": "\""
+  },
+  {
+    "original": "behind ",
+    "translation": "behind ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Even though our own northerners are also struggling",
+    "translation": "<KL>Even though our own northerners are also struggling",
+    "quote_type": "'"
+  },
+  {
+    "original": "considerably, ",
+    "translation": "considerably, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "it is hard to find sympathy and active support for",
+    "translation": "it is hard to find sympathy and active support for",
+    "quote_type": "'"
+  },
+  {
+    "original": "them. ......",
+    "translation": "them. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Well, I am sure there is a considerable sense of",
+    "translation": "<KL>Well, I am sure there is a considerable sense of",
+    "quote_type": "'"
+  },
+  {
+    "original": "stagnation. ",
+    "translation": "stagnation. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "It is not surprising that there are people who take",
+    "translation": "It is not surprising that there are people who take",
+    "quote_type": "'"
+  },
+  {
+    "original": "advantage of this situation.",
+    "translation": "advantage of this situation.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hmmm, but I don't hear about those people getting",
+    "translation": "<K>Hmmm, but I don't hear about those people getting",
+    "quote_type": "\""
+  },
+  {
+    "original": "scammed or ",
+    "translation": "scammed or ",
+    "quote_type": "'"
+  },
+  {
+    "original": "that kind of thing, but ......",
+    "translation": "that kind of thing, but ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hmmm ...... tell me a little bit about it ",
+    "translation": "<K>Hmmm ...... tell me a little bit about it ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I've been asked to ......",
+    "translation": "I've been asked to ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Maybe it has something to do with what I heard ",
+    "translation": "<K>Maybe it has something to do with what I heard ",
+    "quote_type": "'"
+  },
+  {
+    "original": "......",
+    "translation": "......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Old Huck ...... ",
+    "translation": "<KL>Old Huck ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Do you know anything about it by any chance?",
+    "translation": "Do you know anything about it by any chance?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>It doesn't sound like you're chilling ",
+    "translation": "<K>It doesn't sound like you're chilling ",
+    "quote_type": "\""
+  },
+  {
+    "original": ", does it?",
+    "translation": ", does it?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>......, but that's just what I've heard ",
+    "translation": "<K>......, but that's just what I've heard ",
+    "quote_type": "\""
+  },
+  {
+    "original": "through people.",
+    "translation": "through people.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I've heard a story about ",
+    "translation": "<K>I've heard a story about ",
+    "quote_type": "\""
+  },
+  {
+    "original": "who \"sweet-talks the stuck foreign worker.\"",
+    "translation": "who \"sweet-talks the stuck foreign worker.\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>I see. ",
+    "translation": "<KL>I see. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Let's hear the details.",
+    "translation": "Let's hear the details.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>First of all, ...... I'm interested in the recent ",
+    "translation": "<K>First of all, ...... I'm interested in the recent ",
+    "quote_type": "\""
+  },
+  {
+    "original": "investment trends in social services and charities.",
+    "translation": "investment trends in social services and charities.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I was doing some research and ...... heard a somewhat",
+    "translation": "<K>I was doing some research and ...... heard a somewhat",
+    "quote_type": "'"
+  },
+  {
+    "original": "disturbing ",
+    "translation": "disturbing ",
+    "quote_type": "'"
+  },
+  {
+    "original": "rumor about a non-profit organization - a non-profit",
+    "translation": "rumor about a non-profit organization - a non-profit",
+    "quote_type": "'"
+  },
+  {
+    "original": "organization.",
+    "translation": "organization.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>An NPO?",
+    "translation": "<KL>An NPO?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Umm ...... seems to be one of the recently created",
+    "translation": "<K>Umm ...... seems to be one of the recently created",
+    "quote_type": "'"
+  },
+  {
+    "original": "organizations that support the immigrant population",
+    "translation": "organizations that support the immigrant population",
+    "quote_type": "'"
+  },
+  {
+    "original": "to ",
+    "translation": "to ",
+    "quote_type": "'"
+  },
+  {
+    "original": "work.",
+    "translation": "work.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>They are encouraging migrant workers who already",
+    "translation": "<K>They are encouraging migrant workers who already",
+    "quote_type": "'"
+  },
+  {
+    "original": "have some kind of job to leave their jobs by ",
+    "translation": "have some kind of job to leave their jobs by ",
+    "quote_type": "'"
+  },
+  {
+    "original": "sweet-talking them.",
+    "translation": "sweet-talking them.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_2#B_0>",
+    "translation": "<#E[3]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>'I'll find a job that suits me better,' 'Are you really",
+    "translation": "<K>'I'll find a job that suits me better,' 'Are you really",
+    "quote_type": "\""
+  },
+  {
+    "original": "happy with the way you're being treated ",
+    "translation": "happy with the way you're being treated ",
+    "quote_type": "\""
+  },
+  {
+    "original": "?'",
+    "translation": "?'",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Are you saying...?",
+    "translation": "<K>Are you saying...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Buty're asking them to quit?",
+    "translation": "<K>Buty're asking them to quit?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>It certainly sounds good to those who are looking for",
+    "translation": "<K>It certainly sounds good to those who are looking for",
+    "quote_type": "'"
+  },
+  {
+    "original": "a good life and a rewarding ",
+    "translation": "a good life and a rewarding ",
+    "quote_type": "'"
+  },
+  {
+    "original": "job, but ......",
+    "translation": "job, but ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I don't hear the NPO's going out of their way to",
+    "translation": "<K>I don't hear the NPO's going out of their way to",
+    "quote_type": "\""
+  },
+  {
+    "original": "recommend ",
+    "translation": "recommend ",
+    "quote_type": "'"
+  },
+  {
+    "original": "that you quit first.",
+    "translation": "that you quit first.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Moreoverre doesn't seem to be any evidence of ",
+    "translation": "<KL>Moreoverre doesn't seem to be any evidence of ",
+    "quote_type": "\""
+  },
+  {
+    "original": "good-paying jobs for the foreigners they let go in",
+    "translation": "good-paying jobs for the foreigners they let go in",
+    "quote_type": "'"
+  },
+  {
+    "original": "that way.",
+    "translation": "that way.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>There are those who say that just recommending",
+    "translation": "<KL>There are those who say that just recommending",
+    "quote_type": "'"
+  },
+  {
+    "original": "people to quit a job that doesn't suit them is",
+    "translation": "people to quit a job that doesn't suit them is",
+    "quote_type": "\""
+  },
+  {
+    "original": "irresponsible.",
+    "translation": "irresponsible.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>And no matter how booming the economy is in the",
+    "translation": "<K>And no matter how booming the economy is in the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Republic, ...... ",
+    "translation": "Republic, ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "it doesn't necessarily mean you'll be able to find a",
+    "translation": "it doesn't necessarily mean you'll be able to find a",
+    "quote_type": "\""
+  },
+  {
+    "original": "new job.",
+    "translation": "new job.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>And even more so, if they are \"migrant\" workers who",
+    "translation": "<K>And even more so, if they are \"migrant\" workers who",
+    "quote_type": "'"
+  },
+  {
+    "original": "have not obtained a work visa ",
+    "translation": "have not obtained a work visa ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_8#B_0>",
+    "translation": "<#E_8#M_8#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Well, if that's true, ...... you're just making more",
+    "translation": "<K>Well, if that's true, ...... you're just making more",
+    "quote_type": "\""
+  },
+  {
+    "original": "foreigners ",
+    "translation": "foreigners ",
+    "quote_type": "'"
+  },
+  {
+    "original": "unemployed for no good reason!",
+    "translation": "unemployed for no good reason!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>What on earth is ...... for? ",
+    "translation": "<K>What on earth is ...... for? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I don't think it's in the best interest of that group",
+    "translation": "I don't think it's in the best interest of that group",
+    "quote_type": "\""
+  },
+  {
+    "original": "either.",
+    "translation": "either.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_8#B_0>",
+    "translation": "<#E_4#M_8#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Oh, um, I'm not sure about ......, so I'd like to check ",
+    "translation": "<K>Oh, um, I'm not sure about ......, so I'd like to check ",
+    "quote_type": "\""
+  },
+  {
+    "original": "now that you mention it. ......",
+    "translation": "now that you mention it. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>What is this \"non-profit organization\" you speak of? ",
+    "translation": "<K>What is this \"non-profit organization\" you speak of? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "NGOs.",
+    "translation": "NGOs.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Of course. To give a simple explanation...",
+    "translation": "<K>Of course. To give a simple explanation...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>First of all, NGO means \"non-governmental",
+    "translation": "<K>First of all, NGO means \"non-governmental",
+    "quote_type": "'"
+  },
+  {
+    "original": "organization,\" and ",
+    "translation": "organization,\" and ",
+    "quote_type": "'"
+  },
+  {
+    "original": "NPO means \"non-profit organization.",
+    "translation": "NPO means \"non-profit organization.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Both are independent of their own countries and",
+    "translation": "<K>Both are independent of their own countries and",
+    "quote_type": "'"
+  },
+  {
+    "original": "work for the same ",
+    "translation": "work for the same ",
+    "quote_type": "'"
+  },
+  {
+    "original": "social interests, but ......",
+    "translation": "social interests, but ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>NPOs are generally active in a specific area or focus",
+    "translation": "<K>NPOs are generally active in a specific area or focus",
+    "quote_type": "'"
+  },
+  {
+    "original": "on a single ",
+    "translation": "on a single ",
+    "quote_type": "'"
+  },
+  {
+    "original": "field.",
+    "translation": "field.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>",
+    "translation": "<K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "And those that engage in a wide range of",
+    "translation": "And those that engage in a wide range of",
+    "quote_type": "'"
+  },
+  {
+    "original": "comprehensive activities at the international level are",
+    "translation": "comprehensive activities at the international level are",
+    "quote_type": "'"
+  },
+  {
+    "original": "often referred to as \"NGOs.",
+    "translation": "often referred to as \"NGOs.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Oh, I see. ......! ",
+    "translation": "<K>Oh, I see. ......! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I think I understand somehow.",
+    "translation": "I think I understand somehow.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>But if it's ......, it's still strange for such an",
+    "translation": "<K>But if it's ......, it's still strange for such an",
+    "quote_type": "\""
+  },
+  {
+    "original": "organization to ",
+    "translation": "organization to ",
+    "quote_type": "'"
+  },
+  {
+    "original": "do something like this. ......",
+    "translation": "do something like this. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yeah ...... including the unnatural movement of",
+    "translation": "<K>Yeah ...... including the unnatural movement of",
+    "quote_type": "'"
+  },
+  {
+    "original": "NPO's ",
+    "translation": "NPO's ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'll have to look into it.",
+    "translation": "I'll have to look into it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Anya and old Huck, too. ",
+    "translation": "<K>Anya and old Huck, too. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thanks for the helpful story.",
+    "translation": "Thanks for the helpful story.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_0#B_0>",
+    "translation": "<#E[5]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hmmm, you're welcome~. ",
+    "translation": "<K>Hmmm, you're welcome~. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Good luck to Van and the others!",
+    "translation": "Good luck to Van and the others!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_4#B_0>",
+    "translation": "<#E_4#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>No need to thank me. ",
+    "translation": "<KL>No need to thank me. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Instead, go out with Ryujaku next time.",
+    "translation": "Instead, go out with Ryujaku next time.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Com licença, você deve ser a Towa Hershel.",
+    "translation": "<C1>Com licença, você deve ser a Towa Hershel.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Me pediram pra entrar em contato ",
+    "translation": "<C1>Me pediram pra entrar em contato ",
+    "quote_type": "'"
+  },
+  {
+    "original": "pra assumir o lugar do Diretor Poisson.",
+    "translation": "pra assumir o lugar do Diretor Poisson.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sobre os imigrantes do norte... ",
+    "translation": "<K>Sobre os imigrantes do norte... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que consigo entender isso até certo ponto.",
+    "translation": "Acho que consigo entender isso até certo ponto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Somos de Remiferia, mas temos muita cultura ",
+    "translation": "<K>Somos de Remiferia, mas temos muita cultura ",
+    "quote_type": "'"
+  },
+  {
+    "original": "em comum e ",
+    "translation": "em comum e ",
+    "quote_type": "'"
+  },
+  {
+    "original": "o pessoal de Northumbria e da fronteira vêm do seu ",
+    "translation": "o pessoal de Northumbria e da fronteira vêm do seu ",
+    "quote_type": "'"
+  },
+  {
+    "original": "próprio jeito.",
+    "translation": "próprio jeito.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É sobre isso que seus avós e a Mamãe, minhas ",
+    "translation": "<K>É sobre isso que seus avós e a Mamãe, minhas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "mães, ",
+    "translation": "mães, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "também estão consultando com a gente sobre muitas coisas!",
+    "translation": "também estão consultando com a gente sobre muitas coisas!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Tenho certeza de que não faltam ",
+    "translation": "<K>Tenho certeza de que não faltam ",
+    "quote_type": "'"
+  },
+  {
+    "original": "oportunidades pra ouvir os trabalhadores migrantes.",
+    "translation": "oportunidades pra ouvir os trabalhadores migrantes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Na mosca.",
+    "translation": "<K>Na mosca.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ainda assim, é incrível que você consiga ir atrás ",
+    "translation": "<K>Ainda assim, é incrível que você consiga ir atrás ",
+    "quote_type": "'"
+  },
+  {
+    "original": "de uma história dessas sozinho ",
+    "translation": "de uma história dessas sozinho ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ou sei lá...",
+    "translation": "ou sei lá...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Bom, beleza... então deixa eu perguntar pros nortistas ",
+    "translation": "<K>Bom, beleza... então deixa eu perguntar pros nortistas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "se eles notaram algo incomum.",
+    "translation": "se eles notaram algo incomum.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Humm, é... ",
+    "translation": "<KL>Humm, é... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não é a primeira vez que vejo isso...",
+    "translation": "Não é a primeira vez que vejo isso...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Fico pensando se não tem aparecido mais gente",
+    "translation": "<KL>Fico pensando se não tem aparecido mais gente",
+    "quote_type": "'"
+  },
+  {
+    "original": "reclamando ",
+    "translation": "reclamando ",
+    "quote_type": "'"
+  },
+  {
+    "original": "do tratamento deles ultimamente.",
+    "translation": "do tratamento deles ultimamente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Reclamações sobre o tratamento, ou...? ",
+    "translation": "<K>Reclamações sobre o tratamento, ou...? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso quer dizer que tá rolando discriminação?",
+    "translation": "Isso quer dizer que tá rolando discriminação?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Acho que é um pouco diferente.",
+    "translation": "<KL>Acho que é um pouco diferente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Saca só, embora eles sejam imigrantes, ",
+    "translation": "<KL>Saca só, embora eles sejam imigrantes, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "os nortistas são de descendência caucasiana, né?",
+    "translation": "os nortistas são de descendência caucasiana, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Talvez seja por isso que eu não me destaco tanto na",
+    "translation": "<KL>Talvez seja por isso que eu não me destaco tanto na",
+    "quote_type": "'"
+  },
+  {
+    "original": "questão da imigração ",
+    "translation": "questão da imigração ",
+    "quote_type": "'"
+  },
+  {
+    "original": "comparado ao pessoal do Oriente Médio e do",
+    "translation": "comparado ao pessoal do Oriente Médio e do",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oriente...",
+    "translation": "Oriente...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Com certeza tem uma parte do... movimento de",
+    "translation": "<K>Com certeza tem uma parte do... movimento de",
+    "quote_type": "'"
+  },
+  {
+    "original": "reconciliação com imigrantes que também foca ",
+    "translation": "reconciliação com imigrantes que também foca ",
+    "quote_type": "'"
+  },
+  {
+    "original": "na descendência do Oriente e Oriente Médio.",
+    "translation": "na descendência do Oriente e Oriente Médio.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Tenho certeza de que é só resultado da ênfase na",
+    "translation": "<K>Tenho certeza de que é só resultado da ênfase na",
+    "quote_type": "'"
+  },
+  {
+    "original": "clareza visual ",
+    "translation": "clareza visual ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", mas...",
+    "translation": ", mas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Também é possível... que isso leve a um tratamento",
+    "translation": "<K>Também é possível... que isso leve a um tratamento",
+    "quote_type": "'"
+  },
+  {
+    "original": "relativamente frio com os imigrantes do norte.",
+    "translation": "relativamente frio com os imigrantes do norte.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Comparado aos tipos do Oriente e Oriente Médio, ",
+    "translation": "<K>Comparado aos tipos do Oriente e Oriente Médio, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "é mais difícil conseguir simpatia e tal...",
+    "translation": "é mais difícil conseguir simpatia e tal...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hah... a gente sente como se fôssemos os únicos sendo deixados",
+    "translation": "<K>Hah... a gente sente como se fôssemos os únicos sendo deixados",
+    "quote_type": "'"
+  },
+  {
+    "original": "pra trás ",
+    "translation": "pra trás ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Mesmo que os nossos nortistas também estejam sofrendo",
+    "translation": "<KL>Mesmo que os nossos nortistas também estejam sofrendo",
+    "quote_type": "'"
+  },
+  {
+    "original": "bastante, ",
+    "translation": "bastante, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "é difícil encontrar simpatia e apoio ativo pra",
+    "translation": "é difícil encontrar simpatia e apoio ativo pra",
+    "quote_type": "'"
+  },
+  {
+    "original": "eles...",
+    "translation": "eles...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Bom, tenho certeza que há uma sensação considerável de",
+    "translation": "<KL>Bom, tenho certeza que há uma sensação considerável de",
+    "quote_type": "'"
+  },
+  {
+    "original": "estagnação. ",
+    "translation": "estagnação. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não surpreende que tenha gente que tire",
+    "translation": "Não surpreende que tenha gente que tire",
+    "quote_type": "'"
+  },
+  {
+    "original": "vantagem dessa situação.",
+    "translation": "vantagem dessa situação.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hmm, mas eu não ouço falar desse pessoal sofrendo",
+    "translation": "<K>Hmm, mas eu não ouço falar desse pessoal sofrendo",
+    "quote_type": "'"
+  },
+  {
+    "original": "golpes ou ",
+    "translation": "golpes ou ",
+    "quote_type": "'"
+  },
+  {
+    "original": "esse tipo de coisa, mas...",
+    "translation": "esse tipo de coisa, mas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hmm... me conta um pouco sobre isso, ",
+    "translation": "<K>Hmm... me conta um pouco sobre isso, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "já que me pediram pra...",
+    "translation": "já que me pediram pra...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Talvez tenha algo a ver com o que eu ouvi ",
+    "translation": "<K>Talvez tenha algo a ver com o que eu ouvi ",
+    "quote_type": "'"
+  },
+  {
+    "original": "...",
+    "translation": "...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Velho Huck... ",
+    "translation": "<KL>Velho Huck... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por acaso você sabe de alguma coisa?",
+    "translation": "Por acaso você sabe de alguma coisa?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Não parece que você tá de bobeira ",
+    "translation": "<K>Não parece que você tá de bobeira ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", né?",
+    "translation": ", né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>..., mas isso é só o que eu ouvi ",
+    "translation": "<K>..., mas isso é só o que eu ouvi ",
+    "quote_type": "'"
+  },
+  {
+    "original": "pelo que o povo diz.",
+    "translation": "pelo que o povo diz.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ouvi uma história sobre ",
+    "translation": "<K>Ouvi uma história sobre ",
+    "quote_type": "'"
+  },
+  {
+    "original": "quem \"passa a lábia no trabalhador estrangeiro preso.\"",
+    "translation": "quem \"passa a lábia no trabalhador estrangeiro preso.\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Entendi. ",
+    "translation": "<KL>Entendi. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos ouvir os detalhes.",
+    "translation": "Vamos ouvir os detalhes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Primeiro de tudo... tô interessado nas recentes ",
+    "translation": "<K>Primeiro de tudo... tô interessado nas recentes ",
+    "quote_type": "'"
+  },
+  {
+    "original": "tendências de investimento em serviços sociais e caridade.",
+    "translation": "tendências de investimento em serviços sociais e caridade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Eu estava pesquisando e... ouvi um boato meio",
+    "translation": "<K>Eu estava pesquisando e... ouvi um boato meio",
+    "quote_type": "'"
+  },
+  {
+    "original": "preocupante ",
+    "translation": "preocupante ",
+    "quote_type": "'"
+  },
+  {
+    "original": "sobre uma organização sem fins lucrativos - uma",
+    "translation": "sobre uma organização sem fins lucrativos - uma",
+    "quote_type": "'"
+  },
+  {
+    "original": "NPO.",
+    "translation": "NPO.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Uma NPO?",
+    "translation": "<KL>Uma NPO?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Umm... parece ser uma das organizações criadas",
+    "translation": "<K>Umm... parece ser uma das organizações criadas",
+    "quote_type": "'"
+  },
+  {
+    "original": "recentemente ",
+    "translation": "recentemente ",
+    "quote_type": "'"
+  },
+  {
+    "original": "que apoiam a população imigrante a ",
+    "translation": "que apoiam a população imigrante a ",
+    "quote_type": "'"
+  },
+  {
+    "original": "trabalhar.",
+    "translation": "trabalhar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Eles estão encorajando trabalhadores migrantes que já",
+    "translation": "<K>Eles estão encorajando trabalhadores migrantes que já",
+    "quote_type": "'"
+  },
+  {
+    "original": "têm algum emprego a largarem o serviço, ",
+    "translation": "têm algum emprego a largarem o serviço, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "tudo na base da lábia.",
+    "translation": "tudo na base da lábia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>'Vou achar um emprego que combine mais comigo', 'Você tá mesmo",
+    "translation": "<K>'Vou achar um emprego que combine mais comigo', 'Você tá mesmo",
+    "quote_type": "\""
+  },
+  {
+    "original": "feliz com o jeito que te tratam ",
+    "translation": "feliz com o jeito que te tratam ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Você tá dizendo que...?",
+    "translation": "<K>Você tá dizendo que...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mas eles tão pedindo pra eles se demitirem?",
+    "translation": "<K>Mas eles tão pedindo pra eles se demitirem?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Com certeza soa bem pra quem tá procurando",
+    "translation": "<K>Com certeza soa bem pra quem tá procurando",
+    "quote_type": "'"
+  },
+  {
+    "original": "uma vida boa e um emprego ",
+    "translation": "uma vida boa e um emprego ",
+    "quote_type": "'"
+  },
+  {
+    "original": "gratificante, mas...",
+    "translation": "gratificante, mas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Não ouço falar de NPOs se esforçando tanto pra",
+    "translation": "<K>Não ouço falar de NPOs se esforçando tanto pra",
+    "quote_type": "'"
+  },
+  {
+    "original": "recomendar ",
+    "translation": "recomendar ",
+    "quote_type": "'"
+  },
+  {
+    "original": "que você se demita primeiro.",
+    "translation": "que você se demita primeiro.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Além disso, não parece ter nenhuma evidência de ",
+    "translation": "<KL>Além disso, não parece ter nenhuma evidência de ",
+    "quote_type": "'"
+  },
+  {
+    "original": "empregos bem pagos para os estrangeiros que eles dispensam",
+    "translation": "empregos bem pagos para os estrangeiros que eles dispensam",
+    "quote_type": "'"
+  },
+  {
+    "original": "desse jeito.",
+    "translation": "desse jeito.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Tem gente que diz que só recomendar que as",
+    "translation": "<KL>Tem gente que diz que só recomendar que as",
+    "quote_type": "'"
+  },
+  {
+    "original": "pessoas larguem um emprego que não serve pra elas é",
+    "translation": "pessoas larguem um emprego que não serve pra elas é",
+    "quote_type": "'"
+  },
+  {
+    "original": "irresponsabilidade.",
+    "translation": "irresponsabilidade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>E não importa o quanto a economia esteja bombando na",
+    "translation": "<K>E não importa o quanto a economia esteja bombando na",
+    "quote_type": "'"
+  },
+  {
+    "original": "República... ",
+    "translation": "República... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "não significa necessariamente que você vai conseguir achar um",
+    "translation": "não significa necessariamente que você vai conseguir achar um",
+    "quote_type": "'"
+  },
+  {
+    "original": "novo emprego.",
+    "translation": "novo emprego.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>E ainda mais se forem trabalhadores \"migrantes\" que",
+    "translation": "<K>E ainda mais se forem trabalhadores \"migrantes\" que",
+    "quote_type": "'"
+  },
+  {
+    "original": "não conseguiram visto de trabalho. ",
+    "translation": "não conseguiram visto de trabalho. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\"Tem um motivo\": ...",
+    "translation": "\"Tem um motivo\": ...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Bom, se isso for verdade... você só tá deixando mais",
+    "translation": "<K>Bom, se isso for verdade... você só tá deixando mais",
+    "quote_type": "'"
+  },
+  {
+    "original": "estrangeiros ",
+    "translation": "estrangeiros ",
+    "quote_type": "'"
+  },
+  {
+    "original": "desempregados sem motivo nenhum!",
+    "translation": "desempregados sem motivo nenhum!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Pra que diabos serve... isso? ",
+    "translation": "<K>Pra que diabos serve... isso? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não acho que seja do interesse desse grupo",
+    "translation": "Não acho que seja do interesse desse grupo",
+    "quote_type": "'"
+  },
+  {
+    "original": "também.",
+    "translation": "também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ah, hum, não tenho certeza sobre..., então queria conferir ",
+    "translation": "<K>Ah, hum, não tenho certeza sobre..., então queria conferir ",
+    "quote_type": "'"
+  },
+  {
+    "original": "agora que você tocou no assunto...",
+    "translation": "agora que você tocou no assunto...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Que \"organização sem fins lucrativos\" é essa que você fala? ",
+    "translation": "<K>Que \"organização sem fins lucrativos\" é essa que você fala? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Também já ouvi falar de \"ONGs\"...",
+    "translation": "Também já ouvi falar de \"ONGs\"...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Claro. Pra dar uma explicação simples...",
+    "translation": "<K>Claro. Pra dar uma explicação simples...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Primeiro, ONG significa \"organização não",
+    "translation": "<K>Primeiro, ONG significa \"organização não",
+    "quote_type": "'"
+  },
+  {
+    "original": "governamental\", e ",
+    "translation": "governamental\", e ",
+    "quote_type": "'"
+  },
+  {
+    "original": "NPO significa \"organização sem fins lucrativos\".",
+    "translation": "NPO significa \"organização sem fins lucrativos\".",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ambas são independentes de seus próprios países e",
+    "translation": "<K>Ambas são independentes de seus próprios países e",
+    "quote_type": "'"
+  },
+  {
+    "original": "trabalham pelos mesmos ",
+    "translation": "trabalham pelos mesmos ",
+    "quote_type": "'"
+  },
+  {
+    "original": "interesses sociais, mas...",
+    "translation": "interesses sociais, mas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>As NPOs geralmente atuam numa área específica ou focam",
+    "translation": "<K>As NPOs geralmente atuam numa área específica ou focam",
+    "quote_type": "'"
+  },
+  {
+    "original": "num único ",
+    "translation": "num único ",
+    "quote_type": "'"
+  },
+  {
+    "original": "campo.",
+    "translation": "campo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E aquelas que se envolvem numa ampla gama de",
+    "translation": "E aquelas que se envolvem numa ampla gama de",
+    "quote_type": "'"
+  },
+  {
+    "original": "atividades abrangentes em nível internacional são",
+    "translation": "atividades abrangentes em nível internacional são",
+    "quote_type": "'"
+  },
+  {
+    "original": "frequentemente chamadas de \"ONGs\".",
+    "translation": "frequentemente chamadas de \"ONGs\".",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ah, entendi...! ",
+    "translation": "<K>Ah, entendi...! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que saquei de alguma forma.",
+    "translation": "Acho que saquei de alguma forma.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mas se for..., ainda é estranho pra uma organização",
+    "translation": "<K>Mas se for..., ainda é estranho pra uma organização",
+    "quote_type": "'"
+  },
+  {
+    "original": "dessas ",
+    "translation": "dessas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "fazer algo assim...",
+    "translation": "fazer algo assim...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É... incluindo essa movimentação antinatural da",
+    "translation": "<K>É... incluindo essa movimentação antinatural da",
+    "quote_type": "'"
+  },
+  {
+    "original": "NPO, ",
+    "translation": "NPO, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "vou ter que investigar isso.",
+    "translation": "vou ter que investigar isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Anya e o velho Huck também. ",
+    "translation": "<K>Anya e o velho Huck também. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Valeu pela história útil.",
+    "translation": "Valeu pela história útil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hmm, de nada~. ",
+    "translation": "<K>Hmm, de nada~. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Boa sorte pro Van e pro resto!",
+    "translation": "Boa sorte pro Van e pro resto!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KL>Não precisa agradecer. ",
+    "translation": "<KL>Não precisa agradecer. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Em vez disso, saia com o Ryujaku da próxima vez.",
+    "translation": "Em vez disso, saia com o Ryujaku da próxima vez.",
+    "quote_type": "'"
+  },
+  {
+    "original": "First person camera direction using",
+    "translation": "First person camera direction using",
+    "quote_type": "'"
+  },
+  {
+    "original": "camera_follow_chr, is it surprisingly good?",
+    "translation": "camera_follow_chr, is it surprisingly good?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turnaround test and NOAMAL start",
+    "translation": "Turnaround test and NOAMAL start",
+    "quote_type": "'"
+  },
+  {
+    "original": "180 degree rotation",
+    "translation": "180 degree rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "45 degree rotation",
+    "translation": "45 degree rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "90 degree rotation",
+    "translation": "90 degree rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "135 degree rotation",
+    "translation": "135 degree rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "the end",
+    "translation": "the end",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turnaround test and FAST start",
+    "translation": "Turnaround test and FAST start",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turnaround test, SLOW start",
+    "translation": "Turnaround test, SLOW start",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de virada e início NORMAL",
+    "translation": "Teste de virada e início NORMAL",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rotação de 180 graus",
+    "translation": "Rotação de 180 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rotação de 45 graus",
+    "translation": "Rotação de 45 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rotação de 90 graus",
+    "translation": "Rotação de 90 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rotação de 135 graus",
+    "translation": "Rotação de 135 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "o fim",
+    "translation": "o fim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de virada e início RÁPIDO",
+    "translation": "Teste de virada e início RÁPIDO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de virada, início LENTO",
+    "translation": "Teste de virada, início LENTO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Zin the Immovable",
+    "translation": "Zin the Immovable",
+    "quote_type": "'"
+  },
+  {
+    "original": "Cao Lee",
+    "translation": "Cao Lee",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prince Sherid",
+    "translation": "Prince Sherid",
+    "quote_type": "'"
+  },
+  {
+    "original": "reporter Dingo",
+    "translation": "reporter Dingo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nina Fenly",
+    "translation": "Nina Fenly",
+    "quote_type": "'"
+  },
+  {
+    "original": "Cody McMillan",
+    "translation": "Cody McMillan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Leon Balthazar",
+    "translation": "Leon Balthazar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Celis Ortesia",
+    "translation": "Celis Ortesia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Jaeger Aida",
+    "translation": "Jaeger Aida",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fan Lu",
+    "translation": "Fan Lu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gien Lu",
+    "translation": "Gien Lu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Professor Callaghan",
+    "translation": "Professor Callaghan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Professor Yang Cronkite",
+    "translation": "Professor Yang Cronkite",
+    "quote_type": "'"
+  },
+  {
+    "original": "Professor Latoya Hamilton",
+    "translation": "Professor Latoya Hamilton",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gerard Dantès",
+    "translation": "Gerard Dantès",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Face left",
+    "translation": "<K>Face left",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Face right",
+    "translation": "<KR>Face right",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>standard",
+    "translation": "<K>standard",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>standard close",
+    "translation": "<K>standard close",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>real sword (as opposed to unsharpened or wooden",
+    "translation": "<K>real sword (as opposed to unsharpened or wooden",
+    "quote_type": "'"
+  },
+  {
+    "original": "practice weapon) (practise)",
+    "translation": "practice weapon) (practise)",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[3]#M_2#B_0",
+    "translation": "#E[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>serious shutting",
+    "translation": "<K>serious shutting",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_4#M_A#B_0",
+    "translation": "#E_4#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Smile / Smiling mouth",
+    "translation": "<K>Smile / Smiling mouth",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[5]#M_4#B_0",
+    "translation": "#E[5]#M_4#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>smile",
+    "translation": "<K>smile",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_6#M_6#B_0",
+    "translation": "#E_6#M_6#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>anger",
+    "translation": "<K>anger",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[7]#M[7]#B_0",
+    "translation": "#E[7]#M[7]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>opening one's eyes wide (in anger, surprise, etc.)",
+    "translation": "<K>opening one's eyes wide (in anger, surprise, etc.)",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_8#M_2#B_0",
+    "translation": "#E_8#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>sadness",
+    "translation": "<K>sadness",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[Q]#M_2#B_0#H[0]",
+    "translation": "#E[Q]#M_2#B_0#H[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>deep sadness",
+    "translation": "<K>deep sadness",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[Q]#M_2#B_0#H[3]",
+    "translation": "#E[Q]#M_2#B_0#H[3]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>tears streaming down one's cheeks",
+    "translation": "<K>tears streaming down one's cheeks",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_E#M_2#B_0#H[5]#P[1]",
+    "translation": "#E_E#M_2#B_0#H[5]#P[1]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>dark-eyed",
+    "translation": "<K>dark-eyed",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M_2#B_0#H[0]#P[0]",
+    "translation": "#E[9]#M_2#B_0#H[0]#P[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>sorrowful closure",
+    "translation": "<K>sorrowful closure",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_A#M_2#B_0",
+    "translation": "#E_A#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>jito",
+    "translation": "<K>jito",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[B]#M_2#B_0",
+    "translation": "#E[B]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>close",
+    "translation": "<K>close",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_C#M[F]#B_0",
+    "translation": "#E_C#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>desperate",
+    "translation": "<K>desperate",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[D]#M[F]#B_0",
+    "translation": "#E[D]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>desperate shutdown",
+    "translation": "<K>desperate shutdown",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_E#M[H]#B_0",
+    "translation": "#E_E#M[H]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>surprise",
+    "translation": "<K>surprise",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[F]#M[8]#B_0",
+    "translation": "#E[F]#M[8]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>draw a surprise visitor to a web page",
+    "translation": "<K>draw a surprise visitor to a web page",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[G]#M_4#B_0",
+    "translation": "#E[G]#M_4#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Chuckles*",
+    "translation": "<K>Chuckles*",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[H]#M[7]#B_0",
+    "translation": "#E[H]#M[7]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Scream ★",
+    "translation": "<K>Scream ★",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[I]#M[7]#B_0",
+    "translation": "#E[I]#M[7]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Screaming strong ★",
+    "translation": "<K>Screaming strong ★",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_J#M_2#B_0",
+    "translation": "#E_J#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Eyeglass Standard Stripe",
+    "translation": "<K>Eyeglass Standard Stripe",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_K#M_2#B_0",
+    "translation": "#E_K#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>serious eye contact",
+    "translation": "<K>serious eye contact",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_L#M_2#B_0",
+    "translation": "#E_L#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>eyes cold and cold*.",
+    "translation": "<K>eyes cold and cold*.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_M#M_2#B_0",
+    "translation": "#E_M#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Eye roll anger",
+    "translation": "<K>Eye roll anger",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_N#M_2#B_0",
+    "translation": "#E_N#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sadness.",
+    "translation": "<K>Sadness.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_O#M_2#B_0",
+    "translation": "#E_O#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Desperate for a good look",
+    "translation": "<K>Desperate for a good look",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[P]#M_2#B_0",
+    "translation": "#E[P]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Calm eyes closed.",
+    "translation": "<K>Calm eyes closed.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[C]#e[I]#M[E]#B_0",
+    "translation": "#E[C]#e[I]#M[E]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Application/Pinch",
+    "translation": "<K>Application/Pinch",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[G]#e[5]#M[D]#B_0",
+    "translation": "#E[G]#e[5]#M[D]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Applied, smiling, one eyebrow raised",
+    "translation": "<K>Applied, smiling, one eyebrow raised",
+    "quote_type": "'"
+  },
+  {
+    "original": "Zin, o Imovível",
+    "translation": "Zin, o Imovível",
+    "quote_type": "'"
+  },
+  {
+    "original": "Príncipe Sherid",
+    "translation": "Príncipe Sherid",
+    "quote_type": "'"
+  },
+  {
+    "original": "Repórter Dingo",
+    "translation": "Repórter Dingo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Professora Latoya Hamilton",
+    "translation": "Professora Latoya Hamilton",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Virar pra esquerda",
+    "translation": "<K>Virar pra esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Virar pra direita",
+    "translation": "<KR>Virar pra direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>padrão",
+    "translation": "<K>padrão",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>fechamento padrão",
+    "translation": "<K>fechamento padrão",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>espada real (ao contrário de arma de treino",
+    "translation": "<K>espada real (ao contrário de arma de treino",
+    "quote_type": "'"
+  },
+  {
+    "original": "de madeira ou sem fio) (treino)",
+    "translation": "de madeira ou sem fio) (treino)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>fechamento sério",
+    "translation": "<K>fechamento sério",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sorriso / Boca sorrindo",
+    "translation": "<K>Sorriso / Boca sorrindo",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>sorriso",
+    "translation": "<K>sorriso",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>raiva",
+    "translation": "<K>raiva",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>arregalar os olhos (de raiva, surpresa, etc.)",
+    "translation": "<K>arregalar os olhos (de raiva, surpresa, etc.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>tristeza",
+    "translation": "<K>tristeza",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>tristeza profunda",
+    "translation": "<K>tristeza profunda",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>lágrimas escorrendo pelas bochechas",
+    "translation": "<K>lágrimas escorrendo pelas bochechas",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>olhos escuros",
+    "translation": "<K>olhos escuros",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>fechamento doloroso",
+    "translation": "<K>fechamento doloroso",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>olhar de julgamento",
+    "translation": "<K>olhar de julgamento",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>fechar",
+    "translation": "<K>fechar",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>desesperado",
+    "translation": "<K>desesperado",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>fechamento desesperado",
+    "translation": "<K>fechamento desesperado",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>surpresa",
+    "translation": "<K>surpresa",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>atrair um visitante surpresa para uma página da web",
+    "translation": "<K>atrair um visitante surpresa para uma página da web",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Risadinhas*",
+    "translation": "<K>Risadinhas*",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Grito ★",
+    "translation": "<K>Grito ★",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Grito forte ★",
+    "translation": "<K>Grito forte ★",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Óculos Padrão Listra",
+    "translation": "<K>Óculos Padrão Listra",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>contato visual sério",
+    "translation": "<K>contato visual sério",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>olhos frios e gélidos*.",
+    "translation": "<K>olhos frios e gélidos*.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Revirar de olhos com raiva",
+    "translation": "<K>Revirar de olhos com raiva",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Tristeza.",
+    "translation": "<K>Tristeza.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Desesperado por uma boa olhada",
+    "translation": "<K>Desesperado por uma boa olhada",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Olhos calmos fechados.",
+    "translation": "<K>Olhos calmos fechados.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Aplicação/Beliscão",
+    "translation": "<K>Aplicação/Beliscão",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Aplicado, sorrindo, uma sobrancelha levantada",
+    "translation": "<K>Aplicado, sorrindo, uma sobrancelha levantada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Wow.",
+    "translation": "Wow.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uau.",
+    "translation": "Uau.",
+    "quote_type": "'"
+  }
+]

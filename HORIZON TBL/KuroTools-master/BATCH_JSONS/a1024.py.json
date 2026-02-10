@@ -1,0 +1,1262 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat Tests",
+    "translation": "Combat Tests",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1024.TK_Front",
+    "translation": "a1024.TK_Front",
+    "quote_type": "'"
+  },
+  {
+    "original": "system test",
+    "translation": "system test",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1024.TK_Front1",
+    "translation": "a1024.TK_Front1",
+    "quote_type": "'"
+  },
+  {
+    "original": "event testing",
+    "translation": "event testing",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1024.TK_Front2",
+    "translation": "a1024.TK_Front2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "Testes de Combate",
+    "translation": "Testes de Combate",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de sistema",
+    "translation": "teste de sistema",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de evento",
+    "translation": "teste de evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat test 1",
+    "translation": "Combat test 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat Test 2",
+    "translation": "Combat Test 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat test 4 (slope)",
+    "translation": "Combat test 4 (slope)",
+    "quote_type": "'"
+  },
+  {
+    "original": "boss battle",
+    "translation": "boss battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Grendel Battle (T) \\\\",
+    "translation": "Grendel Battle (T) \\\\",
+    "quote_type": "'"
+  },
+  {
+    "original": "vs. Grendel",
+    "translation": "vs. Grendel",
+    "quote_type": "'"
+  },
+  {
+    "original": "No Game Over Game",
+    "translation": "No Game Over Game",
+    "quote_type": "'"
+  },
+  {
+    "original": "Defeat the enemy and the event begins.",
+    "translation": "Defeat the enemy and the event begins.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Initialize monster placement",
+    "translation": "Initialize monster placement",
+    "quote_type": "'"
+  },
+  {
+    "original": "Repopulate monsters",
+    "translation": "Repopulate monsters",
+    "quote_type": "'"
+  },
+  {
+    "original": "Go to a0403",
+    "translation": "Go to a0403",
+    "quote_type": "'"
+  },
+  {
+    "original": "cattle test",
+    "translation": "cattle test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Working character combat >>",
+    "translation": "Working character combat >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy Selection >>",
+    "translation": "Enemy Selection >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kill me!",
+    "translation": "Kill me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de combate 1",
+    "translation": "Teste de combate 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Combate 2",
+    "translation": "Teste de Combate 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de combate 4 (declive)",
+    "translation": "Teste de combate 4 (declive)",
+    "quote_type": "'"
+  },
+  {
+    "original": "batalha de chefe",
+    "translation": "batalha de chefe",
+    "quote_type": "'"
+  },
+  {
+    "original": "Batalha Grendel (T) \\\\",
+    "translation": "Batalha Grendel (T) \\\\",
+    "quote_type": "'"
+  },
+  {
+    "original": "Jogo Sem Game Over",
+    "translation": "Jogo Sem Game Over",
+    "quote_type": "'"
+  },
+  {
+    "original": "Derrote o inimigo e o evento começa.",
+    "translation": "Derrote o inimigo e o evento começa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inicializar colocação de monstros",
+    "translation": "Inicializar colocação de monstros",
+    "quote_type": "'"
+  },
+  {
+    "original": "Repopular monstros",
+    "translation": "Repopular monstros",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ir para a0403",
+    "translation": "Ir para a0403",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de gado",
+    "translation": "teste de gado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combate de personagem de trabalho >>",
+    "translation": "Combate de personagem de trabalho >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Seleção de Inimigo >>",
+    "translation": "Seleção de Inimigo >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Me mata!",
+    "translation": "Me mata!",
+    "quote_type": "'"
+  },
+  {
+    "original": "character test",
+    "translation": "character test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Effects Testing >>",
+    "translation": "Effects Testing >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rim specular test 1",
+    "translation": "Rim specular test 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rim Specular Test 2",
+    "translation": "Rim Specular Test 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "material test",
+    "translation": "material test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Party Change >>",
+    "translation": "Party Change >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Status Permanent Upgrade >>",
+    "translation": "Status Permanent Upgrade >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hollow core level setting >>",
+    "translation": "Hollow core level setting >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ovement setting >>",
+    "translation": "Ovement setting >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Equipment and quartz confirmation >>",
+    "translation": "Equipment and quartz confirmation >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Craft Acquisition Test >>",
+    "translation": "Craft Acquisition Test >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Notebook unlock >>",
+    "translation": "Notebook unlock >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "chr_create_clone >>",
+    "translation": "chr_create_clone >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "voice test >>",
+    "translation": "voice test >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de personagem",
+    "translation": "teste de personagem",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Efeitos >>",
+    "translation": "Teste de Efeitos >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste especular de borda 1",
+    "translation": "Teste especular de borda 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste Especular de Borda 2",
+    "translation": "Teste Especular de Borda 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de material",
+    "translation": "teste de material",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mudança de Grupo >>",
+    "translation": "Mudança de Grupo >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Upgrade Permanente de Status >>",
+    "translation": "Upgrade Permanente de Status >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "config nível do núcleo oco >>",
+    "translation": "config nível do núcleo oco >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "config de movimento >>",
+    "translation": "config de movimento >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confirmação de equip e quartzo >>",
+    "translation": "Confirmação de equip e quartzo >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Aquisição de Craft >>",
+    "translation": "Teste de Aquisição de Craft >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "desbloqueio do Caderno >>",
+    "translation": "desbloqueio do Caderno >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de voz >>",
+    "translation": "teste de voz >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "stealth release",
+    "translation": "stealth release",
+    "quote_type": "'"
+  },
+  {
+    "original": "liberar furtividade",
+    "translation": "liberar furtividade",
+    "quote_type": "'"
+  },
+  {
+    "original": "Party switching test just before the event battle",
+    "translation": "Party switching test just before the event battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Return to normal party",
+    "translation": "Return to normal party",
+    "quote_type": "'"
+  },
+  {
+    "original": "Reset maximum party size",
+    "translation": "Reset maximum party size",
+    "quote_type": "'"
+  },
+  {
+    "original": "Maximum number of party members is 5 (characters after the maximum number will be reserved)",
+    "translation": "Maximum number of party members is 5 (characters after the maximum number will be reserved)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Reserve members as appropriate.",
+    "translation": "Reserve members as appropriate.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de troca de grupo logo antes da batalha de evento",
+    "translation": "Teste de troca de grupo logo antes da batalha de evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Retornar ao grupo normal",
+    "translation": "Retornar ao grupo normal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Resetar tamanho máximo do grupo",
+    "translation": "Resetar tamanho máximo do grupo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Número máximo de membros do grupo é 5 (personagens após o número máximo ficarão na reserva)",
+    "translation": "Número máximo de membros do grupo é 5 (personagens após o número máximo ficarão na reserva)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Membros da reserva conforme apropriado.",
+    "translation": "Membros da reserva conforme apropriado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri's MAXHP UP",
+    "translation": "Feri's MAXHP UP",
+    "quote_type": "\""
+  },
+  {
+    "original": "Feri's STR UP",
+    "translation": "Feri's STR UP",
+    "quote_type": "\""
+  },
+  {
+    "original": "Feri's DEF UP",
+    "translation": "Feri's DEF UP",
+    "quote_type": "\""
+  },
+  {
+    "original": "Feri's ATS UP",
+    "translation": "Feri's ATS UP",
+    "quote_type": "\""
+  },
+  {
+    "original": "Feri's ADF UP",
+    "translation": "Feri's ADF UP",
+    "quote_type": "\""
+  },
+  {
+    "original": "Feri's SPD UP",
+    "translation": "Feri's SPD UP",
+    "quote_type": "\""
+  },
+  {
+    "original": "Aumento de HP MÁX da Feri",
+    "translation": "Aumento de HP MÁX da Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aumento de FOR da Feri",
+    "translation": "Aumento de FOR da Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aumento de DEF da Feri",
+    "translation": "Aumento de DEF da Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aumento de ATS da Feri",
+    "translation": "Aumento de ATS da Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aumento de ADF da Feri",
+    "translation": "Aumento de ADF da Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aumento de VEL da Feri",
+    "translation": "Aumento de VEL da Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van equipped with Arts Driver \"Strom\".",
+    "translation": "Van equipped with Arts Driver \"Strom\".",
+    "quote_type": "'"
+  },
+  {
+    "original": "Core: Mare's Level 3",
+    "translation": "Core: Mare's Level 3",
+    "quote_type": "\""
+  },
+  {
+    "original": "Core: Aim's Level 3",
+    "translation": "Core: Aim's Level 3",
+    "quote_type": "\""
+  },
+  {
+    "original": "Van equipado com Arts Driver \"Strom\".",
+    "translation": "Van equipado com Arts Driver \"Strom\".",
+    "quote_type": "'"
+  },
+  {
+    "original": "Núcleo: Nível 3 da Mare",
+    "translation": "Núcleo: Nível 3 da Mare",
+    "quote_type": "'"
+  },
+  {
+    "original": "Núcleo: Nível 3 do Aim",
+    "translation": "Núcleo: Nível 3 do Aim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Close All Orbment Slots",
+    "translation": "Close All Orbment Slots",
+    "quote_type": "'"
+  },
+  {
+    "original": "Open All Orbment Slots to LV1",
+    "translation": "Open All Orbment Slots to LV1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Open All Orbment Slots to LV2",
+    "translation": "Open All Orbment Slots to LV2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fechar Todos os Slots do Orbment",
+    "translation": "Fechar Todos os Slots do Orbment",
+    "quote_type": "'"
+  },
+  {
+    "original": "Abrir Todos os Slots do Orbment para NV1",
+    "translation": "Abrir Todos os Slots do Orbment para NV1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Abrir Todos os Slots do Orbment para NV2",
+    "translation": "Abrir Todos os Slots do Orbment para NV2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Equipped or not (PLAYER, initial weapon)",
+    "translation": "Equipped or not (PLAYER, initial weapon)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whether equipped with quartz (PLAYER, defense 2)",
+    "translation": "Whether equipped with quartz (PLAYER, defense 2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whether equipped with a hollow core (PLAYER, Hollow Core: Pokel)",
+    "translation": "Whether equipped with a hollow core (PLAYER, Hollow Core: Pokel)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whether equipped with Arts Driver (PLAYER, Water)",
+    "translation": "Whether equipped with Arts Driver (PLAYER, Water)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whether or not the user has the Arts (PLAYER, SKILL_ARTS_EARTH_00)",
+    "translation": "Whether or not the user has the Arts (PLAYER, SKILL_ARTS_EARTH_00)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Equipped with.",
+    "translation": "Equipped with.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Not equipped",
+    "translation": "Not equipped",
+    "quote_type": "'"
+  },
+  {
+    "original": "Possession.",
+    "translation": "Possession.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Not in possession",
+    "translation": "Not in possession",
+    "quote_type": "'"
+  },
+  {
+    "original": "Equipado ou não (JOGADOR, arma inicial)",
+    "translation": "Equipado ou não (JOGADOR, arma inicial)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se está equipado com quartzo (JOGADOR, defesa 2)",
+    "translation": "Se está equipado com quartzo (JOGADOR, defesa 2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se está equipado com um núcleo oco (JOGADOR, Hollow Core: Pokel)",
+    "translation": "Se está equipado com um núcleo oco (JOGADOR, Hollow Core: Pokel)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se está equipado com Arts Driver (JOGADOR, Água)",
+    "translation": "Se está equipado com Arts Driver (JOGADOR, Água)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Equipado com.",
+    "translation": "Equipado com.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não equipado",
+    "translation": "Não equipado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Posse.",
+    "translation": "Posse.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não em posse",
+    "translation": "Não em posse",
+    "quote_type": "'"
+  },
+  {
+    "original": "event jumping >>",
+    "translation": "event jumping >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Linear translation test",
+    "translation": "Linear translation test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Straight line movement test (stuck in character)",
+    "translation": "Straight line movement test (stuck in character)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Linear movement test (stuck on object)",
+    "translation": "Linear movement test (stuck on object)",
+    "quote_type": "'"
+  },
+  {
+    "original": "move_to_chr test",
+    "translation": "move_to_chr test",
+    "quote_type": "'"
+  },
+  {
+    "original": "move_to_chr_pos test",
+    "translation": "move_to_chr_pos test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Curve movement test",
+    "translation": "Curve movement test",
+    "quote_type": "'"
+  },
+  {
+    "original": "jump test",
+    "translation": "jump test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rolling Test",
+    "translation": "Rolling Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "rotation test",
+    "translation": "rotation test",
+    "quote_type": "'"
+  },
+  {
+    "original": "gradient test",
+    "translation": "gradient test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Camera Test",
+    "translation": "Camera Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Neck Test",
+    "translation": "Neck Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "basket character test",
+    "translation": "basket character test",
+    "quote_type": "'"
+  },
+  {
+    "original": "pulo de evento >>",
+    "translation": "pulo de evento >>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de translação linear",
+    "translation": "Teste de translação linear",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento em linha reta (preso no personagem)",
+    "translation": "Teste de movimento em linha reta (preso no personagem)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento linear (preso no objeto)",
+    "translation": "Teste de movimento linear (preso no objeto)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento em curva",
+    "translation": "Teste de movimento em curva",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de pulo",
+    "translation": "teste de pulo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Rolamento",
+    "translation": "Teste de Rolamento",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de rotação",
+    "translation": "teste de rotação",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de gradiente",
+    "translation": "teste de gradiente",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Câmera",
+    "translation": "Teste de Câmera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Pescoço",
+    "translation": "Teste de Pescoço",
+    "quote_type": "'"
+  },
+  {
+    "original": "teste de personagem de basquete",
+    "translation": "teste de personagem de basquete",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.FC_EventJump",
+    "translation": "debug.FC_EventJump",
+    "quote_type": "'"
+  },
+  {
+    "original": "chr0114: Alexandre.",
+    "translation": "chr0114: Alexandre.",
+    "quote_type": "'"
+  },
+  {
+    "original": "chr0121: gardenmaster (hood)",
+    "translation": "chr0121: gardenmaster (hood)",
+    "quote_type": "'"
+  },
+  {
+    "original": "chr0122:ix & chr5120:yorda",
+    "translation": "chr0122:ix & chr5120:yorda",
+    "quote_type": "'"
+  },
+  {
+    "original": "chr0302: Sherid & chr05300: Naje",
+    "translation": "chr0302: Sherid & chr05300: Naje",
+    "quote_type": "'"
+  },
+  {
+    "original": "MON9996: Sneak Gunner.",
+    "translation": "MON9996: Sneak Gunner.",
+    "quote_type": "'"
+  },
+  {
+    "original": "mon0023:Medium size monster",
+    "translation": "mon0023:Medium size monster",
+    "quote_type": "'"
+  },
+  {
+    "original": "chr0010: Grendel Zorga",
+    "translation": "chr0010: Grendel Zorga",
+    "quote_type": "'"
+  },
+  {
+    "original": "MON1118: Grendel Zorga SIN",
+    "translation": "MON1118: Grendel Zorga SIN",
+    "quote_type": "'"
+  },
+  {
+    "original": "chr0121: mestre do jardim (capuz)",
+    "translation": "chr0121: mestre do jardim (capuz)",
+    "quote_type": "'"
+  },
+  {
+    "original": "MON9996: Atirador Furtivo.",
+    "translation": "MON9996: Atirador Furtivo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "mon0023:Monstro de tamanho médio",
+    "translation": "mon0023:Monstro de tamanho médio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy is dead and an event occurs.",
+    "translation": "Enemy is dead and an event occurs.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo morto e um evento ocorre.",
+    "translation": "Inimigo morto e um evento ocorre.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#B_0#M_4>",
+    "translation": "<#E_0#B_0#M_4>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>the end",
+    "translation": "<K>the end",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>o fim",
+    "translation": "<K>o fim",
+    "quote_type": "'"
+  },
+  {
+    "original": "look down",
+    "translation": "look down",
+    "quote_type": "'"
+  },
+  {
+    "original": "turn to the left",
+    "translation": "turn to the left",
+    "quote_type": "'"
+  },
+  {
+    "original": "olhar para baixo",
+    "translation": "olhar para baixo",
+    "quote_type": "'"
+  },
+  {
+    "original": "virar para a esquerda",
+    "translation": "virar para a esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "this.AniMgBasketInit",
+    "translation": "this.AniMgBasketInit",
+    "quote_type": "'"
+  },
+  {
+    "original": "this.AniMgBasketStand",
+    "translation": "this.AniMgBasketStand",
+    "quote_type": "'"
+  },
+  {
+    "original": "being burnt out",
+    "translation": "being burnt out",
+    "quote_type": "'"
+  },
+  {
+    "original": "OF: Dribbling",
+    "translation": "OF: Dribbling",
+    "quote_type": "'"
+  },
+  {
+    "original": "OF: Shoot",
+    "translation": "OF: Shoot",
+    "quote_type": "'"
+  },
+  {
+    "original": "DF: Standby",
+    "translation": "DF: Standby",
+    "quote_type": "'"
+  },
+  {
+    "original": "DF: Block",
+    "translation": "DF: Block",
+    "quote_type": "'"
+  },
+  {
+    "original": "DF: Steal",
+    "translation": "DF: Steal",
+    "quote_type": "'"
+  },
+  {
+    "original": "estando esgotado",
+    "translation": "estando esgotado",
+    "quote_type": "'"
+  },
+  {
+    "original": "AT: Driblando",
+    "translation": "AT: Driblando",
+    "quote_type": "'"
+  },
+  {
+    "original": "AT: Arremessar",
+    "translation": "AT: Arremessar",
+    "quote_type": "'"
+  },
+  {
+    "original": "DF: Aguardando",
+    "translation": "DF: Aguardando",
+    "quote_type": "'"
+  },
+  {
+    "original": "DF: Bloquear",
+    "translation": "DF: Bloquear",
+    "quote_type": "'"
+  },
+  {
+    "original": "DF: Roubar",
+    "translation": "DF: Roubar",
+    "quote_type": "'"
+  },
+  {
+    "original": "this.AniMgBasketWait",
+    "translation": "this.AniMgBasketWait",
+    "quote_type": "'"
+  },
+  {
+    "original": "this.AniMgBasketShoot",
+    "translation": "this.AniMgBasketShoot",
+    "quote_type": "'"
+  },
+  {
+    "original": "this.AniMgBasketDfWait",
+    "translation": "this.AniMgBasketDfWait",
+    "quote_type": "'"
+  },
+  {
+    "original": "this.AniMgBasketDfBlockUpJump",
+    "translation": "this.AniMgBasketDfBlockUpJump",
+    "quote_type": "'"
+  },
+  {
+    "original": "this.AniMgBasketDfStealLeft",
+    "translation": "this.AniMgBasketDfStealLeft",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>It\\",
+    "translation": "<C1>It\\",
+    "quote_type": "'"
+  },
+  {
+    "original": "1-on-1 basketball.",
+    "translation": "1-on-1 basketball.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<C1>É \"basquete 1 contra 1\".",
+    "translation": "<C1>É \"basquete 1 contra 1\".",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Basketball 1-on-1.\"",
+    "translation": "<C1>Basketball 1-on-1.\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Basquete 1 contra 1.\"",
+    "translation": "<C1>Basquete 1 contra 1.\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "Line 1 0123 456 ",
+    "translation": "Line 1 0123 456 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Line 2 ABCD",
+    "translation": "Line 2 ABCD",
+    "quote_type": "'"
+  },
+  {
+    "original": "EFGHEJKLMNOPQRSTUVWXYZ ",
+    "translation": "EFGHEJKLMNOPQRSTUVWXYZ ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Line 3 abcd efghejklmnopqrstuvwxyz ",
+    "translation": "Line 3 abcd efghejklmnopqrstuvwxyz ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Line 4 -+:;. ,@",
+    "translation": "Line 4 -+:;. ,@",
+    "quote_type": "'"
+  },
+  {
+    "original": "Linha 1 0123 456 ",
+    "translation": "Linha 1 0123 456 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Linha 2 ABCD",
+    "translation": "Linha 2 ABCD",
+    "quote_type": "'"
+  },
+  {
+    "original": "Linha 3 abcd efghejklmnopqrstuvwxyz ",
+    "translation": "Linha 3 abcd efghejklmnopqrstuvwxyz ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Linha 4 -+:;. ,@",
+    "translation": "Linha 4 -+:;. ,@",
+    "quote_type": "'"
+  },
+  {
+    "original": "Effects (playback + immediate discard)",
+    "translation": "Effects (playback + immediate discard)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Effects (playback + discard on exit)",
+    "translation": "Effects (playback + discard on exit)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Effects (Play + Discard at End + Replay)",
+    "translation": "Effects (Play + Discard at End + Replay)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Effects (effects on fields)",
+    "translation": "Effects (effects on fields)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Effects (exits immediately after effects playback)",
+    "translation": "Effects (exits immediately after effects playback)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Efeitos (reprodução + descarte imediato)",
+    "translation": "Efeitos (reprodução + descarte imediato)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Efeitos (reprodução + descarte na saída)",
+    "translation": "Efeitos (reprodução + descarte na saída)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Efeitos (Reproduzir + Descarte no Fim + Replay)",
+    "translation": "Efeitos (Reproduzir + Descarte no Fim + Replay)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Efeitos (efeitos nos campos)",
+    "translation": "Efeitos (efeitos nos campos)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Efeitos (sai imediatamente após reprodução de efeitos)",
+    "translation": "Efeitos (sai imediatamente após reprodução de efeitos)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: All crafts destroyed",
+    "translation": "Van: All crafts destroyed",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Stun Slash Acquisition",
+    "translation": "Van: Stun Slash Acquisition",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Acquisition of Magna Slash",
+    "translation": "Van: Acquisition of Magna Slash",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Acquisition of Magna Slash II",
+    "translation": "Van: Acquisition of Magna Slash II",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Acquisition of Aerial Buster",
+    "translation": "Van: Acquisition of Aerial Buster",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri: All crafts destroyed.",
+    "translation": "Feri: All crafts destroyed.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri: Acquisition of Procyon Fang",
+    "translation": "Feri: Acquisition of Procyon Fang",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri: Procyon Fang destruction.",
+    "translation": "Feri: Procyon Fang destruction.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Todos os crafts destruídos",
+    "translation": "Van: Todos os crafts destruídos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Aquisição de Stun Slash",
+    "translation": "Van: Aquisição de Stun Slash",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Aquisição de Magna Slash",
+    "translation": "Van: Aquisição de Magna Slash",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Aquisição de Magna Slash II",
+    "translation": "Van: Aquisição de Magna Slash II",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van: Aquisição de Aerial Buster",
+    "translation": "Van: Aquisição de Aerial Buster",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri: Todos os crafts destruídos.",
+    "translation": "Feri: Todos os crafts destruídos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri: Aquisição de Procyon Fang",
+    "translation": "Feri: Aquisição de Procyon Fang",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri: Destruição de Procyon Fang.",
+    "translation": "Feri: Destruição de Procyon Fang.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hup.",
+    "translation": "Hup.",
+    "quote_type": "'"
+  },
+  {
+    "original": "There!",
+    "translation": "There!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Got 'em!",
+    "translation": "Got 'em!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hell yeah!",
+    "translation": "Hell yeah!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bah.",
+    "translation": "Bah.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, darn.",
+    "translation": "Oh, darn.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Not happening!",
+    "translation": "Not happening!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nice!",
+    "translation": "Nice!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hah. Victory's mine.",
+    "translation": "Hah. Victory's mine.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Van, you are awesome...!",
+    "translation": "Van, you are awesome...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hop.",
+    "translation": "Hop.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lá vai!",
+    "translation": "Lá vai!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Peguei!",
+    "translation": "Peguei!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Com certeza!",
+    "translation": "Com certeza!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, droga.",
+    "translation": "Ah, droga.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sem chance!",
+    "translation": "Sem chance!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Boa!",
+    "translation": "Boa!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hah. A vitória é minha.",
+    "translation": "Hah. A vitória é minha.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van, você é demais...!",
+    "translation": "Van, você é demais...!",
+    "quote_type": "'"
+  }
+]

@@ -1,0 +1,507 @@
+[
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndBattleStart",
+    "translation": "system.OnEventEndBattleStart",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnStopperBegin",
+    "translation": "system.OnStopperBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnStopperEnd",
+    "translation": "system.OnStopperEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FdungeonStartVoicePlay",
+    "translation": "system.FdungeonStartVoicePlay",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>H-How beautiful... Though not much less creepy",
+    "translation": "<K>H-How beautiful... Though not much less creepy",
+    "quote_type": "'"
+  },
+  {
+    "original": "than the castle part.",
+    "translation": "than the castle part.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Yes. Perhaps a society member in charge truly did",
+    "translation": "<KR>Yes. Perhaps a society member in charge truly did",
+    "quote_type": "'"
+  },
+  {
+    "original": "cater it to their tastes.",
+    "translation": "cater it to their tastes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Either that, or it got influenced into becoming this",
+    "translation": "<K>Either that, or it got influenced into becoming this",
+    "quote_type": "'"
+  },
+  {
+    "original": "way on its own somehow.",
+    "translation": "way on its own somehow.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Yeah, like how it was with that wannabe demon lord",
+    "translation": "<KR>Yeah, like how it was with that wannabe demon lord",
+    "quote_type": "'"
+  },
+  {
+    "original": "we found at the innermost depths of the Märchen",
+    "translation": "we found at the innermost depths of the Märchen",
+    "quote_type": "'"
+  },
+  {
+    "original": "Garten.",
+    "translation": "Garten.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PortraitSound",
+    "translation": "sound.PortraitSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Van...",
+    "translation": "<KR>Van...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>You speak of the copied Apocrypha text used by the",
+    "translation": "<K>You speak of the copied Apocrypha text used by the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gardenmaster, yes? It was masquerading as Vagrants",
+    "translation": "Gardenmaster, yes? It was masquerading as Vagrants",
+    "quote_type": "'"
+  },
+  {
+    "original": "Diaspora, I'm told.",
+    "translation": "Diaspora, I'm told.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Yes. We managed to defeat it with help from a few",
+    "translation": "<K>Yes. We managed to defeat it with help from a few",
+    "quote_type": "'"
+  },
+  {
+    "original": "others, thereby setting it free...",
+    "translation": "others, thereby setting it free...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>But the transformation taking place this time is even",
+    "translation": "<KR>But the transformation taking place this time is even",
+    "quote_type": "'"
+  },
+  {
+    "original": "more bizarre than back then. We can't afford to take",
+    "translation": "more bizarre than back then. We can't afford to take",
+    "quote_type": "\""
+  },
+  {
+    "original": "this lightly.",
+    "translation": "this lightly.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Still, this first domain doesn't seem all that expansive.",
+    "translation": "Still, this first domain doesn't seem all that expansive.",
+    "quote_type": "\""
+  },
+  {
+    "original": "The protection's probably set up at the endpoint.",
+    "translation": "The protection's probably set up at the endpoint.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Let's sweep this place up—guardians included!",
+    "translation": "Let's sweep this place up—guardians included!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Tamaam!",
+    "translation": "<K>Tamaam!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Let's find out exactly what the society is trying to",
+    "translation": "<K>Let's find out exactly what the society is trying to",
+    "quote_type": "\""
+  },
+  {
+    "original": "accomplish!",
+    "translation": "accomplish!",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Q-Que lindo... Embora não seja muito menos assustador",
+    "translation": "<K>Q-Que lindo... Embora não seja muito menos assustador",
+    "quote_type": "'"
+  },
+  {
+    "original": "que a parte do castelo.",
+    "translation": "que a parte do castelo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sim. Talvez um membro da sociedade no comando",
+    "translation": "<KR>Sim. Talvez um membro da sociedade no comando",
+    "quote_type": "'"
+  },
+  {
+    "original": "tenha realmente moldado isso ao gosto dele.",
+    "translation": "tenha realmente moldado isso ao gosto dele.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ou isso, ou foi influenciado a ficar desse",
+    "translation": "<K>Ou isso, ou foi influenciado a ficar desse",
+    "quote_type": "'"
+  },
+  {
+    "original": "jeito sozinho de alguma forma.",
+    "translation": "jeito sozinho de alguma forma.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>É, tipo como foi com aquele aspirante a lorde demônio",
+    "translation": "<KR>É, tipo como foi com aquele aspirante a lorde demônio",
+    "quote_type": "'"
+  },
+  {
+    "original": "que encontramos nas profundezas do Märchen",
+    "translation": "que encontramos nas profundezas do Märchen",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Você fala do texto Apócrifo copiado usado pelo",
+    "translation": "<K>Você fala do texto Apócrifo copiado usado pelo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mestre do Jardim, sim? Estava disfarçado de Vagrants",
+    "translation": "Mestre do Jardim, sim? Estava disfarçado de Vagrants",
+    "quote_type": "'"
+  },
+  {
+    "original": "Diaspora, me disseram.",
+    "translation": "Diaspora, me disseram.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sim. Conseguimos derrotá-lo com a ajuda de alguns",
+    "translation": "<K>Sim. Conseguimos derrotá-lo com a ajuda de alguns",
+    "quote_type": "'"
+  },
+  {
+    "original": "outros, libertando-o assim...",
+    "translation": "outros, libertando-o assim...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Mas a transformação que tá rolando desta vez é ainda",
+    "translation": "<KR>Mas a transformação que tá rolando desta vez é ainda",
+    "quote_type": "'"
+  },
+  {
+    "original": "mais bizarra que naquela época. Não podemos levar",
+    "translation": "mais bizarra que naquela época. Não podemos levar",
+    "quote_type": "'"
+  },
+  {
+    "original": "isso na brincadeira.",
+    "translation": "isso na brincadeira.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ainda assim, este primeiro domínio não parece tão grande.",
+    "translation": "Ainda assim, este primeiro domínio não parece tão grande.",
+    "quote_type": "'"
+  },
+  {
+    "original": "A proteção provavelmente está configurada no ponto final.",
+    "translation": "A proteção provavelmente está configurada no ponto final.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos limpar este lugar — guardiões inclusos!",
+    "translation": "Vamos limpar este lugar — guardiões inclusos!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Vamos descobrir exatamente o que a sociedade está tentando",
+    "translation": "<K>Vamos descobrir exatamente o que a sociedade está tentando",
+    "quote_type": "'"
+  },
+  {
+    "original": "conquistar!",
+    "translation": "conquistar!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>About the Three Higher Elements",
+    "translation": "<C1>About the Three Higher Elements",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>The <C2>three higher elements—time, space, and",
+    "translation": "<C1>The <C2>three higher elements—time, space, and",
+    "quote_type": "'"
+  },
+  {
+    "original": "mirage—<C1>may be active in certain places with great",
+    "translation": "mirage—<C1>may be active in certain places with great",
+    "quote_type": "'"
+  },
+  {
+    "original": "spiritual energy, such as the Grim Garten.",
+    "translation": "spiritual energy, such as the Grim Garten.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Monsters in these areas can be strong or weak to",
+    "translation": "<C1>Monsters in these areas can be strong or weak to",
+    "quote_type": "'"
+  },
+  {
+    "original": "these elements, and the power of time, space, and",
+    "translation": "these elements, and the power of time, space, and",
+    "quote_type": "'"
+  },
+  {
+    "original": "mirage arts is increased.",
+    "translation": "mirage arts is increased.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Be aware that these locations also add <C2>unique AT",
+    "translation": "<C1>Be aware that these locations also add <C2>unique AT",
+    "quote_type": "'"
+  },
+  {
+    "original": "bonuses<C1>, such as ones that allow you to inflict status",
+    "translation": "bonuses<C1>, such as ones that allow you to inflict status",
+    "quote_type": "'"
+  },
+  {
+    "original": "ailments.",
+    "translation": "ailments.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M[2]#B_0>",
+    "translation": "<#E_0#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Come to think of it... About that 'Awakening' thing",
+    "translation": "<K>(Come to think of it... About that 'Awakening' thing",
+    "quote_type": "\""
+  },
+  {
+    "original": "Van can use...)",
+    "translation": "Van can use...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M[0]#B_0>",
+    "translation": "<#E[1]#M[0]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(I should be able to make it work with my Grimcat",
+    "translation": "<K>(I should be able to make it work with my Grimcat",
+    "quote_type": "'"
+  },
+  {
+    "original": "powers, too.)",
+    "translation": "powers, too.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M[0]#B_0>",
+    "translation": "<#E_2#M[0]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Heh heh. Time to show myself off in full wild",
+    "translation": "<K>(Heh heh. Time to show myself off in full wild",
+    "quote_type": "'"
+  },
+  {
+    "original": "mode!)",
+    "translation": "mode!)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Judith can now <C2>transform into Grimcat<C1> in the field.",
+    "translation": "<C1>Judith can now <C2>transform into Grimcat<C1> in the field.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Sobre os Três Elementos Superiores",
+    "translation": "<C1>Sobre os Três Elementos Superiores",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Os <C2>três elementos superiores — tempo, espaço e",
+    "translation": "<C1>Os <C2>três elementos superiores — tempo, espaço e",
+    "quote_type": "'"
+  },
+  {
+    "original": "ilusão — <C1>podem estar ativos em certos lugares com grande",
+    "translation": "ilusão — <C1>podem estar ativos em certos lugares com grande",
+    "quote_type": "'"
+  },
+  {
+    "original": "energia espiritual, como o Grim Garten.",
+    "translation": "energia espiritual, como o Grim Garten.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Monstros nessas áreas podem ser fortes ou fracos a",
+    "translation": "<C1>Monstros nessas áreas podem ser fortes ou fracos a",
+    "quote_type": "'"
+  },
+  {
+    "original": "esses elementos, e o poder das artes de tempo, espaço",
+    "translation": "esses elementos, e o poder das artes de tempo, espaço",
+    "quote_type": "'"
+  },
+  {
+    "original": "e ilusão é aumentado.",
+    "translation": "e ilusão é aumentado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Fique ciente de que esses locais também adicionam <C2>bônus",
+    "translation": "<C1>Fique ciente de que esses locais também adicionam <C2>bônus",
+    "quote_type": "'"
+  },
+  {
+    "original": "de AT únicos<C1>, como os que permitem infligir problemas",
+    "translation": "de AT únicos<C1>, como os que permitem infligir problemas",
+    "quote_type": "'"
+  },
+  {
+    "original": "de status.",
+    "translation": "de status.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Pensando bem... Sobre aquela coisa de 'Despertar'",
+    "translation": "<K>(Pensando bem... Sobre aquela coisa de 'Despertar'",
+    "quote_type": "\""
+  },
+  {
+    "original": "que o Van consegue usar...)",
+    "translation": "que o Van consegue usar...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Eu devo conseguir fazer funcionar com meus poderes",
+    "translation": "<K>(Eu devo conseguir fazer funcionar com meus poderes",
+    "quote_type": "'"
+  },
+  {
+    "original": "de Grimcat também.)",
+    "translation": "de Grimcat também.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Heh heh. Hora de me exibir no modo selvagem",
+    "translation": "<K>(Heh heh. Hora de me exibir no modo selvagem",
+    "quote_type": "'"
+  },
+  {
+    "original": "total!)",
+    "translation": "total!)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Judith agora pode se <C2>transformar em Grimcat<C1> no campo.",
+    "translation": "<C1>Judith agora pode se <C2>transformar em Grimcat<C1> no campo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.ShowDoor_SE",
+    "translation": "sound.ShowDoor_SE",
+    "quote_type": "'"
+  },
+  {
+    "original": "sys_event.FreeDungeonRuleClearLP",
+    "translation": "sys_event.FreeDungeonRuleClearLP",
+    "quote_type": "'"
+  }
+]

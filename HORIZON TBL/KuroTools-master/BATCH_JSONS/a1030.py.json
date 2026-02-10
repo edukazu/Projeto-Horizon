@@ -1,0 +1,657 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TK_SetParty",
+    "translation": "a1030.TK_SetParty",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TK_SetExtra",
+    "translation": "a1030.TK_SetExtra",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TK_SetMonster",
+    "translation": "a1030.TK_SetMonster",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TestCamp",
+    "translation": "a1030.TestCamp",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TK_ChangeEnv",
+    "translation": "a1030.TK_ChangeEnv",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TK_SlotReset",
+    "translation": "a1030.TK_SlotReset",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TK_Note",
+    "translation": "a1030.TK_Note",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1030.TK_Jump",
+    "translation": "a1030.TK_Jump",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_VAN",
+    "translation": "system2.ED9_3_SetAdd_VAN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_FERI",
+    "translation": "system2.ED9_3_SetAdd_FERI",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_00_01_SetSpot_BERGARD",
+    "translation": "system2.ED9_3_00_01_SetSpot_BERGARD",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_BERGARD",
+    "translation": "system2.ED9_3_SetAdd_BERGARD",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_REAN",
+    "translation": "system2.ED9_3_SetAdd_REAN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_ALTINA",
+    "translation": "system2.ED9_3_SetAdd_ALTINA",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_KEVIN",
+    "translation": "system2.ED9_3_SetAdd_KEVIN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_AGNES",
+    "translation": "system2.ED9_3_SetAdd_AGNES",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_AARON",
+    "translation": "system2.ED9_3_SetAdd_AARON",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_RISETTE",
+    "translation": "system2.ED9_3_SetAdd_RISETTE",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_QUATRE",
+    "translation": "system2.ED9_3_SetAdd_QUATRE",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_JUDITH",
+    "translation": "system2.ED9_3_SetAdd_JUDITH",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_ELAINE",
+    "translation": "system2.ED9_3_SetAdd_ELAINE",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_FIE",
+    "translation": "system2.ED9_3_SetAdd_FIE",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_CROW",
+    "translation": "system2.ED9_3_SetAdd_CROW",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_SWIN",
+    "translation": "system2.ED9_3_SetAdd_SWIN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_NADIA",
+    "translation": "system2.ED9_3_SetAdd_NADIA",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_RUFUS",
+    "translation": "system2.ED9_3_SetAdd_RUFUS",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_RENNE",
+    "translation": "system2.ED9_3_SetAdd_RENNE",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_ZIN",
+    "translation": "system2.ED9_3_SetAdd_ZIN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_RIXIA",
+    "translation": "system2.ED9_3_SetAdd_RIXIA",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_CELLIS",
+    "translation": "system2.ED9_3_SetAdd_CELLIS",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_RION",
+    "translation": "system2.ED9_3_SetAdd_RION",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_SHIZUNA",
+    "translation": "system2.ED9_3_SetAdd_SHIZUNA",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_SetAdd_JOLDA",
+    "translation": "system2.ED9_3_SetAdd_JOLDA",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_03C_02_SetSpot_KINCAID",
+    "translation": "system2.ED9_3_03C_02_SetSpot_KINCAID",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_02C_03_SetSpot_KASIM",
+    "translation": "system2.ED9_3_02C_03_SetSpot_KASIM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_04_01_SetSpot_KASIM",
+    "translation": "system2.ED9_3_04_01_SetSpot_KASIM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_03C_02_SetExtra_LAPIS",
+    "translation": "system2.ED9_3_03C_02_SetExtra_LAPIS",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_03C_02_SetExtra_TOWA",
+    "translation": "system2.ED9_3_03C_02_SetExtra_TOWA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Party Select",
+    "translation": "Party Select",
+    "quote_type": "'"
+  },
+  {
+    "original": "Monster Combat",
+    "translation": "Monster Combat",
+    "quote_type": "'"
+  },
+  {
+    "original": "starting point",
+    "translation": "starting point",
+    "quote_type": "'"
+  },
+  {
+    "original": "Other (for emergency testing)",
+    "translation": "Other (for emergency testing)",
+    "quote_type": "'"
+  },
+  {
+    "original": "free dungeon",
+    "translation": "free dungeon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Scenario: Have Command",
+    "translation": "Scenario: Have Command",
+    "quote_type": "'"
+  },
+  {
+    "original": "Scenario: No command",
+    "translation": "Scenario: No command",
+    "quote_type": "'"
+  },
+  {
+    "original": "Free dungeons: put them on the list",
+    "translation": "Free dungeons: put them on the list",
+    "quote_type": "'"
+  },
+  {
+    "original": "emergency test",
+    "translation": "emergency test",
+    "quote_type": "'"
+  },
+  {
+    "original": "boss battle",
+    "translation": "boss battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "destroying a boss",
+    "translation": "destroying a boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "Monster Recovery",
+    "translation": "Monster Recovery",
+    "quote_type": "'"
+  },
+  {
+    "original": "Official subscription:All ON",
+    "translation": "Official subscription:All ON",
+    "quote_type": "'"
+  },
+  {
+    "original": "Formal subscription:All OFF",
+    "translation": "Formal subscription:All OFF",
+    "quote_type": "'"
+  },
+  {
+    "original": "  全員\\u3000\\u3000\\u3000",
+    "translation": "  全員\\u3000\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ヴァン\\u3000\\u3000",
+    "translation": "  ヴァン\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  アニエス\\u3000",
+    "translation": "  アニエス\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  フェリ\\u3000\\u3000",
+    "translation": "  フェリ\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  アーロン\\u3000",
+    "translation": "  アーロン\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  リゼット\\u3000",
+    "translation": "  リゼット\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  カトル\\u3000\\u3000",
+    "translation": "  カトル\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ジュディス",
+    "translation": "  ジュディス",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ベルガルド",
+    "translation": "  ベルガルド",
+    "quote_type": "'"
+  },
+  {
+    "original": "  エレイン\\u3000",
+    "translation": "  エレイン\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  フィー\\u3000\\u3000",
+    "translation": "  フィー\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ジン\\u3000\\u3000\\u3000",
+    "translation": "  ジン\\u3000\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  シズナ\\u3000\\u3000",
+    "translation": "  シズナ\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  リーシャ\\u3000",
+    "translation": "  リーシャ\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  キンケイド",
+    "translation": "  キンケイド",
+    "quote_type": "'"
+  },
+  {
+    "original": "  スウィン\\u3000",
+    "translation": "  スウィン\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ナーディア",
+    "translation": "  ナーディア",
+    "quote_type": "'"
+  },
+  {
+    "original": "  セリス\\u3000\\u3000",
+    "translation": "  セリス\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  リオン\\u3000\\u3000",
+    "translation": "  リオン\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  レン\\u3000\\u3000\\u3000",
+    "translation": "  レン\\u3000\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  リィン\\u3000\\u3000",
+    "translation": "  リィン\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  アルティナ",
+    "translation": "  アルティナ",
+    "quote_type": "'"
+  },
+  {
+    "original": "  クロウ\\u3000\\u3000",
+    "translation": "  クロウ\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ケビン\\u3000\\u3000",
+    "translation": "  ケビン\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ルーファス",
+    "translation": "  ルーファス",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ヨルダ\\u3000\\u3000",
+    "translation": "  ヨルダ\\u3000\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ヴァルター",
+    "translation": "  ヴァルター",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ルクレツィア",
+    "translation": "  ルクレツィア",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ツァオ",
+    "translation": "  ツァオ",
+    "quote_type": "'"
+  },
+  {
+    "original": "  カシム",
+    "translation": "  カシム",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ハーウッド",
+    "translation": "  ハーウッド",
+    "quote_type": "'"
+  },
+  {
+    "original": "  アニエス",
+    "translation": "  アニエス",
+    "quote_type": "'"
+  },
+  {
+    "original": "  スウィン",
+    "translation": "  スウィン",
+    "quote_type": "'"
+  },
+  {
+    "original": "  エレイン",
+    "translation": "  エレイン",
+    "quote_type": "'"
+  },
+  {
+    "original": "  セリス",
+    "translation": "  セリス",
+    "quote_type": "'"
+  },
+  {
+    "original": "  リオン",
+    "translation": "  リオン",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ジン",
+    "translation": "  ジン",
+    "quote_type": "'"
+  },
+  {
+    "original": "  リゼット",
+    "translation": "  リゼット",
+    "quote_type": "'"
+  },
+  {
+    "original": "  シズナ",
+    "translation": "  シズナ",
+    "quote_type": "'"
+  },
+  {
+    "original": "  レン",
+    "translation": "  レン",
+    "quote_type": "'"
+  },
+  {
+    "original": "Everyone ON",
+    "translation": "Everyone ON",
+    "quote_type": "'"
+  },
+  {
+    "original": "  クロガネ",
+    "translation": "  クロガネ",
+    "quote_type": "'"
+  },
+  {
+    "original": "  イクス",
+    "translation": "  イクス",
+    "quote_type": "'"
+  },
+  {
+    "original": "  ヨルダ",
+    "translation": "  ヨルダ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Everyone OFF",
+    "translation": "Everyone OFF",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arts Use",
+    "translation": "Arts Use",
+    "quote_type": "'"
+  },
+  {
+    "original": "Equipment: Character Selection",
+    "translation": "Equipment: Character Selection",
+    "quote_type": "'"
+  },
+  {
+    "original": "Orbamento: Character Selection",
+    "translation": "Orbamento: Character Selection",
+    "quote_type": "'"
+  },
+  {
+    "original": "Party formation menu (dedicated function)",
+    "translation": "Party formation menu (dedicated function)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Party Organization Menu",
+    "translation": "Party Organization Menu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Craft Enhancement Menu",
+    "translation": "Craft Enhancement Menu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Main: No-close test",
+    "translation": "Main: No-close test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Don't go",
+    "translation": "Don't go",
+    "quote_type": "\""
+  },
+  {
+    "original": "a1030.TestCheckCampClose",
+    "translation": "a1030.TestCheckCampClose",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Do you want to finish organizing and start the final",
+    "translation": "<C1>Do you want to finish organizing and start the final",
+    "quote_type": "'"
+  },
+  {
+    "original": "battle?",
+    "translation": "battle?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[3,]#l_4#G[1]#g[0]",
+    "translation": "#L[3,]#l_4#G[1]#g[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lapidus (cut-in)",
+    "translation": "Lapidus (cut-in)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha: Cut-in test",
+    "translation": "Gacha: Cut-in test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha 00 with Jackpot",
+    "translation": "Gacha 00 with Jackpot",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha 01 with Jackpot",
+    "translation": "Gacha 01 with Jackpot",
+    "quote_type": "'"
+  },
+  {
+    "original": "before dusk",
+    "translation": "before dusk",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll open all of them.",
+    "translation": "I'll open all of them.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Unlock All Notebook Category Items",
+    "translation": "Unlock All Notebook Category Items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All Category Tabs",
+    "translation": "Unlock All Category Tabs",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All Main Scenario Items",
+    "translation": "Unlock All Main Scenario Items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Force Unlock Scenario/Quest Notes Action Log",
+    "translation": "Force Unlock Scenario/Quest Notes Action Log",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All Connection Items",
+    "translation": "Unlock All Connection Items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All Topic Items",
+    "translation": "Unlock All Topic Items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All Battle Items",
+    "translation": "Unlock All Battle Items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All fishing items",
+    "translation": "Unlock All fishing items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock All Gourmet Items",
+    "translation": "Unlock All Gourmet Items",
+    "quote_type": "'"
+  },
+  {
+    "original": "Obtain all physical copies of the Tyrell Times",
+    "translation": "Obtain all physical copies of the Tyrell Times",
+    "quote_type": "'"
+  },
+  {
+    "original": "Obtain all movie pamphlets (books)",
+    "translation": "Obtain all movie pamphlets (books)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Unlock all help",
+    "translation": "Unlock all help",
+    "quote_type": "'"
+  }
+]

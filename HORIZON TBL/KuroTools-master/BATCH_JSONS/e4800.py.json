@@ -1,0 +1,642 @@
+[
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndBattleStart",
+    "translation": "system.OnEventEndBattleStart",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEventLate",
+    "translation": "sound.PlayEnvSeEventLate",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[3]#M_2#B_0",
+    "translation": "#E[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_E#M_2#B_0",
+    "translation": "#E_E#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whoa.",
+    "translation": "Whoa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PortraitSound",
+    "translation": "sound.PortraitSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>It's the same place as before, but...the vibe is totally",
+    "translation": "<KR>It's the same place as before, but...the vibe is totally",
+    "quote_type": "\""
+  },
+  {
+    "original": "different.",
+    "translation": "different.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Those are lino flowers from the East...",
+    "translation": "<KR>Those are lino flowers from the East...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Wait, what's with this ominous—",
+    "translation": "Wait, what's with this ominous—",
+    "quote_type": "\""
+  },
+  {
+    "original": "???",
+    "translation": "???",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[P]#M_0#B_0>",
+    "translation": "<#E[P]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heehee... Hahahahah...",
+    "translation": "Heehee... Hahahahah...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...I figured you were here.",
+    "translation": "<K>...I figured you were here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>But that aura of yours...",
+    "translation": "<K>But that aura of yours...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M[F]#B_0>",
+    "translation": "<#E_2#M[F]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Tch...!",
+    "translation": "<KR>Tch...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Shizuna?",
+    "translation": "Shizuna?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[111111111111111111111111111#50sK]#M_0#B_0>",
+    "translation": "<#E[111111111111111111111111111#50sK]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ahahaha! Wonderful! That felt fantastic!",
+    "translation": "Ahahaha! Wonderful! That felt fantastic!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_0#B_0>",
+    "translation": "<#E[9]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I've...never felt like this before! Each swing has been",
+    "translation": "I've...never felt like this before! Each swing has been",
+    "quote_type": "\""
+  },
+  {
+    "original": "honed to perfection!",
+    "translation": "honed to perfection!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[33333333333333333333333333333333333333333333333333333333333333333333333333333333#50s2]#M_0#B_0>",
+    "translation": "<#E[33333333333333333333333333333333333333333333333333333333333333333333333333333333#50s2]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "So very sharp... So very deep... Transparent as the",
+    "translation": "So very sharp... So very deep... Transparent as the",
+    "quote_type": "'"
+  },
+  {
+    "original": "ocean... Each swing bears Zero!",
+    "translation": "ocean... Each swing bears Zero!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M[2]#B_0>",
+    "translation": "<#E_6#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>...!",
+    "translation": "<KR>...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[K]#M_0#B_0>",
+    "translation": "<#E[K]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You've come at the perfect time, Van!",
+    "translation": "You've come at the perfect time, Van!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[3]#M_0#B_0>",
+    "translation": "<#E[3]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Let us continue what we started!",
+    "translation": "Let us continue what we started!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[22222222222222222222333333333332]#M_0#B_0>",
+    "translation": "<#E[22222222222222222222333333333332]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Together, I know...we can reach that grand frontier!",
+    "translation": "Together, I know...we can reach that grand frontier!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_2#B_0>",
+    "translation": "<#E[3]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah, no thanks.",
+    "translation": "Yeah, no thanks.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_6#B_0>",
+    "translation": "<#E_2#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "At least not when you've let yourself become nothing",
+    "translation": "At least not when you've let yourself become nothing",
+    "quote_type": "\""
+  },
+  {
+    "original": "more than a beast!",
+    "translation": "more than a beast!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dunno if this place can hold up to us throwin' down,",
+    "translation": "Dunno if this place can hold up to us throwin' down,",
+    "quote_type": "\""
+  },
+  {
+    "original": "but that's not really my problem right now!",
+    "translation": "but that's not really my problem right now!",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm gonna wake you up from that nightmare. Open",
+    "translation": "I'm gonna wake you up from that nightmare. Open",
+    "quote_type": "\""
+  },
+  {
+    "original": "your damn eyes, Shizuna!",
+    "translation": "your damn eyes, Shizuna!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Ahahahahahaha!",
+    "translation": "<S5>Ahahahahahaha!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>RAAAAAAAAAAAGH!",
+    "translation": "<S5>RAAAAAAAAAAAGH!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uau.",
+    "translation": "Uau.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>É o mesmo lugar de antes, mas... a vibe é totalmente",
+    "translation": "<KR>É o mesmo lugar de antes, mas... a vibe é totalmente",
+    "quote_type": "'"
+  },
+  {
+    "original": "diferente.",
+    "translation": "diferente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Aquelas são flores de lino do Leste...",
+    "translation": "<KR>Aquelas são flores de lino do Leste...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Espera, o que é essa coisa sinistra—",
+    "translation": "Espera, o que é essa coisa sinistra—",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hehe... Hahahahah...",
+    "translation": "Hehe... Hahahahah...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...Imaginei que você estivesse aqui.",
+    "translation": "<K>...Imaginei que você estivesse aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mas essa sua aura...",
+    "translation": "<K>Mas essa sua aura...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Tsc...!",
+    "translation": "<KR>Tsc...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ahahaha! Maravilhoso! Isso foi fantástico!",
+    "translation": "Ahahaha! Maravilhoso! Isso foi fantástico!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu... nunca me senti assim antes! Cada golpe foi",
+    "translation": "Eu... nunca me senti assim antes! Cada golpe foi",
+    "quote_type": "'"
+  },
+  {
+    "original": "afiado à perfeição!",
+    "translation": "afiado à perfeição!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tão afiado... Tão profundo... Transparente como o",
+    "translation": "Tão afiado... Tão profundo... Transparente como o",
+    "quote_type": "'"
+  },
+  {
+    "original": "oceano... Cada golpe carrega o Zero!",
+    "translation": "oceano... Cada golpe carrega o Zero!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você chegou na hora perfeita, Van!",
+    "translation": "Você chegou na hora perfeita, Van!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos continuar o que começamos!",
+    "translation": "Vamos continuar o que começamos!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Juntos, eu sei... podemos alcançar aquela grande fronteira!",
+    "translation": "Juntos, eu sei... podemos alcançar aquela grande fronteira!",
+    "quote_type": "'"
+  },
+  {
+    "original": "É, tô fora.",
+    "translation": "É, tô fora.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pelo menos não quando você se deixou tornar nada",
+    "translation": "Pelo menos não quando você se deixou tornar nada",
+    "quote_type": "'"
+  },
+  {
+    "original": "mais do que uma fera!",
+    "translation": "mais do que uma fera!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não sei se este lugar aguenta a gente caindo na porrada,",
+    "translation": "Não sei se este lugar aguenta a gente caindo na porrada,",
+    "quote_type": "'"
+  },
+  {
+    "original": "mas isso não é bem o meu problema agora!",
+    "translation": "mas isso não é bem o meu problema agora!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou te acordar desse pesadelo. Abra a",
+    "translation": "Vou te acordar desse pesadelo. Abra a",
+    "quote_type": "'"
+  },
+  {
+    "original": "droga dos seus olhos, Shizuna!",
+    "translation": "droga dos seus olhos, Shizuna!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[K]#M[F]#B_0",
+    "translation": "#E[K]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[3]#M[F]#B_0",
+    "translation": "#E[3]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[HHHHHHHHHHHHHHHH999999999999999#50s8]#M_6#B[2]>",
+    "translation": "<#E[HHHHHHHHHHHHHHHH999999999999999#50s8]#M_6#B[2]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gah...! I can hear it... I can hear Akegarasu's voice!",
+    "translation": "Gah...! I can hear it... I can hear Akegarasu's voice!",
+    "quote_type": "\""
+  },
+  {
+    "original": "I knew it... That's what's causing this!",
+    "translation": "I knew it... That's what's causing this!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<S5>GRAAAAH!",
+    "translation": "<S5>GRAAAAH!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M[F]#B_0>",
+    "translation": "<#E[9]#M[F]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ngh... Argh...!",
+    "translation": "Ngh... Argh...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EvGrimErrorSE",
+    "translation": "sound.EvGrimErrorSE",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[7]#M_2#B_0>",
+    "translation": "<#E[7]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "*pant* *pant* *pant*...",
+    "translation": "*pant* *pant* *pant*...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_6#B_0>",
+    "translation": "<#E_8#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Wh-What are you fools doing?! What is the meaning",
+    "translation": "Wh-What are you fools doing?! What is the meaning",
+    "quote_type": "'"
+  },
+  {
+    "original": "of this?!",
+    "translation": "of this?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_2#B_0",
+    "translation": "#E_0#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6#B_0>",
+    "translation": "<#E_6#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I wondered why a combat zone had expanded in the",
+    "translation": "I wondered why a combat zone had expanded in the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Garten and was ripping open the data domain!",
+    "translation": "Garten and was ripping open the data domain!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[7]#M_6#B_0>",
+    "translation": "<#E[7]#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You put so much stress on the system that one wrong",
+    "translation": "You put so much stress on the system that one wrong",
+    "quote_type": "'"
+  },
+  {
+    "original": "move would have ravaged the spirit veins in the",
+    "translation": "move would have ravaged the spirit veins in the",
+    "quote_type": "'"
+  },
+  {
+    "original": "real world!",
+    "translation": "real world!",
+    "quote_type": "'"
+  },
+  {
+    "original": "If I hadn't been propping up the system in real time,",
+    "translation": "If I hadn't been propping up the system in real time,",
+    "quote_type": "\""
+  },
+  {
+    "original": "it would have collapsed entirely!",
+    "translation": "it would have collapsed entirely!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Huh, no wonder it was holding up.",
+    "translation": "<K>Huh, no wonder it was holding up.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sorry, but can I leave the rest up to you? Including",
+    "translation": "<K>Sorry, but can I leave the rest up to you? Including",
+    "quote_type": "'"
+  },
+  {
+    "original": "sending us back to base.",
+    "translation": "sending us back to base.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gah! How dare you make me use extra resources at a",
+    "translation": "Gah! How dare you make me use extra resources at a",
+    "quote_type": "'"
+  },
+  {
+    "original": "time like this!",
+    "translation": "time like this!",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gah...! Consigo ouvir... Consigo ouvir a voz da Akegarasu!",
+    "translation": "Gah...! Consigo ouvir... Consigo ouvir a voz da Akegarasu!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu sabia... É isso que está causando isto!",
+    "translation": "Eu sabia... É isso que está causando isto!",
+    "quote_type": "'"
+  },
+  {
+    "original": "*huff* *huff* *huff*...",
+    "translation": "*huff* *huff* *huff*...",
+    "quote_type": "'"
+  },
+  {
+    "original": "O-O que vocês, tolos, estão fazendo?! Qual o significado",
+    "translation": "O-O que vocês, tolos, estão fazendo?! Qual o significado",
+    "quote_type": "'"
+  },
+  {
+    "original": "disto?!",
+    "translation": "disto?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu me perguntei por que uma zona de combate tinha se expandido no",
+    "translation": "Eu me perguntei por que uma zona de combate tinha se expandido no",
+    "quote_type": "'"
+  },
+  {
+    "original": "Garten e estava rasgando o domínio de dados!",
+    "translation": "Garten e estava rasgando o domínio de dados!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vocês colocaram tanto estresse no sistema que um movimento",
+    "translation": "Vocês colocaram tanto estresse no sistema que um movimento",
+    "quote_type": "'"
+  },
+  {
+    "original": "em falso teria devastado as veias espirituais no",
+    "translation": "em falso teria devastado as veias espirituais no",
+    "quote_type": "'"
+  },
+  {
+    "original": "mundo real!",
+    "translation": "mundo real!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se eu não estivesse sustentando o sistema em tempo real,",
+    "translation": "Se eu não estivesse sustentando o sistema em tempo real,",
+    "quote_type": "'"
+  },
+  {
+    "original": "ele teria colapsado inteiramente!",
+    "translation": "ele teria colapsado inteiramente!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hã, não admira que estivesse aguentando.",
+    "translation": "<K>Hã, não admira que estivesse aguentando.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Foi mal, mas posso deixar o resto com você? Incluindo",
+    "translation": "<K>Foi mal, mas posso deixar o resto com você? Incluindo",
+    "quote_type": "'"
+  },
+  {
+    "original": "nos mandar de volta pra base.",
+    "translation": "nos mandar de volta pra base.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gah! Como ousa me fazer usar recursos extras num",
+    "translation": "Gah! Como ousa me fazer usar recursos extras num",
+    "quote_type": "'"
+  },
+  {
+    "original": "momento como este!",
+    "translation": "momento como este!",
+    "quote_type": "'"
+  }
+]

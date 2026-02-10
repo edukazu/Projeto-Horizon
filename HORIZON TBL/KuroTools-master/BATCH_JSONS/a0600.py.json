@@ -1,0 +1,1717 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.SetTalkFlag",
+    "translation": "system.SetTalkFlag",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnStopperBegin",
+    "translation": "system.OnStopperBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnStopperEnd",
+    "translation": "system.OnStopperEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0600.TK_Visualtest",
+    "translation": "a0600.TK_Visualtest",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "Character name visuals",
+    "translation": "Character name visuals",
+    "quote_type": "'"
+  },
+  {
+    "original": "Map name visuals",
+    "translation": "Map name visuals",
+    "quote_type": "'"
+  },
+  {
+    "original": "Chapter Name Visuals",
+    "translation": "Chapter Name Visuals",
+    "quote_type": "'"
+  },
+  {
+    "original": "Boss name visuals",
+    "translation": "Boss name visuals",
+    "quote_type": "'"
+  },
+  {
+    "original": "Play All",
+    "translation": "Play All",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_2#B_0",
+    "translation": "#E_0#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_2#B_0",
+    "translation": "#E[1]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "─ ─ Nice to meet you. ",
+    "translation": "─ ─ Nice to meet you. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "My name is Agnès Claudel.",
+    "translation": "My name is Agnès Claudel.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_0#B_0>",
+    "translation": "<#E[1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I currently attend a school in the Auber District—",
+    "translation": "I currently attend a school in the Auber District—",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_2#B_0#H[0]",
+    "translation": "#E_8#M_2#B_0#H[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "The name's Van. Van Arkride.",
+    "translation": "The name's Van. Van Arkride.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M[2]#B_0>",
+    "translation": "<#E[1]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...",
+    "translation": "...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Ummm...",
+    "translation": "...Ummm...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I just wanna make this clear.",
+    "translation": "I just wanna make this clear.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I didn't get caught up in the limited edition cake, ",
+    "translation": "I didn't get caught up in the limited edition cake, ",
+    "quote_type": "\""
+  },
+  {
+    "original": "nice?",
+    "translation": "nice?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Visuais de nome de personagem",
+    "translation": "Visuais de nome de personagem",
+    "quote_type": "'"
+  },
+  {
+    "original": "Visuais de nome de mapa",
+    "translation": "Visuais de nome de mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Visuais de Nome do Capítulo",
+    "translation": "Visuais de Nome do Capítulo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Visuais de nome de chefe",
+    "translation": "Visuais de nome de chefe",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tocar Tudo",
+    "translation": "Tocar Tudo",
+    "quote_type": "'"
+  },
+  {
+    "original": "─ ─ Prazer em te conhecer. ",
+    "translation": "─ ─ Prazer em te conhecer. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meu nome é Agnès Claudel.",
+    "translation": "Meu nome é Agnès Claudel.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Atualmente, frequento uma escola no Distrito Auber—",
+    "translation": "Atualmente, frequento uma escola no Distrito Auber—",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meu nome é Van. Van Arkride.",
+    "translation": "Meu nome é Van. Van Arkride.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Humm...",
+    "translation": "...Humm...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Só quero deixar uma coisa clara.",
+    "translation": "Só quero deixar uma coisa clara.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu não me empolguei com o bolo de edição limitada, ",
+    "translation": "Eu não me empolguei com o bolo de edição limitada, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "beleza?",
+    "translation": "beleza?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mark, look at this guy...!",
+    "translation": "Mark, look at this guy...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "J, J, J. ......",
+    "translation": "J, J, J. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Bicycle ahhhh...!",
+    "translation": "<S5>Bicycle ahhhh...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nishish!\\u3000Yesterday ",
+    "translation": "Nishish!\\u3000Yesterday ",
+    "quote_type": "'"
+  },
+  {
+    "original": "my dad bought it for me!",
+    "translation": "my dad bought it for me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "How about you, Mark, isn't that cool!",
+    "translation": "How about you, Mark, isn't that cool!",
+    "quote_type": "\""
+  },
+  {
+    "original": "It's cool!\\u3000It's so cool!",
+    "translation": "It's cool!\\u3000It's so cool!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hey Harry, try running ",
+    "translation": "Hey Harry, try running ",
+    "quote_type": "'"
+  },
+  {
+    "original": "with me on it!",
+    "translation": "with me on it!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh yeah!\\u3000Here's a cool run on this guy at ",
+    "translation": "Oh yeah!\\u3000Here's a cool run on this guy at ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Mark also has a ......",
+    "translation": "Mark also has a ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "I wonder how that ...... thing rides? ",
+    "translation": "I wonder how that ...... thing rides? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I had to push it from my house to here. ......",
+    "translation": "I had to push it from my house to here. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hey, Harry!\\u3000Quickly, quickly~!",
+    "translation": "Hey, Harry!\\u3000Quickly, quickly~!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, oh ......!\\u3000Hold on a sec!",
+    "translation": "Oh, oh ......!\\u3000Hold on a sec!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Haha ...... I think it's hard to ride a bike without",
+    "translation": "<K>(Haha ...... I think it's hard to ride a bike without",
+    "quote_type": "\""
+  },
+  {
+    "original": "proper ",
+    "translation": "proper ",
+    "quote_type": "'"
+  },
+  {
+    "original": " practice though ......)",
+    "translation": " practice though ......)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Well, in the capital, it's growing, but ",
+    "translation": "<K>(Well, in the capital, it's growing, but ",
+    "quote_type": "\""
+  },
+  {
+    "original": " there are still many who can't ride.)",
+    "translation": " there are still many who can't ride.)",
+    "quote_type": "\""
+  },
+  {
+    "original": "Mark, olha só esse cara...!",
+    "translation": "Mark, olha só esse cara...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Bicicleta ahhhh...!",
+    "translation": "<S5>Bicicleta ahhhh...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nishishi!\\\\u3000Ontem ",
+    "translation": "Nishishi!\\\\u3000Ontem ",
+    "quote_type": "'"
+  },
+  {
+    "original": "meu pai comprou pra mim!",
+    "translation": "meu pai comprou pra mim!",
+    "quote_type": "'"
+  },
+  {
+    "original": "E aí, Mark, não é legal?!",
+    "translation": "E aí, Mark, não é legal?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "É legal!\\\\u3000É muito legal!",
+    "translation": "É legal!\\\\u3000É muito legal!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ei Harry, tenta correr ",
+    "translation": "Ei Harry, tenta correr ",
+    "quote_type": "'"
+  },
+  {
+    "original": "comigo nela!",
+    "translation": "comigo nela!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, é!\\\\u3000Olha só essa corrida maneira nisso aqui ",
+    "translation": "Ah, é!\\\\u3000Olha só essa corrida maneira nisso aqui ",
+    "quote_type": "'"
+  },
+  {
+    "original": "o Mark também tem um ......",
+    "translation": "o Mark também tem um ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como será que essa ...... coisa anda? ",
+    "translation": "Como será que essa ...... coisa anda? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tive que empurrar lá de casa até aqui. ......",
+    "translation": "Tive que empurrar lá de casa até aqui. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ei, Harry!\\\\u3000Rápido, rápido~!",
+    "translation": "Ei, Harry!\\\\u3000Rápido, rápido~!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, oh ......!\\\\u3000Espera um pouco!",
+    "translation": "Ah, oh ......!\\\\u3000Espera um pouco!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Haha ...... acho que é difícil andar de bicicleta sem",
+    "translation": "<K>(Haha ...... acho que é difícil andar de bicicleta sem",
+    "quote_type": "'"
+  },
+  {
+    "original": "treinar ",
+    "translation": "treinar ",
+    "quote_type": "'"
+  },
+  {
+    "original": " direito, mas ......)",
+    "translation": " direito, mas ......)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Bem, na capital está crescendo, mas ",
+    "translation": "<K>(Bem, na capital está crescendo, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": " ainda tem muitos que não sabem andar.)",
+    "translation": " ainda tem muitos que não sabem andar.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm a fan of the bike! ",
+    "translation": "I'm a fan of the bike! ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Teach me how to ride a bike, please!",
+    "translation": "Teach me how to ride a bike, please!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oshikusha!",
+    "translation": "Oshikusha!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Aiyo, you two together ",
+    "translation": "<K>Aiyo, you two together ",
+    "quote_type": "'"
+  },
+  {
+    "original": "1,000 mira per hour.",
+    "translation": "1,000 mira per hour.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Harry & Mark",
+    "translation": "Harry & Mark",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gahn!\\u3000Expensive ......",
+    "translation": "Gahn!\\u3000Expensive ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hahaha ...... ",
+    "translation": "<K>Hahaha ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "(That part doesn't change even if you're dealing with",
+    "translation": "(That part doesn't change even if you're dealing with",
+    "quote_type": "\""
+  },
+  {
+    "original": "kids...)",
+    "translation": "kids...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu adoro bicicleta! ",
+    "translation": "Eu adoro bicicleta! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Me ensina a andar de bicicleta, por favor!",
+    "translation": "Me ensina a andar de bicicleta, por favor!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Deixa comigo!",
+    "translation": "Deixa comigo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Opa, pra vocês dois juntos, ",
+    "translation": "<K>Opa, pra vocês dois juntos, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "são 1.000 mira por hora.",
+    "translation": "são 1.000 mira por hora.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gah!\\\\u3000Que caro ......",
+    "translation": "Gah!\\\\u3000Que caro ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Essa parte não muda mesmo lidando com",
+    "translation": "(Essa parte não muda mesmo lidando com",
+    "quote_type": "'"
+  },
+  {
+    "original": "crianças...)",
+    "translation": "crianças...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Phew, it's great to be able to relax ",
+    "translation": "Phew, it's great to be able to relax ",
+    "quote_type": "\""
+  },
+  {
+    "original": "on a day when I have to go to work in the afternoon.",
+    "translation": "on a day when I have to go to work in the afternoon.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... yes, I bought Harry a ",
+    "translation": "...... yes, I bought Harry a ",
+    "quote_type": "'"
+  },
+  {
+    "original": "bike yesterday. ......",
+    "translation": "bike yesterday. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, did that guy ever ride a bike ......?",
+    "translation": "Well, did that guy ever ride a bike ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's my first time and I don't think so. ...... ",
+    "translation": "It's my first time and I don't think so. ...... ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hmmm, I'll have to go with you to practice one of",
+    "translation": "Hmmm, I'll have to go with you to practice one of",
+    "quote_type": "\""
+  },
+  {
+    "original": "these days.",
+    "translation": "these days.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I haven't been able to play with Harry lately. ",
+    "translation": "I haven't been able to play with Harry lately. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "He's been begging for it too ",
+    "translation": "He's been begging for it too ",
+    "quote_type": "\""
+  },
+  {
+    "original": "so I bought it for him. ......",
+    "translation": "so I bought it for him. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, if this happens, I'll be hungry and ",
+    "translation": "Well, if this happens, I'll be hungry and ",
+    "quote_type": "\""
+  },
+  {
+    "original": "go with you somewhere to practice.",
+    "translation": "go with you somewhere to practice.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ufa, é ótimo poder relaxar ",
+    "translation": "Ufa, é ótimo poder relaxar ",
+    "quote_type": "'"
+  },
+  {
+    "original": "num dia em que tenho que trabalhar à tarde.",
+    "translation": "num dia em que tenho que trabalhar à tarde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... sim, comprei uma bicicleta ",
+    "translation": "...... sim, comprei uma bicicleta ",
+    "quote_type": "'"
+  },
+  {
+    "original": "pro Harry ontem. ......",
+    "translation": "pro Harry ontem. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, será que aquele garoto já andou de bicicleta ......?",
+    "translation": "Bem, será que aquele garoto já andou de bicicleta ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "É a primeira vez e acho que não. ...... ",
+    "translation": "É a primeira vez e acho que não. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm, vou ter que ir com você praticar um",
+    "translation": "Hmmm, vou ter que ir com você praticar um",
+    "quote_type": "'"
+  },
+  {
+    "original": "desses dias.",
+    "translation": "desses dias.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não tenho conseguido brincar com o Harry ultimamente. ",
+    "translation": "Não tenho conseguido brincar com o Harry ultimamente. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ele também estava implorando por isso, ",
+    "translation": "Ele também estava implorando por isso, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "então comprei pra ele. ......",
+    "translation": "então comprei pra ele. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, se isso acontecer, vou ficar com fome e ",
+    "translation": "Bem, se isso acontecer, vou ficar com fome e ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ir com você em algum lugar praticar.",
+    "translation": "ir com você em algum lugar praticar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Oops, you are ......",
+    "translation": "<K>Oops, you are ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, I'm sure it's the Resolution Office.",
+    "translation": "Oh, I'm sure it's the Resolution Office.",
+    "quote_type": "\""
+  },
+  {
+    "original": "And your daughter is ...... ",
+    "translation": "And your daughter is ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "a very pretty girl.",
+    "translation": "a very pretty girl.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Heehee. Thank you, Van.",
+    "translation": "<K>Heehee. Thank you, Van.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>My name is Agnès. ",
+    "translation": "<K>My name is Agnès. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Starting today, I will be working part time at the",
+    "translation": "Starting today, I will be working part time at the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arkride Solutions Office ",
+    "translation": "Arkride Solutions Office ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, my gosh. I didn't know that! ",
+    "translation": "Oh, my gosh. I didn't know that! ",
+    "quote_type": "\""
+  },
+  {
+    "original": "It's not easy for someone so young.",
+    "translation": "It's not easy for someone so young.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Actually, I, too, used to work for a quirky ",
+    "translation": "Actually, I, too, used to work for a quirky ",
+    "quote_type": "'"
+  },
+  {
+    "original": "consulting firm until recently.",
+    "translation": "consulting firm until recently.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I was so good at it that I was called a \"legend of the",
+    "translation": "I was so good at it that I was called a \"legend of the",
+    "quote_type": "'"
+  },
+  {
+    "original": "8th ward\" ",
+    "translation": "8th ward\" ",
+    "quote_type": "'"
+  },
+  {
+    "original": "and was very busy every day!",
+    "translation": "and was very busy every day!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Th-There is?!",
+    "translation": "<K>Th-There is?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I don't think so. ...... ",
+    "translation": "<K>I don't think so. ...... ",
+    "quote_type": "\""
+  },
+  {
+    "original": "You believe too easily.",
+    "translation": "You believe too easily.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>The old lady just hurt her ",
+    "translation": "<K>The old lady just hurt her ",
+    "quote_type": "'"
+  },
+  {
+    "original": "back the other day, take care of it.",
+    "translation": "back the other day, take care of it.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ugh, I hate it. ",
+    "translation": "Ugh, I hate it. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "But thanks a lot.",
+    "translation": "But thanks a lot.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Uh, uh, ...... were you lying? ......?)",
+    "translation": "<K>(Uh, uh, ...... were you lying? ......?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Good grief, what a long way to go.)",
+    "translation": "<K>(Good grief, what a long way to go.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'd be happy to talk to you again. ♪",
+    "translation": "I'd be happy to talk to you again. ♪",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Haha, yes ...... ",
+    "translation": "<K>Haha, yes ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thank you for your time as well.",
+    "translation": "Thank you for your time as well.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Opa, você é ......",
+    "translation": "<K>Opa, você é ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, com certeza é do Escritório de Soluções.",
+    "translation": "Ah, com certeza é do Escritório de Soluções.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E sua filha é ...... ",
+    "translation": "E sua filha é ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "uma garota muito bonita.",
+    "translation": "uma garota muito bonita.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hihi. Obrigada, Van.",
+    "translation": "<K>Hihi. Obrigada, Van.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Meu nome é Agnès. ",
+    "translation": "<K>Meu nome é Agnès. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "A partir de hoje, vou trabalhar meio período no",
+    "translation": "A partir de hoje, vou trabalhar meio período no",
+    "quote_type": "'"
+  },
+  {
+    "original": "Escritório de Soluções Arkride ",
+    "translation": "Escritório de Soluções Arkride ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nossa, meu Deus. Eu não sabia disso! ",
+    "translation": "Nossa, meu Deus. Eu não sabia disso! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não é fácil pra alguém tão jovem.",
+    "translation": "Não é fácil pra alguém tão jovem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Na verdade, eu também trabalhava numa firma de ",
+    "translation": "Na verdade, eu também trabalhava numa firma de ",
+    "quote_type": "'"
+  },
+  {
+    "original": "consultoria peculiar até pouco tempo.",
+    "translation": "consultoria peculiar até pouco tempo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu era tão boa que me chamavam de \"lenda do",
+    "translation": "Eu era tão boa que me chamavam de \"lenda do",
+    "quote_type": "'"
+  },
+  {
+    "original": "8º distrito\" ",
+    "translation": "8º distrito\" ",
+    "quote_type": "'"
+  },
+  {
+    "original": "e vivia ocupada todo dia!",
+    "translation": "e vivia ocupada todo dia!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>S-Sério?!",
+    "translation": "<K>S-Sério?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Acho que não. ...... ",
+    "translation": "<K>Acho que não. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você acredita muito fácil.",
+    "translation": "Você acredita muito fácil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>A velhinha machucou as costas ",
+    "translation": "<K>A velhinha machucou as costas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "outro dia, cuida disso.",
+    "translation": "outro dia, cuida disso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aff, eu odeio isso. ",
+    "translation": "Aff, eu odeio isso. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas muito obrigada.",
+    "translation": "Mas muito obrigada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Uh, uh, ...... você estava mentindo? ......?)",
+    "translation": "<K>(Uh, uh, ...... você estava mentindo? ......?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Minha nossa, que longo caminho pela frente.)",
+    "translation": "<K>(Minha nossa, que longo caminho pela frente.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou adorar falar com você de novo. ♪",
+    "translation": "Vou adorar falar com você de novo. ♪",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Haha, sim ...... ",
+    "translation": "<K>Haha, sim ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Obrigado pelo seu tempo também.",
+    "translation": "Obrigado pelo seu tempo também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Edith's Old Town: ...... ",
+    "translation": "Edith's Old Town: ...... ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I think I might like it here, too, for its flavor.",
+    "translation": "I think I might like it here, too, for its flavor.",
+    "quote_type": "'"
+  },
+  {
+    "original": "These narrow alleys are so historic ...... ",
+    "translation": "These narrow alleys are so historic ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I bet the streets are still the same as they were during",
+    "translation": "I bet the streets are still the same as they were during",
+    "quote_type": "'"
+  },
+  {
+    "original": "the democratic revolution.",
+    "translation": "the democratic revolution.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... Yeah, let's take a pretty picture and collect it.",
+    "translation": "...... Yeah, let's take a pretty picture and collect it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "When you get into photography, ",
+    "translation": "When you get into photography, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "you want to take all kinds of pictures.",
+    "translation": "you want to take all kinds of pictures.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm, while I'm in the capital ",
+    "translation": "Hmmm, while I'm in the capital ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'll have to visit all the places I want to see ......!",
+    "translation": "I'll have to visit all the places I want to see ......!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Cidade Velha de Edith: ...... ",
+    "translation": "Cidade Velha de Edith: ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que vou gostar daqui também, pelo clima.",
+    "translation": "Acho que vou gostar daqui também, pelo clima.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esses becos estreitos são tão históricos ...... ",
+    "translation": "Esses becos estreitos são tão históricos ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aposto que as ruas continuam iguais a quando foi",
+    "translation": "Aposto que as ruas continuam iguais a quando foi",
+    "quote_type": "'"
+  },
+  {
+    "original": "a revolução democrática.",
+    "translation": "a revolução democrática.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... É, vamos tirar uma foto bonita pra guardar.",
+    "translation": "...... É, vamos tirar uma foto bonita pra guardar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quando você entra na fotografia, ",
+    "translation": "Quando você entra na fotografia, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "quer tirar todo tipo de foto.",
+    "translation": "quer tirar todo tipo de foto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm, enquanto estiver na capital ",
+    "translation": "Hmmm, enquanto estiver na capital ",
+    "quote_type": "'"
+  },
+  {
+    "original": "tenho que visitar todos os lugares que quero ver ......!",
+    "translation": "tenho que visitar todos os lugares que quero ver ......!",
+    "quote_type": "'"
+  },
+  {
+    "original": "The latest issue of Tyrell Times, 100 Mira.",
+    "translation": "The latest issue of Tyrell Times, 100 Mira.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hurry up, I don't have time for this.",
+    "translation": "Hurry up, I don't have time for this.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Phew, still not very friendly... ......",
+    "translation": "<K>Phew, still not very friendly... ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>One copy of Tyrell Times and ",
+    "translation": "<K>One copy of Tyrell Times and ",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... and Van will also buy Candy ",
+    "translation": "...... and Van will also buy Candy ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", right ......?",
+    "translation": ", right ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Excuse me old lady, ",
+    "translation": "<K>Excuse me old lady, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Is there any new flavor out there?",
+    "translation": "Is there any new flavor out there?",
+    "quote_type": "'"
+  },
+  {
+    "original": "There's ......, vanilla mint flavor 20 mira.",
+    "translation": "There's ......, vanilla mint flavor 20 mira.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>What's up with that?\\u3000How the hell did you figure out",
+    "translation": "<K>What's up with that?\\u3000How the hell did you figure out",
+    "quote_type": "\""
+  },
+  {
+    "original": "my ",
+    "translation": "my ",
+    "quote_type": "'"
+  },
+  {
+    "original": "new taste check (routine)!",
+    "translation": "new taste check (routine)!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Let's see, that ...... ",
+    "translation": "<K>Let's see, that ...... ",
+    "quote_type": "\""
+  },
+  {
+    "original": "is my duty as a part-timer.",
+    "translation": "is my duty as a part-timer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Did we inconvenience you? ......?",
+    "translation": "<K>Did we inconvenience you? ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>That's not what I'm talking about. ......",
+    "translation": "<K>That's not what I'm talking about. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "What's all this mess? ",
+    "translation": "What's all this mess? ",
+    "quote_type": "\""
+  },
+  {
+    "original": "If you're going to buy, get on with it. ......",
+    "translation": "If you're going to buy, get on with it. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Sorry, sorry. ......",
+    "translation": "<K>Sorry, sorry. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hey, I'll let you do that.",
+    "translation": "<K>Hey, I'll let you do that.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Don't make too many young women cry, okay?",
+    "translation": "Don't make too many young women cry, okay?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>I'm telling you, that's not what I'm talking about,",
+    "translation": "<K>I'm telling you, that's not what I'm talking about,",
+    "quote_type": "\""
+  },
+  {
+    "original": "okay?",
+    "translation": "okay?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Ha ha ha ...... ",
+    "translation": "<K>(Ha ha ha ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "something is being misunderstood ......?)",
+    "translation": "something is being misunderstood ......?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, I don't have time for this.",
+    "translation": "Well, I don't have time for this.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Don't mess around. ",
+    "translation": "Don't mess around. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "If you're going to buy something, do it quickly. ......",
+    "translation": "If you're going to buy something, do it quickly. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "A última edição do Tyrell Times, 100 Mira.",
+    "translation": "A última edição do Tyrell Times, 100 Mira.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anda logo, não tenho tempo pra isso.",
+    "translation": "Anda logo, não tenho tempo pra isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ufa, continua não muito amigável... ......",
+    "translation": "<K>Ufa, continua não muito amigável... ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Um exemplar do Tyrell Times e ",
+    "translation": "<K>Um exemplar do Tyrell Times e ",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... e o Van também vai comprar Doce ",
+    "translation": "...... e o Van também vai comprar Doce ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", né ......?",
+    "translation": ", né ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Com licença, senhora, ",
+    "translation": "<K>Com licença, senhora, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tem algum sabor novo por aí?",
+    "translation": "Tem algum sabor novo por aí?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tem ......, sabor menta com baunilha, 20 mira.",
+    "translation": "Tem ......, sabor menta com baunilha, 20 mira.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Como assim?\\\\u3000Como diabos você descobriu",
+    "translation": "<K>Como assim?\\\\u3000Como diabos você descobriu",
+    "quote_type": "'"
+  },
+  {
+    "original": "minha ",
+    "translation": "minha ",
+    "quote_type": "'"
+  },
+  {
+    "original": "rotina de checar novidades!",
+    "translation": "rotina de checar novidades!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Vejamos, isso ...... ",
+    "translation": "<K>Vejamos, isso ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "é meu dever como funcionária de meio período.",
+    "translation": "é meu dever como funcionária de meio período.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Incomodamos você? ......?",
+    "translation": "<K>Incomodamos você? ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Não é disso que eu tô falando. ......",
+    "translation": "<K>Não é disso que eu tô falando. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Que bagunça é essa? ",
+    "translation": "Que bagunça é essa? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se vai comprar, anda logo com isso. ......",
+    "translation": "Se vai comprar, anda logo com isso. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Foi mal, foi mal. ......",
+    "translation": "<K>Foi mal, foi mal. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ei, vou deixar você fazer isso.",
+    "translation": "<K>Ei, vou deixar você fazer isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não faça muitas garotas chorarem, tá bom?",
+    "translation": "Não faça muitas garotas chorarem, tá bom?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Eu tô te falando, não é disso que se trata,",
+    "translation": "<K>Eu tô te falando, não é disso que se trata,",
+    "quote_type": "'"
+  },
+  {
+    "original": "tá?",
+    "translation": "tá?",
+    "quote_type": "'"
+  },
+  {
+    "original": "algo está sendo mal interpretado ......?)",
+    "translation": "algo está sendo mal interpretado ......?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, eu não tenho tempo pra isso.",
+    "translation": "Bem, eu não tenho tempo pra isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não fica de enrolação. ",
+    "translation": "Não fica de enrolação. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se vai comprar algo, faça logo. ......",
+    "translation": "Se vai comprar algo, faça logo. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, Mr. Van ...... ",
+    "translation": "Oh, Mr. Van ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Umm, hi ......",
+    "translation": "Umm, hi ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... that way are you ......?",
+    "translation": "...... that way are you ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yeah, at our new part-time job.",
+    "translation": "<K>Yeah, at our new part-time job.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>My name is Agnès Claudel. ",
+    "translation": "<K>My name is Agnès Claudel. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's nice to meet you.",
+    "translation": "It's nice to meet you.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<S5>Agnès!",
+    "translation": "<S5>Agnès!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yeah, yeah ...... yes, but ......",
+    "translation": "<K>Yeah, yeah ...... yes, but ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Here it is, here it is: ......! ",
+    "translation": "Here it is, here it is: ......! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Just now I'm rereading ",
+    "translation": "Just now I'm rereading ",
+    "quote_type": "\""
+  },
+  {
+    "original": "the novel \"Agnès in the Sunny Pool\"!",
+    "translation": "the novel \"Agnès in the Sunny Pool\"!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isn't that the same name as its protagonist~!",
+    "translation": "Isn't that the same name as its protagonist~!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Well, some years ago ",
+    "translation": "<K>Well, some years ago ",
+    "quote_type": "'"
+  },
+  {
+    "original": "a book like that was popular.",
+    "translation": "a book like that was popular.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Haha, I miss it. ...... ",
+    "translation": "<K>Haha, I miss it. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I used to love reading it too.",
+    "translation": "I used to love reading it too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>The main character, Agnès, is not very friendly, but",
+    "translation": "<K>The main character, Agnès, is not very friendly, but",
+    "quote_type": "'"
+  },
+  {
+    "original": "she's ",
+    "translation": "she's ",
+    "quote_type": "\""
+  },
+  {
+    "original": "strong and cool ......",
+    "translation": "strong and cool ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>The sad ending is also something that stays with you ",
+    "translation": "<K>The sad ending is also something that stays with you ",
+    "quote_type": "'"
+  },
+  {
+    "original": "......",
+    "translation": "......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, yeah!\\u3000And I can\\",
+    "translation": "Oh, yeah!\\u3000And I can\\",
+    "quote_type": "'"
+  },
+  {
+    "original": ", UNDEF(0x0), INT(10), UNDEF(0x0), ",
+    "translation": ", UNDEF(0x0), INT(10), UNDEF(0x0), ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mwah!\\u3000I love these ",
+    "translation": "Mwah!\\u3000I love these ",
+    "quote_type": "'"
+  },
+  {
+    "original": "stories that are a bit mysterious!",
+    "translation": "stories that are a bit mysterious!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Because there is a lot of room for imagination! ",
+    "translation": "Because there is a lot of room for imagination! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Maybe even a different ending. ......!",
+    "translation": "Maybe even a different ending. ......!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Hmmm, I think I just flipped a switch at ",
+    "translation": "<K>(Hmmm, I think I just flipped a switch at ",
+    "quote_type": "'"
+  },
+  {
+    "original": ".)",
+    "translation": ".)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Haha ...... I thought she was a quiet girl, but ",
+    "translation": "<K>(Haha ...... I thought she was a quiet girl, but ",
+    "quote_type": "'"
+  },
+  {
+    "original": "she seems to be a pretty passionate type.)",
+    "translation": "she seems to be a pretty passionate type.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm sorry. ",
+    "translation": "I'm sorry. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "When it comes to my favorite novels, ",
+    "translation": "When it comes to my favorite novels, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I just get so passionate about them. ......",
+    "translation": "I just get so passionate about them. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "But that's okay! ",
+    "translation": "But that's okay! ",
+    "quote_type": "\""
+  },
+  {
+    "original": "A great novel is a great novel!",
+    "translation": "A great novel is a great novel!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Huh, I wish I could have lived ",
+    "translation": "Huh, I wish I could have lived ",
+    "quote_type": "'"
+  },
+  {
+    "original": "in a story like this!",
+    "translation": "in a story like this!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, Sr. Van ...... ",
+    "translation": "Ah, Sr. Van ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Humm, oi ......",
+    "translation": "Humm, oi ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... por aquele lado você ......?",
+    "translation": "...... por aquele lado você ......?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É, no nosso novo trabalho de meio período.",
+    "translation": "<K>É, no nosso novo trabalho de meio período.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Meu nome é Agnès Claudel. ",
+    "translation": "<K>Meu nome é Agnès Claudel. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Prazer em te conhecer.",
+    "translation": "Prazer em te conhecer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É, é ...... sim, mas ......",
+    "translation": "<K>É, é ...... sim, mas ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aqui está, aqui está: ......! ",
+    "translation": "Aqui está, aqui está: ......! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Agora mesmo estou relendo ",
+    "translation": "Agora mesmo estou relendo ",
+    "quote_type": "'"
+  },
+  {
+    "original": "o romance \"Agnès na Piscina Ensolarada\"!",
+    "translation": "o romance \"Agnès na Piscina Ensolarada\"!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não é o mesmo nome da protagonista~!",
+    "translation": "Não é o mesmo nome da protagonista~!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Bem, alguns anos atrás ",
+    "translation": "<K>Bem, alguns anos atrás ",
+    "quote_type": "'"
+  },
+  {
+    "original": "um livro assim foi popular.",
+    "translation": "um livro assim foi popular.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Haha, que saudade. ...... ",
+    "translation": "<K>Haha, que saudade. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu também adorava ler isso.",
+    "translation": "Eu também adorava ler isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>A personagem principal, Agnès, não é muito amigável, mas",
+    "translation": "<K>A personagem principal, Agnès, não é muito amigável, mas",
+    "quote_type": "'"
+  },
+  {
+    "original": "ela é ",
+    "translation": "ela é ",
+    "quote_type": "'"
+  },
+  {
+    "original": "forte e legal ......",
+    "translation": "forte e legal ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>O final triste também é algo que marca você ",
+    "translation": "<K>O final triste também é algo que marca você ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, é!\\\\u3000E eu não me canso dessa ambientação de \"Mago\" ",
+    "translation": "Ah, é!\\\\u3000E eu não me canso dessa ambientação de \"Mago\" ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", ou ......!",
+    "translation": ", ou ......!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mwah!\\\\u3000Eu amo essas ",
+    "translation": "Mwah!\\\\u3000Eu amo essas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "histórias que são meio misteriosas!",
+    "translation": "histórias que são meio misteriosas!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Porque tem muito espaço pra imaginação! ",
+    "translation": "Porque tem muito espaço pra imaginação! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Talvez até um final diferente. ......!",
+    "translation": "Talvez até um final diferente. ......!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Hmmm, acho que acabei de ligar uma chavinha na ",
+    "translation": "<K>(Hmmm, acho que acabei de ligar uma chavinha na ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Haha ...... achei que ela fosse uma garota quieta, mas ",
+    "translation": "<K>(Haha ...... achei que ela fosse uma garota quieta, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "parece ser do tipo bem apaixonada.)",
+    "translation": "parece ser do tipo bem apaixonada.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desculpa. ",
+    "translation": "Desculpa. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quando se trata dos meus romances favoritos, ",
+    "translation": "Quando se trata dos meus romances favoritos, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "eu acabo me empolgando demais. ......",
+    "translation": "eu acabo me empolgando demais. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas tá tudo bem! ",
+    "translation": "Mas tá tudo bem! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Um ótimo romance é um ótimo romance!",
+    "translation": "Um ótimo romance é um ótimo romance!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, queria que eu pudesse ter vivido ",
+    "translation": "Ah, queria que eu pudesse ter vivido ",
+    "quote_type": "'"
+  },
+  {
+    "original": "numa história assim!",
+    "translation": "numa história assim!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hey, did you hear that?",
+    "translation": "Hey, did you hear that?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ei, você ouviu isso?",
+    "translation": "Ei, você ouviu isso?",
+    "quote_type": "'"
+  },
+  {
+    "original": "I just washed it yesterday. ......",
+    "translation": "I just washed it yesterday. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acabei de lavar ontem. ......",
+    "translation": "Acabei de lavar ontem. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "You can relax today.",
+    "translation": "You can relax today.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pode relaxar hoje.",
+    "translation": "Pode relaxar hoje.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I don't know what to do: ......",
+    "translation": "I don't know what to do: ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "Não sei o que fazer: ......",
+    "translation": "Não sei o que fazer: ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Things have been crazy lately. ......",
+    "translation": "Things have been crazy lately. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "As coisas estão loucas ultimamente. ......",
+    "translation": "As coisas estão loucas ultimamente. ......",
+    "quote_type": "'"
+  }
+]

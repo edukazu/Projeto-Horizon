@@ -6,6 +6,12 @@ import hashlib
 
 # --- CONFIGURAÇÃO UNIVERSAL COMPLETA ---
 STRUCT_MAP = {
+    # --- t_eventbox.tbl (CAIXAS DE EVENTO / GATILHOS) ---
+    "EventBoxTableData": {
+        "format": "<QQQQQQQ",
+        "fields": ["ptr_script_name", "ptr_event_name", "ptr_text_aux", "ptr_condition", "val_flag1", "ptr_flag2", "val_type"]
+    },
+
     # --- t_archive.tbl (PERSONAGENS / DIGEST / TIMELINE) ---
     
     # 1. Tabelas de Conteúdo (Já conhecidas)

@@ -1,0 +1,367 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.SetMonoToneFilterPresetParam",
+    "translation": "system.SetMonoToneFilterPresetParam",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1200.TK_Front",
+    "translation": "a1200.TK_Front",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "Screen Filter-type Test",
+    "translation": "Screen Filter-type Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Change environment.",
+    "translation": "Change environment.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teaser PV",
+    "translation": "Teaser PV",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste do tipo Filtro de Tela",
+    "translation": "Teste do tipo Filtro de Tela",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mudar ambiente.",
+    "translation": "Mudar ambiente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Blur Test",
+    "translation": "Blur Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Test",
+    "translation": "Depth of Field Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Monotone Filter Test",
+    "translation": "Monotone Filter Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Negative/Positive Invert Test",
+    "translation": "Negative/Positive Invert Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Map Mask Test",
+    "translation": "Map Mask Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pose Filter Test",
+    "translation": "Pose Filter Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Desfoque",
+    "translation": "Teste de Desfoque",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Profundidade de Campo",
+    "translation": "Teste de Profundidade de Campo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Filtro Monotônico",
+    "translation": "Teste de Filtro Monotônico",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Inversão Negativo/Positivo",
+    "translation": "Teste de Inversão Negativo/Positivo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Máscara de Mapa",
+    "translation": "Teste de Máscara de Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Filtro de Pose",
+    "translation": "Teste de Filtro de Pose",
+    "quote_type": "'"
+  },
+  {
+    "original": "Camera Blur",
+    "translation": "Camera Blur",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lightray Blur (Screen coordinates)",
+    "translation": "Lightray Blur (Screen coordinates)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lightray Blur (Field Coordinates)",
+    "translation": "Lightray Blur (Field Coordinates)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lightray Blur (Attach to character)",
+    "translation": "Lightray Blur (Attach to character)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Câmera",
+    "translation": "Desfoque de Câmera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Raio de Luz (Coords da Tela)",
+    "translation": "Desfoque de Raio de Luz (Coords da Tela)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Raio de Luz (Coords de Campo)",
+    "translation": "Desfoque de Raio de Luz (Coords de Campo)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Raio de Luz (Anexar ao char)",
+    "translation": "Desfoque de Raio de Luz (Anexar ao char)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field On",
+    "translation": "Depth of Field On",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of field range ",
+    "translation": "Depth of field range ",
+    "quote_type": "'"
+  },
+  {
+    "original": "inner 5.0 ",
+    "translation": "inner 5.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "outer 10.0",
+    "translation": "outer 10.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "inner 0.0 ",
+    "translation": "inner 0.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "outer 2.0",
+    "translation": "outer 2.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Blur Level 1",
+    "translation": "Depth of Field Blur Level 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Blur Level 5",
+    "translation": "Depth of Field Blur Level 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Blur Level 30",
+    "translation": "Depth of Field Blur Level 30",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fix Depth of Field Center to Player Head",
+    "translation": "Fix Depth of Field Center to Player Head",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fix Depth of Field Center to (0.0f, 0.0f, 0.0f)",
+    "translation": "Fix Depth of Field Center to (0.0f, 0.0f, 0.0f)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Off",
+    "translation": "Depth of Field Off",
+    "quote_type": "'"
+  },
+  {
+    "original": "Profundidade de Campo Ligada",
+    "translation": "Profundidade de Campo Ligada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Alcance da prof. de campo ",
+    "translation": "Alcance da prof. de campo ",
+    "quote_type": "'"
+  },
+  {
+    "original": "interno 5.0 ",
+    "translation": "interno 5.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "externo 10.0",
+    "translation": "externo 10.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "interno 0.0 ",
+    "translation": "interno 0.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "externo 2.0",
+    "translation": "externo 2.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Prof. de Campo Nível 1",
+    "translation": "Desfoque de Prof. de Campo Nível 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Prof. de Campo Nível 5",
+    "translation": "Desfoque de Prof. de Campo Nível 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Prof. de Campo Nível 30",
+    "translation": "Desfoque de Prof. de Campo Nível 30",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fixar Centro da Prof. de Campo na Cabeça do Player",
+    "translation": "Fixar Centro da Prof. de Campo na Cabeça do Player",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fixar Centro da Prof. de Campo em (0.0f, 0.0f, 0.0f)",
+    "translation": "Fixar Centro da Prof. de Campo em (0.0f, 0.0f, 0.0f)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Profundidade de Campo Desligada",
+    "translation": "Profundidade de Campo Desligada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Black and White",
+    "translation": "Black and White",
+    "quote_type": "'"
+  },
+  {
+    "original": "Preto e Branco",
+    "translation": "Preto e Branco",
+    "quote_type": "'"
+  },
+  {
+    "original": "Negative/Positive Invert",
+    "translation": "Negative/Positive Invert",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inversão Negativo/Positivo",
+    "translation": "Inversão Negativo/Positivo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whiten Map",
+    "translation": "Whiten Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Blacken Map",
+    "translation": "Blacken Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Redden Map",
+    "translation": "Redden Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Branquear Mapa",
+    "translation": "Branquear Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Escurecer Mapa",
+    "translation": "Escurecer Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Avermelhar Mapa",
+    "translation": "Avermelhar Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "ED camera",
+    "translation": "ED camera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Câmera ED",
+    "translation": "Câmera ED",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teaser PV Elaine",
+    "translation": "Teaser PV Elaine",
+    "quote_type": "'"
+  },
+  {
+    "original": "Maya Elaine.",
+    "translation": "Maya Elaine.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+    "translation": "#E[#0c]#M[#0c]#B[#0c]#G[#0c]#L[#0c]#e[#0c]#l[#0c]#g[#0c]#S[#0c]#P[#0c]",
+    "quote_type": "'"
+  }
+]

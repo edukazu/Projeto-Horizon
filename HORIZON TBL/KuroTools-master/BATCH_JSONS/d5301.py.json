@@ -1,0 +1,802 @@
+[
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnStopperBegin",
+    "translation": "system.OnStopperBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnStopperEnd",
+    "translation": "system.OnStopperEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_look_dir_AroundR",
+    "translation": "system.FC_look_dir_AroundR",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FdungeonStartVoicePlay",
+    "translation": "system.FdungeonStartVoicePlay",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.ShowDoor_SE",
+    "translation": "sound.ShowDoor_SE",
+    "quote_type": "'"
+  },
+  {
+    "original": "sys_event.FreeDungeonRuleClearLP",
+    "translation": "sys_event.FreeDungeonRuleClearLP",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEventLate",
+    "translation": "sound.PlayEnvSeEventLate",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[11111111110]#M_0#B_0>",
+    "translation": "<#E[11111111110]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Just as I expected.",
+    "translation": "Just as I expected.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ms. Towa! And Nadia, and Swin!",
+    "translation": "Ms. Towa! And Nadia, and Swin!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Not to mention Fie and the group from Thors.",
+    "translation": "Not to mention Fie and the group from Thors.",
+    "quote_type": "'"
+  },
+  {
+    "original": "As well as a certain much-discussed individual.",
+    "translation": "As well as a certain much-discussed individual.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Agnès! And the rest of Arkride Solutions!",
+    "translation": "Agnès! And the rest of Arkride Solutions!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0>",
+    "translation": "<#E_0#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Swin, Nadia! So you're also a part of this.",
+    "translation": "Swin, Nadia! So you're also a part of this.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Looks like Elaine tagged along for the ride, too.",
+    "translation": "Looks like Elaine tagged along for the ride, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, and good to see you again, Feri.",
+    "translation": "Oh, and good to see you again, Feri.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Hey, Fie!",
+    "translation": "<KR>Hey, Fie!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_2#B_0",
+    "translation": "#E_8#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, boy. We got Arkride, Master Bergard, Rean and",
+    "translation": "Oh, boy. We got Arkride, Master Bergard, Rean and",
+    "quote_type": "'"
+  },
+  {
+    "original": "the gang... Now that's a full house I didn't count on.",
+    "translation": "the gang... Now that's a full house I didn't count on.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aggie, QT...",
+    "translation": "Aggie, QT...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[99999999999999999999999998]#M_A#B_0>",
+    "translation": "<#E[99999999999999999999999998]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's been three months since we last met.",
+    "translation": "It's been three months since we last met.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Even longer, in Rean and co.'s case.",
+    "translation": "Even longer, in Rean and co.'s case.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_0#M_A#B_0",
+    "translation": "#E_0#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh. Get a load of this star-studded cast. You're",
+    "translation": "Heh. Get a load of this star-studded cast. You're",
+    "quote_type": "\""
+  },
+  {
+    "original": "those guys from Thors people won't shut up about,",
+    "translation": "those guys from Thors people won't shut up about,",
+    "quote_type": "\""
+  },
+  {
+    "original": "yeah?",
+    "translation": "yeah?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Look who's talking. Couldn't walk two steps on my",
+    "translation": "<KR>Look who's talking. Couldn't walk two steps on my",
+    "quote_type": "\""
+  },
+  {
+    "original": "work trip in Langport without hearin' about their",
+    "translation": "work trip in Langport without hearin' about their",
+    "quote_type": "\""
+  },
+  {
+    "original": "wonderboy prodigy.",
+    "translation": "wonderboy prodigy.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Erm, as much as I'd love to exchange 'hello's and",
+    "translation": "Erm, as much as I'd love to exchange 'hello's and",
+    "quote_type": "\""
+  },
+  {
+    "original": "'pleased to meet you's...",
+    "translation": "'pleased to meet you's...",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It would appear we lack the leeway for extended",
+    "translation": "It would appear we lack the leeway for extended",
+    "quote_type": "'"
+  },
+  {
+    "original": "greetings.",
+    "translation": "greetings.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3333332]#M_0#B_0>",
+    "translation": "<#E[3333332]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yes. The foundation's team is currently holding this",
+    "translation": "Yes. The foundation's team is currently holding this",
+    "quote_type": "\""
+  },
+  {
+    "original": "route open by force.",
+    "translation": "route open by force.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_0#B_0>",
+    "translation": "<#E[3]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Consequently, there is a limited time frame in which",
+    "translation": "Consequently, there is a limited time frame in which",
+    "quote_type": "'"
+  },
+  {
+    "original": "we must launch our assault and liberate the entirety of",
+    "translation": "we must launch our assault and liberate the entirety of",
+    "quote_type": "'"
+  },
+  {
+    "original": "the Third Domain, whatever the cost.",
+    "translation": "the Third Domain, whatever the cost.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Additionally—the three authenticated accounts that",
+    "translation": "Additionally—the three authenticated accounts that",
+    "quote_type": "'"
+  },
+  {
+    "original": "completed routes A, B, and C respectively must each",
+    "translation": "completed routes A, B, and C respectively must each",
+    "quote_type": "'"
+  },
+  {
+    "original": "be registered in the peremptory incursion team.",
+    "translation": "be registered in the peremptory incursion team.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_6#B_0>",
+    "translation": "<#E_E#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Uhh... And why's that, exactly?",
+    "translation": "<K>Uhh... And why's that, exactly?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>I presume it fulfills some manner of condition that is",
+    "translation": "<KR>I presume it fulfills some manner of condition that is",
+    "quote_type": "'"
+  },
+  {
+    "original": "mandatory to the operation's success?",
+    "translation": "mandatory to the operation's success?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_2#M_0#B[3]>",
+    "translation": "<#E_2#M_0#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yes. The guardian cannot be defeated unless all three",
+    "translation": "<K>Yes. The guardian cannot be defeated unless all three",
+    "quote_type": "'"
+  },
+  {
+    "original": "accounts are present.",
+    "translation": "accounts are present.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>So although this is on short notice, I must ask that",
+    "translation": "<K>So although this is on short notice, I must ask that",
+    "quote_type": "'"
+  },
+  {
+    "original": "you decide here and now which members will",
+    "translation": "you decide here and now which members will",
+    "quote_type": "'"
+  },
+  {
+    "original": "participate.",
+    "translation": "participate.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, and by the way, apparently, those left out can still",
+    "translation": "Oh, and by the way, apparently, those left out can still",
+    "quote_type": "'"
+  },
+  {
+    "original": "accompany the registered team. The only restriction",
+    "translation": "accompany the registered team. The only restriction",
+    "quote_type": "'"
+  },
+  {
+    "original": "is that they can't take part in battle.",
+    "translation": "is that they can't take part in battle.",
+    "quote_type": "\""
+  },
+  {
+    "original": "And as far as 'Extra Members' go... It should allow",
+    "translation": "And as far as 'Extra Members' go... It should allow",
+    "quote_type": "\""
+  },
+  {
+    "original": "for two of them, just this once.",
+    "translation": "for two of them, just this once.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>M-Most of that went over my head, but... Basically,",
+    "translation": "<K>M-Most of that went over my head, but... Basically,",
+    "quote_type": "'"
+  },
+  {
+    "original": "we're assembling a strike force, right?",
+    "translation": "we're assembling a strike force, right?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>And we'll want to put together the best party possible",
+    "translation": "<KR>And we'll want to put together the best party possible",
+    "quote_type": "\""
+  },
+  {
+    "original": "to pit against the 'boss' waiting for us up ahead.",
+    "translation": "to pit against the 'boss' waiting for us up ahead.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Let us be resolute, then, and select according to our",
+    "translation": "<K>Let us be resolute, then, and select according to our",
+    "quote_type": "'"
+  },
+  {
+    "original": "capabilities in combat.",
+    "translation": "capabilities in combat.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right. Van, Father Kevin—a pleasure to fight by",
+    "translation": "Right. Van, Father Kevin—a pleasure to fight by",
+    "quote_type": "'"
+  },
+  {
+    "original": "your sides.",
+    "translation": "your sides.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[111111118]#M_0#B_0>",
+    "translation": "<#E[111111118]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Back at'cha. Honestly, our lineup here is so stacked",
+    "translation": "Back at'cha. Honestly, our lineup here is so stacked",
+    "quote_type": "\""
+  },
+  {
+    "original": "that we're a little spoiled for choice.",
+    "translation": "that we're a little spoiled for choice.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Good problem to have, if ya ask me. Now, c'mon!",
+    "translation": "Good problem to have, if ya ask me. Now, c'mon!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Time to make our picks and hop to it!",
+    "translation": "Time to make our picks and hop to it!",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "Exatamente como eu esperava.",
+    "translation": "Exatamente como eu esperava.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Srta. Towa! E Nadia, e Swin!",
+    "translation": "Srta. Towa! E Nadia, e Swin!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sem mencionar a Fie e o grupo da Thors.",
+    "translation": "Sem mencionar a Fie e o grupo da Thors.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem como certo indivíduo muito comentado.",
+    "translation": "Bem como certo indivíduo muito comentado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Agnès! E o resto da Soluções Arkride!",
+    "translation": "Agnès! E o resto da Soluções Arkride!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Swin, Nadia! Então vocês também fazem parte disso.",
+    "translation": "Swin, Nadia! Então vocês também fazem parte disso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece que a Elaine veio de carona também.",
+    "translation": "Parece que a Elaine veio de carona também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, e bom te ver de novo, Feri.",
+    "translation": "Ah, e bom te ver de novo, Feri.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Ei, Fie!",
+    "translation": "<KR>Ei, Fie!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vixe. Temos o Arkride, Mestre Bergard, Rean e",
+    "translation": "Vixe. Temos o Arkride, Mestre Bergard, Rean e",
+    "quote_type": "'"
+  },
+  {
+    "original": "a turma... Agora sim é casa cheia que eu não esperava.",
+    "translation": "a turma... Agora sim é casa cheia que eu não esperava.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Faz três meses desde a última vez que nos vimos.",
+    "translation": "Faz três meses desde a última vez que nos vimos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ainda mais, no caso do Rean e companhia.",
+    "translation": "Ainda mais, no caso do Rean e companhia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh. Olha só esse elenco cheio de estrelas. Vocês são",
+    "translation": "Heh. Olha só esse elenco cheio de estrelas. Vocês são",
+    "quote_type": "'"
+  },
+  {
+    "original": "aqueles caras da Thors que o povo não para de falar,",
+    "translation": "aqueles caras da Thors que o povo não para de falar,",
+    "quote_type": "'"
+  },
+  {
+    "original": "né?",
+    "translation": "né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Olha quem fala. Não conseguia andar dois passos na minha",
+    "translation": "<KR>Olha quem fala. Não conseguia andar dois passos na minha",
+    "quote_type": "'"
+  },
+  {
+    "original": "viagem de trabalho em Langport sem ouvir sobre o",
+    "translation": "viagem de trabalho em Langport sem ouvir sobre o",
+    "quote_type": "'"
+  },
+  {
+    "original": "garoto prodígio maravilha deles.",
+    "translation": "garoto prodígio maravilha deles.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Erm, por mais que eu adorasse trocar \"olás\" e",
+    "translation": "Erm, por mais que eu adorasse trocar \"olás\" e",
+    "quote_type": "'"
+  },
+  {
+    "original": "\"prazer em conhecê-los\"...",
+    "translation": "\"prazer em conhecê-los\"...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece que nos falta tempo livre para cumprimentos",
+    "translation": "Parece que nos falta tempo livre para cumprimentos",
+    "quote_type": "'"
+  },
+  {
+    "original": "prolongados.",
+    "translation": "prolongados.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim. A equipe da fundação está atualmente mantendo esta",
+    "translation": "Sim. A equipe da fundação está atualmente mantendo esta",
+    "quote_type": "'"
+  },
+  {
+    "original": "rota aberta à força.",
+    "translation": "rota aberta à força.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Consequentemente, há um tempo limitado no qual",
+    "translation": "Consequentemente, há um tempo limitado no qual",
+    "quote_type": "'"
+  },
+  {
+    "original": "devemos lançar nosso ataque e liberar a totalidade do",
+    "translation": "devemos lançar nosso ataque e liberar a totalidade do",
+    "quote_type": "'"
+  },
+  {
+    "original": "Terceiro Domínio, a qualquer custo.",
+    "translation": "Terceiro Domínio, a qualquer custo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Além disso — as três contas autenticadas que",
+    "translation": "Além disso — as três contas autenticadas que",
+    "quote_type": "'"
+  },
+  {
+    "original": "completaram as rotas A, B e C, respectivamente, devem",
+    "translation": "completaram as rotas A, B e C, respectivamente, devem",
+    "quote_type": "'"
+  },
+  {
+    "original": "ser registradas na equipe de incursão peremptória.",
+    "translation": "ser registradas na equipe de incursão peremptória.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hã... E por que isso, exatamente?",
+    "translation": "<K>Hã... E por que isso, exatamente?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Presumo que isso cumpra algum tipo de condição que seja",
+    "translation": "<KR>Presumo que isso cumpra algum tipo de condição que seja",
+    "quote_type": "'"
+  },
+  {
+    "original": "obrigatória para o sucesso da operação?",
+    "translation": "obrigatória para o sucesso da operação?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sim. O guardião não pode ser derrotado a menos que todas",
+    "translation": "<K>Sim. O guardião não pode ser derrotado a menos que todas",
+    "quote_type": "'"
+  },
+  {
+    "original": "as três contas estejam presentes.",
+    "translation": "as três contas estejam presentes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Então, embora seja em cima da hora, devo pedir que",
+    "translation": "<K>Então, embora seja em cima da hora, devo pedir que",
+    "quote_type": "'"
+  },
+  {
+    "original": "vocês decidam aqui e agora quais membros irão",
+    "translation": "vocês decidam aqui e agora quais membros irão",
+    "quote_type": "'"
+  },
+  {
+    "original": "participar.",
+    "translation": "participar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, e a propósito, aparentemente, quem ficar de fora ainda",
+    "translation": "Ah, e a propósito, aparentemente, quem ficar de fora ainda",
+    "quote_type": "'"
+  },
+  {
+    "original": "pode acompanhar a equipe registrada. A única restrição",
+    "translation": "pode acompanhar a equipe registrada. A única restrição",
+    "quote_type": "'"
+  },
+  {
+    "original": "é que não podem participar da batalha.",
+    "translation": "é que não podem participar da batalha.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E quanto aos \"Membros Extras\"... Deve permitir",
+    "translation": "E quanto aos \"Membros Extras\"... Deve permitir",
+    "quote_type": "'"
+  },
+  {
+    "original": "dois deles, só desta vez.",
+    "translation": "dois deles, só desta vez.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>A-A maioria disso passou batido por mim, mas... Basicamente,",
+    "translation": "<K>A-A maioria disso passou batido por mim, mas... Basicamente,",
+    "quote_type": "'"
+  },
+  {
+    "original": "estamos montando uma força de ataque, certo?",
+    "translation": "estamos montando uma força de ataque, certo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>E vamos querer montar o melhor grupo possível",
+    "translation": "<KR>E vamos querer montar o melhor grupo possível",
+    "quote_type": "'"
+  },
+  {
+    "original": "para enfrentar o \"chefe\" esperando por nós logo à frente.",
+    "translation": "para enfrentar o \"chefe\" esperando por nós logo à frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sejamos resolutos, então, e selecionemos de acordo com nossas",
+    "translation": "<K>Sejamos resolutos, então, e selecionemos de acordo com nossas",
+    "quote_type": "'"
+  },
+  {
+    "original": "capacidades em combate.",
+    "translation": "capacidades em combate.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Certo. Van, Padre Kevin — um prazer lutar ao",
+    "translation": "Certo. Van, Padre Kevin — um prazer lutar ao",
+    "quote_type": "'"
+  },
+  {
+    "original": "lado de vocês.",
+    "translation": "lado de vocês.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Digo o mesmo. Honestamente, nosso time tá tão forte",
+    "translation": "Digo o mesmo. Honestamente, nosso time tá tão forte",
+    "quote_type": "'"
+  },
+  {
+    "original": "que estamos até mal-acostumados com as opções.",
+    "translation": "que estamos até mal-acostumados com as opções.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Um bom problema pra se ter, se me perguntarem. Agora, vambora!",
+    "translation": "Um bom problema pra se ter, se me perguntarem. Agora, vambora!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hora de fazer nossas escolhas e mandar ver!",
+    "translation": "Hora de fazer nossas escolhas e mandar ver!",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EventSkipSound",
+    "translation": "sound.EventSkipSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.PartyRest",
+    "translation": "system.PartyRest",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M[0]#B_0>",
+    "translation": "<#E_0#M[0]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>(This joint mission's really turned up the heat,",
+    "translation": "<k>(This joint mission's really turned up the heat,",
+    "quote_type": "\""
+  },
+  {
+    "original": "bringing all these heavyweights together...)",
+    "translation": "bringing all these heavyweights together...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>(Couldn't ask for a better chance to showcase the",
+    "translation": "<k>(Couldn't ask for a better chance to showcase the",
+    "quote_type": "\""
+  },
+  {
+    "original": "secret moves I picked up on tour!)",
+    "translation": "secret moves I picked up on tour!)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Aaron can now use the S-Craft",
+    "translation": "<C1>Aaron can now use the S-Craft",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>Romance of the Four Beastdoms</C>.",
+    "translation": "<C2>Romance of the Four Beastdoms</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>(Essa missão conjunta realmente esquentou as coisas,",
+    "translation": "<k>(Essa missão conjunta realmente esquentou as coisas,",
+    "quote_type": "'"
+  },
+  {
+    "original": "juntando todos esses pesos-pesados...)",
+    "translation": "juntando todos esses pesos-pesados...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>(Não poderia pedir por uma chance melhor pra mostrar os",
+    "translation": "<k>(Não poderia pedir por uma chance melhor pra mostrar os",
+    "quote_type": "'"
+  },
+  {
+    "original": "golpes secretos que aprendi na turnê!)",
+    "translation": "golpes secretos que aprendi na turnê!)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Aaron agora pode usar o S-Craft",
+    "translation": "<C1>Aaron agora pode usar o S-Craft",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>Romance dos Quatro Reinos das Bestas</C>.",
+    "translation": "<C2>Romance dos Quatro Reinos das Bestas</C>.",
+    "quote_type": "'"
+  }
+]

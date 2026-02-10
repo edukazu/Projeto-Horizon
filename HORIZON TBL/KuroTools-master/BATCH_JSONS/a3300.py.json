@@ -1,0 +1,1397 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie_START",
+    "translation": "a3300.TK_fie_START",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie0",
+    "translation": "a3300.TK_fie0",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie1",
+    "translation": "a3300.TK_fie1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie1_B",
+    "translation": "a3300.TK_fie1_B",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie1_C",
+    "translation": "a3300.TK_fie1_C",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie2",
+    "translation": "a3300.TK_fie2",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie3",
+    "translation": "a3300.TK_fie3",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie4",
+    "translation": "a3300.TK_fie4",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie5",
+    "translation": "a3300.TK_fie5",
+    "quote_type": "'"
+  },
+  {
+    "original": "a3300.TK_fie_END",
+    "translation": "a3300.TK_fie_END",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Eiden 9 《Combat Tutorial》</C>",
+    "translation": "<K><C1>Eiden 9 《Combat Tutorial》</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Here you can check the <C3>basics of combat in</C> this",
+    "translation": "・Here you can check the <C3>basics of combat in</C> this",
+    "quote_type": "'"
+  },
+  {
+    "original": "work. ",
+    "translation": "work. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000The current implementation is <C2>October 2020 Ver.</C>",
+    "translation": "\\u3000The current implementation is <C2>October 2020 Ver.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>How to do \"Dash\"】</C>",
+    "translation": "<K><C1>How to do \"Dash\"】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・While moving, <C2>press (R1) once to</C> dash. ",
+    "translation": "・While moving, <C2>press (R1) once to</C> dash. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000Pressing (R1) once more during a dash will return",
+    "translation": "\\u3000Pressing (R1) once more during a dash will return",
+    "quote_type": "'"
+  },
+  {
+    "original": "you to running.",
+    "translation": "you to running.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll explain it like this: ",
+    "translation": "I'll explain it like this: ",
+    "quote_type": "\""
+  },
+  {
+    "original": "If you see me, please talk to me.",
+    "translation": "If you see me, please talk to me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[《Sound》Tentatively implemented]</C>",
+    "translation": "<K><C1>[《Sound》Tentatively implemented]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yes <C2>BGM and SE</C> have been <C2>tentatively",
+    "translation": "Yes <C2>BGM and SE</C> have been <C2>tentatively",
+    "quote_type": "'"
+  },
+  {
+    "original": "implemented</C>. ",
+    "translation": "implemented</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000 <C3>Please try playing while listening to the sound.</C>",
+    "translation": "\\u3000 <C3>Please try playing while listening to the sound.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Eiden 9 《Tutorial de Combate》</C>",
+    "translation": "<K><C1>Eiden 9 《Tutorial de Combate》</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Aqui você confere o <C3>básico do combate neste</C>",
+    "translation": "・Aqui você confere o <C3>básico do combate neste</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "jogo. ",
+    "translation": "jogo. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000A implementação atual é a <C2>Ver. de Outubro de 2020.</C>",
+    "translation": "\\\\u3000A implementação atual é a <C2>Ver. de Outubro de 2020.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Como dar um \"Dash\"】</C>",
+    "translation": "<K><C1>Como dar um \"Dash\"】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Ao mover, <C2>aperte (R1) uma vez pra</C> dar um dash. ",
+    "translation": "・Ao mover, <C2>aperte (R1) uma vez pra</C> dar um dash. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000Apertar (R1) de novo durante o dash fará você",
+    "translation": "\\\\u3000Apertar (R1) de novo durante o dash fará você",
+    "quote_type": "'"
+  },
+  {
+    "original": "voltar a correr.",
+    "translation": "voltar a correr.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou explicar assim: ",
+    "translation": "Vou explicar assim: ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se me ver, por favor fale comigo.",
+    "translation": "Se me ver, por favor fale comigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[《Som》Implementado provisoriamente]</C>",
+    "translation": "<K><C1>[《Som》Implementado provisoriamente]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim, <C2>BGM e Efeitos</C> foram <C2>implementados",
+    "translation": "Sim, <C2>BGM e Efeitos</C> foram <C2>implementados",
+    "quote_type": "'"
+  },
+  {
+    "original": "provisoriamente</C>. ",
+    "translation": "provisoriamente</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000 <C3>Por favor, tente jogar ouvindo o som.</C>",
+    "translation": "\\\\u3000 <C3>Por favor, tente jogar ouvindo o som.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About \"Field Battles\"</C>",
+    "translation": "<K><C1>About \"Field Battles\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・If you approach an enemy and <C2>press (○),</C> you can",
+    "translation": "・If you approach an enemy and <C2>press (○),</C> you can",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>make a normal attack</C>. ",
+    "translation": "<C2>make a normal attack</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000Please note that the enemy will also attack you.",
+    "translation": "\\u3000Please note that the enemy will also attack you.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About the \"Action Gauge\"</C>",
+    "translation": "<K><C1>About the \"Action Gauge\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・The status of the player and the enemy are displayed",
+    "translation": "・The status of the player and the enemy are displayed",
+    "quote_type": "'"
+  },
+  {
+    "original": "at the bottom of the screen. ",
+    "translation": "at the bottom of the screen. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000The <C3>white line on the player's side</C> is the <C2>action",
+    "translation": "\\u3000The <C3>white line on the player's side</C> is the <C2>action",
+    "quote_type": "\""
+  },
+  {
+    "original": "gauge</C>.",
+    "translation": "gauge</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>The Action Gauge decreases as you attack the enemy.",
+    "translation": "<K>The Action Gauge decreases as you attack the enemy.",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000 <C2>When the gauge runs out, you can only make weak",
+    "translation": "\\u3000 <C2>When the gauge runs out, you can only make weak",
+    "quote_type": "'"
+  },
+  {
+    "original": "attacks</C>. ",
+    "translation": "attacks</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000The action gauge <C3>recovers while you are not",
+    "translation": "\\u3000The action gauge <C3>recovers while you are not",
+    "quote_type": "'"
+  },
+  {
+    "original": "attacking</C>.",
+    "translation": "attacking</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About \"Evasion\"]</C>",
+    "translation": "<K><C1>About \"Evasion\"]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Enemy attacks can be <C2>evaded by pressing (X)</C>. ",
+    "translation": "・Enemy attacks can be <C2>evaded by pressing (X)</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000If the <C3>evasion is successful action gauge</C> will be <C3>fully",
+    "translation": "\\u3000If the <C3>evasion is successful action gauge</C> will be <C3>fully",
+    "quote_type": "'"
+  },
+  {
+    "original": "refreshed</C>.",
+    "translation": "refreshed</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Let's try to defeat Bilgasso]</C>",
+    "translation": "<K><C1>[Let's try to defeat Bilgasso]</C>",
+    "quote_type": "\""
+  },
+  {
+    "original": "・Defeat one enemy ahead of you in a field battle. ",
+    "translation": "・Defeat one enemy ahead of you in a field battle. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000 <C3>(○) Attack several times, and when the enemy",
+    "translation": "\\u3000 <C3>(○) Attack several times, and when the enemy",
+    "quote_type": "'"
+  },
+  {
+    "original": "glows, (×) Evade! is the point</C>.",
+    "translation": "glows, (×) Evade! is the point</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre \"Batalhas de Campo\"</C>",
+    "translation": "<K><C1>Sobre \"Batalhas de Campo\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Se chegar perto de um inimigo e <C2>apertar (○),</C> você pode",
+    "translation": "・Se chegar perto de um inimigo e <C2>apertar (○),</C> você pode",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>fazer um ataque normal</C>. ",
+    "translation": "<C2>fazer um ataque normal</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000Fique esperto que o inimigo também vai te atacar.",
+    "translation": "\\\\u3000Fique esperto que o inimigo também vai te atacar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre a \"Barra de Ação\"</C>",
+    "translation": "<K><C1>Sobre a \"Barra de Ação\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・O status do jogador e do inimigo são mostrados",
+    "translation": "・O status do jogador e do inimigo são mostrados",
+    "quote_type": "'"
+  },
+  {
+    "original": "na parte inferior da tela. ",
+    "translation": "na parte inferior da tela. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000A <C3>linha branca no lado do jogador</C> é a <C2>barra de",
+    "translation": "\\\\u3000A <C3>linha branca no lado do jogador</C> é a <C2>barra de",
+    "quote_type": "'"
+  },
+  {
+    "original": "ação</C>.",
+    "translation": "ação</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>A Barra de Ação diminui ao atacar o inimigo.",
+    "translation": "<K>A Barra de Ação diminui ao atacar o inimigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000 <C2>Quando a barra esvazia, você só faz ataques",
+    "translation": "\\\\u3000 <C2>Quando a barra esvazia, você só faz ataques",
+    "quote_type": "'"
+  },
+  {
+    "original": "fracos</C>. ",
+    "translation": "fracos</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000A barra de ação <C3>recupera enquanto você não estiver",
+    "translation": "\\\\u3000A barra de ação <C3>recupera enquanto você não estiver",
+    "quote_type": "'"
+  },
+  {
+    "original": "atacando</C>.",
+    "translation": "atacando</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre \"Esquiva\"]</C>",
+    "translation": "<K><C1>Sobre \"Esquiva\"]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Ataques inimigos podem ser <C2>esquivados apertando (X)</C>. ",
+    "translation": "・Ataques inimigos podem ser <C2>esquivados apertando (X)</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000Se a <C3>esquiva der certo a barra de ação</C> será <C3>toda",
+    "translation": "\\\\u3000Se a <C3>esquiva der certo a barra de ação</C> será <C3>toda",
+    "quote_type": "'"
+  },
+  {
+    "original": "recuperada</C>.",
+    "translation": "recuperada</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Vamos tentar derrotar Bilgasso]</C>",
+    "translation": "<K><C1>[Vamos tentar derrotar Bilgasso]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Derrote um inimigo à frente em batalha de campo. ",
+    "translation": "・Derrote um inimigo à frente em batalha de campo. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000 <C3>(○) Ataque várias vezes, e quando o inimigo",
+    "translation": "\\\\u3000 <C3>(○) Ataque várias vezes, e quando o inimigo",
+    "quote_type": "'"
+  },
+  {
+    "original": "brilhar, (×) Esquive! Esse é o esquema</C>.",
+    "translation": "brilhar, (×) Esquive! Esse é o esquema</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About 《Active Encount】</C>",
+    "translation": "<K><C1>About 《Active Encount】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C2>When</C> you approach an enemy <C2>(□),</C> you can switch",
+    "translation": "・ <C2>When</C> you approach an enemy <C2>(□),</C> you can switch",
+    "quote_type": "'"
+  },
+  {
+    "original": "to <C2>turn battles</C>. ",
+    "translation": "to <C2>turn battles</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000In turn battles, you can use craft and arts to fight.",
+    "translation": "\\u3000In turn battles, you can use craft and arts to fight.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>How to use 《Craft/Arts》】</C>",
+    "translation": "<K><C1>How to use 《Craft/Arts》】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・During a turn battle <C3>command list</C> will be displayed",
+    "translation": "・During a turn battle <C3>command list</C> will be displayed",
+    "quote_type": "'"
+  },
+  {
+    "original": "in the <C3>lower left corner</C>. ",
+    "translation": "in the <C3>lower left corner</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000You can switch to \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>.",
+    "translation": "\\u3000You can switch to \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Movement is possible during command selection】</C>",
+    "translation": "<K><C1>Movement is possible during command selection】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・While selecting a command, you can <C3>move and</C><C3>select",
+    "translation": "・While selecting a command, you can <C3>move and</C><C3>select",
+    "quote_type": "'"
+  },
+  {
+    "original": "a target</C> at the same time. ",
+    "translation": "a target</C> at the same time. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000 <C2>(L stick) Move</C> / <C2>(R stick) Range selection</C>",
+    "translation": "\\u3000 <C2>(L stick) Move</C> / <C2>(R stick) Range selection</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Defeat multiple bilgassos in a turn battle]</C>",
+    "translation": "<K><C1>[Defeat multiple bilgassos in a turn battle]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "- Use craft and arts to defeat multiple enemies ahead",
+    "translation": "- Use craft and arts to defeat multiple enemies ahead",
+    "quote_type": "'"
+  },
+  {
+    "original": "of you. ",
+    "translation": "of you. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000 <C3>After pressing (□) (R1), you can move and put",
+    "translation": "\\u3000 <C3>After pressing (□) (R1), you can move and put",
+    "quote_type": "'"
+  },
+  {
+    "original": "multiple enemies in range</C>.",
+    "translation": "multiple enemies in range</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre 《Active Encount】</C>",
+    "translation": "<K><C1>Sobre 《Active Encount】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C2>Quando</C> se aproximar de um inimigo <C2>(□),</C> pode mudar",
+    "translation": "・ <C2>Quando</C> se aproximar de um inimigo <C2>(□),</C> pode mudar",
+    "quote_type": "'"
+  },
+  {
+    "original": "para <C2>batalhas por turno</C>. ",
+    "translation": "para <C2>batalhas por turno</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000Nas batalhas por turno, você usa crafts e arts pra lutar.",
+    "translation": "\\\\u3000Nas batalhas por turno, você usa crafts e arts pra lutar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Como usar 《Craft/Arts》】</C>",
+    "translation": "<K><C1>Como usar 《Craft/Arts》】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Numa batalha por turno a <C3>lista de comandos</C> aparece",
+    "translation": "・Numa batalha por turno a <C3>lista de comandos</C> aparece",
+    "quote_type": "'"
+  },
+  {
+    "original": "no <C3>canto inferior esquerdo</C>. ",
+    "translation": "no <C3>canto inferior esquerdo</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000Você pode alternar para \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>.",
+    "translation": "\\\\u3000Você pode alternar para \" <C2>(R1) Craft</C> \" / \" <C2>(L1) Arts\"</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Movimento é possível durante seleção de comando】</C>",
+    "translation": "<K><C1>Movimento é possível durante seleção de comando】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Ao escolher um comando, você pode <C3>mover e</C><C3>selecionar",
+    "translation": "・Ao escolher um comando, você pode <C3>mover e</C><C3>selecionar",
+    "quote_type": "'"
+  },
+  {
+    "original": "um alvo</C> ao mesmo tempo. ",
+    "translation": "um alvo</C> ao mesmo tempo. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000 <C2>(Analógico L) Mover</C> / <C2>(Analógico R) Seleção de alcance</C>",
+    "translation": "\\\\u3000 <C2>(Analógico L) Mover</C> / <C2>(Analógico R) Seleção de alcance</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Derrote vários bilgassos numa batalha por turno]</C>",
+    "translation": "<K><C1>[Derrote vários bilgassos numa batalha por turno]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "- Use craft e arts para derrotar vários inimigos à",
+    "translation": "- Use craft e arts para derrotar vários inimigos à",
+    "quote_type": "'"
+  },
+  {
+    "original": "sua frente. ",
+    "translation": "sua frente. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000 <C3>Depois de apertar (□) (R1), dá pra mover e por",
+    "translation": "\\\\u3000 <C3>Depois de apertar (□) (R1), dá pra mover e por",
+    "quote_type": "'"
+  },
+  {
+    "original": "vários inimigos no alcance</C>.",
+    "translation": "vários inimigos no alcance</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[《Dominant Encounter》 from 《Collapse》</C>",
+    "translation": "<K><C1>[《Dominant Encounter》 from 《Collapse》</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C3>If you enter a turn battle</C> when <C2>\"STUN (tentative",
+    "translation": "・ <C3>If you enter a turn battle</C> when <C2>\"STUN (tentative",
+    "quote_type": "'"
+  },
+  {
+    "original": "name)\"</C> occurs ",
+    "translation": "name)\"</C> occurs ",
+    "quote_type": "'"
+  },
+  {
+    "original": "by a field attack <C3>, we will</C> start with a <C3>dominant</C>",
+    "translation": "by a field attack <C3>, we will</C> start with a <C3>dominant</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "position.",
+    "translation": "position.",
+    "quote_type": "'"
+  },
+  {
+    "original": "The bonus effect for superiority is currently",
+    "translation": "The bonus effect for superiority is currently",
+    "quote_type": "'"
+  },
+  {
+    "original": "provisional (2020/09/10) ",
+    "translation": "provisional (2020/09/10) ",
+    "quote_type": "'"
+  },
+  {
+    "original": "You can fight a turn battle with the bonus effect",
+    "translation": "You can fight a turn battle with the bonus effect",
+    "quote_type": "'"
+  },
+  {
+    "original": "obtained.",
+    "translation": "obtained.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Let's try to get a superiority encounter.</C>",
+    "translation": "<K><C1>Let's try to get a superiority encounter.</C>",
+    "quote_type": "\""
+  },
+  {
+    "original": "・The \"STUN\" is more likely to occur if you <C2>attack to",
+    "translation": "・The \"STUN\" is more likely to occur if you <C2>attack to",
+    "quote_type": "'"
+  },
+  {
+    "original": "the</C> enemy's <C2>back</C>. ",
+    "translation": "the</C> enemy's <C2>back</C>. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "\\u3000The \" <C3>STUN\" effect lasts for 2 or 3 seconds, so press",
+    "translation": "\\u3000The \" <C3>STUN\" effect lasts for 2 or 3 seconds, so press",
+    "quote_type": "'"
+  },
+  {
+    "original": "(□) quickly</C>.",
+    "translation": "(□) quickly</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[《Encontro Dominante》 a partir de 《Colapso》</C>",
+    "translation": "<K><C1>[《Encontro Dominante》 a partir de 《Colapso》</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C3>Se entrar em batalha por turno</C> quando <C2>\"STUN (nome",
+    "translation": "・ <C3>Se entrar em batalha por turno</C> quando <C2>\"STUN (nome",
+    "quote_type": "'"
+  },
+  {
+    "original": "provisório)\"</C> ocorrer ",
+    "translation": "provisório)\"</C> ocorrer ",
+    "quote_type": "'"
+  },
+  {
+    "original": "por um ataque de campo <C3>, nós vamos</C> começar numa <C3>posição</C>",
+    "translation": "por um ataque de campo <C3>, nós vamos</C> começar numa <C3>posição</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "dominante.",
+    "translation": "dominante.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O efeito bônus de superioridade é atualmente",
+    "translation": "O efeito bônus de superioridade é atualmente",
+    "quote_type": "'"
+  },
+  {
+    "original": "provisório (10/09/2020) ",
+    "translation": "provisório (10/09/2020) ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você pode lutar por turnos com o efeito bônus",
+    "translation": "Você pode lutar por turnos com o efeito bônus",
+    "quote_type": "'"
+  },
+  {
+    "original": "obtido.",
+    "translation": "obtido.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Vamos tentar obter um encontro de superioridade.</C>",
+    "translation": "<K><C1>Vamos tentar obter um encontro de superioridade.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・O \"STUN\" tem mais chance de rolar se você <C2>atacar as</C>",
+    "translation": "・O \"STUN\" tem mais chance de rolar se você <C2>atacar as</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>costas</C> do inimigo. ",
+    "translation": "<C2>costas</C> do inimigo. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000O efeito \" <C3>STUN\" dura uns 2 ou 3 segundos, então aperte",
+    "translation": "\\\\u3000O efeito \" <C3>STUN\" dura uns 2 ou 3 segundos, então aperte",
+    "quote_type": "'"
+  },
+  {
+    "original": "(□) rapidinho</C>.",
+    "translation": "(□) rapidinho</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About \"HP Heal (M)\"]</C>",
+    "translation": "<K><C1>About \"HP Heal (M)\"]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>*Currently under adjustment (2020/09/09)</C>",
+    "translation": "<C2>*Currently under adjustment (2020/09/09)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "- For now, it automatically recovers during",
+    "translation": "- For now, it automatically recovers during",
+    "quote_type": "'"
+  },
+  {
+    "original": "non-combat and during the delivery of the sword.",
+    "translation": "non-combat and during the delivery of the sword.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>-The ",
+    "translation": "<K>-The ",
+    "quote_type": "'"
+  },
+  {
+    "original": "specification of the recovery function by cooking",
+    "translation": "specification of the recovery function by cooking",
+    "quote_type": "'"
+  },
+  {
+    "original": "items is currently under review (2020/10/05).",
+    "translation": "items is currently under review (2020/10/05).",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre \"HP Heal (M)\"]</C>",
+    "translation": "<K><C1>Sobre \"HP Heal (M)\"]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>*Atualmente em ajuste (09/09/2020)</C>",
+    "translation": "<C2>*Atualmente em ajuste (09/09/2020)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "- Por enquanto, recupera automaticamente fora de",
+    "translation": "- Por enquanto, recupera automaticamente fora de",
+    "quote_type": "'"
+  },
+  {
+    "original": "combate e ao embainhar a espada.",
+    "translation": "combate e ao embainhar a espada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>-A ",
+    "translation": "<K>-A ",
+    "quote_type": "'"
+  },
+  {
+    "original": "especificação da função de recuperação por itens de",
+    "translation": "especificação da função de recuperação por itens de",
+    "quote_type": "'"
+  },
+  {
+    "original": "culinária está em revisão (05/10/2020).",
+    "translation": "culinária está em revisão (05/10/2020).",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Supplementary information on \"turn battles\"</C>",
+    "translation": "<K><C1>Supplementary information on \"turn battles\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Which <C2>position to attack from</C> during a turn battle",
+    "translation": "・Which <C2>position to attack from</C> during a turn battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "in this work is <C2>important</C>.",
+    "translation": "in this work is <C2>important</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About \"Flanks and Backs\"</C>",
+    "translation": "<K><C1>About \"Flanks and Backs\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Some <C2>enemies may be more effective when attacked",
+    "translation": "・Some <C2>enemies may be more effective when attacked",
+    "quote_type": "'"
+  },
+  {
+    "original": "from the sides or backs</C>. ",
+    "translation": "from the sides or backs</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000 <C3>Some crafts</C> have a <C3>special effect when they are",
+    "translation": "\\u3000 <C3>Some crafts</C> have a <C3>special effect when they are",
+    "quote_type": "'"
+  },
+  {
+    "original": "flanked or rear-facing</C>.",
+    "translation": "flanked or rear-facing</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>The weak points and special effects will cause",
+    "translation": "<K>The weak points and special effects will cause",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>\"crumble\" to occur more easily</C>. ",
+    "translation": "<C2>\"crumble\" to occur more easily</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000The enemy who is hit by a \"crumble\" will be stunned",
+    "translation": "\\u3000The enemy who is hit by a \"crumble\" will be stunned",
+    "quote_type": "'"
+  },
+  {
+    "original": "and take more damage.",
+    "translation": "and take more damage.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Aim at the back and sides】</C>",
+    "translation": "<K><C1>Aim at the back and sides】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・During the turn battle, <C2>aim at the \"sides and back\"",
+    "translation": "・During the turn battle, <C2>aim at the \"sides and back\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "and stun the enemy.</C>",
+    "translation": "and stun the enemy.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aim for heavy damage by hitting the stunned enemy",
+    "translation": "Aim for heavy damage by hitting the stunned enemy",
+    "quote_type": "'"
+  },
+  {
+    "original": "with your craft!",
+    "translation": "with your craft!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Informação complementar sobre \"batalhas por turno\"</C>",
+    "translation": "<K><C1>Informação complementar sobre \"batalhas por turno\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・De qual <C2>posição atacar</C> durante uma batalha por turno",
+    "translation": "・De qual <C2>posição atacar</C> durante uma batalha por turno",
+    "quote_type": "'"
+  },
+  {
+    "original": "neste jogo é algo <C2>importante</C>.",
+    "translation": "neste jogo é algo <C2>importante</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre \"Lados e Costas\"</C>",
+    "translation": "<K><C1>Sobre \"Lados e Costas\"</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Alguns <C2>inimigos sofrem mais quando atacados",
+    "translation": "・Alguns <C2>inimigos sofrem mais quando atacados",
+    "quote_type": "'"
+  },
+  {
+    "original": "pelos lados ou pelas costas</C>. ",
+    "translation": "pelos lados ou pelas costas</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000 <C3>Algumas crafts</C> têm <C3>efeito especial quando pegam de",
+    "translation": "\\\\u3000 <C3>Algumas crafts</C> têm <C3>efeito especial quando pegam de",
+    "quote_type": "'"
+  },
+  {
+    "original": "lado ou por trás</C>.",
+    "translation": "lado ou por trás</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Os pontos fracos e efeitos especiais farão o",
+    "translation": "<K>Os pontos fracos e efeitos especiais farão o",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>\"crumble\" ocorrer mais fácil</C>. ",
+    "translation": "<C2>\"crumble\" ocorrer mais fácil</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000O inimigo atingido por um \"crumble\" ficará atordoado",
+    "translation": "\\\\u3000O inimigo atingido por um \"crumble\" ficará atordoado",
+    "quote_type": "'"
+  },
+  {
+    "original": "e levará mais dano.",
+    "translation": "e levará mais dano.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Mire nas costas e lados】</C>",
+    "translation": "<K><C1>Mire nas costas e lados】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Durante a batalha por turno, <C2>mire nos \"lados e costas\"",
+    "translation": "・Durante a batalha por turno, <C2>mire nos \"lados e costas\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "e atordoe o inimigo.</C>",
+    "translation": "e atordoe o inimigo.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Busque dano pesado batendo no inimigo atordoado",
+    "translation": "Busque dano pesado batendo no inimigo atordoado",
+    "quote_type": "'"
+  },
+  {
+    "original": "com sua craft!",
+    "translation": "com sua craft!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>",
+    "translation": "<K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "When <C1>the</C><C3>shard's areas</C> overlap shard's power is",
+    "translation": "When <C1>the</C><C3>shard's areas</C> overlap shard's power is",
+    "quote_type": "\""
+  },
+  {
+    "original": "amplified.",
+    "translation": "amplified.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>When you are in \"SCLM\" state, you will get a",
+    "translation": "<K>When you are in \"SCLM\" state, you will get a",
+    "quote_type": "'"
+  },
+  {
+    "original": "follow-up attack during a normal attack, and your",
+    "translation": "follow-up attack during a normal attack, and your",
+    "quote_type": "'"
+  },
+  {
+    "original": "crafting and arts will be more powerful. ",
+    "translation": "crafting and arts will be more powerful. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000The <C2>damage will be increased by 1.5 times</C>.",
+    "translation": "\\u3000The <C2>damage will be increased by 1.5 times</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Try to <C1>fight with awareness of attack positions】</C>",
+    "translation": "<K>Try to <C1>fight with awareness of attack positions】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・During turn battles, <C3>try to</C><C2>aim at the \"sides and back\"",
+    "translation": "・During turn battles, <C3>try to</C><C2>aim at the \"sides and back\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "where collapses are likely to occur, or</C>",
+    "translation": "where collapses are likely to occur, or</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C3>scramble near your fellow players</C>.",
+    "translation": "<C3>scramble near your fellow players</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quando <C1>as</C><C3>áreas do shard</C> se sobrepõem o poder do shard é",
+    "translation": "Quando <C1>as</C><C3>áreas do shard</C> se sobrepõem o poder do shard é",
+    "quote_type": "'"
+  },
+  {
+    "original": "amplificado.",
+    "translation": "amplificado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Quando estiver no estado \"SCLM\", você fará um",
+    "translation": "<K>Quando estiver no estado \"SCLM\", você fará um",
+    "quote_type": "'"
+  },
+  {
+    "original": "ataque extra durante o ataque normal, e suas",
+    "translation": "ataque extra durante o ataque normal, e suas",
+    "quote_type": "'"
+  },
+  {
+    "original": "crafts e arts serão mais poderosas. ",
+    "translation": "crafts e arts serão mais poderosas. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000O <C2>dano será aumentado em 1,5 vezes</C>.",
+    "translation": "\\\\u3000O <C2>dano será aumentado em 1,5 vezes</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Tente <C1>lutar ciente das posições de ataque】</C>",
+    "translation": "<K>Tente <C1>lutar ciente das posições de ataque】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・Nas batalhas por turno, <C3>tente</C><C2>mirar nos \"lados e costas\"",
+    "translation": "・Nas batalhas por turno, <C3>tente</C><C2>mirar nos \"lados e costas\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "onde colapsos tendem a ocorrer, ou</C>",
+    "translation": "onde colapsos tendem a ocorrer, ou</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C3>se junte perto dos seus aliados</C>.",
+    "translation": "<C3>se junte perto dos seus aliados</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About \"Deadly Strike(s)\" of the enemy】</C>",
+    "translation": "<K><C1>About \"Deadly Strike(s)\" of the enemy】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C2>Enemies</C> sometimes make <C2>powerful attacks</C> during",
+    "translation": "・ <C2>Enemies</C> sometimes make <C2>powerful attacks</C> during",
+    "quote_type": "'"
+  },
+  {
+    "original": "field battles. ",
+    "translation": "field battles. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000 <C3>When a strong attack is made enemy will be forced",
+    "translation": "\\u3000 <C3>When a strong attack is made enemy will be forced",
+    "quote_type": "'"
+  },
+  {
+    "original": "to take the first turn in the battle</C>.",
+    "translation": "to take the first turn in the battle</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C2>Deadly Strike(s)\" is a</C> powerful attack that cannot <C2>be",
+    "translation": "<K><C2>Deadly Strike(s)\" is a</C> powerful attack that cannot <C2>be",
+    "quote_type": "'"
+  },
+  {
+    "original": "avoided</C>. ",
+    "translation": "avoided</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000You <C3>can avoid the attack by first making it a turn",
+    "translation": "\\u3000You <C3>can avoid the attack by first making it a turn",
+    "quote_type": "'"
+  },
+  {
+    "original": "battle by pressing (□), or by moving away from the",
+    "translation": "battle by pressing (□), or by moving away from the",
+    "quote_type": "'"
+  },
+  {
+    "original": "attack range</C>. ",
+    "translation": "attack range</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\u3000Deadly Strike(s) are more likely to be used by large",
+    "translation": "\\u3000Deadly Strike(s) are more likely to be used by large",
+    "quote_type": "'"
+  },
+  {
+    "original": "enemies or when your HP is low.",
+    "translation": "enemies or when your HP is low.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Let's actually take a Hardly Strike(s)]</C>",
+    "translation": "<K><C1>[Let's actually take a Hardly Strike(s)]</C>",
+    "quote_type": "\""
+  },
+  {
+    "original": "- <C3>Try to fight a field battle against a</C> large enemy",
+    "translation": "- <C3>Try to fight a field battle against a</C> large enemy",
+    "quote_type": "'"
+  },
+  {
+    "original": "down the road ",
+    "translation": "down the road ",
+    "quote_type": "'"
+  },
+  {
+    "original": "and see what happens when <C2>you deliberately take a",
+    "translation": "and see what happens when <C2>you deliberately take a",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hardly Strike(s)</C>.",
+    "translation": "Hardly Strike(s)</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre \"Deadly Strike(s)\" do inimigo】</C>",
+    "translation": "<K><C1>Sobre \"Deadly Strike(s)\" do inimigo】</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C2>Inimigos</C> as vezes fazem <C2>ataques poderosos</C> durante",
+    "translation": "・ <C2>Inimigos</C> as vezes fazem <C2>ataques poderosos</C> durante",
+    "quote_type": "'"
+  },
+  {
+    "original": "batalhas de campo. ",
+    "translation": "batalhas de campo. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000 <C3>Quando um ataque forte é feito o inimigo forçará",
+    "translation": "\\\\u3000 <C3>Quando um ataque forte é feito o inimigo forçará",
+    "quote_type": "'"
+  },
+  {
+    "original": "o primeiro turno na batalha</C>.",
+    "translation": "o primeiro turno na batalha</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C2>Deadly Strike(s)\" é um</C> ataque poderoso que não pode <C2>ser",
+    "translation": "<K><C2>Deadly Strike(s)\" é um</C> ataque poderoso que não pode <C2>ser",
+    "quote_type": "'"
+  },
+  {
+    "original": "evitado</C>. ",
+    "translation": "evitado</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000Você <C3>pode evitar o ataque tornando uma batalha por",
+    "translation": "\\\\u3000Você <C3>pode evitar o ataque tornando uma batalha por",
+    "quote_type": "'"
+  },
+  {
+    "original": "turno apertando (□), ou saindo do",
+    "translation": "turno apertando (□), ou saindo do",
+    "quote_type": "'"
+  },
+  {
+    "original": "alcance do ataque</C>. ",
+    "translation": "alcance do ataque</C>. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "\\\\u3000Deadly Strike(s) são mais usados por inimigos",
+    "translation": "\\\\u3000Deadly Strike(s) são mais usados por inimigos",
+    "quote_type": "'"
+  },
+  {
+    "original": "grandes ou quando seu HP tá baixo.",
+    "translation": "grandes ou quando seu HP tá baixo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Vamos tomar um Hardly Strike(s) na real]</C>",
+    "translation": "<K><C1>[Vamos tomar um Hardly Strike(s) na real]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "- <C3>Tente uma batalha de campo contra um</C> inimigo grande",
+    "translation": "- <C3>Tente uma batalha de campo contra um</C> inimigo grande",
+    "quote_type": "'"
+  },
+  {
+    "original": "na estrada ",
+    "translation": "na estrada ",
+    "quote_type": "'"
+  },
+  {
+    "original": "e veja o que acontece quando <C2>você toma de propósito um",
+    "translation": "e veja o que acontece quando <C2>você toma de propósito um",
+    "quote_type": "'"
+  },
+  {
+    "original": "When you want to cancel the <C1>turn</C> battle, you can",
+    "translation": "When you want to cancel the <C1>turn</C> battle, you can",
+    "quote_type": "'"
+  },
+  {
+    "original": "return to the field battle by <C2>knocking down the L",
+    "translation": "return to the field battle by <C2>knocking down the L",
+    "quote_type": "'"
+  },
+  {
+    "original": "stick for a while at</C><C3>the edge of the movement circle</C>.",
+    "translation": "stick for a while at</C><C3>the edge of the movement circle</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Let's retreat]</C>",
+    "translation": "<K><C1>[Let's retreat]</C>",
+    "quote_type": "\""
+  },
+  {
+    "original": "・ <C2>Switch to turn battle with (□)</C> to the enemy ahead of",
+    "translation": "・ <C2>Switch to turn battle with (□)</C> to the enemy ahead of",
+    "quote_type": "'"
+  },
+  {
+    "original": "you, and then ",
+    "translation": "you, and then ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C3>knock down the stick all the way to the edge of the",
+    "translation": "<C3>knock down the stick all the way to the edge of the",
+    "quote_type": "'"
+  },
+  {
+    "original": "moving circle to cancel the battle</C>.",
+    "translation": "moving circle to cancel the battle</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quando quiser cancelar a batalha por <C1>turno</C>, você pode",
+    "translation": "Quando quiser cancelar a batalha por <C1>turno</C>, você pode",
+    "quote_type": "'"
+  },
+  {
+    "original": "voltar pra batalha de campo ao <C2>segurar o analógico L",
+    "translation": "voltar pra batalha de campo ao <C2>segurar o analógico L",
+    "quote_type": "'"
+  },
+  {
+    "original": "por um tempo na</C><C3>borda do círculo de movimento</C>.",
+    "translation": "por um tempo na</C><C3>borda do círculo de movimento</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Vamos recuar]</C>",
+    "translation": "<K><C1>[Vamos recuar]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C2>Mude para batalha por turno com (□)</C> no inimigo à",
+    "translation": "・ <C2>Mude para batalha por turno com (□)</C> no inimigo à",
+    "quote_type": "'"
+  },
+  {
+    "original": "frente, e então ",
+    "translation": "frente, e então ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C3>segure o analógico até a borda do círculo de",
+    "translation": "<C3>segure o analógico até a borda do círculo de",
+    "quote_type": "'"
+  },
+  {
+    "original": "movimento para cancelar a batalha</C>.",
+    "translation": "movimento para cancelar a batalha</C>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Thank you for your time.</C>",
+    "translation": "<K><C1>Thank you for your time.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "- Based on the above, please feel free to ",
+    "translation": "- Based on the above, please feel free to ",
+    "quote_type": "'"
+  },
+  {
+    "original": "hunt your enemies on the test map ahead of this one.",
+    "translation": "hunt your enemies on the test map ahead of this one.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>About the test map]</C>",
+    "translation": "<K><C1>About the test map]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C3>Subway</C>... Test linear exploration map ",
+    "translation": "・ <C3>Subway</C>... Test linear exploration map ",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C3>Street</C>... Test open exploration map",
+    "translation": "・ <C3>Street</C>... Test open exploration map",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Obrigado pelo seu tempo.</C>",
+    "translation": "<K><C1>Obrigado pelo seu tempo.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "- Com base no que foi dito, sinta-se livre para",
+    "translation": "- Com base no que foi dito, sinta-se livre para",
+    "quote_type": "'"
+  },
+  {
+    "original": "caçar seus inimigos no mapa de teste à frente.",
+    "translation": "caçar seus inimigos no mapa de teste à frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Sobre o mapa de teste]</C>",
+    "translation": "<K><C1>Sobre o mapa de teste]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C3>Metrô</C>... Mapa de teste de exploração linear ",
+    "translation": "・ <C3>Metrô</C>... Mapa de teste de exploração linear ",
+    "quote_type": "'"
+  },
+  {
+    "original": "・ <C3>Rua</C>... Mapa de teste de exploração aberta",
+    "translation": "・ <C3>Rua</C>... Mapa de teste de exploração aberta",
+    "quote_type": "'"
+  }
+]

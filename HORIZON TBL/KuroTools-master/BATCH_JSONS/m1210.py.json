@@ -1,0 +1,3707 @@
+[
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.StopperPlay",
+    "translation": "system.StopperPlay",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndBattleStart",
+    "translation": "system.OnEventEndBattleStart",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headno",
+    "translation": "system.FC_Headno",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EyecatchSoundStop",
+    "translation": "sound.EyecatchSoundStop",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnQuestAddSP",
+    "translation": "system.OnQuestAddSP",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We're all here to help you fulfill your mission.",
+    "translation": "We're all here to help you fulfill your mission.",
+    "quote_type": "\""
+  },
+  {
+    "original": "We pray for your safe return, Father Kevin. For both",
+    "translation": "We pray for your safe return, Father Kevin. For both",
+    "quote_type": "'"
+  },
+  {
+    "original": "your own sake and Sister Ries'.",
+    "translation": "your own sake and Sister Ries'.",
+    "quote_type": "\""
+  },
+  {
+    "original": "May Aidios' protection be with you...",
+    "translation": "May Aidios' protection be with you...",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_6#M_4#B_0>",
+    "translation": "<#E_6#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>And also with you. Sorry to make you all worry about",
+    "translation": "<k>And also with you. Sorry to make you all worry about",
+    "quote_type": "'"
+  },
+  {
+    "original": "me so much.",
+    "translation": "me so much.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Oh, right. And you went and picked up that car we",
+    "translation": "<k>Oh, right. And you went and picked up that car we",
+    "quote_type": "'"
+  },
+  {
+    "original": "left back at the tower ruins, huh?",
+    "translation": "left back at the tower ruins, huh?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_4#B_0>",
+    "translation": "<#E[1]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Realized I hadn't thanked you for that yet, so...thanks",
+    "translation": "<k>Realized I hadn't thanked you for that yet, so...thanks",
+    "quote_type": "\""
+  },
+  {
+    "original": "a bunch.",
+    "translation": "a bunch.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, no thanks necessary, Father. That sort of cleanup",
+    "translation": "Oh, no thanks necessary, Father. That sort of cleanup",
+    "quote_type": "'"
+  },
+  {
+    "original": "is what we're here for, so don't worry about it.",
+    "translation": "is what we're here for, so don't worry about it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Estamos todos aqui para ajudar você a cumprir sua missão.",
+    "translation": "Estamos todos aqui para ajudar você a cumprir sua missão.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rezamos pelo seu retorno seguro, Padre Kevin. Pelo seu",
+    "translation": "Rezamos pelo seu retorno seguro, Padre Kevin. Pelo seu",
+    "quote_type": "'"
+  },
+  {
+    "original": "próprio bem e pelo da Irmã Ries.",
+    "translation": "próprio bem e pelo da Irmã Ries.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Que a proteção de Aidios esteja com você...",
+    "translation": "Que a proteção de Aidios esteja com você...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>E com vocês também. Desculpa fazer todos se preocuparem",
+    "translation": "<k>E com vocês também. Desculpa fazer todos se preocuparem",
+    "quote_type": "'"
+  },
+  {
+    "original": "tanto comigo.",
+    "translation": "tanto comigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Ah, é. E vocês foram lá e pegaram aquele carro que",
+    "translation": "<k>Ah, é. E vocês foram lá e pegaram aquele carro que",
+    "quote_type": "'"
+  },
+  {
+    "original": "deixamos nas ruínas da torre, né?",
+    "translation": "deixamos nas ruínas da torre, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Percebi que não tinha agradecido por isso ainda, então...",
+    "translation": "<k>Percebi que não tinha agradecido por isso ainda, então...",
+    "quote_type": "'"
+  },
+  {
+    "original": "valeu mesmo.",
+    "translation": "valeu mesmo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, não precisa agradecer, Padre. Esse tipo de limpeza",
+    "translation": "Ah, não precisa agradecer, Padre. Esse tipo de limpeza",
+    "quote_type": "'"
+  },
+  {
+    "original": "é o nosso trabalho, então não se preocupe.",
+    "translation": "é o nosso trabalho, então não se preocupe.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sorry to repeat myself, but please be careful, Father",
+    "translation": "Sorry to repeat myself, but please be careful, Father",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kevin. At this point, anything could happen...",
+    "translation": "Kevin. At this point, anything could happen...",
+    "quote_type": "'"
+  },
+  {
+    "original": "If there are any supplies we can get for you, be sure to",
+    "translation": "If there are any supplies we can get for you, be sure to",
+    "quote_type": "'"
+  },
+  {
+    "original": "let us know. We'll do our best to get you whatever",
+    "translation": "let us know. We'll do our best to get you whatever",
+    "quote_type": "\""
+  },
+  {
+    "original": "you need.",
+    "translation": "you need.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desculpa me repetir, mas por favor tenha cuidado, Padre",
+    "translation": "Desculpa me repetir, mas por favor tenha cuidado, Padre",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kevin. A essa altura, qualquer coisa pode acontecer...",
+    "translation": "Kevin. A essa altura, qualquer coisa pode acontecer...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se tiver algum suprimento que possamos conseguir, não deixe de",
+    "translation": "Se tiver algum suprimento que possamos conseguir, não deixe de",
+    "quote_type": "'"
+  },
+  {
+    "original": "nos avisar. Faremos o possível para trazer o que",
+    "translation": "nos avisar. Faremos o possível para trazer o que",
+    "quote_type": "'"
+  },
+  {
+    "original": "precisar.",
+    "translation": "precisar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I never thought the day would come when I'd set foot",
+    "translation": "I never thought the day would come when I'd set foot",
+    "quote_type": "\""
+  },
+  {
+    "original": "here...",
+    "translation": "here...",
+    "quote_type": "'"
+  },
+  {
+    "original": "I can't help but feel it'd be disrespectful to go any",
+    "translation": "I can't help but feel it'd be disrespectful to go any",
+    "quote_type": "\""
+  },
+  {
+    "original": "farther than this.",
+    "translation": "farther than this.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Please look after Her Highness. For our part, we'll do",
+    "translation": "Please look after Her Highness. For our part, we'll do",
+    "quote_type": "\""
+  },
+  {
+    "original": "our best to support you as much as we can.",
+    "translation": "our best to support you as much as we can.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nunca pensei que chegaria o dia em que eu pisaria",
+    "translation": "Nunca pensei que chegaria o dia em que eu pisaria",
+    "quote_type": "'"
+  },
+  {
+    "original": "aqui...",
+    "translation": "aqui...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não consigo deixar de sentir que seria desrespeitoso ir mais",
+    "translation": "Não consigo deixar de sentir que seria desrespeitoso ir mais",
+    "quote_type": "'"
+  },
+  {
+    "original": "longe do que isso.",
+    "translation": "longe do que isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por favor, cuide de Sua Alteza. Da nossa parte, faremos o",
+    "translation": "Por favor, cuide de Sua Alteza. Da nossa parte, faremos o",
+    "quote_type": "'"
+  },
+  {
+    "original": "melhor para apoiar vocês o máximo que pudermos.",
+    "translation": "melhor para apoiar vocês o máximo que pudermos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "layout/ev_directing.lay",
+    "translation": "layout/ev_directing.lay",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...We've arrived at our destination. Stabilizers",
+    "translation": "...We've arrived at our destination. Stabilizers",
+    "quote_type": "\""
+  },
+  {
+    "original": "all green.",
+    "translation": "all green.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Calculating quality of external environment. All crew,",
+    "translation": "Calculating quality of external environment. All crew,",
+    "quote_type": "'"
+  },
+  {
+    "original": "please ensure that our guests do not exit the vehicle.",
+    "translation": "please ensure that our guests do not exit the vehicle.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Beginning calculations of atmospheric components.",
+    "translation": "Beginning calculations of atmospheric components.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oxygen content at standard values.",
+    "translation": "Oxygen content at standard values.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Measuring radiation levels in the area. Soil samples",
+    "translation": "Measuring radiation levels in the area. Soil samples",
+    "quote_type": "'"
+  },
+  {
+    "original": "collected...",
+    "translation": "collected...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Radiation levels sitting within acceptable range.",
+    "translation": "Radiation levels sitting within acceptable range.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Father Kevin, you have permission to disembark.",
+    "translation": "Father Kevin, you have permission to disembark.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EvTimingSE_01",
+    "translation": "sound.EvTimingSE_01",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EvTimingStopSE_01",
+    "translation": "sound.EvTimingStopSE_01",
+    "quote_type": "'"
+  },
+  {
+    "original": "S...",
+    "translation": "S...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Keep your guard up, just in case.",
+    "translation": "Keep your guard up, just in case.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EvFootSE_06",
+    "translation": "sound.EvFootSE_06",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#G[5]#M[H]#B_0",
+    "translation": "#L_0#G[5]#M[H]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[3]#M_2#B_0",
+    "translation": "#E[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "July 12th, 10:32AM",
+    "translation": "July 12th, 10:32AM",
+    "quote_type": "'"
+  },
+  {
+    "original": "The Republic, Northeast Region, Vichy County",
+    "translation": "The Republic, Northeast Region, Vichy County",
+    "quote_type": "'"
+  },
+  {
+    "original": "The Former Creil Village, Former Site of the Old Road",
+    "translation": "The Former Creil Village, Former Site of the Old Road",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "This all just...feels so unreal...",
+    "translation": "This all just...feels so unreal...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah... Hard to believe this used to be the road",
+    "translation": "Yeah... Hard to believe this used to be the road",
+    "quote_type": "'"
+  },
+  {
+    "original": "to Creil.",
+    "translation": "to Creil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PortraitSound",
+    "translation": "sound.PortraitSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "I remember us walking on it, too. And Nadia saying",
+    "translation": "I remember us walking on it, too. And Nadia saying",
+    "quote_type": "'"
+  },
+  {
+    "original": "it was like we were going on a picnic.",
+    "translation": "it was like we were going on a picnic.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_2#B_0",
+    "translation": "#E_0#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's right. You guys actually came here two years",
+    "translation": "That's right. You guys actually came here two years",
+    "quote_type": "\""
+  },
+  {
+    "original": "ago, didn't you?",
+    "translation": "ago, didn't you?",
+    "quote_type": "\""
+  },
+  {
+    "original": "Indeed we did. After the fallout from the Retributive",
+    "translation": "Indeed we did. After the fallout from the Retributive",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tower incident managed to settle down a bit.",
+    "translation": "Tower incident managed to settle down a bit.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#70s332[autoE2]]#M_2#B_0",
+    "translation": "#E[#70s332[autoE2]]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0><KR>",
+    "translation": "<#E_2#M_2#B_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Just for the record, our target's in the ruins up ahead.",
+    "translation": "Just for the record, our target's in the ruins up ahead.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Made her way there at the crack of dawn, apparently.",
+    "translation": "Made her way there at the crack of dawn, apparently.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#70s332]#M_2#B_0><KR>",
+    "translation": "<#E[#70s332]#M_2#B_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hard to say what she's up to, but I think it's safe to",
+    "translation": "Hard to say what she's up to, but I think it's safe to",
+    "quote_type": "\""
+  },
+  {
+    "original": "assume she hasn't left yet.",
+    "translation": "assume she hasn't left yet.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[3]#M_2#B_0><KR>",
+    "translation": "<#E[3]#M_2#B_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Though even if she had, the saint's eye and Iscariot",
+    "translation": "Though even if she had, the saint's eye and Iscariot",
+    "quote_type": "\""
+  },
+  {
+    "original": "would've been alerted immediately.",
+    "translation": "would've been alerted immediately.",
+    "quote_type": "\""
+  },
+  {
+    "original": "...All right, gang. Shall we?",
+    "translation": "...All right, gang. Shall we?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#70s32]#M_2#B_0>",
+    "translation": "<#E[#70s32]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's time for me to do my job—and time for you to",
+    "translation": "It's time for me to do my job—and time for you to",
+    "quote_type": "\""
+  },
+  {
+    "original": "make good on your promise.",
+    "translation": "make good on your promise.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[33333332]#M_2#B_0>",
+    "translation": "<#E[33333332]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah. Let's get going.",
+    "translation": "Yeah. Let's get going.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[#70s3]#M_2#B_0",
+    "translation": "#E[#70s3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "...I'm sensing something strange. Maybe a monster?",
+    "translation": "...I'm sensing something strange. Maybe a monster?",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[#80s9]#M_2#B_0",
+    "translation": "#E[#80s9]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#70s10]#M_2#B_0",
+    "translation": "#E[#70s10]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#80s32]#M_2#B_0",
+    "translation": "#E[#80s32]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_2#B_0",
+    "translation": "#E[1]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm receiving a signal from up ahead as well... I have",
+    "translation": "I'm receiving a signal from up ahead as well... I have",
+    "quote_type": "\""
+  },
+  {
+    "original": "to say, it has me a little curious.",
+    "translation": "to say, it has me a little curious.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Reinforcements from our friends, perhaps? Or",
+    "translation": "Reinforcements from our friends, perhaps? Or",
+    "quote_type": "'"
+  },
+  {
+    "original": "maybe...",
+    "translation": "maybe...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Father Kevin, everyone. Please take care.",
+    "translation": "Father Kevin, everyone. Please take care.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#70s10]#M_0#B_0>",
+    "translation": "<#E[#70s10]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We'll remain on standby here. If you need supplies,",
+    "translation": "We'll remain on standby here. If you need supplies,",
+    "quote_type": "\""
+  },
+  {
+    "original": "please don't hesitate to ask.",
+    "translation": "please don't hesitate to ask.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_0#B_0>",
+    "translation": "<#E[1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "And if the need calls for it, I ask that you summon us.",
+    "translation": "And if the need calls for it, I ask that you summon us.",
+    "quote_type": "'"
+  },
+  {
+    "original": "If anything were to happen to you, Father, I don't",
+    "translation": "If anything were to happen to you, Father, I don't",
+    "quote_type": "\""
+  },
+  {
+    "original": "know that we'd be able to face Sister Ries.",
+    "translation": "know that we'd be able to face Sister Ries.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_0#M_A#B_0",
+    "translation": "#E_0#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0><K>",
+    "translation": "<#E_0#M_0#B_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll keep that in mind.",
+    "translation": "I'll keep that in mind.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#L_0#G[2]#M_0#B_0>",
+    "translation": "<#L_0#G[2]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thanks for everything, you guys.",
+    "translation": "Thanks for everything, you guys.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_0#B_0>",
+    "translation": "<#E[5]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I hope I'll be able to have your cooking again",
+    "translation": "I hope I'll be able to have your cooking again",
+    "quote_type": "\""
+  },
+  {
+    "original": "someday!",
+    "translation": "someday!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[PPPPPPP4]#M_0#B_0>",
+    "translation": "<#E[PPPPPPP4]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I hope so, too.",
+    "translation": "I hope so, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aidios be with you... And may the souls of the",
+    "translation": "Aidios be with you... And may the souls of the",
+    "quote_type": "'"
+  },
+  {
+    "original": "departed rest in peace.",
+    "translation": "departed rest in peace.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Chegamos ao nosso destino. Estabilizadores",
+    "translation": "...Chegamos ao nosso destino. Estabilizadores",
+    "quote_type": "'"
+  },
+  {
+    "original": "todos verdes.",
+    "translation": "todos verdes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Calculando qualidade do ambiente externo. Tripulação,",
+    "translation": "Calculando qualidade do ambiente externo. Tripulação,",
+    "quote_type": "'"
+  },
+  {
+    "original": "garantam que nossos convidados não saiam do veículo.",
+    "translation": "garantam que nossos convidados não saiam do veículo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Iniciando cálculos dos componentes atmosféricos.",
+    "translation": "Iniciando cálculos dos componentes atmosféricos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Conteúdo de oxigênio em valores padrão.",
+    "translation": "Conteúdo de oxigênio em valores padrão.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Medindo níveis de radiação na área. Amostras de solo",
+    "translation": "Medindo níveis de radiação na área. Amostras de solo",
+    "quote_type": "'"
+  },
+  {
+    "original": "coletadas...",
+    "translation": "coletadas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Níveis de radiação dentro da faixa aceitável.",
+    "translation": "Níveis de radiação dentro da faixa aceitável.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Padre Kevin, você tem permissão para desembarcar.",
+    "translation": "Padre Kevin, você tem permissão para desembarcar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fiquem atentos, só por precaução.",
+    "translation": "Fiquem atentos, só por precaução.",
+    "quote_type": "'"
+  },
+  {
+    "original": "12 de Julho, 10:32",
+    "translation": "12 de Julho, 10:32",
+    "quote_type": "'"
+  },
+  {
+    "original": "A República, Região Nordeste, Condado de Vichy",
+    "translation": "A República, Região Nordeste, Condado de Vichy",
+    "quote_type": "'"
+  },
+  {
+    "original": "A Antiga Vila Creil, Antigo Local da Velha Estrada",
+    "translation": "A Antiga Vila Creil, Antigo Local da Velha Estrada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso tudo apenas... parece tão irreal...",
+    "translation": "Isso tudo apenas... parece tão irreal...",
+    "quote_type": "'"
+  },
+  {
+    "original": "É... Difícil acreditar que essa costumava ser a estrada",
+    "translation": "É... Difícil acreditar que essa costumava ser a estrada",
+    "quote_type": "'"
+  },
+  {
+    "original": "para Creil.",
+    "translation": "para Creil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lembro da gente andando nela também. E da Nadia dizendo",
+    "translation": "Lembro da gente andando nela também. E da Nadia dizendo",
+    "quote_type": "'"
+  },
+  {
+    "original": "que parecia que estávamos indo fazer um piquenique.",
+    "translation": "que parecia que estávamos indo fazer um piquenique.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É verdade. Vocês realmente vieram aqui dois anos",
+    "translation": "É verdade. Vocês realmente vieram aqui dois anos",
+    "quote_type": "'"
+  },
+  {
+    "original": "atrás, né?",
+    "translation": "atrás, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Viemos sim. Depois que a poeira do incidente da Torre",
+    "translation": "Viemos sim. Depois que a poeira do incidente da Torre",
+    "quote_type": "'"
+  },
+  {
+    "original": "Retributiva baixou um pouco.",
+    "translation": "Retributiva baixou um pouco.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Só pra constar, nosso alvo está nas ruínas logo à frente.",
+    "translation": "Só pra constar, nosso alvo está nas ruínas logo à frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Foi pra lá ao raiar do dia, aparentemente.",
+    "translation": "Foi pra lá ao raiar do dia, aparentemente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Difícil dizer o que ela tá aprontando, mas acho seguro",
+    "translation": "Difícil dizer o que ela tá aprontando, mas acho seguro",
+    "quote_type": "'"
+  },
+  {
+    "original": "assumir que ela ainda não saiu.",
+    "translation": "assumir que ela ainda não saiu.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Embora, mesmo se tivesse saído, o olho da santa e a Iscariot",
+    "translation": "Embora, mesmo se tivesse saído, o olho da santa e a Iscariot",
+    "quote_type": "'"
+  },
+  {
+    "original": "teriam sido alertados imediatamente.",
+    "translation": "teriam sido alertados imediatamente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Certo, pessoal. Vamos nessa?",
+    "translation": "...Certo, pessoal. Vamos nessa?",
+    "quote_type": "'"
+  },
+  {
+    "original": "É hora de eu fazer meu trabalho — e hora de você",
+    "translation": "É hora de eu fazer meu trabalho — e hora de você",
+    "quote_type": "'"
+  },
+  {
+    "original": "cumprir sua promessa.",
+    "translation": "cumprir sua promessa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim. Vamos lá.",
+    "translation": "Sim. Vamos lá.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Tô sentindo algo estranho. Talvez um monstro?",
+    "translation": "...Tô sentindo algo estranho. Talvez um monstro?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estou recebendo um sinal lá da frente também... Tenho",
+    "translation": "Estou recebendo um sinal lá da frente também... Tenho",
+    "quote_type": "'"
+  },
+  {
+    "original": "que dizer, isso me deixou um pouco curiosa.",
+    "translation": "que dizer, isso me deixou um pouco curiosa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Reforços dos nossos amigos, talvez? Ou",
+    "translation": "Reforços dos nossos amigos, talvez? Ou",
+    "quote_type": "'"
+  },
+  {
+    "original": "quem sabe...",
+    "translation": "quem sabe...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Padre Kevin, pessoal. Por favor, se cuidem.",
+    "translation": "Padre Kevin, pessoal. Por favor, se cuidem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ficaremos de prontidão aqui. Se precisarem de suprimentos,",
+    "translation": "Ficaremos de prontidão aqui. Se precisarem de suprimentos,",
+    "quote_type": "'"
+  },
+  {
+    "original": "por favor, não hesitem em pedir.",
+    "translation": "por favor, não hesitem em pedir.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E se a necessidade surgir, peço que nos chamem.",
+    "translation": "E se a necessidade surgir, peço que nos chamem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se algo acontecesse com você, Padre, não sei",
+    "translation": "Se algo acontecesse com você, Padre, não sei",
+    "quote_type": "'"
+  },
+  {
+    "original": "se conseguiríamos encarar a Irmã Ries.",
+    "translation": "se conseguiríamos encarar a Irmã Ries.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou ter isso em mente.",
+    "translation": "Vou ter isso em mente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Obrigado por tudo, pessoal.",
+    "translation": "Obrigado por tudo, pessoal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Espero poder comer a comida de vocês de novo",
+    "translation": "Espero poder comer a comida de vocês de novo",
+    "quote_type": "'"
+  },
+  {
+    "original": "algum dia!",
+    "translation": "algum dia!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu também espero.",
+    "translation": "Eu também espero.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aidios esteja com vocês... E que as almas dos",
+    "translation": "Aidios esteja com vocês... E que as almas dos",
+    "quote_type": "'"
+  },
+  {
+    "original": "falecidos descansem em paz.",
+    "translation": "falecidos descansem em paz.",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.PartyRest",
+    "translation": "system.PartyRest",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_03C_03_SetUpadate_ZIN",
+    "translation": "system2.ED9_3_03C_03_SetUpadate_ZIN",
+    "quote_type": "'"
+  },
+  {
+    "original": "system2.ED9_3_03C_03_SetUpadate_RIXIA",
+    "translation": "system2.ED9_3_03C_03_SetUpadate_RIXIA",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_2#B_0>",
+    "translation": "<#E_4#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Princess Zita and Ashen...?",
+    "translation": "Princess Zita and Ashen...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right alongside the Golden Butterfly, too...",
+    "translation": "Right alongside the Golden Butterfly, too...",
+    "quote_type": "'"
+  },
+  {
+    "original": "And RX?!",
+    "translation": "And RX?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nadia, Swin. I see you've finally made it.",
+    "translation": "Nadia, Swin. I see you've finally made it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "As expected of the renowned Iscariot. Though I'm",
+    "translation": "As expected of the renowned Iscariot. Though I'm",
+    "quote_type": "\""
+  },
+  {
+    "original": "guessing your Stigma and the saint's eye played a part",
+    "translation": "guessing your Stigma and the saint's eye played a part",
+    "quote_type": "\""
+  },
+  {
+    "original": "in things as well.",
+    "translation": "in things as well.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_0#B_0>",
+    "translation": "<#E_4#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "As did Sir Rufus and Lady Lapis, I imagine.",
+    "translation": "As did Sir Rufus and Lady Lapis, I imagine.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M_A#B_0",
+    "translation": "#E[9]#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_A#B_0>",
+    "translation": "<#E[9]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, well. I had an inkling back in Tharbad...",
+    "translation": "Well, well. I had an inkling back in Tharbad...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_A#B_0>",
+    "translation": "<#E_8#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...but when you toss Basel into the mix, turns out you",
+    "translation": "...but when you toss Basel into the mix, turns out you",
+    "quote_type": "'"
+  },
+  {
+    "original": "got a lot more folks working with you than I'd",
+    "translation": "got a lot more folks working with you than I'd",
+    "quote_type": "\""
+  },
+  {
+    "original": "originally thought.",
+    "translation": "originally thought.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lessee, we got Elsaim, Heiyue...",
+    "translation": "Lessee, we got Elsaim, Heiyue...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...and, wow, even Lila from Liberl?",
+    "translation": "...and, wow, even Lila from Liberl?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Damn, long time no see.",
+    "translation": "Damn, long time no see.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_0#B_0",
+    "translation": "#E[1]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9#300w8[autoE8]]#M_0#B_0>",
+    "translation": "<#E[9#300w8[autoE8]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Indeed. To clarify, I am acting as a representative of",
+    "translation": "Indeed. To clarify, I am acting as a representative of",
+    "quote_type": "'"
+  },
+  {
+    "original": "the West Zemuria Tech Union.",
+    "translation": "the West Zemuria Tech Union.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And Mint is here as a member of the tech union",
+    "translation": "And Mint is here as a member of the tech union",
+    "quote_type": "'"
+  },
+  {
+    "original": "as well, then? Rather than a Thors representative,",
+    "translation": "as well, then? Rather than a Thors representative,",
+    "quote_type": "'"
+  },
+  {
+    "original": "I assume.",
+    "translation": "I assume.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0>",
+    "translation": "<#E_0#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "When last we met, I requested your services regarding",
+    "translation": "When last we met, I requested your services regarding",
+    "quote_type": "'"
+  },
+  {
+    "original": "my Helmord during the Retributive Tower incident.",
+    "translation": "my Helmord during the Retributive Tower incident.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Back when I put the finishing touches on it in the",
+    "translation": "Back when I put the finishing touches on it in the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arseille II's hold, right?",
+    "translation": "Arseille II's hold, right?",
+    "quote_type": "\""
+  },
+  {
+    "original": "Was pretty confident in how I boosted its output,",
+    "translation": "Was pretty confident in how I boosted its output,",
+    "quote_type": "'"
+  },
+  {
+    "original": "but, uh, I know I kinda botched the settings a bit.",
+    "translation": "but, uh, I know I kinda botched the settings a bit.",
+    "quote_type": "'"
+  },
+  {
+    "original": "You didn't get too hurt, did you?",
+    "translation": "You didn't get too hurt, did you?",
+    "quote_type": "\""
+  },
+  {
+    "original": "I made it out fine enough. The output display simply",
+    "translation": "I made it out fine enough. The output display simply",
+    "quote_type": "'"
+  },
+  {
+    "original": "happened to be reversed—nothing I couldn't fix",
+    "translation": "happened to be reversed—nothing I couldn't fix",
+    "quote_type": "\""
+  },
+  {
+    "original": "manually.",
+    "translation": "manually.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fortunately, Professor Schmidt and Instructor",
+    "translation": "Fortunately, Professor Schmidt and Instructor",
+    "quote_type": "'"
+  },
+  {
+    "original": "Makarov managed to warn me of the issue ahead",
+    "translation": "Makarov managed to warn me of the issue ahead",
+    "quote_type": "'"
+  },
+  {
+    "original": "of time.",
+    "translation": "of time.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, glad to hear it. ♪",
+    "translation": "Well, glad to hear it. ♪",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[E]#M_0#B_0>",
+    "translation": "<#E[E]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah! And you three must be Swin, Nanners, and",
+    "translation": "Ah! And you three must be Swin, Nanners, and",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lappie!",
+    "translation": "Lappie!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_4#B_0>",
+    "translation": "<#E[5]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We never got a chance to meet two years ago, did we?",
+    "translation": "We never got a chance to meet two years ago, did we?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, nice to finally make your acquaintance! ♪",
+    "translation": "Well, nice to finally make your acquaintance! ♪",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M_0#B_0",
+    "translation": "#E[9]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_0#B_0",
+    "translation": "#E_8#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Y-Yeah, likewise... We've heard a lot about you,",
+    "translation": "Y-Yeah, likewise... We've heard a lot about you,",
+    "quote_type": "\""
+  },
+  {
+    "original": "actually.",
+    "translation": "actually.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[6]#G[4]#M_0#B_0>",
+    "translation": "<#L[6]#G[4]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...'Nanners,' huh? I guess it's fine, but personally,",
+    "translation": "...'Nanners,' huh? I guess it's fine, but personally,",
+    "quote_type": "\""
+  },
+  {
+    "original": "I could do better.",
+    "translation": "I could do better.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_6#M_2#B_0",
+    "translation": "#E_6#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[7]#M_2#B_0>",
+    "translation": "<#E[7]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmph. Nice to meet you and all, but I don't",
+    "translation": "Hmph. Nice to meet you and all, but I don't",
+    "quote_type": "\""
+  },
+  {
+    "original": "appreciate being given such an artless nickname.",
+    "translation": "appreciate being given such an artless nickname.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_4#B_0>",
+    "translation": "<#E_4#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, I think I have a lollipop on me.",
+    "translation": "Oh, I think I have a lollipop on me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Want one, Lappie?",
+    "translation": "Want one, Lappie?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_4#M_2#B_0",
+    "translation": "#E_4#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[5]#M_4#B_0",
+    "translation": "#E[5]#M_4#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Of course I do!",
+    "translation": "<S5>Of course I do!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M_0#B[7]",
+    "translation": "#E[9]#M_0#B[7]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_4#M_4#B_0",
+    "translation": "#E_4#M_4#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "I heard all about what went down in Basel, by the",
+    "translation": "I heard all about what went down in Basel, by the",
+    "quote_type": "'"
+  },
+  {
+    "original": "way. You're quite the talented young lady.",
+    "translation": "way. You're quite the talented young lady.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Please, that was nothing! Oh, and it's nice to meet",
+    "translation": "Please, that was nothing! Oh, and it's nice to meet",
+    "quote_type": "\""
+  },
+  {
+    "original": "you, too, Mr. Onion Ham.",
+    "translation": "you, too, Mr. Onion Ham.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[7]#G[4]#M_6#B_0>",
+    "translation": "<#L[7]#G[4]#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>It's Kevin Graham! Kevin! Graham!",
+    "translation": "<S5>It's Kevin Graham! Kevin! Graham!",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[9]#M_2#B_0",
+    "translation": "#E[9]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#G[5]#M_0",
+    "translation": "#L_0#G[5]#M_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[5]#M_0#B_0>",
+    "translation": "<#L_0#G[5]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anyway, I see we have Marielle with us as well.",
+    "translation": "Anyway, I see we have Marielle with us as well.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And the ever-infamous Salvatore Gotti.",
+    "translation": "And the ever-infamous Salvatore Gotti.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[1]#M_2#B_0",
+    "translation": "#L[1]#G[1]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[6]#G[1]#M_2#B_0>",
+    "translation": "<#L[6]#G[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thought you two were decent folks. But then I find",
+    "translation": "Thought you two were decent folks. But then I find",
+    "quote_type": "'"
+  },
+  {
+    "original": "you in a place like this?",
+    "translation": "you in a place like this?",
+    "quote_type": "'"
+  },
+  {
+    "original": "W-Well...",
+    "translation": "W-Well...",
+    "quote_type": "'"
+  },
+  {
+    "original": "That stings... Look, I'm just one of the people",
+    "translation": "That stings... Look, I'm just one of the people",
+    "quote_type": "\""
+  },
+  {
+    "original": "involved with the Creil Restoration Foundation.",
+    "translation": "involved with the Creil Restoration Foundation.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_2#B_0>",
+    "translation": "<#E[3]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I came here as soon as I got permission to do some",
+    "translation": "I came here as soon as I got permission to do some",
+    "quote_type": "'"
+  },
+  {
+    "original": "location hunting in the village ruins.",
+    "translation": "location hunting in the village ruins.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Just trying to get close to the feelings of regret and",
+    "translation": "Just trying to get close to the feelings of regret and",
+    "quote_type": "'"
+  },
+  {
+    "original": "grief that remain in this place...",
+    "translation": "grief that remain in this place...",
+    "quote_type": "'"
+  },
+  {
+    "original": "I know this isn't the sort of place to be taken lightly...",
+    "translation": "I know this isn't the sort of place to be taken lightly...",
+    "quote_type": "\""
+  },
+  {
+    "original": "...but because I know that something major is going",
+    "translation": "...but because I know that something major is going",
+    "quote_type": "'"
+  },
+  {
+    "original": "to happen here, and soon—",
+    "translation": "to happen here, and soon—",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[5]#M_2#B_0",
+    "translation": "#L[1]#G[5]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[1#300w0[autoL0]]#G[5#300w1]#M_2#B_0>",
+    "translation": "<#L[1#300w0[autoL0]]#G[5#300w1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I just wanted to see this place with my own two eyes.",
+    "translation": "I just wanted to see this place with my own two eyes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "The place where Dingo died. And I wanted to",
+    "translation": "The place where Dingo died. And I wanted to",
+    "quote_type": "'"
+  },
+  {
+    "original": "experience what he felt in his final moments...",
+    "translation": "experience what he felt in his final moments...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Marielle...",
+    "translation": "Marielle...",
+    "quote_type": "'"
+  },
+  {
+    "original": "So you came here as his—no, as a reporter yourself,",
+    "translation": "So you came here as his—no, as a reporter yourself,",
+    "quote_type": "'"
+  },
+  {
+    "original": "huh?",
+    "translation": "huh?",
+    "quote_type": "'"
+  },
+  {
+    "original": "You really are a tough cookie, Marielle.",
+    "translation": "You really are a tough cookie, Marielle.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M[H]#B_0",
+    "translation": "#E[9]#M[H]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, when you put it like that, there's not really",
+    "translation": "Well, when you put it like that, there's not really",
+    "quote_type": "\""
+  },
+  {
+    "original": "much more I can say, is there?",
+    "translation": "much more I can say, is there?",
+    "quote_type": "'"
+  },
+  {
+    "original": "But I bet you folks used that as an excuse to come",
+    "translation": "But I bet you folks used that as an excuse to come",
+    "quote_type": "'"
+  },
+  {
+    "original": "along and set up this roadblock for us here.",
+    "translation": "along and set up this roadblock for us here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "That is correct.",
+    "translation": "That is correct.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M[2]#B_0",
+    "translation": "#E[1]#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Seeing as the Republic's military has put this area on",
+    "translation": "Seeing as the Republic's military has put this area on",
+    "quote_type": "\""
+  },
+  {
+    "original": "lockdown, we needed a bit of pretext for coming here.",
+    "translation": "lockdown, we needed a bit of pretext for coming here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "But as for Heiyue... A number of the victims here",
+    "translation": "But as for Heiyue... A number of the victims here",
+    "quote_type": "'"
+  },
+  {
+    "original": "were from the East. And as such, we have the right",
+    "translation": "were from the East. And as such, we have the right",
+    "quote_type": "'"
+  },
+  {
+    "original": "to offer our condolences.",
+    "translation": "to offer our condolences.",
+    "quote_type": "'"
+  },
+  {
+    "original": "For my own part, I have been working with both",
+    "translation": "For my own part, I have been working with both",
+    "quote_type": "'"
+  },
+  {
+    "original": "Director Gotti and Marielle to help them obtain",
+    "translation": "Director Gotti and Marielle to help them obtain",
+    "quote_type": "'"
+  },
+  {
+    "original": "whatever they need.",
+    "translation": "whatever they need.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And that's in addition to making sure the woman our",
+    "translation": "And that's in addition to making sure the woman our",
+    "quote_type": "\""
+  },
+  {
+    "original": "country owes its continued well-being to remains safe",
+    "translation": "country owes its continued well-being to remains safe",
+    "quote_type": "'"
+  },
+  {
+    "original": "and sound.",
+    "translation": "and sound.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fortunately, to aid us in these endeavors, we managed",
+    "translation": "Fortunately, to aid us in these endeavors, we managed",
+    "quote_type": "'"
+  },
+  {
+    "original": "to procure the assistance of a few others along the",
+    "translation": "to procure the assistance of a few others along the",
+    "quote_type": "'"
+  },
+  {
+    "original": "way—these two women included.",
+    "translation": "way—these two women included.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Can't say I'm surprised.",
+    "translation": "Can't say I'm surprised.",
+    "quote_type": "\""
+  },
+  {
+    "original": "The site of an unspeakable tragedy, with another",
+    "translation": "The site of an unspeakable tragedy, with another",
+    "quote_type": "'"
+  },
+  {
+    "original": "possibly just around the corner... It only makes sense",
+    "translation": "possibly just around the corner... It only makes sense",
+    "quote_type": "'"
+  },
+  {
+    "original": "they'd be here.",
+    "translation": "they'd be here.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Nadia, Swin...",
+    "translation": "Nadia, Swin...",
+    "quote_type": "'"
+  },
+  {
+    "original": "This is simply the job I was hired for.",
+    "translation": "This is simply the job I was hired for.",
+    "quote_type": "'"
+  },
+  {
+    "original": "My apologies, Kevin.",
+    "translation": "My apologies, Kevin.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Personally, I don't wish to cross blades with you, but",
+    "translation": "Personally, I don't wish to cross blades with you, but",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm in a position where I'm unable to do otherwise.",
+    "translation": "I'm in a position where I'm unable to do otherwise.",
+    "quote_type": "\""
+  },
+  {
+    "original": "No need to apologize. Just glad you've found a way to",
+    "translation": "No need to apologize. Just glad you've found a way to",
+    "quote_type": "\""
+  },
+  {
+    "original": "walk out in the light.",
+    "translation": "walk out in the light.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_A#M_2#B_0>",
+    "translation": "<#E_A#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But as for why the society's No. III is here...",
+    "translation": "But as for why the society's No. III is here...",
+    "quote_type": "\""
+  },
+  {
+    "original": "Honestly, I don't even wanna ask.",
+    "translation": "Honestly, I don't even wanna ask.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_A#M_2#B_0",
+    "translation": "#E_A#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "And you're just standing there like we're meeting for",
+    "translation": "And you're just standing there like we're meeting for",
+    "quote_type": "\""
+  },
+  {
+    "original": "a tea party.",
+    "translation": "a tea party.",
+    "quote_type": "'"
+  },
+  {
+    "original": "You're acting independently at the moment, just like",
+    "translation": "You're acting independently at the moment, just like",
+    "quote_type": "\""
+  },
+  {
+    "original": "the Direwolf, aren't you? It's rare to see you not",
+    "translation": "the Direwolf, aren't you? It's rare to see you not",
+    "quote_type": "\""
+  },
+  {
+    "original": "working alongside the Oathbreaker.",
+    "translation": "working alongside the Oathbreaker.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm simply here keeping an eye on the president's",
+    "translation": "I'm simply here keeping an eye on the president's",
+    "quote_type": "\""
+  },
+  {
+    "original": "plan.",
+    "translation": "plan.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I suppose my primary objective is to uncover the aim",
+    "translation": "I suppose my primary objective is to uncover the aim",
+    "quote_type": "'"
+  },
+  {
+    "original": "of the masked individuals' sponsor—which I intend",
+    "translation": "of the masked individuals' sponsor—which I intend",
+    "quote_type": "\""
+  },
+  {
+    "original": "to do.",
+    "translation": "to do.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Although it seems both Campanella and Walter have",
+    "translation": "Although it seems both Campanella and Walter have",
+    "quote_type": "'"
+  },
+  {
+    "original": "managed to obtain front row seats to that show in",
+    "translation": "managed to obtain front row seats to that show in",
+    "quote_type": "'"
+  },
+  {
+    "original": "particular.",
+    "translation": "particular.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B[3]>",
+    "translation": "<#E_0#M_0#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nevertheless, just as I was wondering how I should go",
+    "translation": "Nevertheless, just as I was wondering how I should go",
+    "quote_type": "'"
+  },
+  {
+    "original": "about my day, the princess and the young lady here",
+    "translation": "about my day, the princess and the young lady here",
+    "quote_type": "'"
+  },
+  {
+    "original": "contacted me.",
+    "translation": "contacted me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[3]#l[3]#G[2]#M_0#B_0>",
+    "translation": "<#L[3]#l[3]#G[2]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Consider it thanks for helping us out with Cao.",
+    "translation": "Consider it thanks for helping us out with Cao.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[3]#l[2[autoL2]]#G[2]#M_0#B_0>",
+    "translation": "<#L[3]#l[2[autoL2]]#G[2]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "After everything that happened back then,",
+    "translation": "After everything that happened back then,",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm glad I reached out to you and built this",
+    "translation": "I'm glad I reached out to you and built this",
+    "quote_type": "\""
+  },
+  {
+    "original": "lovely working relationship.",
+    "translation": "lovely working relationship.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_A#B_0",
+    "translation": "#E_8#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_2#B_0",
+    "translation": "#E_8#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heard you were pretty out of it back then, Ashen.",
+    "translation": "Heard you were pretty out of it back then, Ashen.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Glad everything turned out all right.",
+    "translation": "Glad everything turned out all right.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1#400w2[autoE2]]#M_2#B_0>",
+    "translation": "<#E[1#400w2[autoE2]]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kinda weird that the society has their fingers in so",
+    "translation": "Kinda weird that the society has their fingers in so",
+    "quote_type": "'"
+  },
+  {
+    "original": "many pies—but anyway, if what you're saying is true,",
+    "translation": "many pies—but anyway, if what you're saying is true,",
+    "quote_type": "\""
+  },
+  {
+    "original": "then we'd better be prepared for the worst.",
+    "translation": "then we'd better be prepared for the worst.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Agreed. Especially since, as far as I can tell,",
+    "translation": "Agreed. Especially since, as far as I can tell,",
+    "quote_type": "'"
+  },
+  {
+    "original": "your objective here is not to stop us...",
+    "translation": "your objective here is not to stop us...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rather, you were hoping to use us as a test of your",
+    "translation": "Rather, you were hoping to use us as a test of your",
+    "quote_type": "'"
+  },
+  {
+    "original": "convictions.",
+    "translation": "convictions.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Huh...?",
+    "translation": "Huh...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "That is correct. We figured the decision on whether",
+    "translation": "That is correct. We figured the decision on whether",
+    "quote_type": "'"
+  },
+  {
+    "original": "or not to stop you was best left to those ahead.",
+    "translation": "or not to stop you was best left to those ahead.",
+    "quote_type": "'"
+  },
+  {
+    "original": "However, as someone who lacks a duty of her own—",
+    "translation": "However, as someone who lacks a duty of her own—",
+    "quote_type": "'"
+  },
+  {
+    "original": "The tragedy that lies beyond is too heavy for me",
+    "translation": "The tragedy that lies beyond is too heavy for me",
+    "quote_type": "'"
+  },
+  {
+    "original": "to lament.",
+    "translation": "to lament.",
+    "quote_type": "'"
+  },
+  {
+    "original": "So... Could you please allow us to see for ourselves?",
+    "translation": "So... Could you please allow us to see for ourselves?",
+    "quote_type": "'"
+  },
+  {
+    "original": "An unseen, unfathomable design, capable of shaking",
+    "translation": "An unseen, unfathomable design, capable of shaking",
+    "quote_type": "'"
+  },
+  {
+    "original": "the very planet itself, is moving forward as we",
+    "translation": "the very planet itself, is moving forward as we",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_2#B_0>",
+    "translation": "<#E_6#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We want to know if we have the right to be here",
+    "translation": "We want to know if we have the right to be here",
+    "quote_type": "'"
+  },
+  {
+    "original": "when we witness the fated moment occur.",
+    "translation": "when we witness the fated moment occur.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And given that you all seem to have found your",
+    "translation": "And given that you all seem to have found your",
+    "quote_type": "'"
+  },
+  {
+    "original": "resolve, I hoped to borrow your assistance in",
+    "translation": "resolve, I hoped to borrow your assistance in",
+    "quote_type": "'"
+  },
+  {
+    "original": "determining our own.",
+    "translation": "determining our own.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I get what you're sayin' here, but this ain't a place you",
+    "translation": "I get what you're sayin' here, but this ain't a place you",
+    "quote_type": "\""
+  },
+  {
+    "original": "can just casually stroll into.",
+    "translation": "can just casually stroll into.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[6]#G[1]#M_2#B[4]>",
+    "translation": "<#L[6]#G[1]#M_2#B[4]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's true. The victims' families still haven't been",
+    "translation": "That's true. The victims' families still haven't been",
+    "quote_type": "\""
+  },
+  {
+    "original": "able to visit and grieve for their loved ones, either.",
+    "translation": "able to visit and grieve for their loved ones, either.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's something that's been bothering us for a while",
+    "translation": "It's something that's been bothering us for a while",
+    "quote_type": "\""
+  },
+  {
+    "original": "now, too.",
+    "translation": "now, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3#100w2[autoE2]]#M_2#B_0>",
+    "translation": "<#E[3#100w2[autoE2]]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah. So in that sense, I guess you could say we're in",
+    "translation": "Yeah. So in that sense, I guess you could say we're in",
+    "quote_type": "\""
+  },
+  {
+    "original": "the same boat here.",
+    "translation": "the same boat here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_4#B_0",
+    "translation": "#E_0#M_4#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Umm... I don't know if I entirely understand, but",
+    "translation": "Umm... I don't know if I entirely understand, but",
+    "quote_type": "\""
+  },
+  {
+    "original": "we're going to fight so that you can face what's ahead.",
+    "translation": "we're going to fight so that you can face what's ahead.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Is that right?",
+    "translation": "Is that right?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_4#B_0>",
+    "translation": "<#E_2#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, in that case, I'll lend my support!",
+    "translation": "Well, in that case, I'll lend my support!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_2#M_4#B[7]>",
+    "translation": "<#E_2#M_4#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Indeed. Sometimes, something like this is necessary",
+    "translation": "Indeed. Sometimes, something like this is necessary",
+    "quote_type": "'"
+  },
+  {
+    "original": "to move forward. I would appreciate your aid, Lapis.",
+    "translation": "to move forward. I would appreciate your aid, Lapis.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Please let me bear witness with my own eyes as well—",
+    "translation": "Please let me bear witness with my own eyes as well—",
+    "quote_type": "'"
+  },
+  {
+    "original": "so that I can preserve Dingo in my memories!",
+    "translation": "so that I can preserve Dingo in my memories!",
+    "quote_type": "'"
+  },
+  {
+    "original": "I wanna see things through myself. Then, I can make",
+    "translation": "I wanna see things through myself. Then, I can make",
+    "quote_type": "'"
+  },
+  {
+    "original": "a film that not only pays respect to the victims, but",
+    "translation": "a film that not only pays respect to the victims, but",
+    "quote_type": "'"
+  },
+  {
+    "original": "helps others move past the tragedy.",
+    "translation": "helps others move past the tragedy.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3#250w2]#M_2#B_0>",
+    "translation": "<#E[3#250w2]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Perhaps it's a bit presumptuous of me to represent",
+    "translation": "Perhaps it's a bit presumptuous of me to represent",
+    "quote_type": "\""
+  },
+  {
+    "original": "Liberl in its entirety, but I would also like to stand",
+    "translation": "Liberl in its entirety, but I would also like to stand",
+    "quote_type": "'"
+  },
+  {
+    "original": "alongside the others here.",
+    "translation": "alongside the others here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And I know I'm from the Empire, but I'm here today",
+    "translation": "And I know I'm from the Empire, but I'm here today",
+    "quote_type": "\""
+  },
+  {
+    "original": "as a proud member of Thors!",
+    "translation": "as a proud member of Thors!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nadia, Swin, Lapis. I apologize, but...",
+    "translation": "Nadia, Swin, Lapis. I apologize, but...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_6#B_0>",
+    "translation": "<#E_0#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...I will not be holding back!",
+    "translation": "...I will not be holding back!",
+    "quote_type": "'"
+  },
+  {
+    "original": "After all, we ARE going up against a dual-wielding",
+    "translation": "After all, we ARE going up against a dual-wielding",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dominion and the Blood and Iron Chancellor's",
+    "translation": "Dominion and the Blood and Iron Chancellor's",
+    "quote_type": "\""
+  },
+  {
+    "original": "former governor general.",
+    "translation": "former governor general.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I will face you as though I were fighting the",
+    "translation": "I will face you as though I were fighting the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oathbreaker. Or perhaps even McBurn!",
+    "translation": "Oathbreaker. Or perhaps even McBurn!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_6#B_0>",
+    "translation": "<#E_8#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Hey, don't you think you guys should take it",
+    "translation": "<S5>Hey, don't you think you guys should take it",
+    "quote_type": "\""
+  },
+  {
+    "original": "down a notch?!",
+    "translation": "down a notch?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Personally, I'm honored by their enthusiasm!",
+    "translation": "Personally, I'm honored by their enthusiasm!",
+    "quote_type": "\""
+  },
+  {
+    "original": "I wouldn't have it any other way!",
+    "translation": "I wouldn't have it any other way!",
+    "quote_type": "\""
+  },
+  {
+    "original": "RX, Golden Butterfly—let's do this!",
+    "translation": "RX, Golden Butterfly—let's do this!",
+    "quote_type": "\""
+  },
+  {
+    "original": "In that case, everyone...",
+    "translation": "In that case, everyone...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Let the battle begin!",
+    "translation": "Let the battle begin!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Princesa Zita e Ashen...?",
+    "translation": "Princesa Zita e Ashen...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem ao lado da Borboleta Dourada, também...",
+    "translation": "Bem ao lado da Borboleta Dourada, também...",
+    "quote_type": "'"
+  },
+  {
+    "original": "E o RX?!",
+    "translation": "E o RX?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nadia, Swin. Vejo que finalmente conseguiram.",
+    "translation": "Nadia, Swin. Vejo que finalmente conseguiram.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como esperado da renomada Iscariot. Embora eu",
+    "translation": "Como esperado da renomada Iscariot. Embora eu",
+    "quote_type": "'"
+  },
+  {
+    "original": "imagine que sua Estigma e o olho da santa tiveram",
+    "translation": "imagine que sua Estigma e o olho da santa tiveram",
+    "quote_type": "'"
+  },
+  {
+    "original": "um papel nisso também.",
+    "translation": "um papel nisso também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Assim como Sir Rufus e Lady Lapis, imagino.",
+    "translation": "Assim como Sir Rufus e Lady Lapis, imagino.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ora, ora. Eu tive um pressentimento lá em Tharbad...",
+    "translation": "Ora, ora. Eu tive um pressentimento lá em Tharbad...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...mas quando a gente joga Basel na mistura, acontece que vocês",
+    "translation": "...mas quando a gente joga Basel na mistura, acontece que vocês",
+    "quote_type": "'"
+  },
+  {
+    "original": "têm muito mais gente ajudando do que eu tinha",
+    "translation": "têm muito mais gente ajudando do que eu tinha",
+    "quote_type": "'"
+  },
+  {
+    "original": "pensado inicialmente.",
+    "translation": "pensado inicialmente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vejamos, temos Elsaim, Heiyue...",
+    "translation": "Vejamos, temos Elsaim, Heiyue...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...e, caramba, até a Lila de Liberl?",
+    "translation": "...e, caramba, até a Lila de Liberl?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Poxa, quanto tempo.",
+    "translation": "Poxa, quanto tempo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "De fato. Para esclarecer, estou agindo como representante da",
+    "translation": "De fato. Para esclarecer, estou agindo como representante da",
+    "quote_type": "'"
+  },
+  {
+    "original": "União Técnica de Zemuria Ocidental.",
+    "translation": "União Técnica de Zemuria Ocidental.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E a Mint está aqui como membro da união técnica",
+    "translation": "E a Mint está aqui como membro da união técnica",
+    "quote_type": "'"
+  },
+  {
+    "original": "também, então? Em vez de representante da Thors,",
+    "translation": "também, então? Em vez de representante da Thors,",
+    "quote_type": "'"
+  },
+  {
+    "original": "eu suponho.",
+    "translation": "eu suponho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Da última vez que nos vimos, solicitei seus serviços para",
+    "translation": "Da última vez que nos vimos, solicitei seus serviços para",
+    "quote_type": "'"
+  },
+  {
+    "original": "o meu Helmord durante o incidente da Torre Retributiva.",
+    "translation": "o meu Helmord durante o incidente da Torre Retributiva.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Na época em que dei os toques finais nele no",
+    "translation": "Na época em que dei os toques finais nele no",
+    "quote_type": "'"
+  },
+  {
+    "original": "porão do Arseille II, né?",
+    "translation": "porão do Arseille II, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estava bem confiante em como aumentei a potência,",
+    "translation": "Estava bem confiante em como aumentei a potência,",
+    "quote_type": "'"
+  },
+  {
+    "original": "mas, ah, sei que meio que estraguei as configurações.",
+    "translation": "mas, ah, sei que meio que estraguei as configurações.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você não se machucou muito, machucou?",
+    "translation": "Você não se machucou muito, machucou?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu me saí bem o suficiente. O visor de saída simplesmente",
+    "translation": "Eu me saí bem o suficiente. O visor de saída simplesmente",
+    "quote_type": "'"
+  },
+  {
+    "original": "estava invertido — nada que eu não pudesse arrumar",
+    "translation": "estava invertido — nada que eu não pudesse arrumar",
+    "quote_type": "'"
+  },
+  {
+    "original": "manualmente.",
+    "translation": "manualmente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Felizmente, o Professor Schmidt e o Instrutor",
+    "translation": "Felizmente, o Professor Schmidt e o Instrutor",
+    "quote_type": "'"
+  },
+  {
+    "original": "Makarov conseguiram me avisar do problema com",
+    "translation": "Makarov conseguiram me avisar do problema com",
+    "quote_type": "'"
+  },
+  {
+    "original": "antecedência.",
+    "translation": "antecedência.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, fico feliz em saber. ♪",
+    "translation": "Bom, fico feliz em saber. ♪",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah! E vocês três devem ser o Swin, a Nananá e",
+    "translation": "Ah! E vocês três devem ser o Swin, a Nananá e",
+    "quote_type": "'"
+  },
+  {
+    "original": "a Lapi!",
+    "translation": "a Lapi!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nunca tivemos a chance de nos conhecer dois anos atrás, né?",
+    "translation": "Nunca tivemos a chance de nos conhecer dois anos atrás, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, prazer em finalmente conhecer vocês! ♪",
+    "translation": "Bom, prazer em finalmente conhecer vocês! ♪",
+    "quote_type": "'"
+  },
+  {
+    "original": "É-É, igualmente... Ouvimos falar muito de você,",
+    "translation": "É-É, igualmente... Ouvimos falar muito de você,",
+    "quote_type": "'"
+  },
+  {
+    "original": "na verdade.",
+    "translation": "na verdade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...'Nananá', hein? Acho que tá bom, mas pessoalmente,",
+    "translation": "...'Nananá', hein? Acho que tá bom, mas pessoalmente,",
+    "quote_type": "\""
+  },
+  {
+    "original": "eu faria melhor.",
+    "translation": "eu faria melhor.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmph. Prazer em te conhecer e tal, mas não",
+    "translation": "Hmph. Prazer em te conhecer e tal, mas não",
+    "quote_type": "'"
+  },
+  {
+    "original": "gosto de receber um apelido tão sem graça.",
+    "translation": "gosto de receber um apelido tão sem graça.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, acho que tenho um pirulito comigo.",
+    "translation": "Ah, acho que tenho um pirulito comigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quer um, Lapi?",
+    "translation": "Quer um, Lapi?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>É claro que eu quero!",
+    "translation": "<S5>É claro que eu quero!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ouvi tudo sobre o que aconteceu em Basel, a propósito.",
+    "translation": "Ouvi tudo sobre o que aconteceu em Basel, a propósito.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você é uma garota muito talentosa.",
+    "translation": "Você é uma garota muito talentosa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por favor, não foi nada! Ah, e prazer em te conhecer",
+    "translation": "Por favor, não foi nada! Ah, e prazer em te conhecer",
+    "quote_type": "'"
+  },
+  {
+    "original": "também, Sr. Presunto Acebolado.",
+    "translation": "também, Sr. Presunto Acebolado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>É Kevin Graham! Kevin! Graham!",
+    "translation": "<S5>É Kevin Graham! Kevin! Graham!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enfim, vejo que temos a Marielle conosco também.",
+    "translation": "Enfim, vejo que temos a Marielle conosco também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E o sempre infame Salvatore Gotti.",
+    "translation": "E o sempre infame Salvatore Gotti.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Achei que vocês dois eram gente boa. Mas aí encontro",
+    "translation": "Achei que vocês dois eram gente boa. Mas aí encontro",
+    "quote_type": "'"
+  },
+  {
+    "original": "vocês num lugar como este?",
+    "translation": "vocês num lugar como este?",
+    "quote_type": "'"
+  },
+  {
+    "original": "B-Bem...",
+    "translation": "B-Bem...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essa doeu... Olha, sou apenas uma das pessoas",
+    "translation": "Essa doeu... Olha, sou apenas uma das pessoas",
+    "quote_type": "'"
+  },
+  {
+    "original": "envolvidas na Fundação de Restauração de Creil.",
+    "translation": "envolvidas na Fundação de Restauração de Creil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vim pra cá assim que consegui permissão para fazer uma",
+    "translation": "Vim pra cá assim que consegui permissão para fazer uma",
+    "quote_type": "'"
+  },
+  {
+    "original": "pesquisa de campo nas ruínas da vila.",
+    "translation": "pesquisa de campo nas ruínas da vila.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Só estou tentando me aproximar dos sentimentos de pesar e",
+    "translation": "Só estou tentando me aproximar dos sentimentos de pesar e",
+    "quote_type": "'"
+  },
+  {
+    "original": "luto que permanecem neste lugar...",
+    "translation": "luto que permanecem neste lugar...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu sei que este não é o tipo de lugar para se levar na brincadeira...",
+    "translation": "Eu sei que este não é o tipo de lugar para se levar na brincadeira...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...mas porque eu sei que algo grande vai",
+    "translation": "...mas porque eu sei que algo grande vai",
+    "quote_type": "'"
+  },
+  {
+    "original": "acontecer aqui, e em breve—",
+    "translation": "acontecer aqui, e em breve—",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu só queria ver este lugar com meus próprios olhos.",
+    "translation": "Eu só queria ver este lugar com meus próprios olhos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O lugar onde o Dingo morreu. E queria",
+    "translation": "O lugar onde o Dingo morreu. E queria",
+    "quote_type": "'"
+  },
+  {
+    "original": "sentir o que ele sentiu em seus momentos finais...",
+    "translation": "sentir o que ele sentiu em seus momentos finais...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então você veio aqui como a... não, como uma repórter,",
+    "translation": "Então você veio aqui como a... não, como uma repórter,",
+    "quote_type": "'"
+  },
+  {
+    "original": "hein?",
+    "translation": "hein?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você é mesmo osso duro de roer, Marielle.",
+    "translation": "Você é mesmo osso duro de roer, Marielle.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, quando você coloca assim, não tem muito",
+    "translation": "Bem, quando você coloca assim, não tem muito",
+    "quote_type": "'"
+  },
+  {
+    "original": "mais que eu possa dizer, né?",
+    "translation": "mais que eu possa dizer, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas aposto que vocês usaram isso de desculpa pra vir",
+    "translation": "Mas aposto que vocês usaram isso de desculpa pra vir",
+    "quote_type": "'"
+  },
+  {
+    "original": "junto e montar esse bloqueio pra gente aqui.",
+    "translation": "junto e montar esse bloqueio pra gente aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Está correto.",
+    "translation": "Está correto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Visto que o exército da República isolou esta área,",
+    "translation": "Visto que o exército da República isolou esta área,",
+    "quote_type": "'"
+  },
+  {
+    "original": "precisávamos de um pretexto pra vir até aqui.",
+    "translation": "precisávamos de um pretexto pra vir até aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas quanto ao Heiyue... Várias das vítimas aqui",
+    "translation": "Mas quanto ao Heiyue... Várias das vítimas aqui",
+    "quote_type": "'"
+  },
+  {
+    "original": "eram do Oriente. E como tal, temos o direito",
+    "translation": "eram do Oriente. E como tal, temos o direito",
+    "quote_type": "'"
+  },
+  {
+    "original": "de oferecer nossas condolências.",
+    "translation": "de oferecer nossas condolências.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Da minha parte, tenho trabalhado tanto com o",
+    "translation": "Da minha parte, tenho trabalhado tanto com o",
+    "quote_type": "'"
+  },
+  {
+    "original": "Diretor Gotti quanto com a Marielle pra ajudar a obter",
+    "translation": "Diretor Gotti quanto com a Marielle pra ajudar a obter",
+    "quote_type": "'"
+  },
+  {
+    "original": "o que quer que precisem.",
+    "translation": "o que quer que precisem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E isso além de garantir que a mulher a quem nosso",
+    "translation": "E isso além de garantir que a mulher a quem nosso",
+    "quote_type": "'"
+  },
+  {
+    "original": "país deve seu bem-estar contínuo permaneça sã",
+    "translation": "país deve seu bem-estar contínuo permaneça sã",
+    "quote_type": "'"
+  },
+  {
+    "original": "e salva.",
+    "translation": "e salva.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Felizmente, pra nos ajudar nessas empreitadas,",
+    "translation": "Felizmente, pra nos ajudar nessas empreitadas,",
+    "quote_type": "'"
+  },
+  {
+    "original": "conseguimos a ajuda de mais alguns pelo",
+    "translation": "conseguimos a ajuda de mais alguns pelo",
+    "quote_type": "'"
+  },
+  {
+    "original": "caminho — incluindo essas duas mulheres.",
+    "translation": "caminho — incluindo essas duas mulheres.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não posso dizer que tô surpreso.",
+    "translation": "Não posso dizer que tô surpreso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O local de uma tragédia indescritível, com outra",
+    "translation": "O local de uma tragédia indescritível, com outra",
+    "quote_type": "'"
+  },
+  {
+    "original": "possivelmente logo ali na esquina... Só faz sentido",
+    "translation": "possivelmente logo ali na esquina... Só faz sentido",
+    "quote_type": "'"
+  },
+  {
+    "original": "que elas estejam aqui.",
+    "translation": "que elas estejam aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É simplesmente o trabalho pro qual fui contratado.",
+    "translation": "É simplesmente o trabalho pro qual fui contratado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Minhas desculpas, Kevin.",
+    "translation": "Minhas desculpas, Kevin.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pessoalmente, não quero cruzar lâminas com você, mas",
+    "translation": "Pessoalmente, não quero cruzar lâminas com você, mas",
+    "quote_type": "'"
+  },
+  {
+    "original": "tô numa posição em que não posso fazer diferente.",
+    "translation": "tô numa posição em que não posso fazer diferente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não precisa se desculpar. Só fico feliz que achou um jeito",
+    "translation": "Não precisa se desculpar. Só fico feliz que achou um jeito",
+    "quote_type": "'"
+  },
+  {
+    "original": "de andar sob a luz do sol.",
+    "translation": "de andar sob a luz do sol.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas sobre o porquê da Nº III da Sociedade estar aqui...",
+    "translation": "Mas sobre o porquê da Nº III da Sociedade estar aqui...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Honestamente, nem quero perguntar.",
+    "translation": "Honestamente, nem quero perguntar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E você tá aí parada como se a gente tivesse se",
+    "translation": "E você tá aí parada como se a gente tivesse se",
+    "quote_type": "'"
+  },
+  {
+    "original": "encontrando pra um chá da tarde.",
+    "translation": "encontrando pra um chá da tarde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você tá agindo por conta própria agora, igual ao",
+    "translation": "Você tá agindo por conta própria agora, igual ao",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lobo Sinistro, né? É raro te ver não",
+    "translation": "Lobo Sinistro, né? É raro te ver não",
+    "quote_type": "'"
+  },
+  {
+    "original": "trabalhando ao lado do Quebrador de Juramentos.",
+    "translation": "trabalhando ao lado do Quebrador de Juramentos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estou simplesmente aqui de olho no plano do",
+    "translation": "Estou simplesmente aqui de olho no plano do",
+    "quote_type": "'"
+  },
+  {
+    "original": "presidente.",
+    "translation": "presidente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Suponho que meu objetivo principal é descobrir o alvo",
+    "translation": "Suponho que meu objetivo principal é descobrir o alvo",
+    "quote_type": "'"
+  },
+  {
+    "original": "do patrocinador dos mascarados — o que pretendo",
+    "translation": "do patrocinador dos mascarados — o que pretendo",
+    "quote_type": "'"
+  },
+  {
+    "original": "fazer.",
+    "translation": "fazer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Embora pareça que tanto Campanella quanto Walter",
+    "translation": "Embora pareça que tanto Campanella quanto Walter",
+    "quote_type": "'"
+  },
+  {
+    "original": "conseguiram assentos na primeira fila pra esse show em",
+    "translation": "conseguiram assentos na primeira fila pra esse show em",
+    "quote_type": "'"
+  },
+  {
+    "original": "No entanto, bem quando eu estava pensando no que faria",
+    "translation": "No entanto, bem quando eu estava pensando no que faria",
+    "quote_type": "'"
+  },
+  {
+    "original": "do meu dia, a princesa e a jovem aqui",
+    "translation": "do meu dia, a princesa e a jovem aqui",
+    "quote_type": "'"
+  },
+  {
+    "original": "me contataram.",
+    "translation": "me contataram.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Considere como um agradecimento por nos ajudar com o Cao.",
+    "translation": "Considere como um agradecimento por nos ajudar com o Cao.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depois de tudo que aconteceu naquela época,",
+    "translation": "Depois de tudo que aconteceu naquela época,",
+    "quote_type": "'"
+  },
+  {
+    "original": "fico feliz por ter te procurado e construído esta",
+    "translation": "fico feliz por ter te procurado e construído esta",
+    "quote_type": "'"
+  },
+  {
+    "original": "adorável relação de trabalho.",
+    "translation": "adorável relação de trabalho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ouvi dizer que você estava bem mal naquela época, Cinzento.",
+    "translation": "Ouvi dizer que você estava bem mal naquela época, Cinzento.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fico feliz que tudo tenha acabado bem.",
+    "translation": "Fico feliz que tudo tenha acabado bem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meio estranho a Sociedade estar metida em tantas",
+    "translation": "Meio estranho a Sociedade estar metida em tantas",
+    "quote_type": "'"
+  },
+  {
+    "original": "coisas — mas enfim, se o que diz é verdade,",
+    "translation": "coisas — mas enfim, se o que diz é verdade,",
+    "quote_type": "'"
+  },
+  {
+    "original": "então é melhor estarmos preparados pro pior.",
+    "translation": "então é melhor estarmos preparados pro pior.",
+    "quote_type": "'"
+  },
+  {
+    "original": "De acordo. Especialmente porque, pelo que vejo,",
+    "translation": "De acordo. Especialmente porque, pelo que vejo,",
+    "quote_type": "'"
+  },
+  {
+    "original": "seu objetivo aqui não é nos impedir...",
+    "translation": "seu objetivo aqui não é nos impedir...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pelo contrário, você esperava nos usar como teste de suas",
+    "translation": "Pelo contrário, você esperava nos usar como teste de suas",
+    "quote_type": "'"
+  },
+  {
+    "original": "convicções.",
+    "translation": "convicções.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hã...?",
+    "translation": "Hã...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso é verdade. Achamos que a decisão de parar",
+    "translation": "Isso é verdade. Achamos que a decisão de parar",
+    "quote_type": "'"
+  },
+  {
+    "original": "vocês ou não ficaria melhor com quem está adiante.",
+    "translation": "vocês ou não ficaria melhor com quem está adiante.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Porém, como alguém que não tem um dever próprio—",
+    "translation": "Porém, como alguém que não tem um dever próprio—",
+    "quote_type": "'"
+  },
+  {
+    "original": "A tragédia que está adiante é pesada demais para eu",
+    "translation": "A tragédia que está adiante é pesada demais para eu",
+    "quote_type": "'"
+  },
+  {
+    "original": "lamentar.",
+    "translation": "lamentar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então... Poderiam por favor nos deixar ver com nossos próprios olhos?",
+    "translation": "Então... Poderiam por favor nos deixar ver com nossos próprios olhos?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Um plano oculto e insondável, capaz de abalar",
+    "translation": "Um plano oculto e insondável, capaz de abalar",
+    "quote_type": "'"
+  },
+  {
+    "original": "o próprio planeta, está avançando enquanto",
+    "translation": "o próprio planeta, está avançando enquanto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Queremos saber se temos o direito de estar aqui",
+    "translation": "Queremos saber se temos o direito de estar aqui",
+    "quote_type": "'"
+  },
+  {
+    "original": "quando testemunharmos o momento fatídico ocorrer.",
+    "translation": "quando testemunharmos o momento fatídico ocorrer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E visto que todos parecem ter encontrado sua",
+    "translation": "E visto que todos parecem ter encontrado sua",
+    "quote_type": "'"
+  },
+  {
+    "original": "determinação, eu esperava pegar emprestada sua ajuda para",
+    "translation": "determinação, eu esperava pegar emprestada sua ajuda para",
+    "quote_type": "'"
+  },
+  {
+    "original": "determinar a nossa.",
+    "translation": "determinar a nossa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Entendo o que tá dizendo, mas esse não é um lugar onde",
+    "translation": "Entendo o que tá dizendo, mas esse não é um lugar onde",
+    "quote_type": "'"
+  },
+  {
+    "original": "você pode simplesmente entrar passeando.",
+    "translation": "você pode simplesmente entrar passeando.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É verdade. As famílias das vítimas ainda não puderam",
+    "translation": "É verdade. As famílias das vítimas ainda não puderam",
+    "quote_type": "'"
+  },
+  {
+    "original": "visitar e lamentar por seus entes queridos também.",
+    "translation": "visitar e lamentar por seus entes queridos também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É algo que tem incomodado a gente há um tempo",
+    "translation": "É algo que tem incomodado a gente há um tempo",
+    "quote_type": "'"
+  },
+  {
+    "original": "também.",
+    "translation": "também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim. Então, nesse sentido, acho que dá pra dizer que estamos no",
+    "translation": "Sim. Então, nesse sentido, acho que dá pra dizer que estamos no",
+    "quote_type": "'"
+  },
+  {
+    "original": "mesmo barco aqui.",
+    "translation": "mesmo barco aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hum... Não sei se entendi totalmente, mas",
+    "translation": "Hum... Não sei se entendi totalmente, mas",
+    "quote_type": "'"
+  },
+  {
+    "original": "vamos lutar para que vocês possam encarar o que vem pela frente.",
+    "translation": "vamos lutar para que vocês possam encarar o que vem pela frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É isso?",
+    "translation": "É isso?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, nesse caso, vou dar meu apoio!",
+    "translation": "Bom, nesse caso, vou dar meu apoio!",
+    "quote_type": "'"
+  },
+  {
+    "original": "De fato. Às vezes, algo assim é necessário",
+    "translation": "De fato. Às vezes, algo assim é necessário",
+    "quote_type": "'"
+  },
+  {
+    "original": "para seguir em frente. Agradeço sua ajuda, Lapis.",
+    "translation": "para seguir em frente. Agradeço sua ajuda, Lapis.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por favor, me deixe testemunhar com meus próprios olhos também—",
+    "translation": "Por favor, me deixe testemunhar com meus próprios olhos também—",
+    "quote_type": "'"
+  },
+  {
+    "original": "para que eu possa preservar o Dingo em minhas memórias!",
+    "translation": "para que eu possa preservar o Dingo em minhas memórias!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quero ver as coisas até o fim. Então, posso fazer",
+    "translation": "Quero ver as coisas até o fim. Então, posso fazer",
+    "quote_type": "'"
+  },
+  {
+    "original": "um filme que não só respeite as vítimas, mas",
+    "translation": "um filme que não só respeite as vítimas, mas",
+    "quote_type": "'"
+  },
+  {
+    "original": "ajude outros a superar a tragédia.",
+    "translation": "ajude outros a superar a tragédia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Talvez seja um pouco presunçoso representar",
+    "translation": "Talvez seja um pouco presunçoso representar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Liberl por inteiro, mas também gostaria de estar",
+    "translation": "Liberl por inteiro, mas também gostaria de estar",
+    "quote_type": "'"
+  },
+  {
+    "original": "ao lado dos outros aqui.",
+    "translation": "ao lado dos outros aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E sei que sou do Império, mas estou aqui hoje",
+    "translation": "E sei que sou do Império, mas estou aqui hoje",
+    "quote_type": "'"
+  },
+  {
+    "original": "como um membro orgulhoso da Thors!",
+    "translation": "como um membro orgulhoso da Thors!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nadia, Swin, Lapis. Peço desculpas, mas...",
+    "translation": "Nadia, Swin, Lapis. Peço desculpas, mas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...não vou pegar leve!",
+    "translation": "...não vou pegar leve!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Afinal, ESTAMOS enfrentando um Dominion de empunhadura",
+    "translation": "Afinal, ESTAMOS enfrentando um Dominion de empunhadura",
+    "quote_type": "'"
+  },
+  {
+    "original": "dupla e o antigo governador-geral do Chanceler",
+    "translation": "dupla e o antigo governador-geral do Chanceler",
+    "quote_type": "'"
+  },
+  {
+    "original": "de Ferro e Sangue.",
+    "translation": "de Ferro e Sangue.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou enfrentá-los como se estivesse lutando contra o",
+    "translation": "Vou enfrentá-los como se estivesse lutando contra o",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quebrador de Juramentos. Ou talvez até o McBurn!",
+    "translation": "Quebrador de Juramentos. Ou talvez até o McBurn!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Ei, vocês não acham que deviam pegar um",
+    "translation": "<S5>Ei, vocês não acham que deviam pegar um",
+    "quote_type": "'"
+  },
+  {
+    "original": "pouco mais leve?!",
+    "translation": "pouco mais leve?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pessoalmente, sinto-me honrado pelo entusiasmo deles!",
+    "translation": "Pessoalmente, sinto-me honrado pelo entusiasmo deles!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu não aceitaria de outra forma!",
+    "translation": "Eu não aceitaria de outra forma!",
+    "quote_type": "'"
+  },
+  {
+    "original": "RX, Borboleta Dourada — vamos nessa!",
+    "translation": "RX, Borboleta Dourada — vamos nessa!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nesse caso, pessoal...",
+    "translation": "Nesse caso, pessoal...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Que comece a batalha!",
+    "translation": "Que comece a batalha!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M_E#B_0",
+    "translation": "#E[9]#M_E#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_E#B_0",
+    "translation": "#E_8#M_E#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[3]#M_E#B_0",
+    "translation": "#E[3]#M_E#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[3]#M_2#B_0",
+    "translation": "#L[1]#G[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah...",
+    "translation": "Ah...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...And that's a wrap.",
+    "translation": "...And that's a wrap.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#L_0#G[3]#M_2#B_0>",
+    "translation": "<#L_0#G[3]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "*pant* *pant*...",
+    "translation": "*pant* *pant*...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "That was too close... Like, WAY too close...",
+    "translation": "That was too close... Like, WAY too close...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Knew you were a tough cookie, Rixia, but I had no",
+    "translation": "Knew you were a tough cookie, Rixia, but I had no",
+    "quote_type": "'"
+  },
+  {
+    "original": "idea the Golden Butterfly could go so hard...",
+    "translation": "idea the Golden Butterfly could go so hard...",
+    "quote_type": "'"
+  },
+  {
+    "original": "You as well. I can certainly see how you managed to",
+    "translation": "You as well. I can certainly see how you managed to",
+    "quote_type": "'"
+  },
+  {
+    "original": "bring the Faceless down.",
+    "translation": "bring the Faceless down.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well done, Swin, Nadia. And as for Lord Rufus...you",
+    "translation": "Well done, Swin, Nadia. And as for Lord Rufus...you",
+    "quote_type": "'"
+  },
+  {
+    "original": "were as strong as I had expected.",
+    "translation": "were as strong as I had expected.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_A#B_0>",
+    "translation": "<#E_2#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Please, there's no need for titles. Just like with your",
+    "translation": "Please, there's no need for titles. Just like with your",
+    "quote_type": "\""
+  },
+  {
+    "original": "breathtaking dances, I can tell you've reached new",
+    "translation": "breathtaking dances, I can tell you've reached new",
+    "quote_type": "\""
+  },
+  {
+    "original": "heights in combat as well.",
+    "translation": "heights in combat as well.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1#80w0[autoE0]]#M_0#B_0>",
+    "translation": "<#E[1#80w0[autoE0]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Agreed! Everyone was so impressive.",
+    "translation": "Agreed! Everyone was so impressive.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Especially you two! Your support techniques were",
+    "translation": "Especially you two! Your support techniques were",
+    "quote_type": "'"
+  },
+  {
+    "original": "simply impeccable!",
+    "translation": "simply impeccable!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ahaha... Not that I don't appreciate the compliment,",
+    "translation": "Ahaha... Not that I don't appreciate the compliment,",
+    "quote_type": "\""
+  },
+  {
+    "original": "but I've still got a long ways to go.",
+    "translation": "but I've still got a long ways to go.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Maybe I should have had Cao to teach me, and not",
+    "translation": "Maybe I should have had Cao to teach me, and not",
+    "quote_type": "'"
+  },
+  {
+    "original": "just Bàbà and Yéye...",
+    "translation": "just Bàbà and Yéye...",
+    "quote_type": "'"
+  },
+  {
+    "original": "You were amazing as well, Lapis. I believe I've come",
+    "translation": "You were amazing as well, Lapis. I believe I've come",
+    "quote_type": "\""
+  },
+  {
+    "original": "to understand how you were so capable of sealing",
+    "translation": "to understand how you were so capable of sealing",
+    "quote_type": "'"
+  },
+  {
+    "original": "away the divine lightning.",
+    "translation": "away the divine lightning.",
+    "quote_type": "'"
+  },
+  {
+    "original": "But that's beside the point. I suppose we must now",
+    "translation": "But that's beside the point. I suppose we must now",
+    "quote_type": "\""
+  },
+  {
+    "original": "step aside, yes?",
+    "translation": "step aside, yes?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_A#B_0>",
+    "translation": "<#E[1]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Come on, there's no need for there to be winners",
+    "translation": "Come on, there's no need for there to be winners",
+    "quote_type": "\""
+  },
+  {
+    "original": "and losers here. We're glad we got the chance to",
+    "translation": "and losers here. We're glad we got the chance to",
+    "quote_type": "\""
+  },
+  {
+    "original": "test ourselves against such skilled fighters.",
+    "translation": "test ourselves against such skilled fighters.",
+    "quote_type": "'"
+  },
+  {
+    "original": "And plus, I still owe you for helping me get S back.",
+    "translation": "And plus, I still owe you for helping me get S back.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Aaand I guess all that training you gave me.",
+    "translation": "...Aaand I guess all that training you gave me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thanks, 'big sis.'",
+    "translation": "Thanks, 'big sis.'",
+    "quote_type": "\""
+  },
+  {
+    "original": "Oh, please. I know I'm far more of an 'auntie' to the",
+    "translation": "Oh, please. I know I'm far more of an 'auntie' to the",
+    "quote_type": "\""
+  },
+  {
+    "original": "likes of you.",
+    "translation": "likes of you.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thank you. I can see you've both grown much",
+    "translation": "Thank you. I can see you've both grown much",
+    "quote_type": "\""
+  },
+  {
+    "original": "stronger.",
+    "translation": "stronger.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anyway, I think it's about time we put this issue",
+    "translation": "Anyway, I think it's about time we put this issue",
+    "quote_type": "\""
+  },
+  {
+    "original": "to rest.",
+    "translation": "to rest.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1#600w0[autoE0]]#M_0#B_0>",
+    "translation": "<#E[1#600w0[autoE0]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "And by that, I mean we're all ready to face whatever's",
+    "translation": "And by that, I mean we're all ready to face whatever's",
+    "quote_type": "\""
+  },
+  {
+    "original": "coming head on. Wouldn't you agree?",
+    "translation": "coming head on. Wouldn't you agree?",
+    "quote_type": "\""
+  },
+  {
+    "original": "Sounds right to me.",
+    "translation": "Sounds right to me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1#270w8[autoE8]]#M_0#B_0>",
+    "translation": "<#E[1#270w8[autoE8]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I am grateful for your generosity. And now, I can",
+    "translation": "I am grateful for your generosity. And now, I can",
+    "quote_type": "'"
+  },
+  {
+    "original": "finally pay my respects.",
+    "translation": "finally pay my respects.",
+    "quote_type": "'"
+  },
+  {
+    "original": "With your permission, I, too, would like to offer a",
+    "translation": "With your permission, I, too, would like to offer a",
+    "quote_type": "'"
+  },
+  {
+    "original": "prayer. Particularly as a citizen of Liberl.",
+    "translation": "prayer. Particularly as a citizen of Liberl.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Maybe I should've brought some flowers...",
+    "translation": "Maybe I should've brought some flowers...",
+    "quote_type": "\""
+  },
+  {
+    "original": "Think we should let the families of the victims leave",
+    "translation": "Think we should let the families of the victims leave",
+    "quote_type": "'"
+  },
+  {
+    "original": "flowers before any of us do. And considering the",
+    "translation": "flowers before any of us do. And considering the",
+    "quote_type": "'"
+  },
+  {
+    "original": "place is still blocked off...",
+    "translation": "place is still blocked off...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9#200w2[autoE2]]#M_2#B_0>",
+    "translation": "<#E[9#200w2[autoE2]]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right... But we can at least offer prayers.",
+    "translation": "Right... But we can at least offer prayers.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, then, everyone. We should press on now.",
+    "translation": "Well, then, everyone. We should press on now.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Into the remains of what was once the most beautiful",
+    "translation": "Into the remains of what was once the most beautiful",
+    "quote_type": "'"
+  },
+  {
+    "original": "village in all the Republic—Creil Village.",
+    "translation": "village in all the Republic—Creil Village.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...E é isso aí.",
+    "translation": "...E é isso aí.",
+    "quote_type": "'"
+  },
+  {
+    "original": "*uf* *uf*...",
+    "translation": "*uf* *uf*...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essa foi por pouco... Tipo, MUITO pouco...",
+    "translation": "Essa foi por pouco... Tipo, MUITO pouco...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sabia que você era durona, Rixia, mas não tinha",
+    "translation": "Sabia que você era durona, Rixia, mas não tinha",
+    "quote_type": "'"
+  },
+  {
+    "original": "ideia que a Borboleta Dourada pegava tão pesado...",
+    "translation": "ideia que a Borboleta Dourada pegava tão pesado...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vocês também. Consigo ver claramente como conseguiram",
+    "translation": "Vocês também. Consigo ver claramente como conseguiram",
+    "quote_type": "'"
+  },
+  {
+    "original": "derrubar os Sem Rosto.",
+    "translation": "derrubar os Sem Rosto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Muito bem, Swin, Nadia. E quanto a você, Lorde Rufus... você",
+    "translation": "Muito bem, Swin, Nadia. E quanto a você, Lorde Rufus... você",
+    "quote_type": "'"
+  },
+  {
+    "original": "foi tão forte quanto eu esperava.",
+    "translation": "foi tão forte quanto eu esperava.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por favor, não há necessidade de títulos. Assim como suas",
+    "translation": "Por favor, não há necessidade de títulos. Assim como suas",
+    "quote_type": "'"
+  },
+  {
+    "original": "danças de tirar o fôlego, vejo que você alcançou novos",
+    "translation": "danças de tirar o fôlego, vejo que você alcançou novos",
+    "quote_type": "'"
+  },
+  {
+    "original": "patamares no combate também.",
+    "translation": "patamares no combate também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Concordo! Todos foram tão impressionantes.",
+    "translation": "Concordo! Todos foram tão impressionantes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Especialmente vocês duas! Suas técnicas de suporte foram",
+    "translation": "Especialmente vocês duas! Suas técnicas de suporte foram",
+    "quote_type": "'"
+  },
+  {
+    "original": "simplesmente impecáveis!",
+    "translation": "simplesmente impecáveis!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ahaha... Não que eu não aprecie o elogio,",
+    "translation": "Ahaha... Não que eu não aprecie o elogio,",
+    "quote_type": "'"
+  },
+  {
+    "original": "mas ainda tenho um longo caminho pela frente.",
+    "translation": "mas ainda tenho um longo caminho pela frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Talvez eu devesse ter pedido pro Cao me ensinar, e não",
+    "translation": "Talvez eu devesse ter pedido pro Cao me ensinar, e não",
+    "quote_type": "'"
+  },
+  {
+    "original": "só o Bàbà e o Yéye...",
+    "translation": "só o Bàbà e o Yéye...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você foi incrível também, Lapis. Acredito que comecei",
+    "translation": "Você foi incrível também, Lapis. Acredito que comecei",
+    "quote_type": "'"
+  },
+  {
+    "original": "a entender como você foi capaz de selar",
+    "translation": "a entender como você foi capaz de selar",
+    "quote_type": "'"
+  },
+  {
+    "original": "o relâmpago divino.",
+    "translation": "o relâmpago divino.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas isso não vem ao caso. Suponho que devemos",
+    "translation": "Mas isso não vem ao caso. Suponho que devemos",
+    "quote_type": "'"
+  },
+  {
+    "original": "sair do caminho agora, sim?",
+    "translation": "sair do caminho agora, sim?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Qual é, não precisa ter vencedores",
+    "translation": "Qual é, não precisa ter vencedores",
+    "quote_type": "'"
+  },
+  {
+    "original": "e perdedores aqui. Estamos felizes pela chance de",
+    "translation": "e perdedores aqui. Estamos felizes pela chance de",
+    "quote_type": "'"
+  },
+  {
+    "original": "nos testar contra lutadores tão habilidosos.",
+    "translation": "nos testar contra lutadores tão habilidosos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E além disso, ainda te devo uma por me ajudar a ter o S de volta.",
+    "translation": "E além disso, ainda te devo uma por me ajudar a ter o S de volta.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Eee acho que por todo aquele treino que você me deu.",
+    "translation": "...Eee acho que por todo aquele treino que você me deu.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Valeu, 'maninha'.",
+    "translation": "Valeu, 'maninha'.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ah, por favor. Sei que sou muito mais uma 'tia' pra",
+    "translation": "Ah, por favor. Sei que sou muito mais uma 'tia' pra",
+    "quote_type": "\""
+  },
+  {
+    "original": "gente como você.",
+    "translation": "gente como você.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Obrigada. Posso ver que ambos ficaram muito",
+    "translation": "Obrigada. Posso ver que ambos ficaram muito",
+    "quote_type": "'"
+  },
+  {
+    "original": "mais fortes.",
+    "translation": "mais fortes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enfim, acho que já tá na hora de encerrarmos",
+    "translation": "Enfim, acho que já tá na hora de encerrarmos",
+    "quote_type": "'"
+  },
+  {
+    "original": "esse assunto.",
+    "translation": "esse assunto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E com isso, quero dizer que estamos prontos pra encarar o que",
+    "translation": "E com isso, quero dizer que estamos prontos pra encarar o que",
+    "quote_type": "'"
+  },
+  {
+    "original": "vier de frente. Não concordam?",
+    "translation": "vier de frente. Não concordam?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece certo pra mim.",
+    "translation": "Parece certo pra mim.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sou grata por sua generosidade. E agora, posso",
+    "translation": "Sou grata por sua generosidade. E agora, posso",
+    "quote_type": "'"
+  },
+  {
+    "original": "finalmente prestar minhas homenagens.",
+    "translation": "finalmente prestar minhas homenagens.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Com sua permissão, eu também gostaria de oferecer uma",
+    "translation": "Com sua permissão, eu também gostaria de oferecer uma",
+    "quote_type": "'"
+  },
+  {
+    "original": "oração. Particularmente como cidadã de Liberl.",
+    "translation": "oração. Particularmente como cidadã de Liberl.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Talvez eu devesse ter trazido algumas flores...",
+    "translation": "Talvez eu devesse ter trazido algumas flores...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que devemos deixar as famílias das vítimas colocarem",
+    "translation": "Acho que devemos deixar as famílias das vítimas colocarem",
+    "quote_type": "'"
+  },
+  {
+    "original": "flores antes de nós. E considerando que o",
+    "translation": "flores antes de nós. E considerando que o",
+    "quote_type": "'"
+  },
+  {
+    "original": "lugar ainda está bloqueado...",
+    "translation": "lugar ainda está bloqueado...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Certo... Mas podemos ao menos oferecer orações.",
+    "translation": "Certo... Mas podemos ao menos oferecer orações.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, então, pessoal. Devemos seguir em frente agora.",
+    "translation": "Bem, então, pessoal. Devemos seguir em frente agora.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Para as ruínas do que já foi a vila mais bonita",
+    "translation": "Para as ruínas do que já foi a vila mais bonita",
+    "quote_type": "'"
+  },
+  {
+    "original": "de toda a República — Vila Creil.",
+    "translation": "de toda a República — Vila Creil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayVoiceCountdownK3Wom2",
+    "translation": "sound.PlayVoiceCountdownK3Wom2",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[332[autoE2]]#M_2#B_0",
+    "translation": "#E[332[autoE2]]#M_2#B_0",
+    "quote_type": "'"
+  }
+]

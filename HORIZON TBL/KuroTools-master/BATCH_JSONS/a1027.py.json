@@ -1,0 +1,457 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnGeneralEventBegin",
+    "translation": "system.OnGeneralEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnGeneralEventEnd",
+    "translation": "system.OnGeneralEventEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndBattleStart",
+    "translation": "system.OnEventEndBattleStart",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1027.TK_TEST",
+    "translation": "a1027.TK_TEST",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.SetLeader",
+    "translation": "map.SetLeader",
+    "quote_type": "'"
+  },
+  {
+    "original": "door.AniDoorWait1",
+    "translation": "door.AniDoorWait1",
+    "quote_type": "'"
+  },
+  {
+    "original": "door.AniDoorWait2",
+    "translation": "door.AniDoorWait2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#B_0#M_4>",
+    "translation": "<#E_0#B_0#M_4>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Do you want to switch leaders?",
+    "translation": "<K>Do you want to switch leaders?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Quer trocar de líder?",
+    "translation": "<K>Quer trocar de líder?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Event Next: Same map",
+    "translation": "Event Next: Same map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Event Next: Another map",
+    "translation": "Event Next: Another map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Character creation in event: delete after event",
+    "translation": "Character creation in event: delete after event",
+    "quote_type": "'"
+  },
+  {
+    "original": "Character creation in the event: not deleted after the event",
+    "translation": "Character creation in the event: not deleted after the event",
+    "quote_type": "'"
+  },
+  {
+    "original": "In-event character creation: Boss battle + subsequent events",
+    "translation": "In-event character creation: Boss battle + subsequent events",
+    "quote_type": "'"
+  },
+  {
+    "original": "Effect activation in the event",
+    "translation": "Effect activation in the event",
+    "quote_type": "'"
+  },
+  {
+    "original": "MAYA Events",
+    "translation": "MAYA Events",
+    "quote_type": "'"
+  },
+  {
+    "original": "cut_scene event",
+    "translation": "cut_scene event",
+    "quote_type": "'"
+  },
+  {
+    "original": "Choice display at end",
+    "translation": "Choice display at end",
+    "quote_type": "'"
+  },
+  {
+    "original": "Events with no players",
+    "translation": "Events with no players",
+    "quote_type": "'"
+  },
+  {
+    "original": "Automatic loading of animation clips",
+    "translation": "Automatic loading of animation clips",
+    "quote_type": "'"
+  },
+  {
+    "original": "Switch parties at the event end",
+    "translation": "Switch parties at the event end",
+    "quote_type": "'"
+  },
+  {
+    "original": "Put out a monster to confirm event hooking during the battle.",
+    "translation": "Put out a monster to confirm event hooking during the battle.",
+    "quote_type": "'"
+  },
+  {
+    "original": "name direction",
+    "translation": "name direction",
+    "quote_type": "'"
+  },
+  {
+    "original": "Próx Evento: Mesmo mapa",
+    "translation": "Próx Evento: Mesmo mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Próx Evento: Outro mapa",
+    "translation": "Próx Evento: Outro mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Criação de personagem no evento: deletar após o evento",
+    "translation": "Criação de personagem no evento: deletar após o evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Criação de personagem no evento: não deletado após o evento",
+    "translation": "Criação de personagem no evento: não deletado após o evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Criação de personagem no evento: Batalha de chefe + eventos subsequentes",
+    "translation": "Criação de personagem no evento: Batalha de chefe + eventos subsequentes",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ativação de efeito no evento",
+    "translation": "Ativação de efeito no evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eventos da MAYA",
+    "translation": "Eventos da MAYA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Exibição de escolha no fim",
+    "translation": "Exibição de escolha no fim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eventos sem jogadores",
+    "translation": "Eventos sem jogadores",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carregamento automático de clipes de animação",
+    "translation": "Carregamento automático de clipes de animação",
+    "quote_type": "'"
+  },
+  {
+    "original": "Trocar grupos no fim do evento",
+    "translation": "Trocar grupos no fim do evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Colocar um monstro para confirmar o gancho do evento durante a batalha.",
+    "translation": "Colocar um monstro para confirmar o gancho do evento durante a batalha.",
+    "quote_type": "'"
+  },
+  {
+    "original": "direção do nome",
+    "translation": "direção do nome",
+    "quote_type": "'"
+  },
+  {
+    "original": "?!",
+    "translation": "?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "... loop",
+    "translation": "... loop",
+    "quote_type": "'"
+  },
+  {
+    "original": "door.AniDoorOpen1",
+    "translation": "door.AniDoorOpen1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Advance to the next event",
+    "translation": "Advance to the next event",
+    "quote_type": "'"
+  },
+  {
+    "original": "Advance to another map event",
+    "translation": "Advance to another map event",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's over.",
+    "translation": "It's over.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Avançar para o próximo evento",
+    "translation": "Avançar para o próximo evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Avançar para evento em outro mapa",
+    "translation": "Avançar para evento em outro mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acabou.",
+    "translation": "Acabou.",
+    "quote_type": "'"
+  },
+  {
+    "original": "This is a test.",
+    "translation": "This is a test.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isto é um teste.",
+    "translation": "Isto é um teste.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Key camera used in creation",
+    "translation": "Key camera used in creation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Câmera chave usada na criação",
+    "translation": "Câmera chave usada na criação",
+    "quote_type": "'"
+  },
+  {
+    "original": "LP test event activation",
+    "translation": "LP test event activation",
+    "quote_type": "'"
+  },
+  {
+    "original": "ativação de evento de teste LP",
+    "translation": "ativação de evento de teste LP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Splincke camera",
+    "translation": "Splincke camera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hermite key camera",
+    "translation": "Hermite key camera",
+    "quote_type": "'"
+  },
+  {
+    "original": "cosine key camera",
+    "translation": "cosine key camera",
+    "quote_type": "'"
+  },
+  {
+    "original": "cosine camera",
+    "translation": "cosine camera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Key camera with Hermite at the beginning and end",
+    "translation": "Key camera with Hermite at the beginning and end",
+    "quote_type": "'"
+  },
+  {
+    "original": "and Spline at the rest",
+    "translation": "and Spline at the rest",
+    "quote_type": "'"
+  },
+  {
+    "original": "câmera Splincke",
+    "translation": "câmera Splincke",
+    "quote_type": "'"
+  },
+  {
+    "original": "câmera chave Hermite",
+    "translation": "câmera chave Hermite",
+    "quote_type": "'"
+  },
+  {
+    "original": "câmera chave cosseno",
+    "translation": "câmera chave cosseno",
+    "quote_type": "'"
+  },
+  {
+    "original": "câmera cosseno",
+    "translation": "câmera cosseno",
+    "quote_type": "'"
+  },
+  {
+    "original": "Câmera chave com Hermite no início e fim",
+    "translation": "Câmera chave com Hermite no início e fim",
+    "quote_type": "'"
+  },
+  {
+    "original": "e Spline no resto",
+    "translation": "e Spline no resto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 1",
+    "translation": "Test 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 2",
+    "translation": "Test 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 3",
+    "translation": "Test 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 4",
+    "translation": "Test 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 5",
+    "translation": "Test 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 6",
+    "translation": "Test 6",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 7",
+    "translation": "Test 7",
+    "quote_type": "'"
+  },
+  {
+    "original": "Test 8",
+    "translation": "Test 8",
+    "quote_type": "'"
+  },
+  {
+    "original": "Get Topic",
+    "translation": "Get Topic",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 1",
+    "translation": "Teste 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 2",
+    "translation": "Teste 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 3",
+    "translation": "Teste 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 4",
+    "translation": "Teste 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 5",
+    "translation": "Teste 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 6",
+    "translation": "Teste 6",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 7",
+    "translation": "Teste 7",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste 8",
+    "translation": "Teste 8",
+    "quote_type": "'"
+  },
+  {
+    "original": "Obter Tópico",
+    "translation": "Obter Tópico",
+    "quote_type": "'"
+  }
+]

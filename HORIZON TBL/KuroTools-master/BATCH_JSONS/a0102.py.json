@@ -1,0 +1,532 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0102.TK_Front2",
+    "translation": "a0102.TK_Front2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "a0102.TK_Front",
+    "translation": "a0102.TK_Front",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lip Synchronization Test",
+    "translation": "Lip Synchronization Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Motion test (no weapon)",
+    "translation": "Motion test (no weapon)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Motion test (with weapon)",
+    "translation": "Motion test (with weapon)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Attach local axis for testing",
+    "translation": "Attach local axis for testing",
+    "quote_type": "'"
+  },
+  {
+    "original": "Skin Check Motion",
+    "translation": "Skin Check Motion",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movement OFF in motion test",
+    "translation": "Movement OFF in motion test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Move ON in motion test",
+    "translation": "Move ON in motion test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Sincronia Labial",
+    "translation": "Teste de Sincronia Labial",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento (sem arma)",
+    "translation": "Teste de movimento (sem arma)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento (com arma)",
+    "translation": "Teste de movimento (com arma)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anexar eixo local para teste",
+    "translation": "Anexar eixo local para teste",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento de Checagem de Pele",
+    "translation": "Movimento de Checagem de Pele",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento DESLIGADO no teste de movimento",
+    "translation": "Movimento DESLIGADO no teste de movimento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento LIGADO no teste de movimento",
+    "translation": "Movimento LIGADO no teste de movimento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby 1",
+    "translation": "Standby 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby 2",
+    "translation": "Standby 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right",
+    "translation": "Turn right",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left",
+    "translation": "Turn left",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sitting in a chair",
+    "translation": "Sitting in a chair",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita",
+    "translation": "Virar à direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda",
+    "translation": "Virar à esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sentando numa cadeira",
+    "translation": "Sentando numa cadeira",
+    "quote_type": "'"
+  },
+  {
+    "original": "Take out weapon",
+    "translation": "Take out weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat standby",
+    "translation": "Combat standby",
+    "quote_type": "'"
+  },
+  {
+    "original": "Action while waiting for battle",
+    "translation": "Action while waiting for battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carrying weapon",
+    "translation": "Carrying weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inability to fight",
+    "translation": "Inability to fight",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dying medium damage",
+    "translation": "Dying medium damage",
+    "quote_type": "'"
+  },
+  {
+    "original": "Being blown away",
+    "translation": "Being blown away",
+    "quote_type": "'"
+  },
+  {
+    "original": "Damage during casting",
+    "translation": "Damage during casting",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arts activation",
+    "translation": "Arts activation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right with weapon",
+    "translation": "Turn right with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left with weapon",
+    "translation": "Turn left with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Run with weapon",
+    "translation": "Run with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dash with weapon",
+    "translation": "Dash with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stop running with weapon",
+    "translation": "Stop running with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Attack with weapon",
+    "translation": "Attack with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Step back",
+    "translation": "Step back",
+    "quote_type": "'"
+  },
+  {
+    "original": "Step forward",
+    "translation": "Step forward",
+    "quote_type": "'"
+  },
+  {
+    "original": "Store weapon",
+    "translation": "Store weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sacar arma",
+    "translation": "Sacar arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby de combate",
+    "translation": "Standby de combate",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ação enquanto espera batalha",
+    "translation": "Ação enquanto espera batalha",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carregando arma",
+    "translation": "Carregando arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Incapacidade de lutar",
+    "translation": "Incapacidade de lutar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Morrendo dano médio",
+    "translation": "Morrendo dano médio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sendo arremessado",
+    "translation": "Sendo arremessado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dano durante conjuração",
+    "translation": "Dano durante conjuração",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ativação de Arts",
+    "translation": "Ativação de Arts",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita com arma",
+    "translation": "Virar à direita com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda com arma",
+    "translation": "Virar à esquerda com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Correr com arma",
+    "translation": "Correr com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Disparada com arma",
+    "translation": "Disparada com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parar de correr com arma",
+    "translation": "Parar de correr com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque com arma",
+    "translation": "Ataque com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo pra trás",
+    "translation": "Passo pra trás",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo pra frente",
+    "translation": "Passo pra frente",
+    "quote_type": "'"
+  },
+  {
+    "original": "Guardar arma",
+    "translation": "Guardar arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whole Body Confirmation",
+    "translation": "Whole Body Confirmation",
+    "quote_type": "'"
+  },
+  {
+    "original": "left shoulder rotation",
+    "translation": "left shoulder rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Neck → arms → waist → legs",
+    "translation": "Neck → arms → waist → legs",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confirmação de Corpo Inteiro",
+    "translation": "Confirmação de Corpo Inteiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "rotação do ombro esquerdo",
+    "translation": "rotação do ombro esquerdo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pescoço → braços → cintura → pernas",
+    "translation": "Pescoço → braços → cintura → pernas",
+    "quote_type": "'"
+  },
+  {
+    "original": "standard expression",
+    "translation": "standard expression",
+    "quote_type": "'"
+  },
+  {
+    "original": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+    "translation": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+    "quote_type": "'"
+  },
+  {
+    "original": "wry smile",
+    "translation": "wry smile",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0><K>",
+    "translation": "<#E_0#M_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0><KR>",
+    "translation": "<#E_0#M_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2><K>",
+    "translation": "<#E_2#M_2><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2><KR>",
+    "translation": "<#E_2#M_2><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_4><K>",
+    "translation": "<#E[5]#M_4><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_4><KR>",
+    "translation": "<#E[5]#M_4><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6><K>",
+    "translation": "<#E_6#M_6><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6><KR>",
+    "translation": "<#E_6#M_6><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_8><K>",
+    "translation": "<#E_E#M_8><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_8><KR>",
+    "translation": "<#E_E#M_8><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_A><K>",
+    "translation": "<#E_4#M_A><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_A><KR>",
+    "translation": "<#E_4#M_A><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[G]#M_C><K>",
+    "translation": "<#E[G]#M_C><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[G]#M_C><KR>",
+    "translation": "<#E[G]#M_C><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[I]#M_E><K>",
+    "translation": "<#E[I]#M_E><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[I]#M_E><KR>",
+    "translation": "<#E[I]#M_E><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_G><K>",
+    "translation": "<#E[9]#M_G><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_G><KR>",
+    "translation": "<#E[9]#M_G><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "expressão padrão",
+    "translation": "expressão padrão",
+    "quote_type": "'"
+  },
+  {
+    "original": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)",
+    "translation": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)",
+    "quote_type": "'"
+  },
+  {
+    "original": "sorriso irônico",
+    "translation": "sorriso irônico",
+    "quote_type": "'"
+  },
+  {
+    "original": "Maternity doctors go to a foreign country. The woman who gives birth without medicine after childbirth is in Miyashiro.",
+    "translation": "Maternity doctors go to a foreign country. The woman who gives birth without medicine after childbirth is in Miyashiro.",
+    "quote_type": "'"
+  },
+  {
+    "original": "When the insects are crying in the darkness, and the grass is in a sudden color in the third month of the lunar calendar",
+    "translation": "When the insects are crying in the darkness, and the grass is in a sudden color in the third month of the lunar calendar",
+    "quote_type": "'"
+  },
+  {
+    "original": "If you don't see 99, put it in the shed. If you get along well and leave this country",
+    "translation": "If you don't see 99, put it in the shed. If you get along well and leave this country",
+    "quote_type": "\""
+  },
+  {
+    "original": "Two parents are ill with medical work. Don't be afraid to speak of unexpected tragedies.",
+    "translation": "Two parents are ill with medical work. Don't be afraid to speak of unexpected tragedies.",
+    "quote_type": "\""
+  },
+  {
+    "original": "a night and a night is a good time to see people",
+    "translation": "a night and a night is a good time to see people",
+    "quote_type": "'"
+  },
+  {
+    "original": "You should treat yourself like a human being.",
+    "translation": "You should treat yourself like a human being.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fuji foot parrot cawing",
+    "translation": "Fuji foot parrot cawing",
+    "quote_type": "'"
+  },
+  {
+    "original": "No insects in the greens, no insects in the greens, no insects in the greens",
+    "translation": "No insects in the greens, no insects in the greens, no insects in the greens",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sailor Liebe, my ship Seven Bend Shipscrake.",
+    "translation": "Sailor Liebe, my ship Seven Bend Shipscrake.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Scotch Exposed Man, Tetsuko can't see him anyway, but he's a gei mediator and broker.",
+    "translation": "Scotch Exposed Man, Tetsuko can't see him anyway, but he's a gei mediator and broker.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Old Ruby fiddling with a straw. Crazy and old man's paradise with his baggage on his back.",
+    "translation": "Old Ruby fiddling with a straw. Crazy and old man's paradise with his baggage on his back.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Bank cards and personal seals are sliding down the slope as you return home.",
+    "translation": "Bank cards and personal seals are sliding down the slope as you return home.",
+    "quote_type": "'"
+  }
+]

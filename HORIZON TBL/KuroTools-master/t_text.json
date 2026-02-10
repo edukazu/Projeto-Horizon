@@ -1,0 +1,4991 @@
+{
+	"headers": [
+		{
+			"name": "TextTableData",
+			"schema": "Kuro1"
+		}
+	],
+	"data": [
+		{
+			"name": "TextTableData",
+			"data": [
+				{
+					"key": "TXT_SAVEDATA_NEWDATA_TITLE",
+					"value": "Novo Save"
+				},
+				{
+					"key": "TXT_SAVEDATA_TITLE",
+					"value": "Trails beyond the Horizon"
+				},
+				{
+					"key": "TXT_SYSTEM_SAVEDATA_SUB_TITLE",
+					"value": "Dados do Sistema"
+				},
+				{
+					"key": "TXT_SYSTEM_SAVEDATA_DETAIL",
+					"value": "Dados do sistema de The Legend of Heroes: Trails beyond the Horizon. Contém configurações do jogo, etc."
+				},
+				{
+					"key": "TXT_SAVE_LOAD_SAVEDATA_INCORRECT",
+					"value": "<C1>O save não pôde ser carregado, pois está corrompido."
+				},
+				{
+					"key": "TXT_SAVE_LOAD_DLC_INVALID",
+					"value": "<C1>Não é possível carregar este save, pois contém conteúdo para download\nque não foi instalado."
+				},
+				{
+					"key": "TXT_SAVE_LOAD_VERSION_INCORRECT",
+					"value": "<C1>Este save foi criado por uma versão atualizada do jogo.\nPor favor, atualize o jogo para carregá-lo."
+				},
+				{
+					"key": "TXT_SAVE_PLAYGO_NOT_READY",
+					"value": "<C1>Os dados necessários para carregar este save ainda não estão prontos."
+				},
+				{
+					"key": "TXT_SAVE_ACTIVITY_LOAD_FAILED",
+					"value": "<C1>Não foi possível retomar a atividade. Não foi possível ler o save.\nRetornando à Tela Título."
+				},
+				{
+					"key": "TXT_SAVE_ACTIVITY_ID_INVALID",
+					"value": "<C1>Não foi possível retomar a atividade. Atividade inválida designada.\nRetornando à Tela Título."
+				},
+				{
+					"key": "TXT_SAVE_ACTIVITY_ID_NOT_MATCH",
+					"value": "<C1>Não foi possível retomar a atividade. Save apropriado não localizado.\nPor favor, carregue o save na Tela Título."
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_PARTY",
+					"value": "Grupo:"
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_PLAYTIME",
+					"value": "Tempo de Jogo:"
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_LEVEL",
+					"value": "Nv."
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_POINT",
+					"value": " ・ "
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_SPACE",
+					"value": " "
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_TBTL_DIFFICULT",
+					"value": "Dificuldade Batalha de Comando:"
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_FBTL_DIFFICULT",
+					"value": "Dificuldade Batalha de Campo:"
+				},
+				{
+					"key": "TXT_SAVE_DETAIL_AUTO_SAVE",
+					"value": "(salvamento auto)"
+				},
+				{
+					"key": "TXT_SAVE_VERY_EASY",
+					"value": "Muito Fácil"
+				},
+				{
+					"key": "TXT_SAVE_EASY",
+					"value": "Fácil"
+				},
+				{
+					"key": "TXT_SAVE_NORMAL",
+					"value": "Normal"
+				},
+				{
+					"key": "TXT_SAVE_HARD",
+					"value": "Difícil"
+				},
+				{
+					"key": "TXT_SAVE_NIGHTMARE",
+					"value": "Pesadelo"
+				},
+				{
+					"key": "TXT_TITLE_CONTINUE",
+					"value": "Continuar jogo."
+				},
+				{
+					"key": "TXT_TITLE_NEWGAME",
+					"value": "Novo Jogo."
+				},
+				{
+					"key": "TXT_TITLE_NEWGAME_PLUS",
+					"value": "Carregar dados concluídos e iniciar o jogo."
+				},
+				{
+					"key": "TXT_TITLE_LOADGAME",
+					"value": "Carregar jogo."
+				},
+				{
+					"key": "TXT_TITLE_SYSTEM",
+					"value": "Alterar configurações do jogo."
+				},
+				{
+					"key": "TXT_TITLE_DIFFICULT",
+					"value": "Por favor, selecione a dificuldade de combate.\nDificuldades de Batalha de Comando/Campo podem ser alteradas no jogo."
+				},
+				{
+					"key": "TXT_TITLE_TBTL_VERYEASY",
+					"value": "Batalha de Comando: Muito Fácil / Batalha de Campo: Fácil\nBatalhas rápidas e fáceis para quem quer apenas curtir a história."
+				},
+				{
+					"key": "TXT_TITLE_TBTL_EASY",
+					"value": "Batalha de Comando: Fácil / Batalha de Campo: Fácil\nUm toque de desafio para jogadores novos em RPGs."
+				},
+				{
+					"key": "TXT_TITLE_TBTL_NORMAL",
+					"value": "Batalha de Comando: Normal / Batalha de Campo: Normal\nCombate com desafio satisfatório para acostumados com RPGs."
+				},
+				{
+					"key": "TXT_TITLE_TBTL_HARD",
+					"value": "<c853>Batalha de Comando: Difícil / Batalha de Campo: Difícil\nBatalhas exigentes para habilidosos que acham o Normal muito fácil."
+				},
+				{
+					"key": "TXT_TITLE_TBTL_NIGHTMARE",
+					"value": "<c823>Batalha de Comando: Pesadelo / Batalha de Campo: Difícil\nUm desafio implacável que vai te levar aos seus limites."
+				},
+				{
+					"key": "TXT_TITLE_DIFFICULT_CONFIRM",
+					"value": "<C1>Quando a dificuldade de comando for definida como Difícil ou superior,\nse você perder uma batalha, não poderá diminuir a\nforça do inimigo e tentar novamente.\nTudo bem?"
+				},
+				{
+					"key": "TXT_TITLE_CONTINUE_CONFIRM",
+					"value": "<C1>Carregando jogo. Prosseguir?<C0>"
+				},
+				{
+					"key": "TXT_TITLE_ARCHIVE",
+					"value": "Ver arquivo."
+				},
+				{
+					"key": "TXT_TITLE_IMPORTGAME",
+					"value": "Importar save da Demo de História."
+				},
+				{
+					"key": "TXT_TITLE_TRANSFER",
+					"value": "Transferir dados salvos."
+				},
+				{
+					"key": "TXT_TITLE_TRANSFER_CONFIRM",
+					"value": "<C1>Saves de PlayStation®4 de Trails beyond the Horizon\npodem ser convertidos para saves de PlayStation㍻5.\nCarregar save?"
+				},
+				{
+					"key": "TXT_TITLE_TRANSFER_CONFIRM_NX_OUNCE",
+					"value": "<C1>Saves de Nintendo Switch de Trails beyond the Horizon podem\nser convertidos para saves de Nintendo Switch 2.\nCarregar save?"
+				},
+				{
+					"key": "TXT_TITLE_FOUND_CLEAR_DATA_PS4",
+					"value": "<C1>Dados zerados de PlayStation㍻4 encontrados para Trails beyond the\nHorizon."
+				},
+				{
+					"key": "TXT_TITLE_SELECT_CLEAR_DATA_PLATFORM",
+					"value": "<C1>Dados zerados de PlayStation㍻4 encontrados para Trails beyond the\nHorizon. Por favor, selecione a plataforma que gostaria de usar para carregar\nestes dados."
+				},
+				{
+					"key": "TXT_TITLE_CLEAR_DATA_LOAD_PS4",
+					"value": "Carregar dados para PlayStation㍻4."
+				},
+				{
+					"key": "TXT_TITLE_CLEAR_DATA_LOAD_PS5",
+					"value": "Carregar dados para PlayStation㍻5."
+				},
+				{
+					"key": "TXT_TITLE_CLEAR_DATA_NO_LOAD",
+					"value": "Não Carregar"
+				},
+				{
+					"key": "TXT_TITLE_DEBUG_MAP",
+					"value": "Ir para sala de debug."
+				},
+				{
+					"key": "TXT_TITLE_LOAD_CLEAR_DATA_CONFIRM",
+					"value": "<s31><C1>Carregar dados zerados permitirá iniciar uma nova jogada\ntransferindo seu equipamento.\nCarregar dados zerados?"
+				},
+				{
+					"key": "TXT_TITLE_LOAD_TRIAL_SYSTEM_DATA_CONFIRM",
+					"value": "<C1>Transferir dados de sistema da demo? Isso substituirá\nseus dados de sistema atuais."
+				},
+				{
+					"key": "TXT_TITLE_START_2ND_PLAY",
+					"value": "Iniciar outra jogada."
+				},
+				{
+					"key": "TXT_TITLE_TAKE_OVER_ACHIEVEMENT",
+					"value": "Transferir: Itens, Conquistas, Entradas do Caderno"
+				},
+				{
+					"key": "TXT_TITLE_TAKE_OVER_STATUS",
+					"value": "Transferir: Níveis de Personagem e Atributos"
+				},
+				{
+					"key": "TXT_TITLE_TAKE_OVER_MIRA",
+					"value": "Transferir: Mira, Sepith, fichas"
+				},
+				{
+					"key": "TXT_TITLE_TAKE_OVER_DECIDE",
+					"value": "<C1>Iniciar Jogo"
+				},
+				{
+					"key": "TXT_TITLE_TAKE_OVER_ACHIEVEMENT_TXT",
+					"value": "<s31><C1>Itens (com certas restrições), vários elementos relacionados a\nconquistas (alinhamentos, nível holo core, níveis de conexão,\netc.) e informações do caderno serão transferidos."
+				},
+				{
+					"key": "TXT_TITLE_TAKE_OVER_STATUS_TXT",
+					"value": "<s31><C1>Transfere níveis de personagens, níveis de craft e aumentos de status."
+				},
+				{
+					"key": "TXT_TITLE_TAKE_OVER_MIRA_TXT",
+					"value": "<s31><C1>Transfere mira, sepith, fichas de cassino, Fichas-G e\nPontos de Oficina."
+				},
+				{
+					"key": "TXT_TITLE_NO_TAKE_OVER",
+					"value": "<s31><C1>Iniciando o jogo sem transferir nada."
+				},
+				{
+					"key": "TXT_TITLE_PATCH_VER",
+					"value": "Ver. 1.06"
+				},
+				{
+					"key": "TXT_TITLE_ALL_RIGHTS_RESERVED",
+					"value": "© Nihon Falcom Corporation. Todos os direitos reservados. Licenciado para e publicado por NIS America, Inc."
+				},
+				{
+					"key": "TXT_TITLE_KURO1_CLEAR_DATA_LOAD_CONFIRM",
+					"value": "<C1>Dados zerados de The Legend of Heroes: Trails through\nDaybreak encontrados. Escolhas feitas lá podem ser refletidas neste jogo,\ne bônus especiais de conclusão podem ser obtidos.\n\nCarregar dados zerados de Trails through Daybreak?"
+				},
+				{
+					"key": "TXT_TITLE_KURO2_CLEAR_DATA_LOAD_CONFIRM",
+					"value": "<C1>Dados zerados de The Legend of Heroes: Trails through\nDaybreak II encontrados. Escolhas feitas lá podem ser refletidas neste\njogo, e bônus especiais de conclusão podem ser obtidos.\n\nCarregar dados zerados de Trails through Daybreak II?"
+				},
+				{
+					"key": "TXT_SEPARATOR",
+					"value": "..."
+				},
+				{
+					"key": "TXT_EMPHASIS",
+					"value": " ・ "
+				},
+				{
+					"key": "TXT_HALF_SPACE",
+					"value": " "
+				},
+				{
+					"key": "TXT_HUD_COMMAND_ATTACK",
+					"value": "<I902>"
+				},
+				{
+					"key": "TXT_HUD_COMMAND_AVOID",
+					"value": "<I903>"
+				},
+				{
+					"key": "TXT_HUD_COMMAND_ITEM",
+					"value": "<I1084>"
+				},
+				{
+					"key": "TXT_HUD_COMMAND_SHARD",
+					"value": "<I904>"
+				},
+				{
+					"key": "TXT_HUD_COMMAND_SHARD_TXT",
+					"value": "Implantar Shards"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_LEADER_CHANGE",
+					"value": "<I907>"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_CHANGE_ASSAULT",
+					"value": "<I902>"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_TRANS",
+					"value": "<s34><I1116><s16> <s34><I1117>"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_ZOC",
+					"value": "Ativação de ZOC"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_ZOC_ICON",
+					"value": "<I912>"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_HARD_ATTACK",
+					"value": "<I905>"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_VEH_ACCEL",
+					"value": "<s32><I1130><s24>Acelerar"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_VEH_BREAK",
+					"value": "<s32><I1131><s24>Frear/Ré"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_VEH_EXIT",
+					"value": "<s32><I901><s24>Sair"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_VEH_CHANGE_VIEW_L3",
+					"value": "<s32><I1115><s24>Mudar Visão"
+				},
+				{
+					"key": "TXT_HUD_BUTTON_VEH_CHANGE_VIEW_R3",
+					"value": "<s32><I1115><s24>Mudar Visão"
+				},
+				{
+					"key": "TXT_HUD_RECOVERY",
+					"value": "Comando de Recuperação"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_FIELD_SEARCH",
+					"value": "Pesquisar Campo"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_TACTICS_MENU",
+					"value": "Menu de Táticas"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_TARGET_SELECT",
+					"value": "Selecionar Alvo"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_TARGET_CHANGE",
+					"value": "Mudar Alvo"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_TARGET_CANCEL",
+					"value": "Soltar Alvo"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_TARGET_INFO",
+					"value": "Info do Alvo"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_ACCEL",
+					"value": "Pressa"
+				},
+				{
+					"key": "TXT_HUD_AUTO_BATTLE",
+					"value": "Holo Auto (Temp)"
+				},
+				{
+					"key": "TXT_HUD_TEST_CRAFT_FIE",
+					"value": "Cipher Edge"
+				},
+				{
+					"key": "TXT_HUD_TEST_CRAFT_VAN",
+					"value": "Crafts do Van"
+				},
+				{
+					"key": "TXT_HUD_TEST_ARTS",
+					"value": "Aéreo"
+				},
+				{
+					"key": "TXT_HUD_TEST_DESCRIPTION",
+					"value": "Descrição"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_BATTLE_HELP",
+					"value": "<s32><I1021><s24>Ajuda de Batalha"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_SUB_INFO",
+					"value": "<s32><I1088><s24> Sub Info"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_SUB_INFO_AND_CHANGE",
+					"value": "<s32><I1088><s24> Sub Info +<s32><I900><s24> Trocar"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_SUB_INFO_AND_CHANGE_LOCKED",
+					"value": "<s32><I1088><s24> Sub Info<c555> +<s32><I900><s24> Trocar</c>"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_SBREAK",
+					"value": "S-Break"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_SBREAK_BUTTON",
+					"value": "<I1086>"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_NOTE",
+					"value": "<I1051>"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_MENU",
+					"value": "<I1050>"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_SIMPLE",
+					"value": "Ocultar Detalhes"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_DETAIL",
+					"value": "Exibir Detalhes"
+				},
+				{
+					"key": "TXT_HUD_KEYHELP_SKIP_ACTION",
+					"value": "<s32><I1090><s24>Pular"
+				},
+				{
+					"key": "TXT_HUD_ITEM_NUM",
+					"value": "x%d"
+				},
+				{
+					"key": "TXT_HUD_SHARD_CANCEL",
+					"value": "<I901> Liberar Shards"
+				},
+				{
+					"key": "TXT_HUD_SBOOST_CANCEL",
+					"value": "<s48><I1087><s30>Cancelar"
+				},
+				{
+					"key": "TXT_HUD_STOKEN",
+					"value": "Token Grim"
+				},
+				{
+					"key": "TXT_HUD_CP_UP",
+					"value": "Aumento de CP"
+				},
+				{
+					"key": "TXT_HUD_EP_RECOVER",
+					"value": "Recuperação de EP"
+				},
+				{
+					"key": "TXT_HUD_VALUE_ADD",
+					"value": "+%d"
+				},
+				{
+					"key": "TXT_HUD_DEBUG_TEXT",
+					"value": "Função de Debug Ativa"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_ENTER",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_BACK",
+					"value": "<I901>"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_CRAFT",
+					"value": "<I1083>"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_ARTS",
+					"value": "<I1082>"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_ITEM",
+					"value": "<I1084>"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_SBOOST",
+					"value": "<I1087>"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_R1_RED",
+					"value": "<I1199>"
+				},
+				{
+					"key": "TXT_HUD_BTL_COMMAND_ICON_SCOMMAND",
+					"value": "<I1091>"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_OPEN_DETAIL",
+					"value": "<I1085><s20>Ver Detalhes"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_CLOSE_DETAIL",
+					"value": "<I1085><s20>Fechar"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_PARAM_DOWN",
+					"value": "Red. Atr."
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_DELAY",
+					"value": "Atraso"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_FIRE",
+					"value": "Queima"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_FREEZE",
+					"value": "Congelar"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_SEAL_CRAFT",
+					"value": "Selar"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_SEAL_ARTS",
+					"value": "Mudo"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_CORROSION",
+					"value": "Podridão"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_DARKNESS",
+					"value": "Cego"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_FEAR",
+					"value": "Medo"
+				},
+				{
+					"key": "TXT_HUD_BTL_TARGET_INFO_COND_DEATH",
+					"value": "G.Mortal"
+				},
+				{
+					"key": "TXT_HUD_BTL_MEMBER_CHANGE_KEYHELP_LIST_BUTTON",
+					"value": "<I1011>"
+				},
+				{
+					"key": "TXT_HUD_BTL_MEMBER_CHANGE_KEYHELP_ARTS_LIST",
+					"value": "Lista de Artes"
+				},
+				{
+					"key": "TXT_HUD_BTL_MEMBER_CHANGE_KEYHELP_CRAFT_LIST",
+					"value": "Lista de Crafts"
+				},
+				{
+					"key": "TXT_HUD_BTL_MEMBER_CHANGE_KEYHELP_SELECT",
+					"value": "Selecionar Membro"
+				},
+				{
+					"key": "TXT_HUD_BTL_MEMBER_CHANGE_KEYHELP_CHANGE_BUTTON",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_HUD_BTL_MEMBER_CHANGE_KEYHELP_CHANGE",
+					"value": "Alterar"
+				},
+				{
+					"key": "TXT_HUD_BTL_USE_SPOM_MESSAGE",
+					"value": "<C1>Um personagem atingiu o nível máximo. Tem certeza de que deseja usá-lo?"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_COST",
+					"value": "Custo"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_EFFECT",
+					"value": "Efeito"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_TURN_COUNT",
+					"value": "Duração"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_COUNT",
+					"value": "turnos"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_DESC_ATTACK_SHORT",
+					"value": "Dano Físico\n%+d%%"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_DESC_MAGIC_SHORT",
+					"value": "Dano Mágico\n%+d%%"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_DESC_SHIELD_SHORT",
+					"value": "Dano Recebido\nx%.1f"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_DESC_SHIELD_EN_SHORT",
+					"value": "Dano Causado\nx%.1f"
+				},
+				{
+					"key": "TXT_HUD_BTL_SHARD_COMMAND_DESC_SPEED_SHORT",
+					"value": "Tempo de Cast/Pós-Delay\nx%.1f"
+				},
+				{
+					"key": "TXT_BTL_CONDITION_INFO_CAN_ACTION",
+					"value": "Não pode mover!"
+				},
+				{
+					"key": "TXT_BTL_ARTS_FAILED",
+					"value": "Sem alvo!"
+				},
+				{
+					"key": "TXT_BTL_CAN_USE_SKILL",
+					"value": "<c955>%s</c><C1> não pode ser usado atualmente."
+				},
+				{
+					"key": "TXT_BTL_NONE_ATTACK_ARTS",
+					"value": "Não há artes de ataque."
+				},
+				{
+					"key": "TXT_BTL_NONE_SUPPORT_ARTS",
+					"value": "Não há artes de suporte."
+				},
+				{
+					"key": "TXT_BTL_NONE_CRAFT",
+					"value": "Não há crafts."
+				},
+				{
+					"key": "TXT_BTL_SBEARK_UI_TEXT",
+					"value": "<c698>Custo Ativação S-Craft: \n<C3>CP100 + Full Boost (S-Boost x2)"
+				},
+				{
+					"key": "TXT_BTL_SCLM_STRIKE_TEXT",
+					"value": "◆EX Chain Não Usada"
+				},
+				{
+					"key": "TXT_SYS_LOG_HELP_ADD",
+					"value": "<I1051><s24>Ajuda <C3>%s</C> foi registrada."
+				},
+				{
+					"key": "TXT_SYS_LOG_TIMELY_WORDS",
+					"value": "<s34><I1159><s24> Termos Pontuais"
+				},
+				{
+					"key": "TXT_MES_AUTO_BUTTON",
+					"value": "<I909>"
+				},
+				{
+					"key": "TXT_RESULT_GOT_CRAFT_UPDATE",
+					"value": "<C1>%s <C0><I%d><C2>%s <C1>foi melhorado para <C0><I%d><C2>%s<C1>!"
+				},
+				{
+					"key": "TXT_RESULT_GOT_CRAFT",
+					"value": "<C1>%s aprendeu <C0><I%d><C2>%s<C1>!"
+				},
+				{
+					"key": "TXT_RESULT_GOT_CRAFT_LOG",
+					"value": "Aprender <c955>%s</c>"
+				},
+				{
+					"key": "TXT_RESULT_HOLOW_CORE_LEVELUP",
+					"value": "<c955>%s</c> alcançou Nv. <c955>%d</c>."
+				},
+				{
+					"key": "TXT_RESULT_HOLOW_CORE_LEVELUP_LABEL",
+					"value": "Holo Core"
+				},
+				{
+					"key": "TXT_RESULT_DETAIL",
+					"value": "Detalhes"
+				},
+				{
+					"key": "TXT_RESULT_DETAIL_2",
+					"value": "Resultados Det."
+				},
+				{
+					"key": "TXT_RESULT_OK",
+					"value": "<I900>Prosseguir"
+				},
+				{
+					"key": "TXT_GAMEOVER_RETRY",
+					"value": "Tentar Novamente"
+				},
+				{
+					"key": "TXT_GAMEOVER_RETRY_DOWN_DIFFICULTY",
+					"value": "Enfraquecer Inimigos e Tentar Novamente"
+				},
+				{
+					"key": "TXT_GAMEOVER_GO_AHEAD",
+					"value": "Continuar"
+				},
+				{
+					"key": "TXT_GAMEOVER_GO_AHEAD_AS_WIN",
+					"value": "Pular Batalha"
+				},
+				{
+					"key": "TXT_GAMEOVER_LOAD_LATEST_SAVE",
+					"value": "Retomar do Último Save"
+				},
+				{
+					"key": "TXT_GAMEOVER_LOAD_SAVE_FAILED",
+					"value": "<C1>Falha ao carregar save."
+				},
+				{
+					"key": "TXT_GAMEOVER_TITLE",
+					"value": "Retornar à Tela Título"
+				},
+				{
+					"key": "TXT_CAMP_SYSTEM_MENU",
+					"value": "Sistema"
+				},
+				{
+					"key": "TXT_CAMP_MEMBER_SELECT",
+					"value": "Selecionar Membro"
+				},
+				{
+					"key": "TXT_CAMP_SWAP",
+					"value": "Alterar"
+				},
+				{
+					"key": "TXT_CAMP_CRAFT_CHECK",
+					"value": "Verificar Crafts"
+				},
+				{
+					"key": "TXT_CAMP_HIDE_WINDOW",
+					"value": "Verificar Retrato"
+				},
+				{
+					"key": "TXT_CAMP_SHORTCUT_DISP",
+					"value": "Atalho"
+				},
+				{
+					"key": "TXT_CAMP_CLOSE",
+					"value": "Fechar"
+				},
+				{
+					"key": "TXT_CAMP_CHARA_SELECT",
+					"value": "Seleção de Personagem"
+				},
+				{
+					"key": "TXT_CAMP_CHARA_CHANGE",
+					"value": "Mudar Personagem"
+				},
+				{
+					"key": "TXT_CAMP_ITEM_SELECT",
+					"value": "Selecionar Item"
+				},
+				{
+					"key": "TXT_CAMP_TARGET_SELECT",
+					"value": "Selecionar Alvo"
+				},
+				{
+					"key": "TXT_CAMP_USE",
+					"value": "Usar"
+				},
+				{
+					"key": "TXT_CAMP_CANCEL",
+					"value": "Cancelar"
+				},
+				{
+					"key": "TXT_CAMP_DISCARD",
+					"value": "Descartar"
+				},
+				{
+					"key": "TXT_CAMP_REMOVE",
+					"value": "Remover"
+				},
+				{
+					"key": "TXT_CAMP_REMOVE_ITEM",
+					"value": "Remover Equipamento"
+				},
+				{
+					"key": "TXT_CAMP_EQUIP_SELECT",
+					"value": "Mudar Equipamento"
+				},
+				{
+					"key": "TXT_CAMP_EQUIP_CHARA",
+					"value": "Usuário"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP",
+					"value": "Equipar Auto"
+				},
+				{
+					"key": "TXT_CAMP_NO_EQUIP",
+					"value": "Não Usado"
+				},
+				{
+					"key": "TXT_CAMP_TOTAL_NUM",
+					"value": "Total"
+				},
+				{
+					"key": "TXT_CAMP_LOCK_SLOT_NUM",
+					"value": "Não Aberto"
+				},
+				{
+					"key": "TXT_CAMP_TAB_EQIP",
+					"value": "Equipamento"
+				},
+				{
+					"key": "TXT_CAMP_TAB_COSTUME",
+					"value": "Traje"
+				},
+				{
+					"key": "TXT_CAMP_TAB_CORE",
+					"value": "Holo Core"
+				},
+				{
+					"key": "TXT_CAMP_TAB_ARTS_DRIVER",
+					"value": "Driver de Artes"
+				},
+				{
+					"key": "TXT_CAMP_TAB_USE_ARTS",
+					"value": "Artes de Cura"
+				},
+				{
+					"key": "TXT_CAMP_QUARTZ_SELECT",
+					"value": "Selecionar Quartzo"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_CHECK",
+					"value": "Habilidade confirmada."
+				},
+				{
+					"key": "TXT_CAMP_SKILL_LIST",
+					"value": "Lista de Habilidades"
+				},
+				{
+					"key": "TXT_CAMP_SLOT_MOVE",
+					"value": "Mover Slot"
+				},
+				{
+					"key": "TXT_CAMP_LINE_MOVE",
+					"value": "Mover Linha"
+				},
+				{
+					"key": "TXT_CAMP_ELEMENT_SORT",
+					"value": "Ordenar Atributos"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO",
+					"value": "Detalhes da Habilidade"
+				},
+				{
+					"key": "TXT_CAMP_ARTS_INFO",
+					"value": "Selecionar Arte"
+				},
+				{
+					"key": "TXT_CAMP_ARTS_SELECT",
+					"value": "Selecionar Arte"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_SELECT",
+					"value": "Selecionar Habilidade"
+				},
+				{
+					"key": "TXT_CAMP_CHANGE_PLATOON",
+					"value": "Mudar Ordem do Grupo"
+				},
+				{
+					"key": "TXT_CAMP_LEADER_SELECT",
+					"value": "Mudar Líder"
+				},
+				{
+					"key": "TXT_CAMP_CHANGE_TACTICS",
+					"value": "Mudar Direções de Combate"
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_TYPE_SELECT",
+					"value": "Selecionar Tipo de Comando"
+				},
+				{
+					"key": "TXT_CAMP_SET",
+					"value": "Definir"
+				},
+				{
+					"key": "TXT_CAMP_TYPE_SELECT",
+					"value": "Selecionar Tipo"
+				},
+				{
+					"key": "TXT_CAMP_CRAFT_SELECT",
+					"value": "Selecionar Craft"
+				},
+				{
+					"key": "TXT_CAMP_CHANGE_SBREAK",
+					"value": "Alterar S-Break"
+				},
+				{
+					"key": "TXT_CAMP_GET_REWARD",
+					"value": "Receber Recompensa"
+				},
+				{
+					"key": "TXT_CAMP_MODEL_MOVE",
+					"value": "Mover"
+				},
+				{
+					"key": "TXT_CAMP_MODEL_ROLL",
+					"value": "Girar"
+				},
+				{
+					"key": "TXT_CAMP_MODEL_SHRINK",
+					"value": "Diminuir Zoom"
+				},
+				{
+					"key": "TXT_CAMP_MODEL_EXPANSION",
+					"value": "Aumentar Zoom"
+				},
+				{
+					"key": "TXT_CAMP_MODEL_DISP_RESET",
+					"value": "Redefinir Exibição"
+				},
+				{
+					"key": "TXT_CAMP_MODEL_CHECK",
+					"value": "Ver Modelo"
+				},
+				{
+					"key": "TXT_CAMP_MODEL_COVER_OPEN",
+					"value": "Abrir/Fechar Tampa"
+				},
+				{
+					"key": "TXT_CAMP_COSTUME_SELECT",
+					"value": "Mudar Traje"
+				},
+				{
+					"key": "TXT_CAMP_POSE_CHANGE",
+					"value": "Mudar Pose"
+				},
+				{
+					"key": "TXT_CAMP_HELP_HIDE",
+					"value": "Ocultar UI"
+				},
+				{
+					"key": "TXT_CAMP_LARGENAME_PORTRAIT_DISP",
+					"value": "Exibir Nome"
+				},
+				{
+					"key": "TXT_CAMP_BACKGROUND_PORTRAIT_DISP",
+					"value": "Exibir Fundo"
+				},
+				{
+					"key": "TXT_CAMP_STATUS_CONFIRMATION",
+					"value": "Verificar Status"
+				},
+				{
+					"key": "TXT_CAMP_PROFILE_TEST",
+					"value": "◆Exibir Perfil de Teste\nTeste de Quebra de Linha\n\nTeste de Quebra de Linha\n"
+				},
+				{
+					"key": "TXT_CAMP_ARTS_SET_OK",
+					"value": "Slot Vazio"
+				},
+				{
+					"key": "TXT_CAMP_ARTS_SET_LOCK",
+					"value": "Slot Não Aberto"
+				},
+				{
+					"key": "TXT_CAMP_ARTS_NEED_EP",
+					"value": "EP:"
+				},
+				{
+					"key": "TXT_CAMP_ARTS_HOLLOW_LV",
+					"value": "Nv-H."
+				},
+				{
+					"key": "TXT_CAMP_QUARTZ_EDIT",
+					"value": "Editar Quartzo"
+				},
+				{
+					"key": "TXT_CAMP_ARTS_USE",
+					"value": "Usar Arte"
+				},
+				{
+					"key": "TXT_CAMP_CORE_CHANGE",
+					"value": "Alterar Holo Core"
+				},
+				{
+					"key": "TXT_CAMP_DRIVER_CHANGE",
+					"value": "Alterar Driver de Artes"
+				},
+				{
+					"key": "TXT_CAMP_CORE_VOICE_CHANGE",
+					"value": "Alterar Vozes Jogáveis"
+				},
+				{
+					"key": "TXT_CAMP_SELECT_SLOT",
+					"value": "Selecionar Slot"
+				},
+				{
+					"key": "TXT_CAMP_OPEN_SLOT",
+					"value": "Abrir Slot"
+				},
+				{
+					"key": "TXT_CAMP_SET_PLUGIN",
+					"value": "Definir Plugin"
+				},
+				{
+					"key": "TXT_CAMP_CHANGE_COVER",
+					"value": "Trocar Capa"
+				},
+				{
+					"key": "TXT_CAMP_BACK_MENU",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_CAMP_CUSTOM_TOP_SLOT",
+					"value": "Abrir slots."
+				},
+				{
+					"key": "TXT_CAMP_CUSTOM_TOP_PLUGIN",
+					"value": "Definir plugins."
+				},
+				{
+					"key": "TXT_CAMP_CUSTOM_TOP_COVER",
+					"value": "Trocar capa do Xipha."
+				},
+				{
+					"key": "TXT_CAMP_CUSTOM_TOP_BACK",
+					"value": "Terminar personalização."
+				},
+				{
+					"key": "TXT_CAMP_CUSTOM_CAN_OPENED",
+					"value": "<C1>Gaste sepith para abrir.</C>"
+				},
+				{
+					"key": "TXT_CAMP_CUSTOM_CAN_UNOPENED",
+					"value": "<C2>Não pode ser desbloqueado ainda.</C>"
+				},
+				{
+					"key": "TXT_CAMP_PLUGIN_CAN_OPENED",
+					"value": "<C1>Plugins podem ser definidos.</C>"
+				},
+				{
+					"key": "TXT_CAMP_PLUGIN_CAN_UNOPENED",
+					"value": "<C1>Gaste sepith para abrir.</C>"
+				},
+				{
+					"key": "TXT_CAMP_PLUGIN_CAN_NOT_EQUIP",
+					"value": "<C1>Use </C><s36><I900><s24><C1> para definir o Plugin de Artes.</C>"
+				},
+				{
+					"key": "TXT_CAMP_PLUGIN_CAN_NOT_OPENED",
+					"value": "<C1>Abra via opção Modificar Orbment na oficina.</C>"
+				},
+				{
+					"key": "TXT_CAMP_SCROLL_LIST",
+					"value": "Rolar Lista"
+				},
+				{
+					"key": "TXT_CAMP_PHYSICAL_ATTACK_PLUS",
+					"value": "Dano +"
+				},
+				{
+					"key": "TXT_CAMP_MAGIC_ATTACK_PLUS",
+					"value": "Dano de Artes +"
+				},
+				{
+					"key": "TXT_CAMP_MAX_HP_PLUS",
+					"value": "HP Máx +"
+				},
+				{
+					"key": "TXT_CAMP_MAX_EP_PLUS",
+					"value": "EP Máx +"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP_BALANCE",
+					"value": "Equipar Auto: Equilibrado"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP_PHYSICS",
+					"value": "Equipar Auto: Priorizar Físico"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP_MAGIC",
+					"value": "Equipar Auto: Priorizar Mágica"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP_SPEED",
+					"value": "Equipar Auto: Priorizar Velocidade"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP_QUARTZ_REMOVE",
+					"value": "Desequipar todo Quartzo"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP_ACCESSORY_REMOVE",
+					"value": "Desequipar todos Acessórios"
+				},
+				{
+					"key": "TXT_CAMP_CORE_VOICE_ON",
+					"value": "Voz Holo Core: Padrão"
+				},
+				{
+					"key": "TXT_CAMP_CORE_VOICE_OFF",
+					"value": "Voz Holo Core: Desligada"
+				},
+				{
+					"key": "TXT_CAMP_TAB_COOK",
+					"value": "Culinária"
+				},
+				{
+					"key": "TXT_CAMP_TAB_ITEM",
+					"value": "Itens"
+				},
+				{
+					"key": "TXT_CAMP_TAB_MAT",
+					"value": "Mat."
+				},
+				{
+					"key": "TXT_CAMP_TAB_QUA",
+					"value": "Editar Quartzo"
+				},
+				{
+					"key": "TXT_CAMP_TAB_WEP",
+					"value": "Armas"
+				},
+				{
+					"key": "TXT_CAMP_TAB_ARO",
+					"value": "Armadura"
+				},
+				{
+					"key": "TXT_CAMP_TAB_ACC",
+					"value": "Acessórios"
+				},
+				{
+					"key": "TXT_CAMP_TAB_IMP",
+					"value": "Chave"
+				},
+				{
+					"key": "TXT_CAMP_TAB_DLC",
+					"value": "DLC"
+				},
+				{
+					"key": "TXT_CAMP_TAB_QUARTZ",
+					"value": "Quartzo"
+				},
+				{
+					"key": "TXT_CAMP_TAB_ARTS",
+					"value": "Mudar Artes"
+				},
+				{
+					"key": "TXT_CAMP_TAB_SHARD_SKILL",
+					"value": "Skill de Shard"
+				},
+				{
+					"key": "TXT_CAMP_TAB_BOOST",
+					"value": "Gota"
+				},
+				{
+					"key": "TXT_CAMP_SYS_SAVE_TITLE",
+					"value": "SAVE"
+				},
+				{
+					"key": "TXT_CAMP_SYS_LOAD_TITLE",
+					"value": "LOAD"
+				},
+				{
+					"key": "TXT_CAMP_SYS_DELETE_TITLE",
+					"value": "DELETE"
+				},
+				{
+					"key": "TXT_CAMP_SYS_HELP_TITLE",
+					"value": "HELP"
+				},
+				{
+					"key": "TXT_CAMP_SYS_STORY_TITLE",
+					"value": "História"
+				},
+				{
+					"key": "TXT_CAMP_SYS_OPTION_TITLE",
+					"value": "OPTIONS"
+				},
+				{
+					"key": "TXT_CAMP_SYS_TITLE_TITLE",
+					"value": "TITLE"
+				},
+				{
+					"key": "TXT_CAMP_SYS_SAVE_MAIN",
+					"value": "Salvar"
+				},
+				{
+					"key": "TXT_CAMP_SYS_LOAD_MAIN",
+					"value": "Carregar Jogo"
+				},
+				{
+					"key": "TXT_CAMP_SYS_DELETE_MAIN",
+					"value": "Apagar Dados Salvos"
+				},
+				{
+					"key": "TXT_CAMP_SYS_HELP_MAIN",
+					"value": "Ajuda"
+				},
+				{
+					"key": "TXT_CAMP_SYS_STORY_MAIN",
+					"value": "Ver Resumo"
+				},
+				{
+					"key": "TXT_CAMP_SYS_OPTION_MAIN",
+					"value": "Configurações de Jogo"
+				},
+				{
+					"key": "TXT_CAMP_SYS_TITLE_MAIN",
+					"value": "Retornar à Tela Título"
+				},
+				{
+					"key": "TXT_CAMP_QUARTZ_NO_OPEN",
+					"value": "-Não Aberto-"
+				},
+				{
+					"key": "TXT_CAMP_CHARA_NAME_NONE",
+					"value": "---"
+				},
+				{
+					"key": "TXT_CAMP_RESET_ITEM",
+					"value": "Retornar às Configurações Padrão"
+				},
+				{
+					"key": "TXT_CAMP_ITEM_NO_EFFECT",
+					"value": "<C1>Não teve efeito.</C>"
+				},
+				{
+					"key": "TXT_CAMP_CORE_CHANGE_CHOICES",
+					"value": "<C2>%s</C><C1> está com este holo core equipado.\nTrocar?</C>"
+				},
+				{
+					"key": "TXT_CAMP_CORE_CHANGE_ERROR",
+					"value": "<C2>%s</C><C1> está com este holo core equipado.\nMare não pode ser trocada para outro personagem.</C>"
+				},
+				{
+					"key": "TXT_CAMP_CORE_EQUIP_ERROR",
+					"value": "<C1>No momento,</C> <I%d><C3>%s</C> <C1>não pode ser usado.</C>"
+				},
+				{
+					"key": "TXT_CAMP_QUARTZ_CHANGE_CHOICES",
+					"value": "<C2>%s</C><C1> removerá</C>\n<I%d><C3>%s</C><C1>. Tudo bem?</C>"
+				},
+				{
+					"key": "TXT_CAMP_DRIVER_CHANGE_CHOICES",
+					"value": "<C2>%s</C><C1> está com este driver de artes equipado.\nTrocar?</C>"
+				},
+				{
+					"key": "TXT_CAMP_SAME_CORE_CHOICES",
+					"value": "<C1>Este holo core já está equipado.</C>"
+				},
+				{
+					"key": "TXT_CAMP_SAME_QUARTZ_CHOICES",
+					"value": "<C1>Não é possível equipar múltiplos do mesmo quartzo.</C>"
+				},
+				{
+					"key": "TXT_CAMP_SAME_DRIVER_CHOICES",
+					"value": "<C1>O Driver de Artes atualmente equipado.</C>"
+				},
+				{
+					"key": "TXT_CAMP_LOCK_SLOT_CHOICES",
+					"value": "<C1>Este slot não foi aberto.</C>"
+				},
+				{
+					"key": "TXT_CAMP_OPEN_QUARTZ_SLOT",
+					"value": "<C1>Abrir este slot?</C>"
+				},
+				{
+					"key": "TXT_CAMP_OPEN_PLUGIN_SLOT",
+					"value": "<C1>Abrir este slot de plugin?</C>"
+				},
+				{
+					"key": "TXT_CAMP_SAME_EQUIP_CHOICES",
+					"value": "<C1>Não é possível selecionar um item já equipado.</C>"
+				},
+				{
+					"key": "TXT_CAMP_EQUIP_REMOVE_ITEM_MAX",
+					"value": "<C1>Impossível remover, você tem a quantia máx. do item.</C>"
+				},
+				{
+					"key": "TXT_CAMP_EQUIP_CHANGE_CHOICES",
+					"value": "<C2>%s</C><C1> removerá</C>\n<I%d><C3>%s</C><C1>. Tudo bem?</C>"
+				},
+				{
+					"key": "TXT_CAMP_ITEM_ADD_GOURMET_POINT",
+					"value": "<C1>Adquiriu</C> <C2>%d</C><C1> pontos gourmet.</C>"
+				},
+				{
+					"key": "TXT_CAMP_ITEM_ADD_GOURMET_RANK",
+					"value": "<s24>-Status do Grupo Aumentou-\n<c853><s29>Rank %d</C>\n%s"
+				},
+				{
+					"key": "TXT_CAMP_ITEM_DISCARD_CHOICES",
+					"value": "<C1>Descartar um</C> <I%d><C3>%s</C><C1>?"
+				},
+				{
+					"key": "TXT_CAMP_QUARTZ_AUTO_EQUIP",
+					"value": "<C1>Alterar quartzos?\nQuartzos preencherão slots vazios automaticamente.</C>"
+				},
+				{
+					"key": "TXT_CAMP_ITEM_AUTO_EQUIP",
+					"value": "<C1>Alterar equipamentos?\nEquipamentos preencherão slots vazios automaticamente.</C>"
+				},
+				{
+					"key": "TXT_CAMP_CORE_VOICE_CHOICES",
+					"value": "<C1>Definir uma voz de Holo Core.</C>"
+				},
+				{
+					"key": "TXT_CAMP_ACHIEVEMENT_VALUE",
+					"value": "%d / %d"
+				},
+				{
+					"key": "TXT_CAMP_ACHIEVEMENT_SLASH",
+					"value": "/"
+				},
+				{
+					"key": "TXT_CAMP_ACHIEVEMENT_LBRACKETS",
+					"value": "["
+				},
+				{
+					"key": "TXT_CAMP_ACHIEVEMENT_RBRACKETS",
+					"value": "] "
+				},
+				{
+					"key": "TXT_CAMP_ACHIEVEMENT_ITEM_MAX",
+					"value": "<C1>Como você tem o número máx. de itens, não pode pegar isto.</C>"
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_FIELD_INFO",
+					"value": "Definir ações para personagens\nnão controlados."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_FIELD_PHALANX",
+					"value": "Atacar o inimigo que o líder está atacando."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_FIELD_DEPLOYMENT",
+					"value": "Quando houver vários inimigos, atacar inimigos que o líder não está atacando."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_FIELD_DEFENSE",
+					"value": "Não atacar. Focar na defesa."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_COMMAND_INFO",
+					"value": "Definir ações para personagens não\ncontrolados durante Batalhas de Comando."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_COMMAND_VANGUARD",
+					"value": "Aproximar-se do inimigo mais próximo do líder ou daquele sendo alvo."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_COMMAND_OPTIONAL",
+					"value": "Quando shards são ativados, personagens iniciam o combate de onde estão posicionados.\nDurante batalhas de evento, personagens começarão da distância ideal."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_COMMAND_REARGUARD",
+					"value": "Distanciar-se do inimigo mais próximo do líder ou daquele sendo alvo."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_TOP_ORDER",
+					"value": "Alterar táticas."
+				},
+				{
+					"key": "TXT_CAMP_TACTICS_TOP_PARTYSELECT",
+					"value": "Ajustar grupo."
+				},
+				{
+					"key": "TXT_CAMP_SYS_TITLE_BACK_CHOICES",
+					"value": "Retornar à Tela Título?\n<C2>Qualquer progresso não salvo será perdido.</C>"
+				},
+				{
+					"key": "TXT_CAMP_ICON_DECIDE",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_CAMP_ICON_CANCEL",
+					"value": "<I901>"
+				},
+				{
+					"key": "TXT_CAMP_ICON_HIGHSPEED_OTHERSIDE",
+					"value": "<I1021>"
+				},
+				{
+					"key": "TXT_CAMP_DLC_ITEM_NUM",
+					"value": "x%d"
+				},
+				{
+					"key": "TXT_CAMP_DLC_ITEM_GET",
+					"value": "Obtido:"
+				},
+				{
+					"key": "TXT_CAMP_DLC_USE_CONFIRM",
+					"value": "<C1>Usar %s?"
+				},
+				{
+					"key": "TXT_CAMP_DAY_OF_WEEK_0",
+					"value": "Domingo"
+				},
+				{
+					"key": "TXT_CAMP_DAY_OF_WEEK_1",
+					"value": "Segunda-feira"
+				},
+				{
+					"key": "TXT_CAMP_DAY_OF_WEEK_2",
+					"value": "Terça-feira"
+				},
+				{
+					"key": "TXT_CAMP_DAY_OF_WEEK_3",
+					"value": "Quarta-feira"
+				},
+				{
+					"key": "TXT_CAMP_DAY_OF_WEEK_4",
+					"value": "Quinta-feira"
+				},
+				{
+					"key": "TXT_CAMP_DAY_OF_WEEK_5",
+					"value": "Sexta-feira"
+				},
+				{
+					"key": "TXT_CAMP_DAY_OF_WEEK_6",
+					"value": "Sábado"
+				},
+				{
+					"key": "TXT_ITEM_EFF_PARAM_UP_MAXHP",
+					"value": "<C1>HP máx. de %s aumentou em <C2>%d<C1>!</C>"
+				},
+				{
+					"key": "TXT_ITEM_EFF_PARAM_UP_STR",
+					"value": "<C1>STR de %s aumentou em <C2>%d<C1>!</C>"
+				},
+				{
+					"key": "TXT_ITEM_EFF_PARAM_UP_DEF",
+					"value": "<C1>DEF de %s aumentou em <C2>%d<C1>!</C>"
+				},
+				{
+					"key": "TXT_ITEM_EFF_PARAM_UP_ATS",
+					"value": "<C1>ATS de %s aumentou em <C2>%d<C1>!</C>"
+				},
+				{
+					"key": "TXT_ITEM_EFF_PARAM_UP_ADF",
+					"value": "<C1>ADF de %s aumentou em <C2>%d<C1>!</C>"
+				},
+				{
+					"key": "TXT_ITEM_EFF_PARAM_UP_EXP",
+					"value": "<C1>EXP de %s aumentou em <C2>%d<C1>!</C>"
+				},
+				{
+					"key": "TXT_CAMP_AUTO_EQIP_SUPERIOR_QUARTZ",
+					"value": "Auto-equipar Quartzo Avançado"
+				},
+				{
+					"key": "TXT_CAMP_SHARD_SKILL_LIST",
+					"value": "Lista de Habilidades Shard"
+				},
+				{
+					"key": "TXT_CAMP_DISP_CHANGE",
+					"value": "Alternar Exibição"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_NAME",
+					"value": "<c888>%s [Valores Elementais: </c>%s<c888>]</c>"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_ELEMENT",
+					"value": "<s33><I%d><s%d><c888>x%d</c>"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_TEXT",
+					"value": "<c698>%s</c>"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_RATE_LV0",
+					"value": "<c698>Boost Nv0</c>: "
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_RATE_LV1",
+					"value": "<c698>Boost Nv1</c>: "
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_RATE_LV2",
+					"value": "<c698>Boost Nv2</c>: "
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_RATE_VALUE",
+					"value": "<C3>%d%%</C>"
+				},
+				{
+					"key": "TXT_CAMP_SKILL_INFO_RATE_NONE",
+					"value": "<C3>---%%</C>"
+				},
+				{
+					"key": "TXT_CAMP_SHARD_COMMAND_DESC_ATTACK",
+					"value": "Dano Físico Causado +%+d%"
+				},
+				{
+					"key": "TXT_CAMP_SHARD_COMMAND_DESC_MAGIC",
+					"value": "Dano Mágico Causado +%+d%"
+				},
+				{
+					"key": "TXT_CAMP_SHARD_COMMAND_DESC_SHIELD",
+					"value": "Dano Recebido%d / %d"
+				},
+				{
+					"key": "TXT_CAMP_SHARD_COMMAND_DESC_SPEED",
+					"value": "Tempo de Conj./Pós-Atraso%d / %d"
+				},
+				{
+					"key": "TXT_OPT_TEXT_BGM",
+					"value": "BGM"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SE",
+					"value": "Efeitos Sonoros"
+				},
+				{
+					"key": "TXT_OPT_TEXT_VOICE",
+					"value": "Voz"
+				},
+				{
+					"key": "TXT_OPT_TEXT_ENV_VOICE",
+					"value": "Voz Ambiente"
+				},
+				{
+					"key": "TXT_OPT_TEXT_MES_AUTO",
+					"value": "Avanço Auto. de Mensagens"
+				},
+				{
+					"key": "TXT_OPT_TEXT_ACTIVE_VOICE",
+					"value": "Config. de Voz Ativa"
+				},
+				{
+					"key": "TXT_OPT_TEXT_DASH_MODE",
+					"value": "Comportamento do Botão de Corrida"
+				},
+				{
+					"key": "TXT_OPT_TEXT_VIBRATION",
+					"value": "Função de Vibração"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TARGET_LOCK",
+					"value": "Travar Mira"
+				},
+				{
+					"key": "TXT_OPT_TEXT_COMMAND_INFO",
+					"value": "Detalhes do Comando"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RESULT",
+					"value": "Duração da Exibição de Result."
+				},
+				{
+					"key": "TXT_OPT_TEXT_FIELD_BTL_LEVEL",
+					"value": "Dificuldade Batalha de Campo"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TURN_BTL_LEVEL",
+					"value": "Dificuldade Batalha de Comando"
+				},
+				{
+					"key": "TXT_OPT_TEXT_MINIMAP",
+					"value": "Configuração do Minimapa"
+				},
+				{
+					"key": "TXT_OPT_TEXT_NAVIGATION",
+					"value": "Exibição de Navegação"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FIELD_ENEMY_LINE",
+					"value": "Exibir Linha de Contato"
+				},
+				{
+					"key": "TXT_OPT_TEXT_CAM_LR_SPEED",
+					"value": "Sensibilidade Horizontal da Câmera"
+				},
+				{
+					"key": "TXT_OPT_TEXT_CAM_UD_SPEED",
+					"value": "Sensibilidade Vertical da Câmera"
+				},
+				{
+					"key": "TXT_OPT_TEXT_CAM_LR_REVERSE",
+					"value": "Controle Horizontal da Câmera"
+				},
+				{
+					"key": "TXT_OPT_TEXT_CAM_UD_REVERSE",
+					"value": "Controle Vertical da Câmera"
+				},
+				{
+					"key": "TXT_OPT_TEXT_CAM_REVERSE",
+					"value": "Controle Vertical da Câmera (Rotação Vert.)"
+				},
+				{
+					"key": "TXT_OPT_TEXT_CAM_ELEVATION",
+					"value": "Autocentralizar Câmera (Curto〈-〉Longo)"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TARGET_LR_REVERSE",
+					"value": "Seleção de Alvo Invertida"
+				},
+				{
+					"key": "TXT_OPT_TEXT_CAM_VIBRATION",
+					"value": "Alterar Tremor da Tela ao Mover"
+				},
+				{
+					"key": "TXT_OPT_TEXT_LOAD_TIPS",
+					"value": "Dicas"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SCREEN_SETTING",
+					"value": "Ajustar Config. de Exibição"
+				},
+				{
+					"key": "TXT_OPT_TEXT_GRAPHICS_MODE",
+					"value": "Prioridade Gráfica"
+				},
+				{
+					"key": "TXT_OPT_TEXT_GRAPHICS_MODE_QUALITY",
+					"value": "Gráficos"
+				},
+				{
+					"key": "TXT_OPT_TEXT_GRAPHICS_MODE_PERFORMANCE",
+					"value": "Desempenho"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_FIELD_ATTACK",
+					"value": "Ataque de Campo"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_AVOID",
+					"value": "Esquiva"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_SHARD",
+					"value": "Implantar Shards"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_HARD_ATTACK",
+					"value": "Ataque Carregado"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_DASH",
+					"value": "Corrida"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_CHANGE_LEADER",
+					"value": "Trocar Líder"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_ACTION",
+					"value": "Usar Baú/Escada/Alavanca"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_USE_SHOP",
+					"value": "Estação de Recarga, Lojas"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_USE_TOPIC",
+					"value": "Usar Tópico"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_EVENT_FAST_FORWARD",
+					"value": "Avanço Rápido"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_EVENT_CHANGE_AUTO",
+					"value": "Alternar Avanço Auto. de Texto"
+				},
+				{
+					"key": "TXT_OPT_TEXT_NORMAL",
+					"value": "Normal"
+				},
+				{
+					"key": "TXT_OPT_TEXT_REVERSE",
+					"value": "Inverso"
+				},
+				{
+					"key": "TXT_OPT_TEXT_ON",
+					"value": "Ligado"
+				},
+				{
+					"key": "TXT_OPT_TEXT_OFF",
+					"value": "Desligado"
+				},
+				{
+					"key": "TXT_OPT_TEXT_DASH_MODE_PUSH",
+					"value": "Segurar"
+				},
+				{
+					"key": "TXT_OPT_TEXT_DASH_MODE_TOGGLE",
+					"value": "Alternar"
+				},
+				{
+					"key": "TXT_OPT_TEXT_DASH_MODE_KEEP",
+					"value": "Alternar Travado"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TARGET_MANUAL",
+					"value": "Manual"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TARGET_AUTO",
+					"value": "Automático"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FIELD_BTL_LEVEL_EASY",
+					"value": "Fácil"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FIELD_BTL_LEVEL_NORMAL",
+					"value": "Normal"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FIELD_BTL_LEVEL_HARD",
+					"value": "Difícil"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TURN_BTL_LEVEL_VERYEASY",
+					"value": "Muito Fácil"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TURN_BTL_LEVEL_EASY",
+					"value": "Fácil"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TURN_BTL_LEVEL_NORMAL",
+					"value": "Normal"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TURN_BTL_LEVEL_HARD",
+					"value": "Difícil"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TURN_BTL_LEVEL_NIGHTMARE",
+					"value": "Pesadelo"
+				},
+				{
+					"key": "TXT_OPT_TEXT_COMMAND_INFO_SIMPLE",
+					"value": "Simples"
+				},
+				{
+					"key": "TXT_OPT_TEXT_COMMAND_INFO_DETAIL",
+					"value": "Detalhado"
+				},
+				{
+					"key": "TXT_OPT_TEXT_DISP",
+					"value": "Sempre"
+				},
+				{
+					"key": "TXT_OPT_TEXT_MOVE_NO_DISP",
+					"value": "Parado"
+				},
+				{
+					"key": "TXT_OPT_TEXT_WAIT_NO_DISP",
+					"value": "Movendo"
+				},
+				{
+					"key": "TXT_OPT_TEXT_NO_DISP",
+					"value": "Nunca"
+				},
+				{
+					"key": "TXT_OPT_TEXT_ON_ALPHABET",
+					"value": "LIGADO"
+				},
+				{
+					"key": "TXT_OPT_TEXT_OFF_ALPHABET",
+					"value": "OFF"
+				},
+				{
+					"key": "TXT_OPT_TEXT_ROLL_ON",
+					"value": "Girar"
+				},
+				{
+					"key": "TXT_OPT_TEXT_ROLL_OFF",
+					"value": "Fixo"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FREE",
+					"value": "Livre"
+				},
+				{
+					"key": "TXT_OPT_TEXT_WAIT",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_OPT_TEXT_BRIGHTNESS",
+					"value": "Brilho"
+				},
+				{
+					"key": "TXT_OPT_TEXT_BACK_INIT_SET",
+					"value": "Redefinir Config. Padrão"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RESET_SYSTEM",
+					"value": "<C1>Redefinir config. de Sistema?\nConfig. de dificuldade não serão alteradas.</C>"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RESET_DISP_CAM",
+					"value": "<C1>Redefinir config. de Exibição?</C>"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RESET_INPUT",
+					"value": "<C1>Redefinir config. de Controle?</C>"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RESET_SCREEN",
+					"value": "<C1>Redefinir config. de tela?</C>"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SEPARATE_FIELD_BTL",
+					"value": "Batalha de Campo"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SEPARATE_CONTROL",
+					"value": "Controles Básicos"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SEPARATE_EVENT",
+					"value": "Eventos"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FPS",
+					"value": "Taxa de Quadros"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FPS_30",
+					"value": "30 FPS"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FPS_60",
+					"value": "Variável"
+				},
+				{
+					"key": "TXT_OPT_TEXT_FIELD_BTL_RATE",
+					"value": "Escala da Batalha de Campo"
+				},
+				{
+					"key": "TXT_OPT_TEXT_TURN_BTL_RATE",
+					"value": "Escala da Batalha de Comando"
+				},
+				{
+					"key": "TXT_OPT_TEXT_EVENT_RATE",
+					"value": "Escala de Evento"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RATE_1.0",
+					"value": "x1.0"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RATE_1.5",
+					"value": "x1.5"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RATE_2.0",
+					"value": "x2.0"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RATE_3.0",
+					"value": "x3.0"
+				},
+				{
+					"key": "TXT_OPT_TEXT_RATE_4.0",
+					"value": "x4.0"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SEPARATE_HIGHSPEED",
+					"value": "Modo de Alta Velocidade"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_HIGHSPEED_CHANGE",
+					"value": "Alternar Modo Alta Velocidade"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SCENARIO_FONT_SIZE",
+					"value": "Tamanho da Fonte"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SIZE_SMALL",
+					"value": "Pequeno"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SIZE_MEDIUM",
+					"value": "Padrão"
+				},
+				{
+					"key": "TXT_OPT_TEXT_SIZE_LARGE",
+					"value": "Grande"
+				},
+				{
+					"key": "TXT_OPT_TEXT_STICK_LEFT_SENSITIVITY",
+					"value": "Sensibilidade Analógico Esq."
+				},
+				{
+					"key": "TXT_OPT_TEXT_STICK_RIGHT_SENSITIVITY",
+					"value": "Sensibilidade Analógico Dir."
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_SHARD_SEARCH",
+					"value": "Busca de Shard"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_CAMERA_RESET",
+					"value": "Redefinir Câmera"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_TARGET_LOCK",
+					"value": "Travar Mira"
+				},
+				{
+					"key": "TXT_OPT_TEXT_KEY_NONE",
+					"value": "OFF"
+				},
+				{
+					"key": "TXT_SET_TEXT_BGMVOL",
+					"value": "Ajustar volume da BGM."
+				},
+				{
+					"key": "TXT_SET_TEXT_SEVOL",
+					"value": "Ajustar volume dos efeitos sonoros."
+				},
+				{
+					"key": "TXT_SET_TEXT_VOICEVOL",
+					"value": "Ajustar volume da voz."
+				},
+				{
+					"key": "TXT_SET_TEXT_ENV_VOICEVOL",
+					"value": "Alterar volume da voz de fundo."
+				},
+				{
+					"key": "TXT_SET_TEXT_MES_AUTO",
+					"value": "Alterar config. de avanço auto. de mensagens."
+				},
+				{
+					"key": "TXT_SET_TEXT_ACTIVE_VOICE",
+					"value": "Alterar config. de Voz Ativa."
+				},
+				{
+					"key": "TXT_SET_TEXT_DASH_MODE",
+					"value": "Alterar controles do Botão de Corrida."
+				},
+				{
+					"key": "TXT_SET_TEXT_VIBRATION_PS4",
+					"value": "Ligar ou Desligar vibrações do controle sem fio.\nVibração deve estar ativada nas Config. do Sistema."
+				},
+				{
+					"key": "TXT_SET_TEXT_VIBRATION_PS5",
+					"value": "Ligar ou Desligar vibrações do controle sem fio.\nVibração deve estar ativada nas Config. do Sistema."
+				},
+				{
+					"key": "TXT_SET_TEXT_TARGET_LOCK",
+					"value": "Alternar config. de travar mira.\n<C2>Não é possível mudar se estiver OFF nas config. de controle."
+				},
+				{
+					"key": "TXT_SET_TEXT_COMMAND_INFO",
+					"value": "Alternar exibição de ajuda ao selecionar\nCrafts/Artes durante Batalhas de Comando."
+				},
+				{
+					"key": "TXT_SET_TEXT_RESULT",
+					"value": "Alterar tempo de exibição do Resultado da Batalha (Curto ⇔ Longo)."
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_LEVEL",
+					"value": "Ajustar dificuldade da Batalha de Comando."
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_LEVEL_NO_TROPHY_NIGHTMARE",
+					"value": "Ajustar dificuldade da Batalha de Comando.\n<C2>Para ganhar o troféu, Nightmare deve permanecer durante todo o jogo.</C>"
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_BETWEEN_ADDTEXT_ALERT",
+					"value": "\n\n"
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_ALERT",
+					"value": "<C2>Aviso: </C>"
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_NIGHTMARE_ALERT",
+					"value": "<C2>Você não poderá mais obter o troféu por vencer o\njogo no modo Nightmare.</C>"
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_NORMAL_ALERT",
+					"value": "<C2>Você não pode obter o troféu por terminar o jogo no\nNightmare mesmo se mudar a dificuldade para Nightmare\nagora."
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_HARD_ALERT",
+					"value": "<C2>Se tiver game over na batalha, você não poderá baixar a\nforça do inimigo e tentar de novo. Tudo bem?</C>"
+				},
+				{
+					"key": "TXT_SET_TEXT_FIELD_BTL_LEVEL",
+					"value": "Ajustar dificuldade da Batalha de Campo."
+				},
+				{
+					"key": "TXT_SET_TEXT_MINIMAP",
+					"value": "Alterar exibição do minimapa."
+				},
+				{
+					"key": "TXT_SET_TEXT_NAVIGATION",
+					"value": "Alterar quando a exibição de navegação é mostrada."
+				},
+				{
+					"key": "TXT_SET_TEXT_FIELD_ENEMY_LINE",
+					"value": "Alterar config. de exibição da linha de contato."
+				},
+				{
+					"key": "TXT_SET_TEXT_CAM_LR_SPEED",
+					"value": "Alterar velocidade de rotação horizontal da câmera."
+				},
+				{
+					"key": "TXT_SET_TEXT_CAM_UD_SPEED",
+					"value": "Alterar velocidade de rotação vertical da câmera."
+				},
+				{
+					"key": "TXT_SET_TEXT_CAM_LR_REVERSE",
+					"value": "Alterar controles de rotação horizontal da câmera."
+				},
+				{
+					"key": "TXT_SET_TEXT_CAM_UD_REVERSE",
+					"value": "Alterar controles de rotação vertical da câmera."
+				},
+				{
+					"key": "TXT_SET_TEXT_TARGET_LR_REVERSE",
+					"value": "Alterar a seleção de alvo do analógico direito para esq. ou dir."
+				},
+				{
+					"key": "TXT_SET_TEXT_CAM_ELEVATION",
+					"value": "Ajustar tempo para câmera autocentralizar. Defina a barra\nno máx. para desligar este recurso."
+				},
+				{
+					"key": "TXT_SET_TEXT_CAM_VIBRATION",
+					"value": "◆(Não usado)"
+				},
+				{
+					"key": "TXT_SET_TEXT_LOAD_TIPS",
+					"value": "Alterar config. de exibição das dicas que aparecem nas telas\nde carregamento."
+				},
+				{
+					"key": "TXT_SET_TEXT_SCREEN_SETTING",
+					"value": "Alterar config. de brilho da tela."
+				},
+				{
+					"key": "TXT_SET_TEXT_GRAPHICS_MODE",
+					"value": "Escolher priorizar gráficos ou desempenho."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_FIELD_ATTACK",
+					"value": "Alterar o botão para ataques de campo."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_AVOID",
+					"value": "Alterar o botão para esquivar."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_SHARD",
+					"value": "Alterar o botão para ativar shards."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_HARD_ATTACK",
+					"value": "Alterar o botão para ataques carregados."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_DASH",
+					"value": "Alterar o botão para correr."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_CHANGE_LEADER",
+					"value": "Alterar o botão para trocar o líder."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_ACTION",
+					"value": "Alterar o botão para interagir com baús de tesouro, escadas e\nalavancas."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_USE_SHOP",
+					"value": "◆Texto: [Campo] Estação de Recarga, Lojas"
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_USE_TOPIC",
+					"value": "◆Texto: [Campo] Usar Tópico"
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_EVENT_FAST_FORWARD",
+					"value": "◆Texto: [Evento] Avanço Rápido"
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_EVENT_CHANGE_AUTO",
+					"value": "Alterar o botão para ligar ou desligar Avanço Auto. de Mensagens."
+				},
+				{
+					"key": "TXT_SET_TEXT_MAX_FPS",
+					"value": "[Variável] vai até 120 FPS no modo portátil e 60 FPS no\nmodo TV, enquanto [30 FPS] fica travado em 30 FPS para bateria."
+				},
+				{
+					"key": "TXT_SET_TEXT_FIELD_BTL_RATE",
+					"value": "<I910>Ajustar vel. do Modo de Alta Velocidade quando ativado em batalhas de campo."
+				},
+				{
+					"key": "TXT_SET_TEXT_TURN_BTL_RATE",
+					"value": "<I910>Ajustar vel. do Modo de Alta Velocidade quando ativado em batalhas de\ncomando."
+				},
+				{
+					"key": "TXT_SET_TEXT_EVENT_RATE",
+					"value": "◆Texto de Explicação de Avanço Rápido"
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_HIGHSPEED_CHANGE",
+					"value": "Modo de Alta Velocidade: Alterar local no touch pad para ligá-lo\ne desligá-lo."
+				},
+				{
+					"key": "TXT_SET_TEXT_SCENARIO_FONT_SIZE_S",
+					"value": "Exibir em tamanho de texto pequeno."
+				},
+				{
+					"key": "TXT_SET_TEXT_SCENARIO_FONT_SIZE_M",
+					"value": "Exibir em tamanho de texto padrão."
+				},
+				{
+					"key": "TXT_SET_TEXT_SCENARIO_FONT_SIZE_L",
+					"value": "Exibir em tamanho de texto grande."
+				},
+				{
+					"key": "TXT_SET_TEXT_STICK_LEFT_SENSITIVITY",
+					"value": "Ajustar sensibilidade do analógico esq. (Baixa ⇔ Alta)."
+				},
+				{
+					"key": "TXT_SET_TEXT_STICK_RIGHT_SENSITIVITY",
+					"value": "Ajustar sensibilidade do analógico dir. (Baixa ⇔ Alta)."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_SHARD_SEARCH",
+					"value": "Alterar config. do botão para Busca de Shard."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_CAMERA_RESET",
+					"value": "Alterar config. do botão para Redefinir Câmera.\n<C2>※Também pode ser definido como OFF."
+				},
+				{
+					"key": "TXT_SET_TEXT_KEY_TARGET_LOCK",
+					"value": "Alterar config. do botão para Travar Mira.\n<C2>※Também pode ser definido como OFF."
+				},
+				{
+					"key": "TXT_PARTY_SELECT_AUTO_EQUIP",
+					"value": "Equipar Auto"
+				},
+				{
+					"key": "TXT_PARTY_SELECT_CHARA_CHANGE",
+					"value": "Trocar"
+				},
+				{
+					"key": "TXT_PARTY_SELECT_EQUIP_CHANGE",
+					"value": "Mudar Equipamento"
+				},
+				{
+					"key": "TXT_PARTY_SELECT_MAIN_STORY",
+					"value": "História Principal"
+				},
+				{
+					"key": "TXT_PARTY_SELECT_FREE_DUNGEON",
+					"value": "Grim Garten"
+				},
+				{
+					"key": "TXT_PARTY_SELECT_EXTRA_CHANGE_ERROR",
+					"value": "<C1>Personagens de Ataque e Suporte não podem ser definidos como Extra.</C>"
+				},
+				{
+					"key": "TXT_PARTY_SELECT_EXTRA_NO_PLAYABLE",
+					"value": "<C1>Personagens que não estão presentes não podem ser definidos como Extra.</C>"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_AUTO_BUILD",
+					"value": "Auto-Aprimoramento"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_BUILD_DECISION",
+					"value": "Fortalecer"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_BUILD_BACK",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_CRAFT_BUILD",
+					"value": "Aprimoramento de Craft"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_CRAFT_SELECT",
+					"value": "Seleção de Craft"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_DECIDE",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_CANCEL",
+					"value": "<I901>"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_NUM_SELECT",
+					"value": "Selecionar Quantidade"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_DISIT_SELECT",
+					"value": "Selecionar Posição"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_HELP_TEXT",
+					"value": "Selecionar Quantidade para Usar."
+				},
+				{
+					"key": "TXT_BOOSTER_CHARA_SELECT",
+					"value": "Seleção de Personagem"
+				},
+				{
+					"key": "TXT_BOOSTER_DECIDE",
+					"value": "Confirmar"
+				},
+				{
+					"key": "TXT_BOOSTER_BACK",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_BOOSTER_COUNT_SELECT",
+					"value": "Selecionar Quantidade"
+				},
+				{
+					"key": "TXT_BOOSTER_COLUMN_SELECT",
+					"value": "Selecionar Posição"
+				},
+				{
+					"key": "TXT_BOOSTER_TEXT_USE_ITEM",
+					"value": "<C1>Usar %s </C>%s<C1> em %s?"
+				},
+				{
+					"key": "TXT_BOOSTER_TEXT_LIMIT_LEVEL",
+					"value": "<C1>Você não pode usar mais agora que o nível máximo foi atingido."
+				},
+				{
+					"key": "TXT_BOOSTER_TEXT_CANT_USE",
+					"value": "<C1>Não pode ser usado neste personagem."
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_BUILD_RESET",
+					"value": "Redefinir Aprimoramentos"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_BUILD_COST",
+					"value": "Custo de Aprimoramento"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_CROSS",
+					"value": "x"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_TEST_ALCHEMY_STONE",
+					"value": "Test Skill Stone"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_TEST_SKILL",
+					"value": "Habilidade de Teste"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_BAR",
+					"value": "－"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_LOCK_NAME",
+					"value": "???"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_TEXT_BUILD_DECIDE",
+					"value": "Usar pedras de habilidade para aprimorar este craft?"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_TEXT_BUILD_RESET",
+					"value": "Usar grim tokens para redefinir seus bônus?"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_TEXT_BUILD_AUTO",
+					"value": "Alocar pedras de habilidade uniformemente?"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_TEXT_BUILD_BONUS",
+					"value": "Todos os bônus de aprimoramento aumentaram em <C3>%s</C>!"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_TEXT_PRIVATE",
+					"value": "Char. Skill Stone"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_ENTER",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_CRAFT_BUILD_HIGHSPEED_OTHERSIDE",
+					"value": "<I1021>"
+				},
+				{
+					"key": "TXT_PAUSE",
+					"value": "PAUSE"
+				},
+				{
+					"key": "TXT_SAVE",
+					"value": "Salvar"
+				},
+				{
+					"key": "TXT_LOAD",
+					"value": "Carregar"
+				},
+				{
+					"key": "TXT_BUTTON_TALK",
+					"value": "<s40><I900><s30>Falar"
+				},
+				{
+					"key": "TXT_TALK_GUIDE_SHOP",
+					"value": "Loja"
+				},
+				{
+					"key": "TXT_BUTTON_SHOP",
+					"value": "<s40><I1057><s30>"
+				},
+				{
+					"key": "TXT_BUTTON_TOPIC",
+					"value": "<s40><I1042><s30>Tópico"
+				},
+				{
+					"key": "TXT_BUTTON_CHECK",
+					"value": "<s40><I900><s30>Investigar"
+				},
+				{
+					"key": "TXT_BUTTON_RIDE",
+					"value": "<s40><I900><s30>Entrar no Veículo"
+				},
+				{
+					"key": "TXT_BUTTON_ACTION_ICON_ONLY",
+					"value": "<I908>"
+				},
+				{
+					"key": "TXT_BUTTON_CHECK_ICON_ONLY",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_BUTTON_QARTS_ICON_ONLY",
+					"value": "<I1113>"
+				},
+				{
+					"key": "TXT_YES",
+					"value": "Sim"
+				},
+				{
+					"key": "TXT_NO",
+					"value": "Não"
+				},
+				{
+					"key": "TXT_SHOP_BUY",
+					"value": "Compras"
+				},
+				{
+					"key": "TXT_SHOP_TOP_BUY",
+					"value": "Comprar itens."
+				},
+				{
+					"key": "TXT_SHOP_TOP_SELL",
+					"value": "Vender itens."
+				},
+				{
+					"key": "TXT_SHOP_TOP_CUSTOMIZE",
+					"value": "Fortalecer itens."
+				},
+				{
+					"key": "TXT_SHOP_TOP_TRADE",
+					"value": "Trocar itens."
+				},
+				{
+					"key": "TXT_SHOP_TOP_COOK",
+					"value": "Cozinhar item."
+				},
+				{
+					"key": "TXT_SHOP_TOP_QUARTZ",
+					"value": "Sintetizar quartzo."
+				},
+				{
+					"key": "TXT_SHOP_TOP_DRIVER",
+					"value": "Comprar drivers de artes."
+				},
+				{
+					"key": "TXT_SHOP_TOP_PLUGIN",
+					"value": "Comprar plugins."
+				},
+				{
+					"key": "TXT_SHOP_TOP_EXCHANGE",
+					"value": "Trocar sepith."
+				},
+				{
+					"key": "TXT_SHOP_TOP_EQUIP",
+					"value": "Alterar equipamento."
+				},
+				{
+					"key": "TXT_SHOP_TOP_CUSTOM",
+					"value": "Modificar orbment."
+				},
+				{
+					"key": "TXT_SHOP_TOP_ORBMENT",
+					"value": "Definir quartzo."
+				},
+				{
+					"key": "TXT_SHOP_TOP_FIND",
+					"value": "Cesto de Pechinchas"
+				},
+				{
+					"key": "TXT_SHOP_TOP_FORGE",
+					"value": "Refinar."
+				},
+				{
+					"key": "TXT_SHOP_TOP_EX_SELL",
+					"value": "Trocar pontos."
+				},
+				{
+					"key": "TXT_SHOP_TOP_COVER",
+					"value": "Alterar capas."
+				},
+				{
+					"key": "TXT_SHOP_TOP_BARGAIN",
+					"value": "Comprar itens especiais."
+				},
+				{
+					"key": "TXT_SHOP_TOP_PRIZE_TRADE",
+					"value": "Resgatar prêmios."
+				},
+				{
+					"key": "TXT_SHOP_TOP_MEDAL_EXCHANGE",
+					"value": "Comprar fichas."
+				},
+				{
+					"key": "TXT_SHOP_TOP_EXIT",
+					"value": "Terminar compras."
+				},
+				{
+					"key": "TXT_SHOP_TOP_EXIT_COOK",
+					"value": "Terminar de cozinhar."
+				},
+				{
+					"key": "TXT_SHOP_PRICE",
+					"value": "Valor"
+				},
+				{
+					"key": "TXT_SHOP_HAVE_NUM",
+					"value": "Possuído"
+				},
+				{
+					"key": "TXT_SHOP_NEED_NUM",
+					"value": "Necessário"
+				},
+				{
+					"key": "TXT_SHOP_SELL_PRICE",
+					"value": "Valor de Venda"
+				},
+				{
+					"key": "TXT_SHOP_SELECT_NUM",
+					"value": "Quantidade"
+				},
+				{
+					"key": "TXT_SHOP_EFFECT",
+					"value": "Efeito"
+				},
+				{
+					"key": "TXT_SHOP_RANGE",
+					"value": "Alcance"
+				},
+				{
+					"key": "TXT_SHOP_EQUIP_NUM",
+					"value": "Equipado"
+				},
+				{
+					"key": "TXT_SHOP_HAVE_EQUIP_NUM",
+					"value": "Possuído / Equipado"
+				},
+				{
+					"key": "TXT_SHOP_DISCOUNT_RATE",
+					"value": "Desconto"
+				},
+				{
+					"key": "TXT_SHOP_BARGAIN",
+					"value": "Itens Especiais"
+				},
+				{
+					"key": "TXT_SHOP_BARGAIN_UPDATE",
+					"value": "Alterar Seleção"
+				},
+				{
+					"key": "TXT_SHOP_BARGAIN_UPDATEABLE",
+					"value": "　　　 rerrolagem grátis"
+				},
+				{
+					"key": "TXT_SHOP_BARGAIN_UPDATEABLE_PL",
+					"value": "　　　 rerrolagens grátis"
+				},
+				{
+					"key": "TXT_SHOP_GRIM_TOKEN",
+					"value": "Token Grim"
+				},
+				{
+					"key": "TXT_SHOP_BARGAIN_UPDATE_Q",
+					"value": "Atualizar seleção de itens?"
+				},
+				{
+					"key": "TXT_SHOP_DO_UPDATE",
+					"value": "Atualizar"
+				},
+				{
+					"key": "TXT_SHOP_CANCEL",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_SHOP_DISCOUNT_NONE",
+					"value": "----"
+				},
+				{
+					"key": "TXT_SHOP_NONE",
+					"value": "---"
+				},
+				{
+					"key": "TXT_SHOP_BUY_CHECK",
+					"value": "Comprar %d <C3>%s</C> por <C2>%d mira</C>?"
+				},
+				{
+					"key": "TXT_SHOP_BUY_FAILED",
+					"value": "<C1>Mira insuficiente.</C>"
+				},
+				{
+					"key": "TXT_SHOP_PRIZE_TRADE_CHECK",
+					"value": "Trocar %d <C3>%s</C> por <C2>%d fichas</C>?"
+				},
+				{
+					"key": "TXT_SHOP_PRIZE_TRADE_FAILED",
+					"value": "<C1>Fichas insuficientes.</C>"
+				},
+				{
+					"key": "TXT_SHOP_SELL_CHECK",
+					"value": "Vender %d <C3>%s</C> por <C2>%d mira</C>?"
+				},
+				{
+					"key": "TXT_SHOP_EX_SELL_CHECK",
+					"value": "Vender %d <C3>%s</C> por <C2>%d pontos</C>?"
+				},
+				{
+					"key": "TXT_SHOP_SELL_FAILED",
+					"value": "<C1>Não pode ser vendido.</C>"
+				},
+				{
+					"key": "TXT_SHOP_CREATE_CHECK",
+					"value": "Fazer <C3>%s</C>?"
+				},
+				{
+					"key": "TXT_SHOP_BUY_ITEM_FULL",
+					"value": "<C1>Não pode carregar mais <C1><C2>%s</C><C1>.</C>"
+				},
+				{
+					"key": "TXT_SHOP_CUSTOMIZE_FAILED",
+					"value": "<C1>Itens insuficientes.</C>"
+				},
+				{
+					"key": "TXT_SHOP_SEPITH_FAILED",
+					"value": "<C1>Sepith insuficiente.</C>"
+				},
+				{
+					"key": "TXT_SHOP_SOLD_OUT",
+					"value": "<C1>Esgotado.</C>"
+				},
+				{
+					"key": "TXT_SHOP_COOKING_FOOD",
+					"value": "<C1>Cozinhando</C>"
+				},
+				{
+					"key": "TXT_SHOP_COOKING_TEN",
+					"value": "<C1>.</C>"
+				},
+				{
+					"key": "TXT_SHOP_COOKING_RESULT",
+					"value": "Obteve <s32><I%d><s%d> <C3>%s</C> x<C3>%d</C>."
+				},
+				{
+					"key": "TXT_SHOP_BUY_YES",
+					"value": "Comprar"
+				},
+				{
+					"key": "TXT_SHOP_BUY_NO",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_SHOP_SELL_YES",
+					"value": "Vender"
+				},
+				{
+					"key": "TXT_SHOP_SELL_NO",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_SHOP_CREATE_YES",
+					"value": "Fazer"
+				},
+				{
+					"key": "TXT_SHOP_CREATE_NO",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_SHOP_TRADE_YES",
+					"value": "Troca"
+				},
+				{
+					"key": "TXT_SHOP_TRADE_NO",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_SHOP_CUSTOMIZE_YES",
+					"value": "Fortalecer"
+				},
+				{
+					"key": "TXT_SHOP_CUSTOMIZE_NO",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_SHOP_EXIT_TEXT",
+					"value": "Terminar as compras e sair."
+				},
+				{
+					"key": "TXT_SHOP_EXIT_TEXT_COOK",
+					"value": "Terminar de cozinhar."
+				},
+				{
+					"key": "TXT_SHOP_EQUIP_TEXT",
+					"value": "Ver e alterar equipamentos."
+				},
+				{
+					"key": "TXT_SHOP_ORBMENT_TEXT",
+					"value": "Ver e alterar quartz/artes/habilidades."
+				},
+				{
+					"key": "TXT_SHOP_CUSTOM_TEXT",
+					"value": "Liberar slots ou definir plugins."
+				},
+				{
+					"key": "TXT_SHOP_TRADE_CHECK",
+					"value": "Trocar por <C3>%s</C>?"
+				},
+				{
+					"key": "TXT_SHOP_CUSTOMIZE_CHECK",
+					"value": "Fortalecer para <C3>%s</C>?"
+				},
+				{
+					"key": "TXT_SHOP_SEPITH",
+					"value": "Sepith"
+				},
+				{
+					"key": "TXT_SHOP_MIRA",
+					"value": "Mira"
+				},
+				{
+					"key": "TXT_SHOP_MEDAL",
+					"value": "Fichas"
+				},
+				{
+					"key": "TXT_SHOP_RATE",
+					"value": "Taxa"
+				},
+				{
+					"key": "TXT_SHOP_EXCHANGE_COUNT",
+					"value": "Número de Troca"
+				},
+				{
+					"key": "TXT_SHOP_CASH_PRICE",
+					"value": "Quantidade"
+				},
+				{
+					"key": "TXT_SHOP_BUTTON_EXCHANGE",
+					"value": "Converter"
+				},
+				{
+					"key": "TXT_SHOP_BUY_NUM",
+					"value": "Comprando"
+				},
+				{
+					"key": "TXT_SHOP_NEED_MIRA",
+					"value": "Mira Necessário"
+				},
+				{
+					"key": "TXT_SHOP_CONV_FAILED",
+					"value": "<C1>Insira a quantidade de sepith que deseja converter.</C>"
+				},
+				{
+					"key": "TXT_SHOP_MEDAL_FAILED",
+					"value": "<C1>Por favor, insira a quantidade de fichas que deseja comprar.</C>"
+				},
+				{
+					"key": "TXT_SHOP_CANT_EQUIP",
+					"value": "Não é possível equipar agora."
+				},
+				{
+					"key": "TXT_SHOP_SAME_PLUGIN",
+					"value": "<C1>Você não pode definir uma arte <C2>idêntica<C1> a uma que já foi definida.</C>"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_HP",
+					"value": "HP"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_EP",
+					"value": "EP"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_CP",
+					"value": "CP"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_ATTACK",
+					"value": "DMG"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_DEFENCE",
+					"value": "RES"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_MATTACK",
+					"value": "ADMG"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_MDEFENCE",
+					"value": "ARES"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_ACTION",
+					"value": "AEV"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_HIT",
+					"value": "ACC"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_AVOID",
+					"value": "EVA"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_CRITICAL",
+					"value": "CRT"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_STR",
+					"value": "STR"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_DEF",
+					"value": "DEF"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_ATS",
+					"value": "ATS"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_ADF",
+					"value": "ADF"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_SPD",
+					"value": "SPD"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_AGL",
+					"value": "AGL"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_DEX",
+					"value": "DEX"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_MOV",
+					"value": "MOV"
+				},
+				{
+					"key": "TXT_SHOP_STATUS_RNG",
+					"value": "RNG"
+				},
+				{
+					"key": "TXT_SHOP_KEYHELP_SCROLL",
+					"value": "Rolar"
+				},
+				{
+					"key": "TXT_SHOP_TEST_TEXT",
+					"value": "Texto de Teste"
+				},
+				{
+					"key": "TXT_MESLOG_BTL_RESULT",
+					"value": "Batalha"
+				},
+				{
+					"key": "TXT_MESLOG_MES",
+					"value": "Mensagem"
+				},
+				{
+					"key": "TXT_MESLOG_AVOICE",
+					"value": "A. Voz"
+				},
+				{
+					"key": "TXT_MESLOG_CLOSE",
+					"value": "<s34><I901><s25>Fechar"
+				},
+				{
+					"key": "TXT_MESLOG_LATEST",
+					"value": "Recentes"
+				},
+				{
+					"key": "TXT_MESLOG_OLDEST",
+					"value": "Antigas"
+				},
+				{
+					"key": "TXT_MESLOG_PLAYVOICE",
+					"value": "<s34><I900><s25>Tocar Voz"
+				},
+				{
+					"key": "TXT_TOPIC",
+					"value": "Tópicos"
+				},
+				{
+					"key": "TXT_TOPIC_DETAIL",
+					"value": "Confirmar Detalhes"
+				},
+				{
+					"key": "TXT_TOPIC_CLOSE",
+					"value": "Fechar"
+				},
+				{
+					"key": "TXT_TOPIC_KEY_HELP",
+					"value": "<s30><I900><s23>Levantar Tópico　<s30><I901><s23>Cancelar"
+				},
+				{
+					"key": "TXT_MAPJUMP_CONFIRM",
+					"value": "Mover para <C2>%s</C>?"
+				},
+				{
+					"key": "TXT_MAPJUMP_INFO_NOTICE",
+					"value": "Informação Oculta"
+				},
+				{
+					"key": "TXT_MAPJUMP_INFO_NOTICE_ICON",
+					"value": "<I1199>"
+				},
+				{
+					"key": "TXT_MAPJUMP_TO_WORLD_MAP",
+					"value": "<s36><I1010><s24>      Mapa-Múndi"
+				},
+				{
+					"key": "TXT_MAPJUMP_TO_AREA_MAP",
+					"value": "<s36><I1010><s24>      Mapa da Área"
+				},
+				{
+					"key": "TXT_MAPJUMP_HELP_CAMERA_MOVE",
+					"value": "<s36><I1044><s24>Movimento da Câmera"
+				},
+				{
+					"key": "TXT_MAPJUMP_HELP_CAMERA_ZOOMOUT",
+					"value": "<s36><I1016><s24>Diminuir Zoom"
+				},
+				{
+					"key": "TXT_MAPJUMP_HELP_CAMERA_ZOOMIN",
+					"value": "<s36><I1017><s24>Aumentar Zoom"
+				},
+				{
+					"key": "TXT_ITEM_GET_DLG_TYPE_NONE",
+					"value": "--"
+				},
+				{
+					"key": "TXT_ITEM_GET_NUM_OVER",
+					"value": "<C1>Há um %s no baú do tesouro.\nComo não pode carregar mais, você deixou %s para trás."
+				},
+				{
+					"key": "TXT_ITEM_GET_CLOSE",
+					"value": "Fechar"
+				},
+				{
+					"key": "TXT_ITEM_GET_MIRA",
+					"value": "<C1>Obteve <C2>%d</C><C1> mira."
+				},
+				{
+					"key": "TXT_CONNECT_STAGE_UP",
+					"value": "O nível de conexão de %s subiu, aprofundando sua amizade."
+				},
+				{
+					"key": "TXT_CONNECT_BONUS_GET_1",
+					"value": "― Bônus de Conexão ―"
+				},
+				{
+					"key": "TXT_CONNECT_BONUS_GET_2",
+					"value": "%s"
+				},
+				{
+					"key": "TXT_CONNECT_BONUS_GET_COLOR",
+					"value": "<c963>"
+				},
+				{
+					"key": "TXT_CONNECT_BONUS_GET_ITEM",
+					"value": "Recebeu <C0><I%d><C3>%s</C>."
+				},
+				{
+					"key": "TXT_HEAL_MACHINE",
+					"value": "Estação de Recarga"
+				},
+				{
+					"key": "TXT_HEAL_MACHINE_HIDE",
+					"value": "???"
+				},
+				{
+					"key": "TXT_HEAL_MACHINE_PORTAL",
+					"value": "Portal"
+				},
+				{
+					"key": "TXT_BUTTON_HEAL_MACHINE",
+					"value": "<s40><I1057><s30>Usar Dispositivo"
+				},
+				{
+					"key": "TXT_BUTTON_FREE_DUNGEON",
+					"value": "<s40><I1112><s30>Grim Garten"
+				},
+				{
+					"key": "TXT_KEY_HELP_CLOSE",
+					"value": "Fechar"
+				},
+				{
+					"key": "TXT_KEY_HELP_ENTER",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_KEY_HELP_BACKLOG",
+					"value": "Histórico"
+				},
+				{
+					"key": "TXT_KEY_HELP_BACKLOG_PLUS",
+					"value": "+"
+				},
+				{
+					"key": "TXT_KEY_HELP_TIMELINE",
+					"value": "Mapa do Gráfico"
+				},
+				{
+					"key": "TXT_KEY_HELP_TIMELY_WORDS",
+					"value": "Termos do Momento"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT00",
+					"value": "Começar"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT01",
+					"value": "Explicação das Regras"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT02",
+					"value": "Lista de Mãos"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT03",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT04",
+					"value": "Desistir?"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT05",
+					"value": "Se prosseguir para o próximo jogo, o prêmio\naumentará. Desafiar novamente?"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT06",
+					"value": "Redistribuir cartas?"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT07",
+					"value": "Desistir"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT08",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_MINIGAME_POKER_TEXT09",
+					"value": "―――"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT00",
+					"value": "Começar"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT01",
+					"value": "Explicação das Regras"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT02",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT03",
+					"value": "Desistir?"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT04",
+					"value": "Se prosseguir para o próximo jogo, o prêmio\naumentará. Desafiar novamente?"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT05",
+					"value": "Desistir"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT06",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_MINIGAME_BLACKJACK_TEXT07",
+					"value": "―――"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT00",
+					"value": "Direção da Vara"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT01",
+					"value": "Recolher"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT02",
+					"value": "Puxar"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT03",
+					"value": "Cancelar"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT04",
+					"value": "Comprimento: %4.1f rege"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT05",
+					"value": "Pego Por: %s"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT06",
+					"value": "Em: %s"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT07",
+					"value": "O peixe escapou."
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_TEXT08",
+					"value": "O peixe não fisgou."
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_SELECT_0",
+					"value": "Tentar Novamente no Mesmo Ponto"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_SELECT_1",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_FISHING_POINT",
+					"value": "Ponto de Pesca"
+				},
+				{
+					"key": "TXT_BUTTON_FISHING",
+					"value": "<s40><I900><s30>Pescar"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_KEYHELP_POINT_SELECT",
+					"value": "<s40><I1040><s24>Selecionar Ponto"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_KEYHELP_CAMERA",
+					"value": "<s40><I1041><s24>Ajustar Câmera"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_KEYHELP_CAST",
+					"value": "<s40><I900><s24>Lançar"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_KEYHELP_CHANGE_FOOD",
+					"value": "<s40><I1016><I1017><s24>Trocar Isca"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_KEYHELP_SEARCH",
+					"value": "<s40><I912><s24>Busca de Shard"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_BAIT_NUM",
+					"value": "x%2d"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_NAME_UNKNOWN",
+					"value": "???"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_ENTER",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_MINIGAME_FISHING_BACK",
+					"value": "<I901>"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_DECKNUM",
+					"value": "   Restante"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_SELECTCHECK",
+					"value": "Usar %s?"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_DAMAGECHECK",
+					"value": "Você sofrerá dano. Tudo bem?"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_LOSECHECK",
+					"value": "Você perderá se selecionar esta opção. Tudo bem?"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_ENDCHECK",
+					"value": "Sair do Batalhador de Cartas?"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_DAMAGETEXT",
+					"value": "Você receberá o dano acumulado atual."
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_ENDTEXT",
+					"value": "Terminar a rodada atual."
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_CHANGELINE",
+					"value": "\n"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_FIELD_FLOW",
+					"value": "Passar a Vez"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_PAUSE",
+					"value": "PAUSE"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_LOGOPEN",
+					"value": "Abrir o Registro"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_PAUSEMENU0",
+					"value": "Tutorial"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_PAUSEMENU1",
+					"value": "Terminar o Jogo"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_PAUSEMENU2",
+					"value": "Fechar"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_SELECTCHANGECARD",
+					"value": "Selecione um jogador para trocar cartas."
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_SELECTPLAYER",
+					"value": "Jogador"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_SELECTENEMY1",
+					"value": "Oponente 1"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_SELECTENEMY2",
+					"value": "Oponente 2"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_SELECTENEMY3",
+					"value": "Oponente 3"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_TUTORIAL1",
+					"value": "Explicação das Regras"
+				},
+				{
+					"key": "TXT_MINIGAME_CARDBATTLER_TUTORIAL2",
+					"value": "Detalhes da Carta"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_MATERIAL_ITEM",
+					"value": "Grim Tokens"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_MATERIAL_NEED",
+					"value": "Necessário:"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_MATERIAL_COUNT",
+					"value": " "
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_MATERIAL_NUM",
+					"value": "Vezes"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_ICON_DECIDE",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_ICON_CANCEL",
+					"value": "<I901>"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_BACK",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_CLOSE",
+					"value": "Fechar"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_SKIP",
+					"value": "Pular"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_REWARD_LIST",
+					"value": "Lista de Recompensas"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_NUM_CHANGE",
+					"value": "Alterar Quantidade"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_START",
+					"value": "Iniciar Decodificação"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_CONTIMUE_START_N",
+					"value": "Continuar Decodificação"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_CONTIMUE_START_Y",
+					"value": "<C3>Continuar Decodificação"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_KEYHELP_PAGE_CHANGE",
+					"value": "Alterar Quantidade"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_ITEM",
+					"value": "Itens"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_COOK",
+					"value": "Culinária"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_WEAPON",
+					"value": "Armas"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_ARMOR",
+					"value": "Armadura"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_ACCESSORY",
+					"value": "Acessórios"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_QUARTZ",
+					"value": "Quartzo"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_MATERIAL",
+					"value": "Mat."
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_IMPORTANT",
+					"value": "Chave"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_SEPARATOR_DLC",
+					"value": "DLC"
+				},
+				{
+					"key": "TXT_MINIGAME_GACHA_TEXT_SELECT_DECIDE",
+					"value": "Usar <c951>%s</C> Grim Tokens para decifrar\n<C3>%s</C> Grimórios."
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_HELP",
+					"value": "<s36><I1040><s24>Mover　　<s36><I1041><s24>Girar Câmera　　<s36><I1020><s24>Pausar"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_SKILL_HELP_SEARCH",
+					"value": "<s24>Busca de Shard <s42><I912>"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_TRAP",
+					"value": "Armadilha"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_ACTIVATE",
+					"value": "<s40><I1010><s30>Instalar"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_LEVEL_1",
+					"value": "Firewall Nv. 1"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_LEVEL_2",
+					"value": "Firewall Nv. 2"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_LEVEL_3",
+					"value": "Firewall Nv. 3"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_BREAK",
+					"value": "<s40><I1010><s30>Iniciar Invasão"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_BUTTON_01",
+					"value": "<I1150>"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_BUTTON_02",
+					"value": "<I1151>"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_BUTTON_03",
+					"value": "<I1152>"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_BUTTON_04",
+					"value": "<I1153>"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_BUTTON_05",
+					"value": "<I1154>"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_BUTTON_06",
+					"value": "<I1155>"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_BARRIER_HELP",
+					"value": "<s36><I901><s24>Cancelar"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_START_EVENT_SKIP",
+					"value": "<s36><I1020><s24>Pular"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_START",
+					"value": "Começar"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_CONTINUE",
+					"value": "Retomar"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_RETRY",
+					"value": "Tentar Novamente"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_ADVANCE",
+					"value": "Pular Minijogo"
+				},
+				{
+					"key": "TXT_MINIGAME_HACKING_END",
+					"value": "   Fim"
+				},
+				{
+					"key": "TXT_MINIGAME_PARASAILING_STOP",
+					"value": "Encerrar a Atividade"
+				},
+				{
+					"key": "TXT_MINIGAME_PARASAILING_EYE_CHANGE",
+					"value": "Mudar Ponto de Vista"
+				},
+				{
+					"key": "TXT_MINIGAME_PARASAILING_CAMERA",
+					"value": "Girar Câmera"
+				},
+				{
+					"key": "TXT_MINIGAME_PARASAILING_CANCEL",
+					"value": "<I901>"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_PLAY",
+					"value": "Começar"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_PLAY_EASY",
+					"value": "Começar (FÁCIL)"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_MANUAL",
+					"value": "Ver Instruções"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_EXIT",
+					"value": "   Fim"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_CONTINUE",
+					"value": "Retomar"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_RETRY",
+					"value": "Tentar Novamente"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_PRACTICE",
+					"value": "Praticar"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_PRACTICE_SHOOT",
+					"value": "Praticar Tiro"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_PRACTICE_DEFENSE",
+					"value": "Praticar Defesa"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_RETURN",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_MENU_DIFFICULTY",
+					"value": "Alterar Nível de Dificuldade"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_MOVE",
+					"value": "<s32><I1040><s24>Mover"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_BLOCK",
+					"value": "<s32><I1010><s24>Bloquear"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_STEAL",
+					"value": "<s32><I1011><s24>Roubar"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_SHOOT",
+					"value": "<s32><I900><s24>Arremessar (Segurar)"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_PAUSE",
+					"value": "<s32><I1020><s24>Cancelar"
+				},
+				{
+					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_CANCEL",
+					"value": "<s24>Sair"
+				},
+				{
+					"key": "TXT_MINIGAME_FIO_KEY_HELP_MOVE",
+					"value": "<s34><I1040><s24>Mover"
+				},
+				{
+					"key": "TXT_MINIGAME_FIO_KEY_HELP_DOWN",
+					"value": "<s34><I1135><s24>Baixo"
+				},
+				{
+					"key": "TXT_MINIGAME_FIO_KEY_HELP_UP",
+					"value": "<s34><I1134><s24>Cima"
+				},
+				{
+					"key": "TXT_MINIGAME_FIO_KEY_HELP_SEARCH_1",
+					"value": "<I912>"
+				},
+				{
+					"key": "TXT_MINIGAME_FIO_KEY_HELP_SEARCH_2",
+					"value": "Busca de Shard"
+				},
+				{
+					"key": "TXT_CHAPTER_RESULT_SAVE",
+					"value": "Salvar"
+				},
+				{
+					"key": "TXT_CHAPTER_RESULT_GO",
+					"value": "Prosseguir"
+				},
+				{
+					"key": "TXT_CHAPTER_RESULT_GO_GUID",
+					"value": "<I900>Prosseguir"
+				},
+				{
+					"key": "TXT_CHAPTER_RESULT_RETURN_TO_TITLE",
+					"value": "Retornar à Tela Título"
+				},
+				{
+					"key": "TXT_QUEST_CHECK_SELECT_MES",
+					"value": "Aceitar 4SPG?"
+				},
+				{
+					"key": "TXT_QUEST_CHECK_SELECT_0",
+					"value": "Aceitar"
+				},
+				{
+					"key": "TXT_QUEST_CHECK_SELECT_1",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_QUEST_REPORT_EX1",
+					"value": "Ganhou <C2>%s</C> SP por liberar a trava orbal."
+				},
+				{
+					"key": "TXT_QUEST_REPORT_EX2",
+					"value": "Ganhou <C2>%s</C> SP por completar o Grim Garten."
+				},
+				{
+					"key": "TXT_QUEST_REPORT_EX4",
+					"value": "Ganhou <C2>%s</C> SP por derrotar um monstro no Grim Garten."
+				},
+				{
+					"key": "TXT_QUEST_REPORT_EX5",
+					"value": "Ganhou <C2>%s</C> SP por completar uma Batalha de Desafio."
+				},
+				{
+					"key": "TXT_QUEST_REPORT_EX6",
+					"value": "Ganhou <C2>%s</C> SP por completar o Programa de Treinamento de Drones."
+				},
+				{
+					"key": "TXT_TODO_SET",
+					"value": "<s24><I1010><s20> Definir Navegação"
+				},
+				{
+					"key": "TXT_TODO_GO_REQUESTER",
+					"value": "<s24><I900><s20>Mover"
+				},
+				{
+					"key": "TXT_TODO_RESET",
+					"value": "<s24><I1010><s20> Parar Navegação"
+				},
+				{
+					"key": "TXT_TODO_CLEARED",
+					"value": "-Concluído-"
+				},
+				{
+					"key": "TXT_TODO_TO_JUMPMENU",
+					"value": "<s36><I1011><s24>      Menu de Viagem"
+				},
+				{
+					"key": "TXT_TODO_IMPORTANT0",
+					"value": "---"
+				},
+				{
+					"key": "TXT_TODO_IMPORTANT1",
+					"value": "@"
+				},
+				{
+					"key": "TXT_TODO_IMPORTANT2",
+					"value": "@@/"
+				},
+				{
+					"key": "TXT_TODO_IMPORTANT3",
+					"value": "@@@"
+				},
+				{
+					"key": "TXT_TODO_IMPORTANT4",
+					"value": "@@@@/"
+				},
+				{
+					"key": "TXT_TODO_IMPORTANT5",
+					"value": "@@@@@"
+				},
+				{
+					"key": "TXT_TODO_NOTITLE",
+					"value": "---"
+				},
+				{
+					"key": "TXT_TODO_NOREQUEST",
+					"value": "-sem pedido-"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_START",
+					"value": "<s24><I900><s20> Iniciar Evento"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_PRESENT",
+					"value": "<s24><I900>"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_EVENT_SELECT",
+					"value": "Usar <C4>pontos de conexão<C0> para passarem tempo juntos?"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_EVENT_SELECT1",
+					"value": "Começar"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_EVENT_SELECT2",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_ITEM_SELECT",
+					"value": "Dar um presente?"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_ITEM_NOTE",
+					"value": "<C4>(Não consome pontos de conexão.)<C0>"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_ITEM_SELECT1",
+					"value": "Dar"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_ITEM_SELECT2",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_TODO_CONNECT_NOT_ENOUGH_STOCKTIME",
+					"value": "Nenhum <C4>ponto de conexão<C0> disponível."
+				},
+				{
+					"key": "TXT_TODO_CONNECT_NOT_SELCTABLE",
+					"value": "Nenhum evento de conexão disponível."
+				},
+				{
+					"key": "TXT_TODO_CONNECT_NOT_USEITEM",
+					"value": "O item selecionado não pode ser presenteado no momento."
+				},
+				{
+					"key": "TXT_TODO_TO_TODOLIST",
+					"value": "<s36><I1011><s24>      Lista de Tarefas"
+				},
+				{
+					"key": "TXT_NOTE_CLOSE",
+					"value": "<I1021> Fechar"
+				},
+				{
+					"key": "TXT_ARCHIVE_PRE_STORY",
+					"value": "Resumos do Daybreak"
+				},
+				{
+					"key": "TXT_ARCHIVE_PRE_STORY_MOVIE",
+					"value": "Resumos/Filmes"
+				},
+				{
+					"key": "TXT_ARCHIVE_WORLD",
+					"value": "Configuração"
+				},
+				{
+					"key": "TXT_ARCHIVE_CHARA",
+					"value": "Personagens"
+				},
+				{
+					"key": "TXT_ARCHIVE_SERIES",
+					"value": "Trails Passados"
+				},
+				{
+					"key": "TXT_ARCHIVE_LOG",
+					"value": "Registro da História"
+				},
+				{
+					"key": "TXT_ARCHIVE_PAGE_NUM",
+					"value": "<s29>%d/"
+				},
+				{
+					"key": "TXT_ARCHIVE_TEXTURE_CHANGE",
+					"value": "<s32><I1011><s24>Alternar Exibição"
+				},
+				{
+					"key": "TXT_ARCHIVE_TIMELINE_SCROLL",
+					"value": "<s32><I1024><s24>Rolar"
+				},
+				{
+					"key": "TXT_ARCHIVE_BRACKETS",
+					"value": "【%s】"
+				},
+				{
+					"key": "TXT_ARCHIVE_KEY_HELP_TIMELY_WORDS",
+					"value": "Termos do Momento"
+				},
+				{
+					"key": "TXT_ARCHIVE_KEY_HELP_ARCHIVE",
+					"value": "Arquivo"
+				},
+				{
+					"key": "TXT_ARCHIVE_KEY_HELP_CHANGE_BUTTON",
+					"value": "<I1018>"
+				},
+				{
+					"key": "TXT_ARCHIVE_KEY_HELP_CLOSE_BUTTON",
+					"value": "<s32><I901><s24>Fechar"
+				},
+				{
+					"key": "TXT_ARCHIVE_KEY_HELP_PLAY_MOVIE",
+					"value": "<s32><I900><s24>Tocar"
+				},
+				{
+					"key": "TXT_SQUARE",
+					"value": "□"
+				},
+				{
+					"key": "TXT_SLASH",
+					"value": "/"
+				},
+				{
+					"key": "TXT_NOTE_QKEY",
+					"value": "[Req.]"
+				},
+				{
+					"key": "TXT_NOTE_QSUBKEY",
+					"value": " "
+				},
+				{
+					"key": "TXT_NOTE_PERSON_LIST",
+					"value": "Lista de Associados"
+				},
+				{
+					"key": "TXT_NOTE_EXP_MAX",
+					"value": "Máx"
+				},
+				{
+					"key": "TXT_NOTE_QUESTION",
+					"value": "????"
+				},
+				{
+					"key": "TXT_NOTE_DISH",
+					"value": "Culinária Caseira"
+				},
+				{
+					"key": "TXT_NOTE_SNACK",
+					"value": "Comida"
+				},
+				{
+					"key": "TXT_NOTE_SWEETS",
+					"value": "Doces Premium"
+				},
+				{
+					"key": "TXT_NOTE_DRINK",
+					"value": "Bebidas"
+				},
+				{
+					"key": "TXT_NOTE_KIND",
+					"value": "Tipo"
+				},
+				{
+					"key": "TXT_NOTE_MEALS",
+					"value": "Comida"
+				},
+				{
+					"key": "TXT_NOTE_SELF",
+					"value": "Culinária Caseira"
+				},
+				{
+					"key": "TXT_NOTE_COOKING",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_NOTE_COOKNUM",
+					"value": "Fazer × "
+				},
+				{
+					"key": "TXT_NOTE_COOKING_TEXT",
+					"value": "Culinária"
+				},
+				{
+					"key": "TXT_NOTE_COOKING_POINT",
+					"value": "."
+				},
+				{
+					"key": "TXT_NOTE_COOKEND",
+					"value": "Culinária concluída!"
+				},
+				{
+					"key": "TXT_NOTE_IS_UPLOAD",
+					"value": "Adicionar uma avaliação e enviar para o blog?"
+				},
+				{
+					"key": "TXT_NOTE_UPLOADING",
+					"value": "Enviando"
+				},
+				{
+					"key": "TXT_NOTE_FISHING_NUM",
+					"value": "Pegou:"
+				},
+				{
+					"key": "TXT_NOTE_MAXIMUM_RECORD",
+					"value": "Recorde:"
+				},
+				{
+					"key": "TXT_NOTE_FULL_LENGTH",
+					"value": "Comprimento"
+				},
+				{
+					"key": "TXT_NOTE_FISH_COUNT",
+					"value": "x"
+				},
+				{
+					"key": "TXT_NOTE_LENGTH UNIT",
+					"value": "rege"
+				},
+				{
+					"key": "TXT_NOTE_RANK_LOCK_TEXT",
+					"value": "Pegue um Peixe de Rank A"
+				},
+				{
+					"key": "TXT_NOTE_MULT",
+					"value": "x"
+				},
+				{
+					"key": "TXT_BUTTON_EVENT_PAUSE",
+					"value": "<s34><I1010><s24> Próx. Cena　<s34><I1011><s24> Pular Tudo"
+				},
+				{
+					"key": "TXT_BUTTON_EVENT_PAUSE2",
+					"value": "<s34><I1052><s24> Histórico　<s34><I1159><s24> Termos Atuais"
+				},
+				{
+					"key": "TXT_MINIMAP_KEY_HELP_SCROLL",
+					"value": "<s32><I1040><s28> Rolar"
+				},
+				{
+					"key": "TXT_MINIMAP_KEY_HELP_CAMERA",
+					"value": "<s32><I1049><s28> Câmera"
+				},
+				{
+					"key": "TXT_MINIMAP_KEY_HELP_SHRINK",
+					"value": "<s32><I1016><s28> - Zoom"
+				},
+				{
+					"key": "TXT_MINIMAP_KEY_HELP_EXPANSION",
+					"value": "<s32><I1017><s28> + Zoom"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_PLY",
+					"value": "<s20>Local Atual"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_SHOP",
+					"value": "<s20>Loja"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_TBOX",
+					"value": "<s20>Baú do Tesouro"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_REST",
+					"value": "<s20>Estação de Recarga"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_MAIN",
+					"value": "<s20>Evento Chave"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_QUEST",
+					"value": "<s20>Evento de Missão"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_SUB",
+					"value": "<s20>Subevento"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_ACTIVITY",
+					"value": "<s20>Conversa de Tópico"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_GIMMICK",
+					"value": "<s20>Interruptor"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_REPORT",
+					"value": "<s20>Relatório Provisório"
+				},
+				{
+					"key": "TXT_MINIMAP_MARKER_PORTAL",
+					"value": "<s20>Portal"
+				},
+				{
+					"key": "TXT_FDUNGEON_SELECT_REWARD",
+					"value": "Selecione %s recompensas"
+				},
+				{
+					"key": "TXT_FDUNGEON_RECIEVE_REWARD",
+					"value": "<C3>Pegue sua recompensa."
+				},
+				{
+					"key": "TXT_FDUNGEON_SELECT_NEXT_SECTION",
+					"value": "Começar a investigar a área?"
+				},
+				{
+					"key": "TXT_FDUNGEON_SECTION",
+					"value": "Área %d"
+				},
+				{
+					"key": "TXT_FDUNGEON_GET_REWARD",
+					"value": "Obteve %s."
+				},
+				{
+					"key": "TXT_FDUNGEON_ITEM",
+					"value": "<C0><I%d><C3>%s</C>"
+				},
+				{
+					"key": "TXT_FDUNGEON_REWARD_NUM",
+					"value": "x%d"
+				},
+				{
+					"key": "TXT_FDUNGEON_REWARD_CROSS",
+					"value": "x"
+				},
+				{
+					"key": "TXT_FDUNGEON_REWARD_INFO",
+					"value": "Recompensa:\n%s"
+				},
+				{
+					"key": "TXT_FDUNGEON_CLEAR_MESSAGE",
+					"value": "O andar %d foi concluído.\nRetornando ao local anterior."
+				},
+				{
+					"key": "TXT_FDUNGEON_STOKEN_ICON",
+					"value": "<I121>"
+				},
+				{
+					"key": "TXT_FDUNGEON_RF_ITEM",
+					"value": "<I140>"
+				},
+				{
+					"key": "TXT_FDUNGEON_MAINMENU0",
+					"value": "Investigar o Märchen Garten"
+				},
+				{
+					"key": "TXT_FDUNGEON_MAINMENU1",
+					"value": "Cubo Místico"
+				},
+				{
+					"key": "TXT_FDUNGEON_MAINMENU2",
+					"value": "Aprimoramento de Craft"
+				},
+				{
+					"key": "TXT_FDUNGEON_MAINMENU3",
+					"value": "Sair"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP1",
+					"value": "Formação da Equipe"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP2",
+					"value": "Menu Principal"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP3",
+					"value": "Para Suporte Marduk"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP4",
+					"value": "Para o Menu Principal do Märchen Garten"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP5",
+					"value": "Exibir Mapa"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP6",
+					"value": "Diminuir Zoom"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP7",
+					"value": "Aumentar Zoom"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP8",
+					"value": "Fechar Mapa"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP9",
+					"value": "Girar Câmera"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP10",
+					"value": "Exibir Detalhes"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP11",
+					"value": "Retornar"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP12",
+					"value": "<I901>"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP13",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_FDUNGEON_KEYHELP14",
+					"value": "Prosseguir"
+				},
+				{
+					"key": "TXT_FDUNGEON_AREA_EXIT",
+					"value": "Retirar-se da exploração deste andar?\n<C2><s24>※O progresso neste andar será redefinido.</C>"
+				},
+				{
+					"key": "TXT_FDUNGEON_EXIT",
+					"value": "<C2>Sair</C> <C1>do Grim Garten?</C>"
+				},
+				{
+					"key": "TXT_FDUNGEON_AREA_SELECT_MOVE",
+					"value": "Mover para esta casa?"
+				},
+				{
+					"key": "TXT_FDUNGEON_AREA_SELECT_STRATEGY",
+					"value": "Mover para esta casa e explorar?"
+				},
+				{
+					"key": "TXT_FDUNGEON_AREA_SELECT_BOSS",
+					"value": "Desafiar a fase do chefe?"
+				},
+				{
+					"key": "TXT_FDUNGEON_MAINMENU_HELP0",
+					"value": "Analisar cubos místicos usando Grim Tokens."
+				},
+				{
+					"key": "TXT_FDUNGEON_MAINMENU_HELP1",
+					"value": "Melhorar técnicas de personagens usando pedras de habilidade."
+				},
+				{
+					"key": "TXT_FDUNGEON_MAINMENU_HELP2",
+					"value": "Sair do Märchen Garten."
+				},
+				{
+					"key": "TXT_FDUNGEON_CUBE_USE",
+					"value": "<C1>Iniciar</C> <C2>Decodificação de Grimório</C><C1>?</C>"
+				},
+				{
+					"key": "TXT_FDUNGEON_CUBE_CHANGE_MARE",
+					"value": "Trocar para Mare"
+				},
+				{
+					"key": "TXT_FDUNGEON_CUBE_CHANGE_LAPIS",
+					"value": "Trocar para Lapis"
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_MENU_TEXT0",
+					"value": "Definir a música de fundo para o menu\nprincipal do Grim Garten."
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_MENU_TEXT1",
+					"value": "Definir a música de fundo para o menu\nda Oficina Epstein."
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_MENU_TEXT2",
+					"value": "Definir a música de fundo para a Exploração de Fase\nno Grim Garten."
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_MENU_TEXT3",
+					"value": "Definir a música de fundo para Batalhas de Campo no\nGrim Garten."
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_MENU_TEXT4",
+					"value": "Definir a música de fundo para Batalhas de Comando\nno Grim Garten."
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_NOREPLACE",
+					"value": "Não Alterar"
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_RUNDOM",
+					"value": "Aleatório"
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_DEFCD",
+					"value": "Configurações da Trilha Sonora"
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_TRIAL",
+					"value": "Tocando Agora..."
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_KEYHELP",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_KEYHELP2",
+					"value": "<I1011><s24>Teste de Som"
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_KEYHELP3",
+					"value": "<I1016><I1017><s24>Trocar Categorias"
+				},
+				{
+					"key": "TXT_FDUNGEON_SOUND_KEYHELP4",
+					"value": "<I900><s24>Definir"
+				},
+				{
+					"key": "TXT_FDUNGEON_MES0",
+					"value": " "
+				},
+				{
+					"key": "TXT_FDUNGEON_MES1",
+					"value": " "
+				},
+				{
+					"key": "TXT_FDUNGEON_MES2",
+					"value": " "
+				},
+				{
+					"key": "TXT_FDUNGEON_MES3",
+					"value": " "
+				},
+				{
+					"key": "TXT_FDUNGEON_MES4",
+					"value": " "
+				},
+				{
+					"key": "TXT_FDUNGEON_MES5",
+					"value": "Pagar 1000 mira para usar um elixir?"
+				},
+				{
+					"key": "TXT_FDUNGEON_MES6",
+					"value": "<C1>HP, EP e barras de boost foram totalmente restaurados. CP também\naumentou em 200."
+				},
+				{
+					"key": "TXT_FDUNGEON_MES7",
+					"value": "<C1>Mira insuficiente."
+				},
+				{
+					"key": "TXT_FDUNGEON_NEXTAREA",
+					"value": "Passar pelo Portão de Acesso"
+				},
+				{
+					"key": "TXT_FDUNGEON_SUB_CLEAR",
+					"value": "Concluído"
+				},
+				{
+					"key": "TXT_FDUNGEON_LP_NAME",
+					"value": "◆Portão"
+				},
+				{
+					"key": "TXT_FDUNGEON_AREA_MISSION",
+					"value": "-Objetivos-"
+				},
+				{
+					"key": "TXT_FDUNGEON_AREA_MISSION_NUM",
+					"value": "%s/%s"
+				},
+				{
+					"key": "TXT_FDUNGEON_AREA_RULE",
+					"value": "%s: %s/%s"
+				},
+				{
+					"key": "TXT_FDUNGEON_CLEAR_REWARD_CLOSE",
+					"value": "Fechar"
+				},
+				{
+					"key": "TXT_FDUNGEON_CLEAR_REWARD_CLOSE_BUTTON",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_FDUNGEON_CLEAR_REWARD_FLOOR_INFO",
+					"value": "Exibir Info do Andar"
+				},
+				{
+					"key": "TXT_FDUNGEON_CLEAR_REWARD_MISSION_NUM",
+					"value": "%s / %s"
+				},
+				{
+					"key": "TXT_FDUNGEON_MENU_MISSION_NUM",
+					"value": "%s / %s"
+				},
+				{
+					"key": "TXT_FDUNGEON_RANK_REWARD_EXPLAIN",
+					"value": "<C1>Você recebeu uma Recompensa de Rank.<C0>\n"
+				},
+				{
+					"key": "TXT_FDUNGEON_RANK_REWARD_STRIDE",
+					"value": " "
+				},
+				{
+					"key": "TXT_FDUNGEON_RANK_REWARD_SP",
+					"value": "SP"
+				},
+				{
+					"key": "TXT_FDUNGEON_RANK_REWARD_MULTI",
+					"value": "x"
+				},
+				{
+					"key": "TXT_FDUNGEON_RANK_REWARD_PLUS",
+					"value": "+"
+				},
+				{
+					"key": "TXT_FDUNGEON_FACTORY_POINT",
+					"value": "WP"
+				},
+				{
+					"key": "TXT_FDUNGEON_DISCOUNT_RATE_MAX",
+					"value": "Não é possível descontar mais.\nO desconto atual de <C2>20<C0>% é o máximo."
+				},
+				{
+					"key": "TXT_FDUNGEON_HEAL_RFP_MAX",
+					"value": "Não é possível expandir mais.\nUma visita à Fonte do Espírito Santo é atualmente <C2>grátis<C0>."
+				},
+				{
+					"key": "TXT_FDUNGEON_HEAL_RFP_FREE",
+					"value": "Grátis</C>"
+				},
+				{
+					"key": "TXT_FDUNGEON_HEAL_RFP_MIRA",
+					"value": "</C> mira"
+				},
+				{
+					"key": "TXT_TIMECHART_KEY_HELP_MOVE",
+					"value": "Mover Cursor"
+				},
+				{
+					"key": "TXT_TIMECHART_KEY_HELP_CAMERA",
+					"value": "Controle da Câmera"
+				},
+				{
+					"key": "TXT_TIMECHART_KEY_HELP_ZOOM_OUT",
+					"value": "Diminuir Zoom"
+				},
+				{
+					"key": "TXT_TIMECHART_KEY_HELP_ZOOM_IN",
+					"value": "Aumentar Zoom"
+				},
+				{
+					"key": "TXT_TIMECHART_BUTTON_TIMELEAP",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_TIMECHART_BRANCH_UNKNOWN",
+					"value": "???"
+				},
+				{
+					"key": "TXT_TIMECHART_MOVE",
+					"value": "Mover"
+				},
+				{
+					"key": "TXT_TIMECHART_CANCEL",
+					"value": "Aguardar"
+				},
+				{
+					"key": "TXT_TIMECHART_DAY",
+					"value": "Calendário Septiano %s, %s/%s"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_ACHIVEMENT",
+					"value": "Conquistas"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_TIMELINE",
+					"value": "Linha do Tempo"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_PARTY",
+					"value": "Equipe"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_USEITEM",
+					"value": "Itens"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_TIMELY_WORDS",
+					"value": "Termos"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_HEALARTS",
+					"value": "Curar"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_FISHING",
+					"value": "Peixes"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_RIDE_CAR",
+					"value": "Entrar no Veículo"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_SAVE",
+					"value": "Sistema"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_GACHA",
+					"value": "Jogar na Loteria"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_DRONE",
+					"value": "Loja de Drone"
+				},
+				{
+					"key": "TXT_FIELD_SHORTCUT_HELP",
+					"value": "Ajuda"
+				},
+				{
+					"key": "TXT_CHAPTER_SELECT_KEY_HELP_CHANGE",
+					"value": "<s38><I1036><I1037><s24>Mudar Rota"
+				},
+				{
+					"key": "TXT_CHAPTER_SELECT_KEY_HELP_DECIDE",
+					"value": "<I900>"
+				},
+				{
+					"key": "TXT_CHAPTER_SELECT_KEY_HELP_CLOSE",
+					"value": "<s38><I901><s24>Fechar"
+				},
+				{
+					"key": "TXT_ITEM_HELP_MAIL_ONLY",
+					"value": "Apenas Homens"
+				},
+				{
+					"key": "TXT_ITEM_HELP_FEMAIL_ONLY",
+					"value": "Apenas Mulheres"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SMALL",
+					"value": " (P)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_MIDDLE",
+					"value": " (M)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_LARGE",
+					"value": " (G)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_MOSTLARGE",
+					"value": " (GG)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_ALL",
+					"value": "Todos"
+				},
+				{
+					"key": "TXT_ITEM_HELP_PERSENT",
+					"value": "%d%%"
+				},
+				{
+					"key": "TXT_ITEM_HELP_HOLLOWCORE",
+					"value": "Exclusivo de %s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_WEEK",
+					"value": ""
+				},
+				{
+					"key": "TXT_ITEM_HELP_STRONG_NORMAL",
+					"value": "+"
+				},
+				{
+					"key": "TXT_ITEM_HELP_STRONG",
+					"value": "++"
+				},
+				{
+					"key": "TXT_ITEM_HELP_MOST_STRONG",
+					"value": "+++"
+				},
+				{
+					"key": "TXT_ITEM_HELP_EFFECT",
+					"value": "Efeito: "
+				},
+				{
+					"key": "TXT_ITEM_HELP_LINK",
+					"value": "/"
+				},
+				{
+					"key": "TXT_ITEM_HELP_RANGE_S",
+					"value": " (P)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_RANGE_M",
+					"value": " (M)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_RANGE_L",
+					"value": " (G)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_RANGE_LL",
+					"value": " (GG)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SELF",
+					"value": " (Próprio)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_FRIEND",
+					"value": " (Equipe)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_HITTING",
+					"value": "Crítico"
+				},
+				{
+					"key": "TXT_ITEM_HELP_STUN_L",
+					"value": "Atordoamento Pesado"
+				},
+				{
+					"key": "TXT_ITEM_HELP_STUN_LL",
+					"value": "Atordoamento Extremo"
+				},
+				{
+					"key": "TXT_ITEM_HELP_DEBUFF_CANCEL",
+					"value": "Remover Debuffs"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SHARD_COMMAND",
+					"value": "Ao Ativar: "
+				},
+				{
+					"key": "TXT_DLC_HELP_HOLLOW_VOICE",
+					"value": "<C1>Pressione </C><I1011><C1> para mudar a voz do holo core pela tela de\nHolo Core no menu do Orbment."
+				},
+				{
+					"key": "TXT_LP_MENSBATH",
+					"value": "Porta do Banho Masculino"
+				},
+				{
+					"key": "TXT_LP_LADIESBATH",
+					"value": "Porta do Banho Feminino"
+				},
+				{
+					"key": "TXT_LP_GARAGE",
+					"value": "Garagem"
+				},
+				{
+					"key": "TXT_LP_VIRTUAL_COMBAT",
+					"value": "Simulador de Combate Virtual"
+				},
+				{
+					"key": "TXT_LP_JUKEBOX",
+					"value": "Jukebox"
+				},
+				{
+					"key": "TXT_LP_BIKE",
+					"value": "Moto"
+				},
+				{
+					"key": "TXT_LP_BULLETINBOARD",
+					"value": "Quadro de Avisos"
+				},
+				{
+					"key": "TXT_LP_DOOR",
+					"value": "Porta"
+				},
+				{
+					"key": "TXT_LP_MONUMENT",
+					"value": "Monumento"
+				},
+				{
+					"key": "TXT_LP_MOVIETHEATER",
+					"value": "Porta do Cinema"
+				},
+				{
+					"key": "TXT_LP_SHUTTER",
+					"value": "Persiana"
+				},
+				{
+					"key": "TXT_LP_TRUCK",
+					"value": "Caminhonete"
+				},
+				{
+					"key": "TXT_LP_FENCE",
+					"value": "Cerca"
+				},
+				{
+					"key": "TXT_LP_BOAT",
+					"value": "Barco"
+				},
+				{
+					"key": "TXT_LP_ELEVATOR",
+					"value": "Elevador"
+				},
+				{
+					"key": "TXT_LP_WAREHOUS",
+					"value": "Porta do Armazém"
+				},
+				{
+					"key": "TXT_LP_PIER",
+					"value": "Ponte"
+				},
+				{
+					"key": "TXT_LP_STATUE",
+					"value": "Estátua de Sheena Dirke"
+				},
+				{
+					"key": "TXT_LP_BILLBOARD",
+					"value": "Placa de Chão"
+				},
+				{
+					"key": "TXT_LP_SARAH",
+					"value": "Casa de Saara & Shaheena"
+				},
+				{
+					"key": "TXT_LP_BRIDGEGATE",
+					"value": "Portão para o Instituto"
+				},
+				{
+					"key": "TXT_LP_FACTORY",
+					"value": "Entrada da Fábrica"
+				},
+				{
+					"key": "TXT_LP_LIFT",
+					"value": "Elevador"
+				},
+				{
+					"key": "TXT_LP_OFFICE_DESK",
+					"value": "Mesa do Van"
+				},
+				{
+					"key": "TXT_LP_LOCAL_SPREPORT",
+					"value": "Relatório de SP"
+				},
+				{
+					"key": "TXT_LP_BED",
+					"value": "Cama"
+				},
+				{
+					"key": "TXT_LP_KITCHEN",
+					"value": "Cozinha"
+				},
+				{
+					"key": "TXT_LP_QS100_03_00",
+					"value": "Local de Espera"
+				},
+				{
+					"key": "TXT_LP_STONE_LP",
+					"value": "Ponto de Investigação"
+				},
+				{
+					"key": "TXT_LP_QS200_05_00",
+					"value": "Esperar por Jessica"
+				},
+				{
+					"key": "TXT_LP_QS201_01_A",
+					"value": "Padrão do Tapete"
+				},
+				{
+					"key": "TXT_LP_QS201_01_B",
+					"value": "Marca no Contêiner"
+				},
+				{
+					"key": "TXT_LP_QS201_01_C",
+					"value": "Pôster da Loja de Tacos"
+				},
+				{
+					"key": "TXT_LP_QS201_05_A",
+					"value": "Candelabro"
+				},
+				{
+					"key": "TXT_LP_QS201_05_B",
+					"value": "Marca no Chão"
+				},
+				{
+					"key": "TXT_LP_QS201_05_C",
+					"value": "Tijolo da Parede"
+				},
+				{
+					"key": "TXT_LP_QS330_01_00",
+					"value": "Cacto Vermelho"
+				},
+				{
+					"key": "TXT_LP_QS413_03_00",
+					"value": "Carro Z1"
+				},
+				{
+					"key": "TXT_LP_QS600_03_00",
+					"value": "Táxi"
+				},
+				{
+					"key": "TXT_LP_SB_03_08_00",
+					"value": "Lugar na Mesa"
+				},
+				{
+					"key": "TXT_LP_AERO_TRAM",
+					"value": "Catraca"
+				},
+				{
+					"key": "TXT_LP_TERMINAL",
+					"value": "Terminal de Controle"
+				},
+				{
+					"key": "TXT_LP_ACCESS_TERMINAL",
+					"value": "Terminal de ID da Chave de Acesso"
+				},
+				{
+					"key": "TXT_LP_QS111_02_00",
+					"value": "Bicicleta"
+				},
+				{
+					"key": "TXT_LP_QS522_05_00",
+					"value": "Bonde Vermelho"
+				},
+				{
+					"key": "TXT_LP_QS610_03_00",
+					"value": "Palco"
+				},
+				{
+					"key": "TXT_LP_TREASURE",
+					"value": "???"
+				},
+				{
+					"key": "TXT_LP_EV_02X_10_00",
+					"value": "Altar"
+				},
+				{
+					"key": "TXT_LP_SB_02X_14_00",
+					"value": "Monumento de Pedra"
+				},
+				{
+					"key": "TXT_LP_SB_02X_15_00",
+					"value": "Lápide"
+				},
+				{
+					"key": "TXT_LP_EV_02X_14_00",
+					"value": "Terminal"
+				},
+				{
+					"key": "TXT_LP_EV_03D_10_00",
+					"value": "Atrás do Balcão"
+				},
+				{
+					"key": "TXT_LP_EV_02B_05_00",
+					"value": "Oásis"
+				},
+				{
+					"key": "TXT_LP_EV_04_06_00",
+					"value": "Leitor de Cartão"
+				},
+				{
+					"key": "TXT_LP_SWITCH",
+					"value": "Interruptor"
+				},
+				{
+					"key": "TXT_LP_LADDER",
+					"value": "Escada"
+				},
+				{
+					"key": "TXT_LP_QSV121_06_00",
+					"value": "Vagão de Trem Vazio"
+				},
+				{
+					"key": "TXT_LP_QSV121_07_00",
+					"value": "Olhar embaixo do assento"
+				},
+				{
+					"key": "TXT_LP_QSV221_01_00",
+					"value": "Chamar Graham e outros"
+				},
+				{
+					"key": "TXT_LP_QSV101_03_00",
+					"value": "Antigo Sistema de Esgoto "
+				},
+				{
+					"key": "TXT_LP_QSV111_02_00",
+					"value": "Loja de Música Brothers"
+				},
+				{
+					"key": "TXT_AIUEO",
+					"value": "A E I O U"
+				},
+				{
+					"key": "TXT_TEST_BOARD",
+					"value": "Quadro de Avisos"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_PLUS_NUM",
+					"value": "+%d"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_EP_MINUS_NUM",
+					"value": "EP -%d"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_CP_MINUS_NUM",
+					"value": "CP -%d"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MISS",
+					"value": "MISS"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_CRITICAL",
+					"value": "CRITICAL"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_GUARD",
+					"value": "GUARD"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_OVERKILL",
+					"value": "OVERKILL"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_RESIST",
+					"value": "RESIST"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_RESIST_HEAL",
+					"value": "RESIST"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_STEALTH",
+					"value": "STEALTH"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_STR_UP",
+					"value": "AUM FOR"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_DEF_UP",
+					"value": "AUM DEF"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ATS_UP",
+					"value": "AUM ATS"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ADF_UP",
+					"value": "AUM ADF"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_SPD_UP",
+					"value": "AUM VEL"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MOV_UP",
+					"value": "AUM MOV"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ATTACK_UP",
+					"value": "AUM DANO"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_DEFEND_UP",
+					"value": "AUM RES"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MAGIC_ATTACK_UP",
+					"value": "AUM DANO ART"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MAGIC_DEFEND_UP",
+					"value": "AUM RES ART"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_HATE_UP",
+					"value": "AUM AGRO"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_STR_DOWN",
+					"value": "DIM FOR"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_DEF_DOWN",
+					"value": "DIM DEF"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ATS_DOWN",
+					"value": "DIM ATS"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ADF_DOWN",
+					"value": "DIM ADF"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_SPD_DOWN",
+					"value": "DIM VEL"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MOV_DOWN",
+					"value": "DIM MOV"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ATTACK_DOWN",
+					"value": "DIM DANO"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_DEFEND_DOWN",
+					"value": "DIM RES"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MAGIC_ATTACK_DOWN",
+					"value": "DIM DANO ART"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MAGIC_DEFEND_DOWN",
+					"value": "DIM RES ART"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_HATE_DOWN",
+					"value": "DIM AGRO"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_DELAY",
+					"value": "DELAY"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ZERO_DELAY",
+					"value": "ATRASO ZERO"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ALL_CANCEL",
+					"value": "CANCELAR TUDO"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_SBREAK_FAILD",
+					"value": "S-BREAK FALHOU"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_ARTS_FAILD",
+					"value": "ARTES FALHARAM"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_QUICK",
+					"value": "QUICK"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_SLOW",
+					"value": "SLOW"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_REGENE",
+					"value": "REGEN"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_STEAL_BONUS",
+					"value": "BÔNUS DE ROUBO"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_REFLECT",
+					"value": "REFLECT"
+				},
+				{
+					"key": "TXT_BTL_DMGRENDERER_MINDS_EYE",
+					"value": "INSIGHT"
+				},
+				{
+					"key": "TXT_CAMP_ACHIEVEMENT_ITEM_COUNT",
+					"value": "x%d"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SEP",
+					"value": "-"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SEP_HOLLOWCORE",
+					"value": "-"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SEP_SHARDCMDSHORT",
+					"value": ""
+				},
+				{
+					"key": "TXT_ITEM_HELP_SEP_SHORT",
+					"value": ", "
+				},
+				{
+					"key": "TXT_ITEM_HELP_SEP_SKILL_FOOD",
+					"value": "<c698>/</C>"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SEP_QUARTZ",
+					"value": "/"
+				},
+				{
+					"key": "TXT_ITEM_HELP_SEP_NOTEBOOK",
+					"value": "<c444> - </c>"
+				},
+				{
+					"key": "TXT_ITEM_HELP_QUARTZ_ELEMENT_COST",
+					"value": "x%d"
+				},
+				{
+					"key": "TXT_ITEM_HELP_QUARTZ_STATUS",
+					"value": "<c698>(%s)</C> "
+				},
+				{
+					"key": "TXT_ITEM_HELP_ITEM_ATTR_BEGIN",
+					"value": "<C0><s30><I%03d><s22></C>%s - "
+				},
+				{
+					"key": "TXT_ITEM_HELP_ITEM_ATTR",
+					"value": "%s%s\n%s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_ITEM_PARAM_UP_EXP",
+					"value": " (%s%s</C>)"
+				},
+				{
+					"key": "TXT_ITEM_HELP_EQUIP_ATTR_BEGIN",
+					"value": "%s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_EQUIP_ATTR_END",
+					"value": "%s\n%s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_WEAPON_ATTR_BEGIN",
+					"value": "%s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_WEAPON_ATTR_END",
+					"value": "\n%s%s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_FOOD_ATTR_BEGIN",
+					"value": ""
+				},
+				{
+					"key": "TXT_ITEM_HELP_FOOD_ATTR_END",
+					"value": ""
+				},
+				{
+					"key": "TXT_ITEM_HELP_ARTS_PLUGIN_BEGIN",
+					"value": "<C0><s30><I%d><s22></C><C3>%s</C>"
+				},
+				{
+					"key": "TXT_ITEM_HELP_QUARTZ_BEGIN",
+					"value": "<C0><s30><I%d><s22></C>%s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_ITEM_ATTR2_BEGIN",
+					"value": "<C0><s30><I%03d><s22></C>%s%s"
+				},
+				{
+					"key": "TXT_ITEM_HELP_ATTR_ICON_BEGIN",
+					"value": "<C0><s30><I%03d><s22></C>%s%s</C>"
+				},
+				{
+					"key": "TXT_ITEM_HELP_ITEM_ATTR_ICON_S24",
+					"value": "<C0><s30><I%d><s22></C>"
+				},
+				{
+					"key": "TXT_ITEM_HELP_ITEM_ATTR_ICON_S21",
+					"value": "<C0><s24><I%d><s21></C>"
+				},
+				{
+					"key": "TXT_OPT_TEXT_VOICE_LANGUAGE",
+					"value": "Idioma da Voz"
+				},
+				{
+					"key": "TXT_OPT_TEXT_ENGLISH",
+					"value": "Inglês"
+				},
+				{
+					"key": "TXT_OPT_TEXT_JAPANESE",
+					"value": "Japonês"
+				},
+				{
+					"key": "TXT_SET_TEXT_VOICE_LANGUAGE",
+					"value": "Escolha o idioma da voz."
+				},
+				{
+					"key": "TXT_OPT_SUBTITLE",
+					"value": "Legendas"
+				},
+				{
+					"key": "TXT_OPT_SUBTITLE_NONE",
+					"value": "Padrão"
+				},
+				{
+					"key": "TXT_OPT_SUBTITLE_ALL",
+					"value": "Todos"
+				},
+				{
+					"key": "TXT_SET_SUBTITLE",
+					"value": "Habilitar legendas adicionais."
+				},
+				{
+					"key": "TXT_DEMO_TEAM_SELECT",
+					"value": "<s38><I1036><I1037><s24> Selecionar Equipe"
+				},
+				{
+					"key": "TXT_DEMO_FDUNGEON_EXIT",
+					"value": "Desconectando do Grim Garten.\n<C2>A demo será encerrada."
+				},
+				{
+					"key": "TXT_DEMO_TITLE_STORE",
+					"value": "Compre o jogo completo."
+				},
+				{
+					"key": "TXT_DEMO_TITLE_NEWGAME",
+					"value": "Escolha entre 3 equipes para jogar uma masmorra preparada especialmente."
+				},
+				{
+					"key": "TXT_DEMO_SAVE_LOAD_DLC_INVALID",
+					"value": "<C1>Na edição demo de The Legend of Heroes: Trails beyond the Horizon,\nvocê não pode carregar dados salvos que usam conteúdo\npara download."
+				},
+				{
+					"key": "TXT_DEMO_SAVE_LOAD_TRIAL_INVALID",
+					"value": "<C1>Estes dados salvos não podem ser carregados porque excedem o\nalcance jogável da versão demo."
+				}
+			]
+		}
+	]
+}

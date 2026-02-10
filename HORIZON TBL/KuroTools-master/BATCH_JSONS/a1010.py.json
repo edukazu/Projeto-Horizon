@@ -1,0 +1,1872 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.SetMonoToneFilterPresetParam",
+    "translation": "system.SetMonoToneFilterPresetParam",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1010.TK_Front",
+    "translation": "a1010.TK_Front",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1010.TK_MonsterSelectMenu",
+    "translation": "a1010.TK_MonsterSelectMenu",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1010.MO_Front",
+    "translation": "a1010.MO_Front",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1010.MO_Gatya",
+    "translation": "a1010.MO_Gatya",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "Screen Filter-type Test",
+    "translation": "Screen Filter-type Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Change environment.",
+    "translation": "Change environment.",
+    "quote_type": "'"
+  },
+  {
+    "original": "in preparation",
+    "translation": "in preparation",
+    "quote_type": "'"
+  },
+  {
+    "original": "For Dada Sink 04/24/2013",
+    "translation": "For Dada Sink 04/24/2013",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dada Sink for May 02",
+    "translation": "Dada Sink for May 02",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dada Sink for May 23",
+    "translation": "Dada Sink for May 23",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste do tipo Filtro de Tela",
+    "translation": "Teste do tipo Filtro de Tela",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mudar ambiente.",
+    "translation": "Mudar ambiente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "em preparação",
+    "translation": "em preparação",
+    "quote_type": "'"
+  },
+  {
+    "original": "Para Sinc. de Dados 24/04/2013",
+    "translation": "Para Sinc. de Dados 24/04/2013",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sinc. de Dados para 02 de Maio",
+    "translation": "Sinc. de Dados para 02 de Maio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sinc. de Dados para 23 de Maio",
+    "translation": "Sinc. de Dados para 23 de Maio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Blur Test",
+    "translation": "Blur Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Test",
+    "translation": "Depth of Field Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Monotone Filter Test",
+    "translation": "Monotone Filter Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Negative/Positive Invert Test",
+    "translation": "Negative/Positive Invert Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Map Mask Test",
+    "translation": "Map Mask Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pose Filter Test",
+    "translation": "Pose Filter Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Desfoque",
+    "translation": "Teste de Desfoque",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Profundidade de Campo",
+    "translation": "Teste de Profundidade de Campo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Filtro Monotônico",
+    "translation": "Teste de Filtro Monotônico",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Inversão Negativo/Positivo",
+    "translation": "Teste de Inversão Negativo/Positivo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Máscara de Mapa",
+    "translation": "Teste de Máscara de Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Filtro de Pose",
+    "translation": "Teste de Filtro de Pose",
+    "quote_type": "'"
+  },
+  {
+    "original": "Camera Blur",
+    "translation": "Camera Blur",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lightray Blur (Screen coordinates)",
+    "translation": "Lightray Blur (Screen coordinates)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lightray Blur (Field Coordinates)",
+    "translation": "Lightray Blur (Field Coordinates)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lightray Blur (Attach to character)",
+    "translation": "Lightray Blur (Attach to character)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Câmera",
+    "translation": "Desfoque de Câmera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Raio de Luz (Coords da Tela)",
+    "translation": "Desfoque de Raio de Luz (Coords da Tela)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Raio de Luz (Coords de Campo)",
+    "translation": "Desfoque de Raio de Luz (Coords de Campo)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Raio de Luz (Anexar ao char)",
+    "translation": "Desfoque de Raio de Luz (Anexar ao char)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field On",
+    "translation": "Depth of Field On",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of field range ",
+    "translation": "Depth of field range ",
+    "quote_type": "'"
+  },
+  {
+    "original": "inner 5.0 ",
+    "translation": "inner 5.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "outer 10.0",
+    "translation": "outer 10.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "inner 0.0 ",
+    "translation": "inner 0.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "outer 2.0",
+    "translation": "outer 2.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Blur Level 1",
+    "translation": "Depth of Field Blur Level 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Blur Level 5",
+    "translation": "Depth of Field Blur Level 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Blur Level 30",
+    "translation": "Depth of Field Blur Level 30",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fix Depth of Field Center to Player Head",
+    "translation": "Fix Depth of Field Center to Player Head",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fix Depth of Field Center to (0.0f, 0.0f, 0.0f)",
+    "translation": "Fix Depth of Field Center to (0.0f, 0.0f, 0.0f)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Depth of Field Off",
+    "translation": "Depth of Field Off",
+    "quote_type": "'"
+  },
+  {
+    "original": "Profundidade de Campo Ligada",
+    "translation": "Profundidade de Campo Ligada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Alcance da prof. de campo ",
+    "translation": "Alcance da prof. de campo ",
+    "quote_type": "'"
+  },
+  {
+    "original": "interno 5.0 ",
+    "translation": "interno 5.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "externo 10.0",
+    "translation": "externo 10.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "interno 0.0 ",
+    "translation": "interno 0.0 ",
+    "quote_type": "'"
+  },
+  {
+    "original": "externo 2.0",
+    "translation": "externo 2.0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Prof. de Campo Nível 1",
+    "translation": "Desfoque de Prof. de Campo Nível 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Prof. de Campo Nível 5",
+    "translation": "Desfoque de Prof. de Campo Nível 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desfoque de Prof. de Campo Nível 30",
+    "translation": "Desfoque de Prof. de Campo Nível 30",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fixar Centro da Prof. de Campo na Cabeça do Player",
+    "translation": "Fixar Centro da Prof. de Campo na Cabeça do Player",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fixar Centro da Prof. de Campo em (0.0f, 0.0f, 0.0f)",
+    "translation": "Fixar Centro da Prof. de Campo em (0.0f, 0.0f, 0.0f)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Profundidade de Campo Desligada",
+    "translation": "Profundidade de Campo Desligada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Black and White",
+    "translation": "Black and White",
+    "quote_type": "'"
+  },
+  {
+    "original": "Preto e Branco",
+    "translation": "Preto e Branco",
+    "quote_type": "'"
+  },
+  {
+    "original": "Negative/Positive Invert",
+    "translation": "Negative/Positive Invert",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inversão Negativo/Positivo",
+    "translation": "Inversão Negativo/Positivo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whiten Map",
+    "translation": "Whiten Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Blacken Map",
+    "translation": "Blacken Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Redden Map",
+    "translation": "Redden Map",
+    "quote_type": "'"
+  },
+  {
+    "original": "Branquear Mapa",
+    "translation": "Branquear Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Escurecer Mapa",
+    "translation": "Escurecer Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Avermelhar Mapa",
+    "translation": "Avermelhar Mapa",
+    "quote_type": "'"
+  },
+  {
+    "original": "before dusk",
+    "translation": "before dusk",
+    "quote_type": "'"
+  },
+  {
+    "original": "antes do crepúsculo",
+    "translation": "antes do crepúsculo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lip Synchronization Test",
+    "translation": "Lip Synchronization Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Motion test (no weapon)",
+    "translation": "Motion test (no weapon)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Motion test (with weapon)",
+    "translation": "Motion test (with weapon)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Attach local axis for testing",
+    "translation": "Attach local axis for testing",
+    "quote_type": "'"
+  },
+  {
+    "original": "Skin Check Motion",
+    "translation": "Skin Check Motion",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movement OFF in motion test",
+    "translation": "Movement OFF in motion test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Move ON in motion test",
+    "translation": "Move ON in motion test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Sincronia Labial",
+    "translation": "Teste de Sincronia Labial",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento (sem arma)",
+    "translation": "Teste de movimento (sem arma)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento (com arma)",
+    "translation": "Teste de movimento (com arma)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anexar eixo local para teste",
+    "translation": "Anexar eixo local para teste",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento de Checagem de Pele",
+    "translation": "Movimento de Checagem de Pele",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento DESLIGADO no teste de movimento",
+    "translation": "Movimento DESLIGADO no teste de movimento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Movimento LIGADO no teste de movimento",
+    "translation": "Movimento LIGADO no teste de movimento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby 1",
+    "translation": "Standby 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby 2",
+    "translation": "Standby 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right",
+    "translation": "Turn right",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left",
+    "translation": "Turn left",
+    "quote_type": "'"
+  },
+  {
+    "original": "Damage (unarmed)",
+    "translation": "Damage (unarmed)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sitting in a chair",
+    "translation": "Sitting in a chair",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right 35 degrees",
+    "translation": "Turn right 35 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left 35 degrees",
+    "translation": "Turn left 35 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right 140 degrees",
+    "translation": "Turn right 140 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left 140 degrees",
+    "translation": "Turn left 140 degrees",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita",
+    "translation": "Virar à direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda",
+    "translation": "Virar à esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dano (desarmado)",
+    "translation": "Dano (desarmado)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sentando numa cadeira",
+    "translation": "Sentando numa cadeira",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita 35 graus",
+    "translation": "Virar à direita 35 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda 35 graus",
+    "translation": "Virar à esquerda 35 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita 140 graus",
+    "translation": "Virar à direita 140 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda 140 graus",
+    "translation": "Virar à esquerda 140 graus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Take out weapon",
+    "translation": "Take out weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat standby",
+    "translation": "Combat standby",
+    "quote_type": "'"
+  },
+  {
+    "original": "Store weapon",
+    "translation": "Store weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Store weapon (fast)",
+    "translation": "Store weapon (fast)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Action while waiting for battle",
+    "translation": "Action while waiting for battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carrying weapon",
+    "translation": "Carrying weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Retreat with weapon",
+    "translation": "Retreat with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Walk left with weapon",
+    "translation": "Walk left with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Walk right with weapon",
+    "translation": "Walk right with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 1",
+    "translation": "Field attack 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 2",
+    "translation": "Field attack 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 3",
+    "translation": "Field attack 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack charge",
+    "translation": "Field attack charge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack jump",
+    "translation": "Field attack jump",
+    "quote_type": "'"
+  },
+  {
+    "original": "Step back",
+    "translation": "Step back",
+    "quote_type": "'"
+  },
+  {
+    "original": "Step forward",
+    "translation": "Step forward",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inability to fight",
+    "translation": "Inability to fight",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dying medium damage",
+    "translation": "Dying medium damage",
+    "quote_type": "'"
+  },
+  {
+    "original": "Being blown away",
+    "translation": "Being blown away",
+    "quote_type": "'"
+  },
+  {
+    "original": "Forward roll dodge",
+    "translation": "Forward roll dodge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Backflip dodge",
+    "translation": "Backflip dodge",
+    "quote_type": "'"
+  },
+  {
+    "original": "Damage during casting",
+    "translation": "Damage during casting",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arts activation",
+    "translation": "Arts activation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Use item",
+    "translation": "Use item",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn right with weapon",
+    "translation": "Turn right with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turn left with weapon",
+    "translation": "Turn left with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Run with weapon",
+    "translation": "Run with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dash with weapon",
+    "translation": "Dash with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stop running with weapon",
+    "translation": "Stop running with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Attack with weapon",
+    "translation": "Attack with weapon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 4",
+    "translation": "Field attack 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 5",
+    "translation": "Field attack 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 6",
+    "translation": "Field attack 6",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 7",
+    "translation": "Field attack 7",
+    "quote_type": "'"
+  },
+  {
+    "original": "Field attack 8",
+    "translation": "Field attack 8",
+    "quote_type": "'"
+  },
+  {
+    "original": "Previous step",
+    "translation": "Previous step",
+    "quote_type": "'"
+  },
+  {
+    "original": "Back step",
+    "translation": "Back step",
+    "quote_type": "'"
+  },
+  {
+    "original": "Left step",
+    "translation": "Left step",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right step",
+    "translation": "Right step",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sacar arma",
+    "translation": "Sacar arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Standby de combate",
+    "translation": "Standby de combate",
+    "quote_type": "'"
+  },
+  {
+    "original": "Guardar arma",
+    "translation": "Guardar arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Guardar arma (rápido)",
+    "translation": "Guardar arma (rápido)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ação enquanto espera batalha",
+    "translation": "Ação enquanto espera batalha",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carregando arma",
+    "translation": "Carregando arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Recuar com arma",
+    "translation": "Recuar com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Andar pra esquerda com arma",
+    "translation": "Andar pra esquerda com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Andar pra direita com arma",
+    "translation": "Andar pra direita com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 1",
+    "translation": "Ataque de campo 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 2",
+    "translation": "Ataque de campo 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 3",
+    "translation": "Ataque de campo 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Carga de ataque de campo",
+    "translation": "Carga de ataque de campo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pulo de ataque de campo",
+    "translation": "Pulo de ataque de campo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo pra trás",
+    "translation": "Passo pra trás",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo pra frente",
+    "translation": "Passo pra frente",
+    "quote_type": "'"
+  },
+  {
+    "original": "Incapacidade de lutar",
+    "translation": "Incapacidade de lutar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Morrendo dano médio",
+    "translation": "Morrendo dano médio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sendo arremessado",
+    "translation": "Sendo arremessado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esquiva com rolamento pra frente",
+    "translation": "Esquiva com rolamento pra frente",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esquiva com mortal pra trás",
+    "translation": "Esquiva com mortal pra trás",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dano durante conjuração",
+    "translation": "Dano durante conjuração",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ativação de Arts",
+    "translation": "Ativação de Arts",
+    "quote_type": "'"
+  },
+  {
+    "original": "Usar item",
+    "translation": "Usar item",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à direita com arma",
+    "translation": "Virar à direita com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Virar à esquerda com arma",
+    "translation": "Virar à esquerda com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Correr com arma",
+    "translation": "Correr com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Disparada com arma",
+    "translation": "Disparada com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parar de correr com arma",
+    "translation": "Parar de correr com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque com arma",
+    "translation": "Ataque com arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 4",
+    "translation": "Ataque de campo 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 5",
+    "translation": "Ataque de campo 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 6",
+    "translation": "Ataque de campo 6",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 7",
+    "translation": "Ataque de campo 7",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ataque de campo 8",
+    "translation": "Ataque de campo 8",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo anterior",
+    "translation": "Passo anterior",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo para trás",
+    "translation": "Passo para trás",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo para esquerda",
+    "translation": "Passo para esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "Passo para direita",
+    "translation": "Passo para direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whole Body Confirmation",
+    "translation": "Whole Body Confirmation",
+    "quote_type": "'"
+  },
+  {
+    "original": "left shoulder rotation",
+    "translation": "left shoulder rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confirmação de Corpo Inteiro",
+    "translation": "Confirmação de Corpo Inteiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "rotação do ombro esquerdo",
+    "translation": "rotação do ombro esquerdo",
+    "quote_type": "'"
+  },
+  {
+    "original": "standard expression",
+    "translation": "standard expression",
+    "quote_type": "'"
+  },
+  {
+    "original": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+    "translation": "real sword (as opposed to unsharpened or wooden practice weapon) (practise)",
+    "quote_type": "'"
+  },
+  {
+    "original": "wry smile",
+    "translation": "wry smile",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0><K>",
+    "translation": "<#E_0#M_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0><KR>",
+    "translation": "<#E_0#M_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2><K>",
+    "translation": "<#E_2#M_2><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2><KR>",
+    "translation": "<#E_2#M_2><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_4><K>",
+    "translation": "<#E[5]#M_4><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[5]#M_4><KR>",
+    "translation": "<#E[5]#M_4><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6><K>",
+    "translation": "<#E_6#M_6><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6><KR>",
+    "translation": "<#E_6#M_6><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_8><K>",
+    "translation": "<#E_E#M_8><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_8><KR>",
+    "translation": "<#E_E#M_8><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_A><K>",
+    "translation": "<#E_4#M_A><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_A><KR>",
+    "translation": "<#E_4#M_A><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[G]#M_C><K>",
+    "translation": "<#E[G]#M_C><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[G]#M_C><KR>",
+    "translation": "<#E[G]#M_C><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[I]#M_E><K>",
+    "translation": "<#E[I]#M_E><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[I]#M_E><KR>",
+    "translation": "<#E[I]#M_E><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_G><K>",
+    "translation": "<#E[9]#M_G><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_G><KR>",
+    "translation": "<#E[9]#M_G><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "expressão padrão",
+    "translation": "expressão padrão",
+    "quote_type": "'"
+  },
+  {
+    "original": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)",
+    "translation": "espada real (oposto de arma de treino sem fio ou de madeira) (prática)",
+    "quote_type": "'"
+  },
+  {
+    "original": "sorriso irônico",
+    "translation": "sorriso irônico",
+    "quote_type": "'"
+  },
+  {
+    "original": "where you eat where you sleep where you live bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush",
+    "translation": "where you eat where you sleep where you live bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush, bush",
+    "quote_type": "'"
+  },
+  {
+    "original": "Schuringan's Gourindai, Gourindai's Pompocopy of Gourindai.",
+    "translation": "Schuringan's Gourindai, Gourindai's Pompocopy of Gourindai.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Pompoconer's Chokusuke of Chokusuke Life",
+    "translation": "Pompoconer's Chokusuke of Chokusuke Life",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ceccheccoli Cecchecorissa Lisa Samangan",
+    "translation": "Ceccheccoli Cecchecorissa Lisa Samangan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sansa manganese Houman chech",
+    "translation": "Sansa manganese Houman chech",
+    "quote_type": "'"
+  },
+  {
+    "original": "Patchon Bo Mooi Noi Noi Chakareta Patong Pangkoraketong",
+    "translation": "Patchon Bo Mooi Noi Noi Chakareta Patong Pangkoraketong",
+    "quote_type": "'"
+  },
+  {
+    "original": "nora lattu ture ley loton pola pola peton puro lattu tan tan",
+    "translation": "nora lattu ture ley loton pola pola peton puro lattu tan tan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Phap lak Moi Noi Noi Chakareta Patton Pangkoraket Thong",
+    "translation": "Phap lak Moi Noi Noi Chakareta Patton Pangkoraket Thong",
+    "quote_type": "'"
+  },
+  {
+    "original": "Auracco porchettino popolattanso.",
+    "translation": "Auracco porchettino popolattanso.",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv39110 ： 少し体をたわめる(chr0455_c00 ジェフリー(フード))",
+    "translation": " : 一般男性 ： AniEv39110 ： 少し体をたわめる(chr0455_c00 ジェフリー(フード))",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv39111 ： 拳銃を取り出しながらのけぞって哄笑する(chr0455_c00 ジェフリー(フード))",
+    "translation": " : 一般男性 ： AniEv39111 ： 拳銃を取り出しながらのけぞって哄笑する(chr0455_c00 ジェフリー(フード))",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv42035 ： トイカメラを持っている(chr5311 ユメ)",
+    "translation": " : 一般女性 ： AniEv42035 ： トイカメラを持っている(chr5311 ユメ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv42036 ： トイカメラで写真を撮る(chr5311 ユメ)",
+    "translation": " : 一般女性 ： AniEv42036 ： トイカメラで写真を撮る(chr5311 ユメ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ルーファス ： AniEv42545 ： フォークを持っている",
+    "translation": " : ルーファス ： AniEv42545 ： フォークを持っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ルーファス ： AniEv42550 ： フォークで何かを食べる",
+    "translation": " : ルーファス ： AniEv42550 ： フォークで何かを食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv42585_2 ： スプーンを持っている(chr5311 ユメ)",
+    "translation": " : 一般女性 ： AniEv42585_2 ： スプーンを持っている(chr5311 ユメ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv42590_2 ： スプーンで一口食べる(chr5311 ユメ)",
+    "translation": " : 一般女性 ： AniEv42590_2 ： スプーンで一口食べる(chr5311 ユメ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv42645 ： お盆を脇に抱えて立っている(chr5310 ポーレット)",
+    "translation": " : 一般女性 ： AniEv42645 ： お盆を脇に抱えて立っている(chr5310 ポーレット)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ナーディア ： AniEv42665 ： アイスを持っている（立ち）",
+    "translation": " : ナーディア ： AniEv42665 ： アイスを持っている（立ち）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv42685 ： 切り分ける前のティラミスを持っている(chr5417 シャノン（リゼットの祖母18歳）)",
+    "translation": " : 一般女性 ： AniEv42685 ： 切り分ける前のティラミスを持っている(chr5417 シャノン（リゼットの祖母18歳）)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv44040 ： 看病用の濡れタオルと洗面桶を持って立っている(chr5310 ポーレット)",
+    "translation": " : 一般女性 ： AniEv44040 ： 看病用の濡れタオルと洗面桶を持って立っている(chr5310 ポーレット)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : フェリ ： AniEv44050 ： ボウルの生地をかき混ぜる",
+    "translation": " : フェリ ： AniEv44050 ： ボウルの生地をかき混ぜる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アルティナ ： AniEv44515s ： 風鈴づくりをしている",
+    "translation": " : アルティナ ： AniEv44515s ： 風鈴づくりをしている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : トワ ： AniEv44515s ： 風鈴づくりをしている",
+    "translation": " : トワ ： AniEv44515s ： 風鈴づくりをしている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv44540 ： スケッチ道具を持って立つ(chr5410 キサラ)",
+    "translation": " : 一般女性 ： AniEv44540 ： スケッチ道具を持って立つ(chr5410 キサラ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv44540w ： スケッチ道具を持って歩く(chr5410 キサラ)",
+    "translation": " : 一般女性 ： AniEv44540w ： スケッチ道具を持って歩く(chr5410 キサラ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リオン ： AniEv45095 ： マイクを持って立っている",
+    "translation": " : リオン ： AniEv45095 ： マイクを持って立っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv47045 ： 松葉杖で立っている(chr0428 リロイ)",
+    "translation": " : 一般男性 ： AniEv47045 ： 松葉杖で立っている(chr0428 リロイ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ベルガルド ： AniEv48016 ： 座って仏像を持っている",
+    "translation": " : ベルガルド ： AniEv48016 ： 座って仏像を持っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ルーファス ： AniEv50030 ： デッキチェアに寝そべっている",
+    "translation": " : ルーファス ： AniEv50030 ： デッキチェアに寝そべっている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リィン ： AniEv55240 ： ティルフィングＳのコックピットに無理のある体勢で乗っている",
+    "translation": " : リィン ： AniEv55240 ： ティルフィングＳのコックピットに無理のある体勢で乗っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : フィー ： AniEv55240 ： ティルフィングＳのコックピットに無理のある体勢で乗っている",
+    "translation": " : フィー ： AniEv55240 ： ティルフィングＳのコックピットに無理のある体勢で乗っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アルティナ ： AniEv55240 ： ティルフィングＳのコックピットに無理のある体勢で乗っている",
+    "translation": " : アルティナ ： AniEv55240 ： ティルフィングＳのコックピットに無理のある体勢で乗っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : クロウ ： AniEv55241 ： ティルフィングＸのコックピットに無理のある体勢で乗っている",
+    "translation": " : クロウ ： AniEv55241 ： ティルフィングＸのコックピットに無理のある体勢で乗っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : トワ ： AniEv55241 ： ティルフィングＸのコックピットに無理のある体勢で乗っている",
+    "translation": " : トワ ： AniEv55241 ： ティルフィングＸのコックピットに無理のある体勢で乗っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アルティナ ： AniEv00315 ： 右手を眉くらいに置く（身長を表すジェスチャー）",
+    "translation": " : アルティナ ： AniEv00315 ： 右手を眉くらいに置く（身長を表すジェスチャー）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv00320 ： 右手を差し伸べる（握手を求める感じ）(chr0335 ハーリング)",
+    "translation": " : 一般男性 ： AniEv00320 ： 右手を差し伸べる（握手を求める感じ）(chr0335 ハーリング)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ナーディア ： AniEv00325s ： 照れて両手を握る(座り)",
+    "translation": " : ナーディア ： AniEv00325s ： 照れて両手を握る(座り)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : トワ ： AniEv00360 ： 扉をノックする",
+    "translation": " : トワ ： AniEv00360 ： 扉をノックする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ノバルティス ： AniEv00410 ： ワナワナと震える",
+    "translation": " : ノバルティス ： AniEv00410 ： ワナワナと震える",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ノバルティス ： AniEv00435 ： 仮想システム群を格納しつつ、中空に放るように手を振る",
+    "translation": " : ノバルティス ： AniEv00435 ： 仮想システム群を格納しつつ、中空に放るように手を振る",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヨルダ ： AniEv01125 ： 伸ばした手を下ろして呆然とする",
+    "translation": " : ヨルダ ： AniEv01125 ： 伸ばした手を下ろして呆然とする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヨルダ ： AniEv01126 ： 伸ばした手を下ろして呆然とする",
+    "translation": " : ヨルダ ： AniEv01126 ： 伸ばした手を下ろして呆然とする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv01130 ： 指を前にビシリと指す(chr5323 ロザリー開発主任)",
+    "translation": " : 一般女性 ： AniEv01130 ： 指を前にビシリと指す(chr5323 ロザリー開発主任)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ジータ ： AniEv01540 ： 手で制する（座り）",
+    "translation": " : ジータ ： AniEv01540 ： 手で制する（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : カンパネルラ ： AniEv03050 ： 中空に浮いている",
+    "translation": " : カンパネルラ ： AniEv03050 ： 中空に浮いている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヨルダ ： AniEv03645 ： 神経を切断されたような痛みで身体を抱きしめつつ膝をつく(倒れはしない)",
+    "translation": " : ヨルダ ： AniEv03645 ： 神経を切断されたような痛みで身体を抱きしめつつ膝をつく(倒れはしない)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リゼット ： AniEv31045Start ： 構えを解いて武器持ち自然体になる",
+    "translation": " : リゼット ： AniEv31045Start ： 構えを解いて武器持ち自然体になる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リゼット ： AniEv31045 ： 武器持ち自然体",
+    "translation": " : リゼット ： AniEv31045 ： 武器持ち自然体",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ケビン ： AniEv31170 ： 武器持ち状態で右眼に左手を当てる",
+    "translation": " : ケビン ： AniEv31170 ： 武器持ち状態で右眼に左手を当てる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アイーダ ： AniEv31185 ： ハンドサインをする",
+    "translation": " : アイーダ ： AniEv31185 ： ハンドサインをする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : キンケイド ： AniEv31190 ： 拳銃を下ろしつつ眼鏡をクイッとする",
+    "translation": " : キンケイド ： AniEv31190 ： 拳銃を下ろしつつ眼鏡をクイッとする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アイーダ ： AniEv31225 ： ライフルを構える",
+    "translation": " : アイーダ ： AniEv31225 ： ライフルを構える",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴィオーラ ： AniEv33150 ： グレンデル＝シャダイの攻撃で吹き飛ばされる",
+    "translation": " : ヴィオーラ ： AniEv33150 ： グレンデル＝シャダイの攻撃で吹き飛ばされる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv40065 ： 出品物に掛けられた布をつまもうとしている(chr0710_c01 オークショニア)",
+    "translation": " : 一般男性 ： AniEv40065 ： 出品物に掛けられた布をつまもうとしている(chr0710_c01 オークショニア)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv40066 ： 出品物に掛けられた布を取り払う(chr0710_c01 オークショニア)",
+    "translation": " : 一般男性 ： AniEv40066 ： 出品物に掛けられた布を取り払う(chr0710_c01 オークショニア)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴァン ： AniEv42560s ： 座りサンドイッチ持ち",
+    "translation": " : ヴァン ： AniEv42560s ： 座りサンドイッチ持ち",
+    "quote_type": "'"
+  },
+  {
+    "original": " : カトル ： AniEv42560s ： 座りサンドイッチ持ち",
+    "translation": " : カトル ： AniEv42560s ： 座りサンドイッチ持ち",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ベルガルド ： AniEv42560s ： 座りサンドイッチ持ち",
+    "translation": " : ベルガルド ： AniEv42560s ： 座りサンドイッチ持ち",
+    "quote_type": "'"
+  },
+  {
+    "original": " : フェリ ： AniEv42560s ： 座りサンドイッチ持ち",
+    "translation": " : フェリ ： AniEv42560s ： 座りサンドイッチ持ち",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ジュディス ： AniEv42560s ： 座りサンドイッチ持ち",
+    "translation": " : ジュディス ： AniEv42560s ： 座りサンドイッチ持ち",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴァン ： AniEv42561s ： サンドイッチを食べる",
+    "translation": " : ヴァン ： AniEv42561s ： サンドイッチを食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : カトル ： AniEv42561s ： サンドイッチを食べる",
+    "translation": " : カトル ： AniEv42561s ： サンドイッチを食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ベルガルド ： AniEv42561s ： サンドイッチを食べる",
+    "translation": " : ベルガルド ： AniEv42561s ： サンドイッチを食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : フェリ ： AniEv42561s ： サンドイッチを食べる",
+    "translation": " : フェリ ： AniEv42561s ： サンドイッチを食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ジュディス ： AniEv42561s ： サンドイッチを食べる",
+    "translation": " : ジュディス ： AniEv42561s ： サンドイッチを食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : フィー ： AniEv42650 ： 白パンを持っている",
+    "translation": " : フィー ： AniEv42650 ： 白パンを持っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : フィー ： AniEv42651 ： 白パンを食べる",
+    "translation": " : フィー ： AniEv42651 ： 白パンを食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : スウィン ： AniEv42670 ： ケバブを持っている（座り）",
+    "translation": " : スウィン ： AniEv42670 ： ケバブを持っている（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ケビン ： AniEv42670 ： ケバブを持っている（座り）",
+    "translation": " : ケビン ： AniEv42670 ： ケバブを持っている（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ラピス ： AniEv42670 ： ケバブを持っている（座り）",
+    "translation": " : ラピス ： AniEv42670 ： ケバブを持っている（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : スウィン ： AniEv42671 ： ケバブを食べる（座り）",
+    "translation": " : スウィン ： AniEv42671 ： ケバブを食べる（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ケビン ： AniEv42671 ： ケバブを食べる（座り）",
+    "translation": " : ケビン ： AniEv42671 ： ケバブを食べる（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ラピス ： AniEv42671 ： ケバブを食べる（座り）",
+    "translation": " : ラピス ： AniEv42671 ： ケバブを食べる（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ルーファス ： AniEv42675 ： フムスを付けるパンを持っている（座り）",
+    "translation": " : ルーファス ： AniEv42675 ： フムスを付けるパンを持っている（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ナーディア ： AniEv42675 ： フムスを付けるパンを持っている（座り）",
+    "translation": " : ナーディア ： AniEv42675 ： フムスを付けるパンを持っている（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ルーファス ： AniEv42676 ： パンでフムスを食べる（座り）",
+    "translation": " : ルーファス ： AniEv42676 ： パンでフムスを食べる（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ナーディア ： AniEv42676 ： パンでフムスを食べる（座り）",
+    "translation": " : ナーディア ： AniEv42676 ： パンでフムスを食べる（座り）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : レン ： AniEv42680 ： 千切ったパンを持っている",
+    "translation": " : レン ： AniEv42680 ： 千切ったパンを持っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : レン ： AniEv42681 ： 千切ったパンをスープに浸して食べる",
+    "translation": " : レン ： AniEv42681 ： 千切ったパンをスープに浸して食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴァン ： AniEv42690 ： フォークを持ちながらもう片方の手で親指を立てる",
+    "translation": " : ヴァン ： AniEv42690 ： フォークを持ちながらもう片方の手で親指を立てる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : トワ ： AniEv42700 ： レンゲを持っている",
+    "translation": " : トワ ： AniEv42700 ： レンゲを持っている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : トワ ： AniEv42701 ： レンゲで粥を食べる",
+    "translation": " : トワ ： AniEv42701 ： レンゲで粥を食べる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アルティナ ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+    "translation": " : アルティナ ： AniEv42740 ： 皿とフォークを持っている(立ち)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ラピス ： AniEv42740 ： 皿とフォーク（スプーン）を持っている(立ち)",
+    "translation": " : ラピス ： AniEv42740 ： 皿とフォーク（スプーン）を持っている(立ち)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アルティナ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+    "translation": " : アルティナ ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ラピス ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+    "translation": " : ラピス ： AniEv42745 ： フォークで手に持っている皿から何かを食べる(立ち)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ジュディス ： AniEv43570 ： 幻夜のコンパクトを取り出す",
+    "translation": " : ジュディス ： AniEv43570 ： 幻夜のコンパクトを取り出す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv44030 ： 打ち水用の柄杓と桶を持って立っている(chr5310 ポーレット)",
+    "translation": " : 一般女性 ： AniEv44030 ： 打ち水用の柄杓と桶を持って立っている(chr5310 ポーレット)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般女性 ： AniEv44035 ： 打ち水をする(chr5310 ポーレット)",
+    "translation": " : 一般女性 ： AniEv44035 ： 打ち水をする(chr5310 ポーレット)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ナーディア ： AniEv45515 ： ビーチボールを構える（ウォーターバレー）",
+    "translation": " : ナーディア ： AniEv45515 ： ビーチボールを構える（ウォーターバレー）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ナーディア ： AniEv45516 ： ビーチボールを弾く（ウォーターバレー）",
+    "translation": " : ナーディア ： AniEv45516 ： ビーチボールを弾く（ウォーターバレー）",
+    "quote_type": "'"
+  },
+  {
+    "original": " : スウィン ： AniEv45520 ： ビーチボールの落下予想地点に移動して本気のスパイクの構えをする",
+    "translation": " : スウィン ： AniEv45520 ： ビーチボールの落下予想地点に移動して本気のスパイクの構えをする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : スウィン ： AniEv45521 ： 落ちてきたボールをナーディアの方にスパイクする",
+    "translation": " : スウィン ： AniEv45521 ： 落ちてきたボールをナーディアの方にスパイクする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ラピス ： AniEv45525 ： ビーチボールを受け止めて弾こうと構えている",
+    "translation": " : ラピス ： AniEv45525 ： ビーチボールを受け止めて弾こうと構えている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ラピス ： AniEv45526 ： 後ろに飛んでいくビーチボールを追いかけつつ何とか弾くがコケて水に顔をつける",
+    "translation": " : ラピス ： AniEv45526 ： 後ろに飛んでいくビーチボールを追いかけつつ何とか弾くがコケて水に顔をつける",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ミント ： AniEv46035 ： 色とりどりの宝石を懐orオーバーオールの胸ポケットから取り出す",
+    "translation": " : ミント ： AniEv46035 ： 色とりどりの宝石を懐orオーバーオールの胸ポケットから取り出す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ミント ： AniEv46036 ： 色とりどりの宝石を中空に投げる",
+    "translation": " : ミント ： AniEv46036 ： 色とりどりの宝石を中空に投げる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アルティナ ： AniEv50025 ： 大望遠鏡をのぞいている",
+    "translation": " : アルティナ ： AniEv50025 ： 大望遠鏡をのぞいている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アルティナ ： AniEv50028 ： 大望遠鏡から目を離す",
+    "translation": " : アルティナ ： AniEv50028 ： 大望遠鏡から目を離す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : セリス ： AniEv59016 ： 車体にしなだれかかって腰かけ、手を振る",
+    "translation": " : セリス ： AniEv59016 ： 車体にしなだれかかって腰かけ、手を振る",
+    "quote_type": "'"
+  },
+  {
+    "original": " : セリス ： AniEv59017 ： 車体にしなだれかかって腰かけ、拳を握る",
+    "translation": " : セリス ： AniEv59017 ： 車体にしなだれかかって腰かけ、拳を握る",
+    "quote_type": "'"
+  },
+  {
+    "original": " : セリス ： AniEv59018 ： 車体にしなだれかかって腰かけ、バイザーをずらしつつ手を振る",
+    "translation": " : セリス ： AniEv59018 ： 車体にしなだれかかって腰かけ、バイザーをずらしつつ手を振る",
+    "quote_type": "'"
+  },
+  {
+    "original": " : グレンデル＝シャダイ ： AniEv00380 ： 8つの白いレプリカを引き寄せる",
+    "translation": " : グレンデル＝シャダイ ： AniEv00380 ： 8つの白いレプリカを引き寄せる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : グレンデル＝シャダイ ： AniEv00385 ： 両手を順番に具合を確かめるようにワキワキさせる",
+    "translation": " : グレンデル＝シャダイ ： AniEv00385 ： 両手を順番に具合を確かめるようにワキワキさせる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リゼット ： AniEv09155 ： 身体を抱きしめるようにして震えている",
+    "translation": " : リゼット ： AniEv09155 ： 身体を抱きしめるようにして震えている",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リゼット ： AniEv09156 ： 身体を抱きしめるようにして震えながら膝をつく",
+    "translation": " : リゼット ： AniEv09156 ： 身体を抱きしめるようにして震えながら膝をつく",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リゼット ： AniEv09157 ： 膝をつきながら頭を抱えるようにして絶叫する",
+    "translation": " : リゼット ： AniEv09157 ： 膝をつきながら頭を抱えるようにして絶叫する",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アニエス ： AniEv09160 ： 右手を胸にかざす",
+    "translation": " : アニエス ： AniEv09160 ： 右手を胸にかざす",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アニエス ： AniEv09161 ： 胸の前に両手を掲げる",
+    "translation": " : アニエス ： AniEv09161 ： 胸の前に両手を掲げる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv31145 ： 捧げ銃前の体勢",
+    "translation": " : 一般男性 ： AniEv31145 ： 捧げ銃前の体勢",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv31146 ： 捧げ銃で敬礼をする",
+    "translation": " : 一般男性 ： AniEv31146 ： 捧げ銃で敬礼をする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : カンパネルラ ： AniEv40825 ： 懐から白いレプリカを取り出す",
+    "translation": " : カンパネルラ ： AniEv40825 ： 懐から白いレプリカを取り出す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr0316 ディンゴ)",
+    "translation": " : 一般男性 ： AniEv40825 ： 懐から白いレプリカを取り出す(chr0316 ディンゴ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv40826 ： 白いレプリカのボタンを押す(chr0316 ディンゴ)",
+    "translation": " : 一般男性 ： AniEv40826 ： 白いレプリカのボタンを押す(chr0316 ディンゴ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv40830 ： 白いレプリカを左手に持ちながら通信端末を耳に当てている(chr0316 ディンゴ)",
+    "translation": " : 一般男性 ： AniEv40830 ： 白いレプリカを左手に持ちながら通信端末を耳に当てている(chr0316 ディンゴ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv40831 ： 通信を切って端末と白いレプリカをしまう(chr0316 ディンゴ)",
+    "translation": " : 一般男性 ： AniEv40831 ： 通信を切って端末と白いレプリカをしまう(chr0316 ディンゴ)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : カンパネルラ ： AniEv40835 ： 白いレプリカを持ったまま中空に浮く",
+    "translation": " : カンパネルラ ： AniEv40835 ： 白いレプリカを持ったまま中空に浮く",
+    "quote_type": "'"
+  },
+  {
+    "original": " : カンパネルラ ： AniEv40845 ： 白いレプリカを持ちながらもう一方の手で指をパチンと鳴らす",
+    "translation": " : カンパネルラ ： AniEv40845 ： 白いレプリカを持ちながらもう一方の手で指をパチンと鳴らす",
+    "quote_type": "'"
+  },
+  {
+    "original": " : カンパネルラ ： AniEv40850 ： 白いレプリカをひょいと投げる",
+    "translation": " : カンパネルラ ： AniEv40850 ： 白いレプリカをひょいと投げる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : キンケイド ： AniEv40865 ： 武器を持ちつつ懐から白いレプリカを取り出す",
+    "translation": " : キンケイド ： AniEv40865 ： 武器を持ちつつ懐から白いレプリカを取り出す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アニエス ： AniEv40870 ： しゃがんだ状態でザイファをかざす",
+    "translation": " : アニエス ： AniEv40870 ： しゃがんだ状態でザイファをかざす",
+    "quote_type": "'"
+  },
+  {
+    "original": " : キンケイド ： AniEv40935 ： 白いレプリカのスイッチを押す",
+    "translation": " : キンケイド ： AniEv40935 ： 白いレプリカのスイッチを押す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ノバルティス ： AniEv40955 ： リモコンのような端末を取り出す",
+    "translation": " : ノバルティス ： AniEv40955 ： リモコンのような端末を取り出す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ノバルティス ： AniEv40956 ： リモコンのような端末を操作する",
+    "translation": " : ノバルティス ： AniEv40956 ： リモコンのような端末を操作する",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv41616 ： 警察用の中型のバッグを見せる(chr0314 ダスワニ警部)",
+    "translation": " : 一般男性 ： AniEv41616 ： 警察用の中型のバッグを見せる(chr0314 ダスワニ警部)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : リィン ： AniEv42720 ： 乾杯する",
+    "translation": " : リィン ： AniEv42720 ： 乾杯する",
+    "quote_type": "'"
+  },
+  {
+    "original": " : クロウ ： AniEv42720 ： 乾杯する",
+    "translation": " : クロウ ： AniEv42720 ： 乾杯する",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ケビン ： AniEv44500 ： ポーカーでトランプを持つ",
+    "translation": " : ケビン ： AniEv44500 ： ポーカーでトランプを持つ",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ケビン ： AniEv44501 ： ポーカーで手札を机の上に出す",
+    "translation": " : ケビン ： AniEv44501 ： ポーカーで手札を机の上に出す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴァン ： AniEv47056 ： 車のキーを投げる",
+    "translation": " : ヴァン ： AniEv47056 ： 車のキーを投げる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : アーロン ： AniEv47057 ： 車のキーをキャッチする",
+    "translation": " : アーロン ： AniEv47057 ： 車のキーをキャッチする",
+    "quote_type": "'"
+  },
+  {
+    "original": " : 一般男性 ： AniEv47057 ： 車のキーをキャッチする(chr0317 ジャック)",
+    "translation": " : 一般男性 ： AniEv47057 ： 車のキーをキャッチする(chr0317 ジャック)",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴァン ： AniEv47060 ： 黒い鍵を取り出す",
+    "translation": " : ヴァン ： AniEv47060 ： 黒い鍵を取り出す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴァン ： AniEv47061 ： 黒い壁の“鍵穴”に黑の鍵を差し込んで回す",
+    "translation": " : ヴァン ： AniEv47061 ： 黒い壁の“鍵穴”に黑の鍵を差し込んで回す",
+    "quote_type": "'"
+  },
+  {
+    "original": " : シメオン ： AniEv47065 ： 黒い鍵を取り出して放り投げる",
+    "translation": " : シメオン ： AniEv47065 ： 黒い鍵を取り出して放り投げる",
+    "quote_type": "'"
+  },
+  {
+    "original": " : ヴァン ： AniEv47070 ： 投げられた黒い鍵をキャッチする",
+    "translation": " : ヴァン ： AniEv47070 ： 投げられた黒い鍵をキャッチする",
+    "quote_type": "'"
+  },
+  {
+    "original": "Motion test (Lapis gacha)",
+    "translation": "Motion test (Lapis gacha)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de movimento (Lapis gacha)",
+    "translation": "Teste de movimento (Lapis gacha)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stop running",
+    "translation": "Stop running",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right rotation",
+    "translation": "Right rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Left rotation",
+    "translation": "Left rotation",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sitting on chair",
+    "translation": "Sitting on chair",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha test 1",
+    "translation": "Gacha test 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha Test 2",
+    "translation": "Gacha Test 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha Test 3",
+    "translation": "Gacha Test 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha Test 4",
+    "translation": "Gacha Test 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha Test 5",
+    "translation": "Gacha Test 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gacha Test 6",
+    "translation": "Gacha Test 6",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parar de correr",
+    "translation": "Parar de correr",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rotação direita",
+    "translation": "Rotação direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rotação esquerda",
+    "translation": "Rotação esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sentando na cadeira",
+    "translation": "Sentando na cadeira",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Gacha 1",
+    "translation": "Teste de Gacha 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Gacha 2",
+    "translation": "Teste de Gacha 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Gacha 3",
+    "translation": "Teste de Gacha 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Gacha 4",
+    "translation": "Teste de Gacha 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Gacha 5",
+    "translation": "Teste de Gacha 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de Gacha 6",
+    "translation": "Teste de Gacha 6",
+    "quote_type": "'"
+  }
+]

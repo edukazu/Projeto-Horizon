@@ -1,0 +1,1417 @@
+[
+  {
+    "original": "system.OnTalkBeginCam",
+    "translation": "system.OnTalkBeginCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnGeneralEventBegin",
+    "translation": "system.OnGeneralEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnGeneralEventEnd",
+    "translation": "system.OnGeneralEventEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndBattleStart",
+    "translation": "system.OnEventEndBattleStart",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headno",
+    "translation": "system.FC_Headno",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Take the elevator to Section L1?",
+    "translation": "<C1>Take the elevator to Section L1?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Pegar o elevador para a Seção L1?",
+    "translation": "<C1>Pegar o elevador para a Seção L1?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Take the elevator to Section L3?",
+    "translation": "<C1>Take the elevator to Section L3?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Pegar o elevador para a Seção L3?",
+    "translation": "<C1>Pegar o elevador para a Seção L3?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M[2]#B_0",
+    "translation": "#E[1]#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>...",
+    "translation": "<k>...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Second Lieutenant Kaela is passed out.",
+    "translation": "<C1>Second Lieutenant Kaela is passed out.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>A Segundo-Tenente Kaela está desmaiada.",
+    "translation": "<C1>A Segundo-Tenente Kaela está desmaiada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Warrant Officer Cody is passed out.",
+    "translation": "<C1>Warrant Officer Cody is passed out.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>O Subtenente Cody está desmaiado.",
+    "translation": "<C1>O Subtenente Cody está desmaiado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_2#B_0",
+    "translation": "#E_0#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "So you came, after all.",
+    "translation": "So you came, after all.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Not that it's any real surprise.",
+    "translation": "Not that it's any real surprise.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Second Lieutenant Kaela...",
+    "translation": "Second Lieutenant Kaela...",
+    "quote_type": "'"
+  },
+  {
+    "original": "And Warrant Officer Cody... So you two were",
+    "translation": "And Warrant Officer Cody... So you two were",
+    "quote_type": "'"
+  },
+  {
+    "original": "waiting for us.",
+    "translation": "waiting for us.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Been a couple days. Your backup really saved our",
+    "translation": "Been a couple days. Your backup really saved our",
+    "quote_type": "'"
+  },
+  {
+    "original": "asses over at the memorial park.",
+    "translation": "asses over at the memorial park.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_A#B_0>",
+    "translation": "<#E_8#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Only makes this little standoff that much more",
+    "translation": "Only makes this little standoff that much more",
+    "quote_type": "'"
+  },
+  {
+    "original": "awkward on both ends, huh?",
+    "translation": "awkward on both ends, huh?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_A#B_0",
+    "translation": "#E[1]#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_A#B_0>",
+    "translation": "<#E[1]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh... At least you can say you're sticking to",
+    "translation": "Heh... At least you can say you're sticking to",
+    "quote_type": "\""
+  },
+  {
+    "original": "your guns.",
+    "translation": "your guns.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "The fact remains that we're keeping civilians under",
+    "translation": "The fact remains that we're keeping civilians under",
+    "quote_type": "\""
+  },
+  {
+    "original": "false imprisonment, even IF one of them's the",
+    "translation": "false imprisonment, even IF one of them's the",
+    "quote_type": "\""
+  },
+  {
+    "original": "president's daughter.",
+    "translation": "president's daughter.",
+    "quote_type": "\""
+  },
+  {
+    "original": "In that respect, it's the CID that's changed its tune.",
+    "translation": "In that respect, it's the CID that's changed its tune.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#L[1]#G[4]#M_0#B_0>",
+    "translation": "<#L[1]#G[4]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We might've had more principles back when we were",
+    "translation": "We might've had more principles back when we were",
+    "quote_type": "\""
+  },
+  {
+    "original": "operating undercover as spies in the Empire.",
+    "translation": "operating undercover as spies in the Empire.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>So you'll admit that much, yet block our path anyway.",
+    "translation": "<K>So you'll admit that much, yet block our path anyway.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Is your sense of duty as Calvardian soldiers and",
+    "translation": "<K>Is your sense of duty as Calvardian soldiers and",
+    "quote_type": "'"
+  },
+  {
+    "original": "intelligence agents just that strong?",
+    "translation": "intelligence agents just that strong?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[2]#M_0#B_0",
+    "translation": "#L[1]#G[2]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[1]#G[2]#M_0#B_0>",
+    "translation": "<#L[1]#G[2]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's part of it, but my brother and I owe President",
+    "translation": "That's part of it, but my brother and I owe President",
+    "quote_type": "\""
+  },
+  {
+    "original": "Gramheart a lot for all he's done for us.",
+    "translation": "Gramheart a lot for all he's done for us.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Such as overlooking how we were manipulated back",
+    "translation": "Such as overlooking how we were manipulated back",
+    "quote_type": "'"
+  },
+  {
+    "original": "during the illusory coup, for starters.",
+    "translation": "during the illusory coup, for starters.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PortraitSound",
+    "translation": "sound.PortraitSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_0#B_0>",
+    "translation": "<#E[1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Heh... Fair enough.",
+    "translation": "<KR>Heh... Fair enough.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[1]#M_2#B_0",
+    "translation": "#L[1]#G[1]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[1]#G[1]#M_2#B_0>",
+    "translation": "<#L[1]#G[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "As much as I hold former President Rocksmith in",
+    "translation": "As much as I hold former President Rocksmith in",
+    "quote_type": "'"
+  },
+  {
+    "original": "high regard, a debt is a debt. And I have to admit,",
+    "translation": "high regard, a debt is a debt. And I have to admit,",
+    "quote_type": "'"
+  },
+  {
+    "original": "President Gramheart is an incredible man.",
+    "translation": "President Gramheart is an incredible man.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[5]#M_4#B_0>",
+    "translation": "<#L_0#G[5]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "The more I worked with him, the surer I grew that he",
+    "translation": "The more I worked with him, the surer I grew that he",
+    "quote_type": "'"
+  },
+  {
+    "original": "isn't acting out of self-interest.",
+    "translation": "isn't acting out of self-interest.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[3]#M_2#B_0",
+    "translation": "#E[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's for that reason that I asked Division Chief Kilika",
+    "translation": "It's for that reason that I asked Division Chief Kilika",
+    "quote_type": "\""
+  },
+  {
+    "original": "to serve as Mr. Rocksmith's bodyguard in my",
+    "translation": "to serve as Mr. Rocksmith's bodyguard in my",
+    "quote_type": "\""
+  },
+  {
+    "original": "absence.",
+    "translation": "absence.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_4#M_2#B_0",
+    "translation": "#E_4#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_2#B_0>",
+    "translation": "<#E[3]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I see... This would explain why she elected to step",
+    "translation": "I see... This would explain why she elected to step",
+    "quote_type": "'"
+  },
+  {
+    "original": "away from this affair.",
+    "translation": "away from this affair.",
+    "quote_type": "'"
+  },
+  {
+    "original": "She, too, was exploited during the incident back in",
+    "translation": "She, too, was exploited during the incident back in",
+    "quote_type": "'"
+  },
+  {
+    "original": "March... The resulting shame may be a factor as well.",
+    "translation": "March... The resulting shame may be a factor as well.",
+    "quote_type": "'"
+  },
+  {
+    "original": "But even without the Flying Swallow, you guys are",
+    "translation": "But even without the Flying Swallow, you guys are",
+    "quote_type": "'"
+  },
+  {
+    "original": "still itching to throw down, huh?",
+    "translation": "still itching to throw down, huh?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[3]#M_2#B_0",
+    "translation": "#L[1]#G[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[1#100w0[autoL0]]#G[3]#M_2#B_0>",
+    "translation": "<#L[1#100w0[autoL0]]#G[3]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's right. We'll do everything in our power to",
+    "translation": "That's right. We'll do everything in our power to",
+    "quote_type": "\""
+  },
+  {
+    "original": "stop you!",
+    "translation": "stop you!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Special operations forces in white... The very best",
+    "translation": "Special operations forces in white... The very best",
+    "quote_type": "'"
+  },
+  {
+    "original": "they have to offer, it appears.",
+    "translation": "they have to offer, it appears.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heehee. Don't think I'll be able to get the drop on",
+    "translation": "Heehee. Don't think I'll be able to get the drop on",
+    "quote_type": "\""
+  },
+  {
+    "original": "them like I did the last bunch.",
+    "translation": "them like I did the last bunch.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3#250w2[autoE2]]#M_2#B_0>",
+    "translation": "<#E[3#250w2[autoE2]]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I won't claim we're in the right, here. In the end,",
+    "translation": "I won't claim we're in the right, here. In the end,",
+    "quote_type": "\""
+  },
+  {
+    "original": "that's just a matter of perspective.",
+    "translation": "that's just a matter of perspective.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Alpha Unit Member",
+    "translation": "Alpha Unit Member",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We're the Republic's civil servants and her soldiers.",
+    "translation": "We're the Republic's civil servants and her soldiers.",
+    "quote_type": "\""
+  },
+  {
+    "original": "So long as that's true, there's no cause to falter.",
+    "translation": "So long as that's true, there's no cause to falter.",
+    "quote_type": "\""
+  },
+  {
+    "original": "We simply follow the leader elected by the people",
+    "translation": "We simply follow the leader elected by the people",
+    "quote_type": "'"
+  },
+  {
+    "original": "and carry out our duty to protect national security.",
+    "translation": "and carry out our duty to protect national security.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_0#B_0",
+    "translation": "#E_2#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh... Least your heart's in the right place.",
+    "translation": "Heh... Least your heart's in the right place.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I suspect they have undergone an intensive version of",
+    "translation": "I suspect they have undergone an intensive version of",
+    "quote_type": "'"
+  },
+  {
+    "original": "Marduk's training program.",
+    "translation": "Marduk's training program.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Then we'll need to be on the lookout for them using",
+    "translation": "Then we'll need to be on the lookout for them using",
+    "quote_type": "\""
+  },
+  {
+    "original": "shard commands and coordinating with those mechs!",
+    "translation": "shard commands and coordinating with those mechs!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_2#B_0>",
+    "translation": "<#E_6#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "D-Does that mean you learned combat tactics from",
+    "translation": "D-Does that mean you learned combat tactics from",
+    "quote_type": "'"
+  },
+  {
+    "original": "my brother—Kasim Al-Fayed?!",
+    "translation": "my brother—Kasim Al-Fayed?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_4#B_0>",
+    "translation": "<#E_2#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "That we did. He drilled the basics of localized warfare",
+    "translation": "That we did. He drilled the basics of localized warfare",
+    "quote_type": "'"
+  },
+  {
+    "original": "right into our heads.",
+    "translation": "right into our heads.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6#B_0>",
+    "translation": "<#E_6#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>And now, it's the end of the road for",
+    "translation": "<S5>And now, it's the end of the road for",
+    "quote_type": "\""
+  },
+  {
+    "original": "you, spriggan!",
+    "translation": "you, spriggan!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Troops, Formation Delta! Let's bring",
+    "translation": "<S5>Troops, Formation Delta! Let's bring",
+    "quote_type": "\""
+  },
+  {
+    "original": "a swift end to this!",
+    "translation": "a swift end to this!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Alpha Unit Members",
+    "translation": "Alpha Unit Members",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_6#B_0>",
+    "translation": "<#E_0#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S6>Ma'am, yes, ma'am!",
+    "translation": "<S6>Ma'am, yes, ma'am!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Então vocês vieram, afinal de contas.",
+    "translation": "Então vocês vieram, afinal de contas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não que seja realmente uma surpresa.",
+    "translation": "Não que seja realmente uma surpresa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Segunda-Tenente Kaela...",
+    "translation": "Segunda-Tenente Kaela...",
+    "quote_type": "'"
+  },
+  {
+    "original": "E o Subtenente Cody... Então vocês dois estavam",
+    "translation": "E o Subtenente Cody... Então vocês dois estavam",
+    "quote_type": "'"
+  },
+  {
+    "original": "nos esperando.",
+    "translation": "nos esperando.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Faz uns dias. O reforço de vocês salvou nossa",
+    "translation": "Faz uns dias. O reforço de vocês salvou nossa",
+    "quote_type": "'"
+  },
+  {
+    "original": "pele lá no parque memorial.",
+    "translation": "pele lá no parque memorial.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Só deixa esse pequeno impasse muito mais",
+    "translation": "Só deixa esse pequeno impasse muito mais",
+    "quote_type": "'"
+  },
+  {
+    "original": "constrangedor para ambos os lados, né?",
+    "translation": "constrangedor para ambos os lados, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh... Pelo menos dá pra dizer que vocês mantêm",
+    "translation": "Heh... Pelo menos dá pra dizer que vocês mantêm",
+    "quote_type": "'"
+  },
+  {
+    "original": "suas convicções.",
+    "translation": "suas convicções.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O fato é que estamos mantendo civis em",
+    "translation": "O fato é que estamos mantendo civis em",
+    "quote_type": "'"
+  },
+  {
+    "original": "cárcere privado, mesmo QUE uma delas seja a",
+    "translation": "cárcere privado, mesmo QUE uma delas seja a",
+    "quote_type": "'"
+  },
+  {
+    "original": "filha do presidente.",
+    "translation": "filha do presidente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nesse aspecto, foi o CID que mudou o discurso.",
+    "translation": "Nesse aspecto, foi o CID que mudou o discurso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Talvez tivéssemos mais princípios quando",
+    "translation": "Talvez tivéssemos mais princípios quando",
+    "quote_type": "'"
+  },
+  {
+    "original": "operávamos disfarçados como espiões no Império.",
+    "translation": "operávamos disfarçados como espiões no Império.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Então você admite isso, mas bloqueia nosso caminho mesmo assim.",
+    "translation": "<K>Então você admite isso, mas bloqueia nosso caminho mesmo assim.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>O senso de dever de vocês como soldados e agentes",
+    "translation": "<K>O senso de dever de vocês como soldados e agentes",
+    "quote_type": "'"
+  },
+  {
+    "original": "de inteligência de Calvard é tão forte assim?",
+    "translation": "de inteligência de Calvard é tão forte assim?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso é parte, mas meu irmão e eu devemos muito",
+    "translation": "Isso é parte, mas meu irmão e eu devemos muito",
+    "quote_type": "'"
+  },
+  {
+    "original": "ao Presidente Gramheart por tudo que ele fez por nós.",
+    "translation": "ao Presidente Gramheart por tudo que ele fez por nós.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como relevar o fato de termos sido manipulados",
+    "translation": "Como relevar o fato de termos sido manipulados",
+    "quote_type": "'"
+  },
+  {
+    "original": "durante o golpe ilusório, pra começar.",
+    "translation": "durante o golpe ilusório, pra começar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Heh... Justo.",
+    "translation": "<KR>Heh... Justo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por mais que eu tenha grande estima pelo ex-presidente",
+    "translation": "Por mais que eu tenha grande estima pelo ex-presidente",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rocksmith, dívida é dívida. E tenho que admitir,",
+    "translation": "Rocksmith, dívida é dívida. E tenho que admitir,",
+    "quote_type": "'"
+  },
+  {
+    "original": "o Presidente Gramheart é um homem incrível.",
+    "translation": "o Presidente Gramheart é um homem incrível.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quanto mais eu trabalhava com ele, mais certeza tinha",
+    "translation": "Quanto mais eu trabalhava com ele, mais certeza tinha",
+    "quote_type": "'"
+  },
+  {
+    "original": "de que ele não está agindo por interesse próprio.",
+    "translation": "de que ele não está agindo por interesse próprio.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É por essa razão que pedi à Chefe de Divisão Kilika",
+    "translation": "É por essa razão que pedi à Chefe de Divisão Kilika",
+    "quote_type": "'"
+  },
+  {
+    "original": "para servir como guarda-costas do Sr. Rocksmith na minha",
+    "translation": "para servir como guarda-costas do Sr. Rocksmith na minha",
+    "quote_type": "'"
+  },
+  {
+    "original": "ausência.",
+    "translation": "ausência.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Entendo... Isso explicaria por que ela decidiu",
+    "translation": "Entendo... Isso explicaria por que ela decidiu",
+    "quote_type": "'"
+  },
+  {
+    "original": "se afastar desse assunto.",
+    "translation": "se afastar desse assunto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ela também foi explorada durante o incidente em",
+    "translation": "Ela também foi explorada durante o incidente em",
+    "quote_type": "'"
+  },
+  {
+    "original": "março... A vergonha resultante pode ser um fator também.",
+    "translation": "março... A vergonha resultante pode ser um fator também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas mesmo sem a Andorinha Voadora, vocês ainda",
+    "translation": "Mas mesmo sem a Andorinha Voadora, vocês ainda",
+    "quote_type": "'"
+  },
+  {
+    "original": "estão doidos pra cair na porrada, né?",
+    "translation": "estão doidos pra cair na porrada, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso mesmo. Faremos tudo ao nosso alcance para",
+    "translation": "Isso mesmo. Faremos tudo ao nosso alcance para",
+    "quote_type": "'"
+  },
+  {
+    "original": "parar vocês!",
+    "translation": "parar vocês!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Forças de operações especiais de branco... A elite",
+    "translation": "Forças de operações especiais de branco... A elite",
+    "quote_type": "'"
+  },
+  {
+    "original": "que eles têm a oferecer, ao que parece.",
+    "translation": "que eles têm a oferecer, ao que parece.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hihi. Não acho que vou conseguir pegar eles",
+    "translation": "Hihi. Não acho que vou conseguir pegar eles",
+    "quote_type": "'"
+  },
+  {
+    "original": "de surpresa como fiz com o último grupo.",
+    "translation": "de surpresa como fiz com o último grupo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não vou dizer que estamos certos aqui. No fim,",
+    "translation": "Não vou dizer que estamos certos aqui. No fim,",
+    "quote_type": "'"
+  },
+  {
+    "original": "isso é apenas uma questão de perspectiva.",
+    "translation": "isso é apenas uma questão de perspectiva.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Membro da Unidade Alfa",
+    "translation": "Membro da Unidade Alfa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Somos servidores públicos da República e seus soldados.",
+    "translation": "Somos servidores públicos da República e seus soldados.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enquanto isso for verdade, não há motivo para hesitar.",
+    "translation": "Enquanto isso for verdade, não há motivo para hesitar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nós simplesmente seguimos o líder eleito pelo povo",
+    "translation": "Nós simplesmente seguimos o líder eleito pelo povo",
+    "quote_type": "'"
+  },
+  {
+    "original": "e cumprimos nosso dever de proteger a segurança nacional.",
+    "translation": "e cumprimos nosso dever de proteger a segurança nacional.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh... Pelo menos o coração de vocês está no lugar certo.",
+    "translation": "Heh... Pelo menos o coração de vocês está no lugar certo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Suspeito que eles tenham passado por uma versão",
+    "translation": "Suspeito que eles tenham passado por uma versão",
+    "quote_type": "'"
+  },
+  {
+    "original": "intensiva do programa de treinamento da Marduk.",
+    "translation": "intensiva do programa de treinamento da Marduk.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então precisaremos ficar atentos a eles usando",
+    "translation": "Então precisaremos ficar atentos a eles usando",
+    "quote_type": "'"
+  },
+  {
+    "original": "comandos de shard e coordenando com esses mechas!",
+    "translation": "comandos de shard e coordenando com esses mechas!",
+    "quote_type": "'"
+  },
+  {
+    "original": "I-Isso significa que vocês aprenderam táticas de",
+    "translation": "I-Isso significa que vocês aprenderam táticas de",
+    "quote_type": "'"
+  },
+  {
+    "original": "combate com meu irmão — Kasim Al-Fayed?!",
+    "translation": "combate com meu irmão — Kasim Al-Fayed?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aprendemos sim. Ele gravou o básico da guerra",
+    "translation": "Aprendemos sim. Ele gravou o básico da guerra",
+    "quote_type": "'"
+  },
+  {
+    "original": "localizada direto nas nossas cabeças.",
+    "translation": "localizada direto nas nossas cabeças.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>E agora, é o fim da linha para",
+    "translation": "<S5>E agora, é o fim da linha para",
+    "quote_type": "'"
+  },
+  {
+    "original": "você, spriggan!",
+    "translation": "você, spriggan!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Tropas, Formação Delta! Vamos acabar",
+    "translation": "<S5>Tropas, Formação Delta! Vamos acabar",
+    "quote_type": "'"
+  },
+  {
+    "original": "logo com isso!",
+    "translation": "logo com isso!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Membros da Unidade Alfa",
+    "translation": "Membros da Unidade Alfa",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S6>Senhora, sim, senhora!",
+    "translation": "<S6>Senhora, sim, senhora!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_6#M_2#B_0",
+    "translation": "#E_6#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[7]#M[F]#B_0",
+    "translation": "#E[7]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W800>C-Curses...",
+    "translation": "<W800>C-Curses...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W800>We just can't measure up to them... And not just in",
+    "translation": "<W800>We just can't measure up to them... And not just in",
+    "quote_type": "\""
+  },
+  {
+    "original": "terms of strength...",
+    "translation": "terms of strength...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W700>You have us beat... In will and determination, too,",
+    "translation": "<W700>You have us beat... In will and determination, too,",
+    "quote_type": "'"
+  },
+  {
+    "original": "probably...",
+    "translation": "probably...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[#80s6]#G[#80s5]#M_2#B[4]>",
+    "translation": "<#L[#80s6]#G[#80s5]#M_2#B[4]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600>No matter how much respect I hold for President",
+    "translation": "<W600>No matter how much respect I hold for President",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gramheart...that project of his just has too many",
+    "translation": "Gramheart...that project of his just has too many",
+    "quote_type": "'"
+  },
+  {
+    "original": "unknowns...",
+    "translation": "unknowns...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Even for you, huh?",
+    "translation": "...Even for you, huh?",
+    "quote_type": "'"
+  },
+  {
+    "original": "It would seem that only a select few know the full",
+    "translation": "It would seem that only a select few know the full",
+    "quote_type": "'"
+  },
+  {
+    "original": "breadth of what it entails.",
+    "translation": "breadth of what it entails.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[4]#M_2#B_0",
+    "translation": "#L[1]#G[4]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[#80s1]#G[#80s4]#M_2#B[6]>",
+    "translation": "<#L[#80s1]#G[#80s4]#M_2#B[6]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600>That's right... Mr. Kincaid is likely the only one in",
+    "translation": "<W600>That's right... Mr. Kincaid is likely the only one in",
+    "quote_type": "\""
+  },
+  {
+    "original": "the CID who does...",
+    "translation": "the CID who does...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_5#G[4]#M_2#B[6]>",
+    "translation": "<#L_5#G[4]#M_2#B[6]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W800>Maybe those of you who have some history with him",
+    "translation": "<W800>Maybe those of you who have some history with him",
+    "quote_type": "'"
+  },
+  {
+    "original": "will find a way to get through to the man.",
+    "translation": "will find a way to get through to the man.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#G[1]#M_2#B[4]",
+    "translation": "#L_0#G[1]#M_2#B[4]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[7]#G[0]#M_8#B_0",
+    "translation": "#L[7]#G[0]#M_8#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L[7]#G[0]#M_8#B_0>",
+    "translation": "<#L[7]#G[0]#M_8#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "This is...the room where Agnès and Dominique are?!",
+    "translation": "This is...the room where Agnès and Dominique are?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_4#M_0#B_0",
+    "translation": "#E_4#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#60s3]#M_0#B_0",
+    "translation": "#E[#60s3]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3#100w2[autoE2]]#M_0#B[0#20w7]>",
+    "translation": "<#E[3#100w2[autoE2]]#M_0#B[0#20w7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600>Yep... They're being held on Floor L3, down below,",
+    "translation": "<W600>Yep... They're being held on Floor L3, down below,",
+    "quote_type": "\""
+  },
+  {
+    "original": "in a rest area off to one end...",
+    "translation": "in a rest area off to one end...",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#60s1]#M_0#B[7]",
+    "translation": "#E[#60s1]#M_0#B[7]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Kaela... Cody...",
+    "translation": "<K>Kaela... Cody...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>So you planned on it going this way from the start.",
+    "translation": "<KR>So you planned on it going this way from the start.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#60s9#120w8[autoE8]]#M_0#B_0>",
+    "translation": "<#E[#60s9#120w8[autoE8]]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W500>Haha... Once you've safely completed your rescue...",
+    "translation": "<W500>Haha... Once you've safely completed your rescue...",
+    "quote_type": "\""
+  },
+  {
+    "original": "Get some answers out of the president and the",
+    "translation": "Get some answers out of the president and the",
+    "quote_type": "'"
+  },
+  {
+    "original": "others...",
+    "translation": "others...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...You could tell they weren't fully on board with",
+    "translation": "...You could tell they weren't fully on board with",
+    "quote_type": "\""
+  },
+  {
+    "original": "what's going on.",
+    "translation": "what's going on.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_0#M_2#B[7]",
+    "translation": "#E_0#M_2#B[7]",
+    "quote_type": "'"
+  },
+  {
+    "original": "Indeed. Yet at the same time, it is evident that they",
+    "translation": "Indeed. Yet at the same time, it is evident that they",
+    "quote_type": "'"
+  },
+  {
+    "original": "place much trust in the president.",
+    "translation": "place much trust in the president.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B[3]>",
+    "translation": "<#E_2#M_2#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>We could take all day splitting moral hairs about",
+    "translation": "<K>We could take all day splitting moral hairs about",
+    "quote_type": "'"
+  },
+  {
+    "original": "this... Better to keep the focus on Agnès and",
+    "translation": "this... Better to keep the focus on Agnès and",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dominique.",
+    "translation": "Dominique.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah, especially after we left everyone behind slinkin'",
+    "translation": "Yeah, especially after we left everyone behind slinkin'",
+    "quote_type": "\""
+  },
+  {
+    "original": "our way to this point.",
+    "translation": "our way to this point.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hey, Renne. How much further till wherever those",
+    "translation": "Hey, Renne. How much further till wherever those",
+    "quote_type": "'"
+  },
+  {
+    "original": "gals are bein' kept?",
+    "translation": "gals are bein' kept?",
+    "quote_type": "\""
+  },
+  {
+    "original": "We're approximately halfway there. This floor still",
+    "translation": "We're approximately halfway there. This floor still",
+    "quote_type": "\""
+  },
+  {
+    "original": "has quite a bit more to it, though.",
+    "translation": "has quite a bit more to it, though.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>We do have a means of suppressing time's advance,",
+    "translation": "<K>We do have a means of suppressing time's advance,",
+    "quote_type": "\""
+  },
+  {
+    "original": "but let us make haste nevertheless.",
+    "translation": "but let us make haste nevertheless.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_A#B_0>",
+    "translation": "<#E_2#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Right! Back to pushing our way through!",
+    "translation": "<KR>Right! Back to pushing our way through!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W800>M-Maldição...",
+    "translation": "<W800>M-Maldição...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W800>Não conseguimos nos comparar a eles... E não só em",
+    "translation": "<W800>Não conseguimos nos comparar a eles... E não só em",
+    "quote_type": "'"
+  },
+  {
+    "original": "termos de força...",
+    "translation": "termos de força...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W700>Vocês nos venceram... Em vontade e determinação,",
+    "translation": "<W700>Vocês nos venceram... Em vontade e determinação,",
+    "quote_type": "'"
+  },
+  {
+    "original": "provavelmente...",
+    "translation": "provavelmente...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600>Não importa o quanto eu respeite o Presidente",
+    "translation": "<W600>Não importa o quanto eu respeite o Presidente",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gramheart... esse projeto dele simplesmente tem",
+    "translation": "Gramheart... esse projeto dele simplesmente tem",
+    "quote_type": "'"
+  },
+  {
+    "original": "muitas incógnitas...",
+    "translation": "muitas incógnitas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Até pra você, é?",
+    "translation": "...Até pra você, é?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece que apenas alguns poucos sabem a",
+    "translation": "Parece que apenas alguns poucos sabem a",
+    "quote_type": "'"
+  },
+  {
+    "original": "extensão total do que isso envolve.",
+    "translation": "extensão total do que isso envolve.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600>Isso mesmo... O Sr. Kincaid é provavelmente o único no",
+    "translation": "<W600>Isso mesmo... O Sr. Kincaid é provavelmente o único no",
+    "quote_type": "'"
+  },
+  {
+    "original": "CID que sabe...",
+    "translation": "CID que sabe...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W800>Talvez aqueles de vocês que têm história com ele",
+    "translation": "<W800>Talvez aqueles de vocês que têm história com ele",
+    "quote_type": "'"
+  },
+  {
+    "original": "encontrem um jeito de chegar no homem.",
+    "translation": "encontrem um jeito de chegar no homem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essa é... a sala onde a Agnès e a Dominique estão?!",
+    "translation": "Essa é... a sala onde a Agnès e a Dominique estão?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W600>Sim... Elas estão presas no Andar L3, lá embaixo,",
+    "translation": "<W600>Sim... Elas estão presas no Andar L3, lá embaixo,",
+    "quote_type": "'"
+  },
+  {
+    "original": "em uma área de descanso num dos cantos...",
+    "translation": "em uma área de descanso num dos cantos...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Então vocês planejaram que fosse assim desde o começo.",
+    "translation": "<KR>Então vocês planejaram que fosse assim desde o começo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<W500>Haha... Assim que vocês completarem o resgate em segurança...",
+    "translation": "<W500>Haha... Assim que vocês completarem o resgate em segurança...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arranquem algumas respostas do presidente e dos",
+    "translation": "Arranquem algumas respostas do presidente e dos",
+    "quote_type": "'"
+  },
+  {
+    "original": "outros...",
+    "translation": "outros...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Dava pra ver que eles não concordavam totalmente",
+    "translation": "...Dava pra ver que eles não concordavam totalmente",
+    "quote_type": "'"
+  },
+  {
+    "original": "com o que está acontecendo.",
+    "translation": "com o que está acontecendo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "De fato. Mas ao mesmo tempo, é evidente que eles",
+    "translation": "De fato. Mas ao mesmo tempo, é evidente que eles",
+    "quote_type": "'"
+  },
+  {
+    "original": "depositam muita confiança no presidente.",
+    "translation": "depositam muita confiança no presidente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Podíamos passar o dia todo discutindo a moral disso...",
+    "translation": "<K>Podíamos passar o dia todo discutindo a moral disso...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Melhor manter o foco na Agnès e na",
+    "translation": "Melhor manter o foco na Agnès e na",
+    "quote_type": "'"
+  },
+  {
+    "original": "É, especialmente depois que deixamos todo mundo pra trás",
+    "translation": "É, especialmente depois que deixamos todo mundo pra trás",
+    "quote_type": "'"
+  },
+  {
+    "original": "esgueirando nosso caminho até aqui.",
+    "translation": "esgueirando nosso caminho até aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ei, Renne. Quanto falta até onde aquelas",
+    "translation": "Ei, Renne. Quanto falta até onde aquelas",
+    "quote_type": "'"
+  },
+  {
+    "original": "garotas estão presas?",
+    "translation": "garotas estão presas?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estamos mais ou menos na metade do caminho. Mas este andar",
+    "translation": "Estamos mais ou menos na metade do caminho. Mas este andar",
+    "quote_type": "'"
+  },
+  {
+    "original": "ainda tem bastante chão pela frente.",
+    "translation": "ainda tem bastante chão pela frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Temos meios de suprimir o avanço do tempo,",
+    "translation": "<K>Temos meios de suprimir o avanço do tempo,",
+    "quote_type": "'"
+  },
+  {
+    "original": "mas vamos nos apressar mesmo assim.",
+    "translation": "mas vamos nos apressar mesmo assim.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Certo! Bora voltar a abrir caminho!",
+    "translation": "<KR>Certo! Bora voltar a abrir caminho!",
+    "quote_type": "'"
+  }
+]

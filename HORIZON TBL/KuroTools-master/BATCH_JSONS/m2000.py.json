@@ -1,0 +1,1602 @@
+[
+  {
+    "original": "system.OnGeneralEventBegin",
+    "translation": "system.OnGeneralEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnGeneralEventEnd",
+    "translation": "system.OnGeneralEventEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.StopperPlay",
+    "translation": "system.StopperPlay",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndBattleStart",
+    "translation": "system.OnEventEndBattleStart",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headno",
+    "translation": "system.FC_Headno",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.ExecuteEventNext",
+    "translation": "system.ExecuteEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnQuestEnd",
+    "translation": "system.OnQuestEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FindQuestMonster",
+    "translation": "system.FindQuestMonster",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.BattleQuestResult",
+    "translation": "system.BattleQuestResult",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[J]#M_2#B_0",
+    "translation": "#E[J]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[J]#M[2]#B_0>",
+    "translation": "<#E[J]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...",
+    "translation": "...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_6#B_0>",
+    "translation": "<#E_0#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ginny!",
+    "translation": "<K>Ginny!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>There's something definitely off about her...",
+    "translation": "<K>There's something definitely off about her...",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>Leave the chitchat for later. Time to divide and",
+    "translation": "<KR>Leave the chitchat for later. Time to divide and",
+    "quote_type": "'"
+  },
+  {
+    "original": "conquer these monsters!",
+    "translation": "conquer these monsters!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[J]#M[2]#B_0",
+    "translation": "#E[J]#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>*sigh* That wasn't even a warm up.",
+    "translation": "<KR>*sigh* That wasn't even a warm up.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_A#M_2#B[3]>",
+    "translation": "<#E_A#M_2#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>That ain't somethin' to be disappointed about.",
+    "translation": "<K>That ain't somethin' to be disappointed about.",
+    "quote_type": "\""
+  },
+  {
+    "original": "...It's okay. She appears to be unharmed.",
+    "translation": "...It's okay. She appears to be unharmed.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But...",
+    "translation": "But...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[L]#M[2]#B_0>",
+    "translation": "<#E[L]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...",
+    "translation": "<K>...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>But she's still like this, even despite all the",
+    "translation": "<KR>But she's still like this, even despite all the",
+    "quote_type": "\""
+  },
+  {
+    "original": "commotion.",
+    "translation": "commotion.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Even despite all the commotion, she's still like this.",
+    "translation": "<K>Even despite all the commotion, she's still like this.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>Her consciousness seems to be hazy for some reason.",
+    "translation": "<KR>Her consciousness seems to be hazy for some reason.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Looks like she's a bit hazy for some reason.",
+    "translation": "<K>Looks like she's a bit hazy for some reason.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>Perhaps we need to resuscitate her in some way...",
+    "translation": "<KR>Perhaps we need to resuscitate her in some way...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Maybe we can bring her back somehow...",
+    "translation": "<KR>Maybe we can bring her back somehow...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_6#B_0>",
+    "translation": "<#E_8#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Nooo! Ginny!",
+    "translation": "<S5>Nooo! Ginny!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Luke...",
+    "translation": "<K>Luke...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[H]#M_6#B_0>",
+    "translation": "<#E[H]#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Why... Why did this happen?!",
+    "translation": "<KR>Why... Why did this happen?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>And more importantly, how could you come to such a",
+    "translation": "<KR>And more importantly, how could you come to such a",
+    "quote_type": "'"
+  },
+  {
+    "original": "dangerous place on your own?",
+    "translation": "dangerous place on your own?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_6#B_0>",
+    "translation": "<#E[9]#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>If I lost you, I... I...!",
+    "translation": "<KR>If I lost you, I... I...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[E]#M_2#B_0",
+    "translation": "#E[E]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[8]#M_2#B_0>",
+    "translation": "<#E[8]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...L...Luke...?",
+    "translation": "...L...Luke...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2B_0",
+    "translation": "#E_2#M_2B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>She's come to!",
+    "translation": "<K>She's come to!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Thank goodness, Ginny...",
+    "translation": "<K>Thank goodness, Ginny...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>So, you're saying your memory is fuzzy from this",
+    "translation": "<K>So, you're saying your memory is fuzzy from this",
+    "quote_type": "\""
+  },
+  {
+    "original": "morning all the way until now?",
+    "translation": "morning all the way until now?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>I mostly remember what I was doing...",
+    "translation": "<KR>I mostly remember what I was doing...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>But it felt like it was half me, half someone else.",
+    "translation": "<KR>But it felt like it was half me, half someone else.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[H]#M_2#B_0>",
+    "translation": "<#E[H]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>I'm so sorry—it seems like I've caused all of you so",
+    "translation": "<KR>I'm so sorry—it seems like I've caused all of you so",
+    "quote_type": "\""
+  },
+  {
+    "original": "much trouble!",
+    "translation": "much trouble!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Nah, we were just doin' our job.",
+    "translation": "<K>Nah, we were just doin' our job.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>It sounds like you were in a daze...",
+    "translation": "<KR>It sounds like you were in a daze...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>So I guess he was 'too dazzling' and you tried to",
+    "translation": "<KR>So I guess he was 'too dazzling' and you tried to",
+    "quote_type": "\""
+  },
+  {
+    "original": "distance yourself from him.",
+    "translation": "distance yourself from him.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>I don't really understand what that even means...",
+    "translation": "<KR>I don't really understand what that even means...",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_N#M_2#B[7]>",
+    "translation": "<#E_N#M_2#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Seriously? *sigh* You're as modest as ever, Luke.",
+    "translation": "<KR>Seriously? *sigh* You're as modest as ever, Luke.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>Listen, I've always felt jealous of you.",
+    "translation": "<KR>Listen, I've always felt jealous of you.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[E]#M_2#B_0>",
+    "translation": "<#E[E]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Jealous...?",
+    "translation": "<KR>Jealous...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_0#B_0>",
+    "translation": "<#E[9]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah. Unlike me, you know a lot, and you're always",
+    "translation": "Yeah. Unlike me, you know a lot, and you're always",
+    "quote_type": "\""
+  },
+  {
+    "original": "mature and calm.",
+    "translation": "mature and calm.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Plus, you're an engineer! You're completely",
+    "translation": "Plus, you're an engineer! You're completely",
+    "quote_type": "\""
+  },
+  {
+    "original": "independent.",
+    "translation": "independent.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>What? None of those things are that special.",
+    "translation": "<KR>What? None of those things are that special.",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's not true.",
+    "translation": "That's not true.",
+    "quote_type": "\""
+  },
+  {
+    "original": "You have wonderful qualities, and you're honestly",
+    "translation": "You have wonderful qualities, and you're honestly",
+    "quote_type": "\""
+  },
+  {
+    "original": "pretty popular.",
+    "translation": "pretty popular.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S2>You have no idea how worked up I get about it...",
+    "translation": "<S2>You have no idea how worked up I get about it...",
+    "quote_type": "'"
+  },
+  {
+    "original": "I don't care about being popular or anything.",
+    "translation": "I don't care about being popular or anything.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Because the only person whose opinion matters to",
+    "translation": "Because the only person whose opinion matters to",
+    "quote_type": "'"
+  },
+  {
+    "original": "me is...",
+    "translation": "me is...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_2#B_0>",
+    "translation": "<#E_E#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Is...?",
+    "translation": "<K>Is...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M_2#B_0",
+    "translation": "#E[9]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M[0]#B[7]#H[1]>",
+    "translation": "<#E_8#M[0]#B[7]#H[1]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_6#B_0#H[1]>",
+    "translation": "<#E_E#M_6#B_0#H[1]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Wait, whaaat?!",
+    "translation": "Wait, whaaat?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...All right, I've had my fill.",
+    "translation": "<K>...All right, I've had my fill.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>You know, I think they suit each other.",
+    "translation": "<K>You know, I think they suit each other.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[G]#M_0#B_0>",
+    "translation": "<#E[G]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Ahaha...",
+    "translation": "<KR>Ahaha...",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>With that, Van and the others escorted the pair back",
+    "translation": "<C1>With that, Van and the others escorted the pair back",
+    "quote_type": "'"
+  },
+  {
+    "original": "to the sharehouse, ensuring Ginny had sufficiently",
+    "translation": "to the sharehouse, ensuring Ginny had sufficiently",
+    "quote_type": "'"
+  },
+  {
+    "original": "recovered.",
+    "translation": "recovered.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Tem algo definitivamente errado com ela...",
+    "translation": "<K>Tem algo definitivamente errado com ela...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Deixa o papo furado pra depois. Hora de dividir e",
+    "translation": "<KR>Deixa o papo furado pra depois. Hora de dividir e",
+    "quote_type": "'"
+  },
+  {
+    "original": "conquistar esses monstros!",
+    "translation": "conquistar esses monstros!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>*suspiro* Isso não serviu nem de aquecimento.",
+    "translation": "<KR>*suspiro* Isso não serviu nem de aquecimento.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Isso não é algo pra se ficar decepcionada.",
+    "translation": "<K>Isso não é algo pra se ficar decepcionada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Está tudo bem. Ela parece estar ilesa.",
+    "translation": "...Está tudo bem. Ela parece estar ilesa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas...",
+    "translation": "Mas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Mas ela continua assim, mesmo apesar de toda a",
+    "translation": "<KR>Mas ela continua assim, mesmo apesar de toda a",
+    "quote_type": "'"
+  },
+  {
+    "original": "comoção.",
+    "translation": "comoção.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mesmo apesar de toda a comoção, ela continua assim.",
+    "translation": "<K>Mesmo apesar de toda a comoção, ela continua assim.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>A consciência dela parece estar confusa por algum motivo.",
+    "translation": "<KR>A consciência dela parece estar confusa por algum motivo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Parece que ela tá meio confusa por algum motivo.",
+    "translation": "<K>Parece que ela tá meio confusa por algum motivo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Talvez precisemos reanimá-la de alguma forma...",
+    "translation": "<KR>Talvez precisemos reanimá-la de alguma forma...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Talvez a gente consiga trazer ela de volta de algum jeito...",
+    "translation": "<KR>Talvez a gente consiga trazer ela de volta de algum jeito...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Nããão! Ginny!",
+    "translation": "<S5>Nããão! Ginny!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Por que... Por que isso aconteceu?!",
+    "translation": "<KR>Por que... Por que isso aconteceu?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>E mais importante, como você pôde vir para um",
+    "translation": "<KR>E mais importante, como você pôde vir para um",
+    "quote_type": "'"
+  },
+  {
+    "original": "lugar tão perigoso sozinha?",
+    "translation": "lugar tão perigoso sozinha?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Se eu te perdesse, eu... eu...!",
+    "translation": "<KR>Se eu te perdesse, eu... eu...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ela acordou!",
+    "translation": "<K>Ela acordou!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Graças a Deus, Ginny...",
+    "translation": "<K>Graças a Deus, Ginny...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Então, você diz que sua memória está confusa desde",
+    "translation": "<K>Então, você diz que sua memória está confusa desde",
+    "quote_type": "'"
+  },
+  {
+    "original": "hoje de manhã até agora?",
+    "translation": "hoje de manhã até agora?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Eu lembro da maior parte do que eu estava fazendo...",
+    "translation": "<KR>Eu lembro da maior parte do que eu estava fazendo...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Mas parecia que era metade eu, metade outra pessoa.",
+    "translation": "<KR>Mas parecia que era metade eu, metade outra pessoa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sinto muito... parece que causei tantos problemas",
+    "translation": "<KR>Sinto muito... parece que causei tantos problemas",
+    "quote_type": "'"
+  },
+  {
+    "original": "para todos vocês!",
+    "translation": "para todos vocês!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Que nada, a gente só estava fazendo o nosso trabalho.",
+    "translation": "<K>Que nada, a gente só estava fazendo o nosso trabalho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Parece que você estava meio atordoada...",
+    "translation": "<KR>Parece que você estava meio atordoada...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Então acho que ele era \"radiante demais\" e você tentou",
+    "translation": "<KR>Então acho que ele era \"radiante demais\" e você tentou",
+    "quote_type": "'"
+  },
+  {
+    "original": "se distanciar dele.",
+    "translation": "se distanciar dele.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Eu realmente não entendo o que isso significa...",
+    "translation": "<KR>Eu realmente não entendo o que isso significa...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sério? *suspiro* Você é modesto como sempre, Luke.",
+    "translation": "<KR>Sério? *suspiro* Você é modesto como sempre, Luke.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Escuta, eu sempre tive inveja de você.",
+    "translation": "<KR>Escuta, eu sempre tive inveja de você.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Inveja...?",
+    "translation": "<KR>Inveja...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim. Ao contrário de mim, você sabe muito e é sempre",
+    "translation": "Sim. Ao contrário de mim, você sabe muito e é sempre",
+    "quote_type": "'"
+  },
+  {
+    "original": "maduro e calmo.",
+    "translation": "maduro e calmo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Além disso, você é engenheiro! Você é completamente",
+    "translation": "Além disso, você é engenheiro! Você é completamente",
+    "quote_type": "'"
+  },
+  {
+    "original": "independente.",
+    "translation": "independente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>O quê? Nenhuma dessas coisas é tão especial assim.",
+    "translation": "<KR>O quê? Nenhuma dessas coisas é tão especial assim.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso não é verdade.",
+    "translation": "Isso não é verdade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você tem qualidades incríveis e, honestamente, você é",
+    "translation": "Você tem qualidades incríveis e, honestamente, você é",
+    "quote_type": "'"
+  },
+  {
+    "original": "bem popular.",
+    "translation": "bem popular.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S2>Você não tem ideia de como eu fico pilhado com isso...",
+    "translation": "<S2>Você não tem ideia de como eu fico pilhado com isso...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu não ligo para ser popular nem nada disso.",
+    "translation": "Eu não ligo para ser popular nem nada disso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Porque a única pessoa cuja opinião importa para",
+    "translation": "Porque a única pessoa cuja opinião importa para",
+    "quote_type": "'"
+  },
+  {
+    "original": "mim é...",
+    "translation": "mim é...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É...?",
+    "translation": "<K>É...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Espera, o quêêê?!",
+    "translation": "Espera, o quêêê?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...Beleza, já vi o suficiente.",
+    "translation": "<K>...Beleza, já vi o suficiente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sabe, eu acho que eles combinam.",
+    "translation": "<K>Sabe, eu acho que eles combinam.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Hahaha...",
+    "translation": "<KR>Hahaha...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Com isso, Van e os outros escoltaram a dupla de volta",
+    "translation": "<C1>Com isso, Van e os outros escoltaram a dupla de volta",
+    "quote_type": "'"
+  },
+  {
+    "original": "para a república, garantindo que Ginny tinha se recuperado",
+    "translation": "para a república, garantindo que Ginny tinha se recuperado",
+    "quote_type": "'"
+  },
+  {
+    "original": "o suficiente.",
+    "translation": "o suficiente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...There's a dangerous monster here. I can feel it.",
+    "translation": "<K>...There's a dangerous monster here. I can feel it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>That'll be the reason why this place hasn't been",
+    "translation": "<KR>That'll be the reason why this place hasn't been",
+    "quote_type": "\""
+  },
+  {
+    "original": "cleaned out in a good long while.",
+    "translation": "cleaned out in a good long while.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_0#B_0>",
+    "translation": "<#E_E#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Oh, right, just for caution's sake before we start our",
+    "translation": "<KR>Oh, right, just for caution's sake before we start our",
+    "quote_type": "\""
+  },
+  {
+    "original": "search...",
+    "translation": "search...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0>",
+    "translation": "<#E_0#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>If you want to adjust your orbments, just let me know.",
+    "translation": "<KR>If you want to adjust your orbments, just let me know.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I can help with that whenever you need.",
+    "translation": "I can help with that whenever you need.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Thank you, Quatre.",
+    "translation": "<K>Thank you, Quatre.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>There's somethin' I wanna test out here, but for now,",
+    "translation": "<KR>There's somethin' I wanna test out here, but for now,",
+    "quote_type": "\""
+  },
+  {
+    "original": "let's press on.",
+    "translation": "let's press on.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>...Tem um monstro perigoso aqui. Consigo sentir.",
+    "translation": "<K>...Tem um monstro perigoso aqui. Consigo sentir.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Essa deve ser a razão pela qual este lugar não",
+    "translation": "<KR>Essa deve ser a razão pela qual este lugar não",
+    "quote_type": "'"
+  },
+  {
+    "original": "é limpo há um bom tempo.",
+    "translation": "é limpo há um bom tempo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Ah, certo, só por precaução antes de começarmos nossa",
+    "translation": "<KR>Ah, certo, só por precaução antes de começarmos nossa",
+    "quote_type": "'"
+  },
+  {
+    "original": "busca...",
+    "translation": "busca...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Se você quiser ajustar seus orbments, é só me avisar.",
+    "translation": "<KR>Se você quiser ajustar seus orbments, é só me avisar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Posso ajudar com isso sempre que precisar.",
+    "translation": "Posso ajudar com isso sempre que precisar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Obrigado, Quatre.",
+    "translation": "<K>Obrigado, Quatre.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Tem uma coisa que quero testar aqui, mas por enquanto,",
+    "translation": "<KR>Tem uma coisa que quero testar aqui, mas por enquanto,",
+    "quote_type": "'"
+  },
+  {
+    "original": "vamos seguir em frente.",
+    "translation": "vamos seguir em frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>You can now customize orbments from the main",
+    "translation": "<C1>You can now customize orbments from the main",
+    "quote_type": "'"
+  },
+  {
+    "original": "menu.",
+    "translation": "menu.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Agora você pode customizar orbments no menu",
+    "translation": "<C1>Agora você pode customizar orbments no menu",
+    "quote_type": "'"
+  },
+  {
+    "original": "principal.",
+    "translation": "principal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Looks like we've already run into some garbage that",
+    "translation": "<K>Looks like we've already run into some garbage that",
+    "quote_type": "\""
+  },
+  {
+    "original": "needs cleaning.",
+    "translation": "needs cleaning.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Wasn't there something you mentioned earlier that",
+    "translation": "<K>Wasn't there something you mentioned earlier that",
+    "quote_type": "\""
+  },
+  {
+    "original": "you wanted to try, Van?",
+    "translation": "you wanted to try, Van?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yeah. Truth is, there's another new function we",
+    "translation": "<K>Yeah. Truth is, there's another new function we",
+    "quote_type": "\""
+  },
+  {
+    "original": "didn't get to try out durin' the training at Marduk",
+    "translation": "didn't get to try out durin' the training at Marduk",
+    "quote_type": "\""
+  },
+  {
+    "original": "HQ.",
+    "translation": "HQ.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Seems like I'm the only one in our current group who",
+    "translation": "<K>Seems like I'm the only one in our current group who",
+    "quote_type": "\""
+  },
+  {
+    "original": "can manage it, though...",
+    "translation": "can manage it, though...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>It's called 'Awakening.'",
+    "translation": "<K>It's called 'Awakening.'",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Oh? Sounds pretty strong...",
+    "translation": "<K>Oh? Sounds pretty strong...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>And you're planning to test it out on these enemies",
+    "translation": "<K>And you're planning to test it out on these enemies",
+    "quote_type": "\""
+  },
+  {
+    "original": "here?",
+    "translation": "here?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yep, that's the plan. Figure I'd better give it a trial run",
+    "translation": "<K>Yep, that's the plan. Figure I'd better give it a trial run",
+    "quote_type": "\""
+  },
+  {
+    "original": "sooner than later.",
+    "translation": "sooner than later.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>So you intend to try it out right away?",
+    "translation": "<K>So you intend to try it out right away?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>That's right. Figure I'd better give it a trial run sooner",
+    "translation": "<K>That's right. Figure I'd better give it a trial run sooner",
+    "quote_type": "\""
+  },
+  {
+    "original": "than later.",
+    "translation": "than later.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B[3]>",
+    "translation": "<#E_0#M_2#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>In any case, all the other new shard functions work",
+    "translation": "<K>In any case, all the other new shard functions work",
+    "quote_type": "'"
+  },
+  {
+    "original": "just like how I told you guys.",
+    "translation": "just like how I told you guys.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Follow my lead, and try not to get left behind!",
+    "translation": "<K>Follow my lead, and try not to get left behind!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Got it! / Understood!",
+    "translation": "<S5>Got it! / Understood!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Parece que já encontramos um lixo que precisa",
+    "translation": "<K>Parece que já encontramos um lixo que precisa",
+    "quote_type": "'"
+  },
+  {
+    "original": "ser limpo.",
+    "translation": "ser limpo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Não tinha algo que você mencionou antes que",
+    "translation": "<K>Não tinha algo que você mencionou antes que",
+    "quote_type": "'"
+  },
+  {
+    "original": "queria tentar, Van?",
+    "translation": "queria tentar, Van?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É. A verdade é que tem outra função nova que a gente",
+    "translation": "<K>É. A verdade é que tem outra função nova que a gente",
+    "quote_type": "'"
+  },
+  {
+    "original": "não conseguiu testar durante o treino no QG da",
+    "translation": "não conseguiu testar durante o treino no QG da",
+    "quote_type": "'"
+  },
+  {
+    "original": "Marduk.",
+    "translation": "Marduk.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mas parece que sou o único no nosso grupo atual que",
+    "translation": "<K>Mas parece que sou o único no nosso grupo atual que",
+    "quote_type": "'"
+  },
+  {
+    "original": "consegue usar isso...",
+    "translation": "consegue usar isso...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Chama-se \"Despertar\".",
+    "translation": "<K>Chama-se \"Despertar\".",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Oh? Parece bem forte...",
+    "translation": "<K>Oh? Parece bem forte...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>E você planeja testar isso nesses inimigos",
+    "translation": "<K>E você planeja testar isso nesses inimigos",
+    "quote_type": "'"
+  },
+  {
+    "original": "aqui?",
+    "translation": "aqui?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É, esse é o plano. Acho melhor fazer um teste prático",
+    "translation": "<K>É, esse é o plano. Acho melhor fazer um teste prático",
+    "quote_type": "'"
+  },
+  {
+    "original": "o quanto antes.",
+    "translation": "o quanto antes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Então você pretende testar agora mesmo?",
+    "translation": "<K>Então você pretende testar agora mesmo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Isso mesmo. Acho melhor fazer um teste prático o quanto",
+    "translation": "<K>Isso mesmo. Acho melhor fazer um teste prático o quanto",
+    "quote_type": "'"
+  },
+  {
+    "original": "antes.",
+    "translation": "antes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>De qualquer forma, todas as outras funções novas de shards",
+    "translation": "<K>De qualquer forma, todas as outras funções novas de shards",
+    "quote_type": "'"
+  },
+  {
+    "original": "funcionam exatamente como eu falei pra vocês.",
+    "translation": "funcionam exatamente como eu falei pra vocês.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sigam a minha liderança e tentem não ficar para trás!",
+    "translation": "<K>Sigam a minha liderança e tentem não ficar para trás!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Pode deixar! / Entendido!",
+    "translation": "<S5>Pode deixar! / Entendido!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>About <C2>Awakening<C1>",
+    "translation": "<C1>About <C2>Awakening<C1>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Some characters, including Van, can use their Xipha",
+    "translation": "<C1>Some characters, including Van, can use their Xipha",
+    "quote_type": "'"
+  },
+  {
+    "original": "to temporarily draw out latent power that lies deep",
+    "translation": "to temporarily draw out latent power that lies deep",
+    "quote_type": "'"
+  },
+  {
+    "original": "within them.",
+    "translation": "within them.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>During field battles, this can have effects such as",
+    "translation": "<C1>During field battles, this can have effects such as",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>increasing attack power<C1>, or <C2>slowly recovering HP<C1>.",
+    "translation": "<C2>increasing attack power<C1>, or <C2>slowly recovering HP<C1>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Additionally, after entering a command battle, you",
+    "translation": "<C1>Additionally, after entering a command battle, you",
+    "quote_type": "'"
+  },
+  {
+    "original": "will start the fight with each character's <C2>self-buffing",
+    "translation": "will start the fight with each character's <C2>self-buffing",
+    "quote_type": "\""
+  },
+  {
+    "original": "craft activated for one turn<C1>.",
+    "translation": "craft activated for one turn<C1>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Sobre o <C2>Despertar<C1>",
+    "translation": "<C1>Sobre o <C2>Despertar<C1>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Alguns personagens, incluindo Van, podem usar seu Xipha",
+    "translation": "<C1>Alguns personagens, incluindo Van, podem usar seu Xipha",
+    "quote_type": "'"
+  },
+  {
+    "original": "para liberar temporariamente um poder latente nas",
+    "translation": "para liberar temporariamente um poder latente nas",
+    "quote_type": "'"
+  },
+  {
+    "original": "profundezas do seu ser.",
+    "translation": "profundezas do seu ser.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Durante batalhas de campo, isso pode ter efeitos como",
+    "translation": "<C1>Durante batalhas de campo, isso pode ter efeitos como",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>aumentar o poder de ataque<C1> ou <C2>recuperar HP lentamente<C1>.",
+    "translation": "<C2>aumentar o poder de ataque<C1> ou <C2>recuperar HP lentamente<C1>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Além disso, após entrar em batalha de comando, você",
+    "translation": "<C1>Além disso, após entrar em batalha de comando, você",
+    "quote_type": "'"
+  },
+  {
+    "original": "começará a luta com a <C2>craft de buff próprio",
+    "translation": "começará a luta com a <C2>craft de buff próprio",
+    "quote_type": "'"
+  },
+  {
+    "original": "de cada personagem ativada por um turno<C1>.",
+    "translation": "de cada personagem ativada por um turno<C1>.",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.QSM001_01_00_btlend",
+    "translation": "map.QSM001_01_00_btlend",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Oho... This little gadget looks familiar.",
+    "translation": "<KR>Oho... This little gadget looks familiar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>It has an orbal lock on it, if I remember right.",
+    "translation": "<KR>It has an orbal lock on it, if I remember right.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Mare or FIO should be able to help us unlock",
+    "translation": "<KR>Mare or FIO should be able to help us unlock",
+    "quote_type": "'"
+  },
+  {
+    "original": "it, right?",
+    "translation": "it, right?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Yes... However, the security on the lock appears to be",
+    "translation": "<KR>Yes... However, the security on the lock appears to be",
+    "quote_type": "'"
+  },
+  {
+    "original": "better than previous ones.",
+    "translation": "better than previous ones.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Right. For this box in particular, it seems like only",
+    "translation": "<KR>Right. For this box in particular, it seems like only",
+    "quote_type": "'"
+  },
+  {
+    "original": "FIO can open it.",
+    "translation": "FIO can open it.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_0#B_0>",
+    "translation": "<#E[1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Yes... But at a glance, the security on this lock is even",
+    "translation": "<KR>Yes... But at a glance, the security on this lock is even",
+    "quote_type": "'"
+  },
+  {
+    "original": "better than before.",
+    "translation": "better than before.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>For this box in particular, it seems like only FIO can",
+    "translation": "<KR>For this box in particular, it seems like only FIO can",
+    "quote_type": "'"
+  },
+  {
+    "original": "open it.",
+    "translation": "open it.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>For now, we may as well take what we can get.",
+    "translation": "<KR>For now, we may as well take what we can get.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Agreed. Been a while since we've done this.",
+    "translation": "<KR>Agreed. Been a while since we've done this.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>Oho... Esse aparelhinho parece familiar.",
+    "translation": "<KR>Oho... Esse aparelhinho parece familiar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Tem uma trava orbal nele, se não me engano.",
+    "translation": "<KR>Tem uma trava orbal nele, se não me engano.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Mare ou FIO devem conseguir nos ajudar a destrancar",
+    "translation": "<KR>Mare ou FIO devem conseguir nos ajudar a destrancar",
+    "quote_type": "'"
+  },
+  {
+    "original": "isso, né?",
+    "translation": "isso, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sim... No entanto, a segurança na trava parece ser",
+    "translation": "<KR>Sim... No entanto, a segurança na trava parece ser",
+    "quote_type": "'"
+  },
+  {
+    "original": "melhor que as anteriores.",
+    "translation": "melhor que as anteriores.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Certo. Para esta caixa em particular, parece que só a",
+    "translation": "<KR>Certo. Para esta caixa em particular, parece que só a",
+    "quote_type": "'"
+  },
+  {
+    "original": "FIO pode abri-la.",
+    "translation": "FIO pode abri-la.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sim... Mas olhando rápido, a segurança nesta trava é ainda",
+    "translation": "<KR>Sim... Mas olhando rápido, a segurança nesta trava é ainda",
+    "quote_type": "'"
+  },
+  {
+    "original": "melhor do que antes.",
+    "translation": "melhor do que antes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Para esta caixa em particular, parece que só a FIO pode",
+    "translation": "<KR>Para esta caixa em particular, parece que só a FIO pode",
+    "quote_type": "'"
+  },
+  {
+    "original": "abri-la.",
+    "translation": "abri-la.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Por enquanto, é melhor pegarmos o que der.",
+    "translation": "<KR>Por enquanto, é melhor pegarmos o que der.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Concordo. Faz tempo que a gente não faz isso.",
+    "translation": "<KR>Concordo. Faz tempo que a gente não faz isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#M_2",
+    "translation": "#M_2",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[2]#M_2#B_0>",
+    "translation": "<#L_0#G[2]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm? Something's there...",
+    "translation": "Hmm? Something's there...",
+    "quote_type": "\""
+  },
+  {
+    "original": "Looking carefully, I can see some faint lights moving",
+    "translation": "Looking carefully, I can see some faint lights moving",
+    "quote_type": "'"
+  },
+  {
+    "original": "around.",
+    "translation": "around.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_4#M_2#B_0>",
+    "translation": "<#E_4#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's probably a monster with stealth capabilities. Let's",
+    "translation": "It's probably a monster with stealth capabilities. Let's",
+    "quote_type": "\""
+  },
+  {
+    "original": "try uncovering them with a shard search.",
+    "translation": "try uncovering them with a shard search.",
+    "quote_type": "'"
+  },
+  {
+    "original": "That or we can just use ZOC and pummel them to",
+    "translation": "That or we can just use ZOC and pummel them to",
+    "quote_type": "'"
+  },
+  {
+    "original": "death, invisibility be damned.",
+    "translation": "death, invisibility be damned.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm? Tem alguma coisa ali...",
+    "translation": "Hmm? Tem alguma coisa ali...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Olhando com cuidado, vejo umas luzes fracas se movendo",
+    "translation": "Olhando com cuidado, vejo umas luzes fracas se movendo",
+    "quote_type": "'"
+  },
+  {
+    "original": "por aí.",
+    "translation": "por aí.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Provavelmente é um monstro com capacidade furtiva. Vamos",
+    "translation": "Provavelmente é um monstro com capacidade furtiva. Vamos",
+    "quote_type": "'"
+  },
+  {
+    "original": "tentar descobri-los com uma busca de shard.",
+    "translation": "tentar descobri-los com uma busca de shard.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso ou podemos só usar ZOC e espancar eles até a",
+    "translation": "Isso ou podemos só usar ZOC e espancar eles até a",
+    "quote_type": "'"
+  },
+  {
+    "original": "morte, que se dane a invisibilidade.",
+    "translation": "morte, que se dane a invisibilidade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>A fearsome foe is prowling around.",
+    "translation": "<C1>A fearsome foe is prowling around.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Um inimigo temível está rondando.",
+    "translation": "<C1>Um inimigo temível está rondando.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hold Off",
+    "translation": "Hold Off",
+    "quote_type": "'"
+  },
+  {
+    "original": "Deixar pra lá",
+    "translation": "Deixar pra lá",
+    "quote_type": "'"
+  },
+  {
+    "original": "sys_event.FC_01_04_CHECK_OK2",
+    "translation": "sys_event.FC_01_04_CHECK_OK2",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>The door is locked.",
+    "translation": "<C1>The door is locked.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>A porta está trancada.",
+    "translation": "<C1>A porta está trancada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Required Wanted Monsters Quest: Entered the",
+    "translation": "◆Required Wanted Monsters Quest: Entered the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Underground Waterway",
+    "translation": "Underground Waterway",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Missão de Monstros Procurados Necessária: Entrou no",
+    "translation": "◆Missão de Monstros Procurados Necessária: Entrou no",
+    "quote_type": "'"
+  },
+  {
+    "original": "Canal Subterrâneo",
+    "translation": "Canal Subterrâneo",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Required Wanted Monsters Quest: Check on the",
+    "translation": "◆Required Wanted Monsters Quest: Check on the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Small Fry",
+    "translation": "Small Fry",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Missão de Monstros Procurados Necessária: Checar os",
+    "translation": "◆Missão de Monstros Procurados Necessária: Checar os",
+    "quote_type": "'"
+  },
+  {
+    "original": "Peixes Pequenos",
+    "translation": "Peixes Pequenos",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.EV_99_01_00_btlend",
+    "translation": "map.EV_99_01_00_btlend",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Required Wanted Monsters Quest: Mop Up the",
+    "translation": "◆Required Wanted Monsters Quest: Mop Up the",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Missão de Monstros Procurados Necessária: Limpar os",
+    "translation": "◆Missão de Monstros Procurados Necessária: Limpar os",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Acquire Holo Core",
+    "translation": "◆Acquire Holo Core",
+    "quote_type": "'"
+  },
+  {
+    "original": "◆Adquirir Holo Core",
+    "translation": "◆Adquirir Holo Core",
+    "quote_type": "'"
+  }
+]

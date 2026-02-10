@@ -1,0 +1,477 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkBeginCam",
+    "translation": "system.OnTalkBeginCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnGeneralEventBegin",
+    "translation": "system.OnGeneralEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnGeneralEventEnd",
+    "translation": "system.OnGeneralEventEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mr. Test.",
+    "translation": "Mr. Test.",
+    "quote_type": "'"
+  },
+  {
+    "original": "a1000.TK_Test",
+    "translation": "a1000.TK_Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.DamageFloorHit",
+    "translation": "map.DamageFloorHit",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sr. Teste.",
+    "translation": "Sr. Teste.",
+    "quote_type": "'"
+  },
+  {
+    "original": "npc_setting.npc_free_move_pos",
+    "translation": "npc_setting.npc_free_move_pos",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.Shop_RENNE",
+    "translation": "map.Shop_RENNE",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.OnMoveInterrupt_RASHKAR_ANNIE",
+    "translation": "map.OnMoveInterrupt_RASHKAR_ANNIE",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.OnMoveResume_RASHKAR_ANNIE",
+    "translation": "map.OnMoveResume_RASHKAR_ANNIE",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Oh, you used the topic? ",
+    "translation": "<k>Oh, you used the topic? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ummm...great!",
+    "translation": "Ummm...great!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Oh, what do you want with my aunt? ",
+    "translation": "<k>Oh, what do you want with my aunt? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm...",
+    "translation": "Hmmm...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Sounds like a lot of childcare.",
+    "translation": "<k>Sounds like a lot of childcare.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Ah, você usou o tópico? ",
+    "translation": "<k>Ah, você usou o tópico? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm... ótimo!",
+    "translation": "Hmm... ótimo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Ah, o que você quer com a minha tia? ",
+    "translation": "<k>Ah, o que você quer com a minha tia? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm...",
+    "translation": "Hmm...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Parece muita babá de criança.",
+    "translation": "<k>Parece muita babá de criança.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Which songs would you like to hear?",
+    "translation": "Which songs would you like to hear?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enjoyable Subway Commute",
+    "translation": "Enjoyable Subway Commute",
+    "quote_type": "'"
+  },
+  {
+    "original": "Don't go",
+    "translation": "Don't go",
+    "quote_type": "\""
+  },
+  {
+    "original": "Okie doke!",
+    "translation": "Okie doke!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quais músicas você gostaria de ouvir?",
+    "translation": "Quais músicas você gostaria de ouvir?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Trajeto de Metrô Agradável",
+    "translation": "Trajeto de Metrô Agradável",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não vá",
+    "translation": "Não vá",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>I wonder if the tea party is still on.",
+    "translation": "<k>I wonder if the tea party is still on.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<k>Será que a festa do chá ainda está rolando?",
+    "translation": "<k>Será que a festa do chá ainda está rolando?",
+    "quote_type": "'"
+  },
+  {
+    "original": "What do you want?",
+    "translation": "What do you want?",
+    "quote_type": "'"
+  },
+  {
+    "original": "O que você quer?",
+    "translation": "O que você quer?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Today is the day we'll both escape from Sheena's",
+    "translation": "Today is the day we'll both escape from Sheena's",
+    "quote_type": "\""
+  },
+  {
+    "original": "clutches ",
+    "translation": "clutches ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hoje é o dia em que ambos escaparemos das garras da",
+    "translation": "Hoje é o dia em que ambos escaparemos das garras da",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sheena ",
+    "translation": "Sheena ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Shh! ",
+    "translation": "Shh! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Onee-chan will find me~!",
+    "translation": "Onee-chan will find me~!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Shiu! ",
+    "translation": "Shiu! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "A mana vai me achar~!",
+    "translation": "A mana vai me achar~!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Brother Van, shh! ",
+    "translation": "Brother Van, shh! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "You're gonna find me, ......!",
+    "translation": "You're gonna find me, ......!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Irmão Van, shiu! ",
+    "translation": "Irmão Van, shiu! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você vai acabar me achando, ......!",
+    "translation": "Você vai acabar me achando, ......!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Huh... ",
+    "translation": "Huh... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "My Talk icon is a little off. ",
+    "translation": "My Talk icon is a little off. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "無様だろ…",
+    "translation": "無様だろ…",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hã... ",
+    "translation": "Hã... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meu ícone de Fala tá meio estranho. ",
+    "translation": "Meu ícone de Fala tá meio estranho. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Patético, né...",
+    "translation": "Patético, né...",
+    "quote_type": "'"
+  },
+  {
+    "original": "map.TestMoveCarInterrupt",
+    "translation": "map.TestMoveCarInterrupt",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat: Shard Command Test",
+    "translation": "Combat: Shard Command Test",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turning gait test (Man)",
+    "translation": "Turning gait test (Man)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turning gait test (female)",
+    "translation": "Turning gait test (female)",
+    "quote_type": "'"
+  },
+  {
+    "original": "A little mobile testing",
+    "translation": "A little mobile testing",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combate: Teste de Comando de Shard",
+    "translation": "Combate: Teste de Comando de Shard",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de marcha giratória (Homem)",
+    "translation": "Teste de marcha giratória (Homem)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Teste de marcha giratória (mulher)",
+    "translation": "Teste de marcha giratória (mulher)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Um pequeno teste móvel",
+    "translation": "Um pequeno teste móvel",
+    "quote_type": "'"
+  },
+  {
+    "original": "20° left",
+    "translation": "20° left",
+    "quote_type": "'"
+  },
+  {
+    "original": "40° left",
+    "translation": "40° left",
+    "quote_type": "'"
+  },
+  {
+    "original": "70° left",
+    "translation": "70° left",
+    "quote_type": "'"
+  },
+  {
+    "original": "100° left",
+    "translation": "100° left",
+    "quote_type": "'"
+  },
+  {
+    "original": "140° left",
+    "translation": "140° left",
+    "quote_type": "'"
+  },
+  {
+    "original": "20° right",
+    "translation": "20° right",
+    "quote_type": "'"
+  },
+  {
+    "original": "40° right",
+    "translation": "40° right",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right 70°.",
+    "translation": "Right 70°.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right 100°.",
+    "translation": "Right 100°.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Right 140°.",
+    "translation": "Right 140°.",
+    "quote_type": "'"
+  },
+  {
+    "original": "180° right",
+    "translation": "180° right",
+    "quote_type": "'"
+  },
+  {
+    "original": "20° esquerda",
+    "translation": "20° esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "40° esquerda",
+    "translation": "40° esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "70° esquerda",
+    "translation": "70° esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "100° esquerda",
+    "translation": "100° esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "140° esquerda",
+    "translation": "140° esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "180° esquerda",
+    "translation": "180° esquerda",
+    "quote_type": "'"
+  },
+  {
+    "original": "20° direita",
+    "translation": "20° direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "40° direita",
+    "translation": "40° direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "Direita 70°.",
+    "translation": "Direita 70°.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Direita 100°.",
+    "translation": "Direita 100°.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Direita 140°.",
+    "translation": "Direita 140°.",
+    "quote_type": "'"
+  },
+  {
+    "original": "180° direita",
+    "translation": "180° direita",
+    "quote_type": "'"
+  },
+  {
+    "original": "0.1m",
+    "translation": "0.1m",
+    "quote_type": "'"
+  },
+  {
+    "original": "0.5m",
+    "translation": "0.5m",
+    "quote_type": "'"
+  },
+  {
+    "original": "1.0m",
+    "translation": "1.0m",
+    "quote_type": "'"
+  },
+  {
+    "original": "3.0m",
+    "translation": "3.0m",
+    "quote_type": "'"
+  }
+]

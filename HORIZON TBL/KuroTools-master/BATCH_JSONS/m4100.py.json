@@ -1,0 +1,1847 @@
+[
+  {
+    "original": "system.StopperPlay",
+    "translation": "system.StopperPlay",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEndBattleStart",
+    "translation": "system.OnEventEndBattleStart",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headno",
+    "translation": "system.FC_Headno",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnQuestEnd",
+    "translation": "system.OnQuestEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FindQuestMonster",
+    "translation": "system.FindQuestMonster",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.BattleQuestResult",
+    "translation": "system.BattleQuestResult",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnConnectEnd",
+    "translation": "system.OnConnectEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>A fearsome foe is prowling around.",
+    "translation": "<C1>A fearsome foe is prowling around.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Um inimigo temível está rondando por aí.",
+    "translation": "<C1>Um inimigo temível está rondando por aí.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hold Off",
+    "translation": "Hold Off",
+    "quote_type": "'"
+  },
+  {
+    "original": "Deixar pra lá",
+    "translation": "Deixar pra lá",
+    "quote_type": "'"
+  },
+  {
+    "original": "sys_event.FC_02A_02_CHECK_OK",
+    "translation": "sys_event.FC_02A_02_CHECK_OK",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Rean's group decided to take a short break.",
+    "translation": "<C1>Rean's group decided to take a short break.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<C1>Everyone split up so they could spend their free time",
+    "translation": "<C1>Everyone split up so they could spend their free time",
+    "quote_type": "'"
+  },
+  {
+    "original": "as they pleased.",
+    "translation": "as they pleased.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[3]#M_2#B_0",
+    "translation": "#E[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#80s33332]#M_2#B[07]>",
+    "translation": "<#E[#80s33332]#M_2#B[07]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hah. Got you!",
+    "translation": "Hah. Got you!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[7]#M_2#B[70]",
+    "translation": "#E[7]#M_2#B[70]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[336]#M_2#B_0",
+    "translation": "#E[336]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#50s2222228]#M_4#B_0>",
+    "translation": "<#E[#50s2222228]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Wow, nicely done—you didn't even need to dodge.",
+    "translation": "Wow, nicely done—you didn't even need to dodge.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Only stop.",
+    "translation": "Only stop.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_A#B_0>",
+    "translation": "<#E_2#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I see you've been polishing that Unclouded Eye",
+    "translation": "I see you've been polishing that Unclouded Eye",
+    "quote_type": "\""
+  },
+  {
+    "original": "of yours.",
+    "translation": "of yours.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Honestly, I didn't notice you until the last moment.",
+    "translation": "<K>Honestly, I didn't notice you until the last moment.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Your sneaking tech is something else, Fie.",
+    "translation": "Your sneaking tech is something else, Fie.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[#50s33332]#M_A#B[003]>",
+    "translation": "<#E[#50s33332]#M_A#B[003]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "As is the way you use your stealth shards.",
+    "translation": "As is the way you use your stealth shards.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_E#M_2#B_0",
+    "translation": "#E_E#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_A#B_0>",
+    "translation": "<#E_8#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Figured it out, huh? Guess I've lost this round...",
+    "translation": "Figured it out, huh? Guess I've lost this round...",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_0#M_A#B_0",
+    "translation": "#E_0#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>That means you're on offense, now.",
+    "translation": "<KR>That means you're on offense, now.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[333333332]#M_A#B_0>",
+    "translation": "<#E[333333332]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Right, let's keep up the pace!",
+    "translation": "<K>Right, let's keep up the pace!",
+    "quote_type": "\""
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Fie and Rean began to spar as soon as they entered",
+    "translation": "<C1>Fie and Rean began to spar as soon as they entered",
+    "quote_type": "'"
+  },
+  {
+    "original": "the ravine.",
+    "translation": "the ravine.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>The seasoned warriors agreed to a game in which",
+    "translation": "<C1>The seasoned warriors agreed to a game in which",
+    "quote_type": "'"
+  },
+  {
+    "original": "they would score against their opponent while taking",
+    "translation": "they would score against their opponent while taking",
+    "quote_type": "'"
+  },
+  {
+    "original": "turns between offense and defense.",
+    "translation": "turns between offense and defense.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>O grupo do Rean decidiu fazer uma pausa rápida.",
+    "translation": "<C1>O grupo do Rean decidiu fazer uma pausa rápida.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Todos se separaram para aproveitar o tempo livre",
+    "translation": "<C1>Todos se separaram para aproveitar o tempo livre",
+    "quote_type": "'"
+  },
+  {
+    "original": "como quisessem.",
+    "translation": "como quisessem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hah. Te peguei!",
+    "translation": "Hah. Te peguei!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uau, mandou bem—você nem precisou desviar.",
+    "translation": "Uau, mandou bem—você nem precisou desviar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Só parar.",
+    "translation": "Só parar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vejo que andou polindo esse seu Olho Desanuviado.",
+    "translation": "Vejo que andou polindo esse seu Olho Desanuviado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sinceramente, não te notei até o último momento.",
+    "translation": "<K>Sinceramente, não te notei até o último momento.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sua técnica de furtividade é de outro mundo, Fie.",
+    "translation": "Sua técnica de furtividade é de outro mundo, Fie.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Assim como o jeito que você usa seus fragmentos furtivos.",
+    "translation": "Assim como o jeito que você usa seus fragmentos furtivos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sacou, né? Acho que perdi essa rodada...",
+    "translation": "Sacou, né? Acho que perdi essa rodada...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Isso significa que agora você tá no ataque.",
+    "translation": "<KR>Isso significa que agora você tá no ataque.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Certo, vamos manter o ritmo!",
+    "translation": "<K>Certo, vamos manter o ritmo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Fie e Rean começaram a treinar assim que entraram",
+    "translation": "<C1>Fie e Rean começaram a treinar assim que entraram",
+    "quote_type": "'"
+  },
+  {
+    "original": "no desfiladeiro.",
+    "translation": "no desfiladeiro.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Os guerreiros experientes concordaram com um jogo onde",
+    "translation": "<C1>Os guerreiros experientes concordaram com um jogo onde",
+    "quote_type": "'"
+  },
+  {
+    "original": "pontuariam contra o oponente enquanto revezavam",
+    "translation": "pontuariam contra o oponente enquanto revezavam",
+    "quote_type": "'"
+  },
+  {
+    "original": "entre ataque e defesa.",
+    "translation": "entre ataque e defesa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_2#B_0>",
+    "translation": "<#E_6#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Here...",
+    "translation": "Here...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[6]#M_2#B[6]>",
+    "translation": "<#E[6]#M_2#B[6]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Crap, you've got the terrain advantage—",
+    "translation": "Crap, you've got the terrain advantage—",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[33332]#M_4#B_0>",
+    "translation": "<#E[33332]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Just kidding!",
+    "translation": "Just kidding!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_A#B_0",
+    "translation": "#E_2#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[E]#M[H]#B_0",
+    "translation": "#E[E]#M[H]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_4#B_0>",
+    "translation": "<#E_8#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hah—you've gotten even faster!",
+    "translation": "Hah—you've gotten even faster!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_2#M_4#B_0>",
+    "translation": "<#E_2#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Yeah, well, you picked the perfect place to attack",
+    "translation": "<KR>Yeah, well, you picked the perfect place to attack",
+    "quote_type": "'"
+  },
+  {
+    "original": "from. I guess you're not a Thors instructor for",
+    "translation": "from. I guess you're not a Thors instructor for",
+    "quote_type": "\""
+  },
+  {
+    "original": "nothing!",
+    "translation": "nothing!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Toma...",
+    "translation": "Toma...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Droga, você tem a vantagem do terreno—",
+    "translation": "Droga, você tem a vantagem do terreno—",
+    "quote_type": "'"
+  },
+  {
+    "original": "Brincadeirinha!",
+    "translation": "Brincadeirinha!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hah—você ficou ainda mais rápido!",
+    "translation": "Hah—você ficou ainda mais rápido!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Pois é, mas você escolheu o lugar perfeito pra atacar.",
+    "translation": "<KR>Pois é, mas você escolheu o lugar perfeito pra atacar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que você não é instrutora da Thors à toa!`",
+    "translation": "Acho que você não é instrutora da Thors à toa!`",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You've gotta do better than that!",
+    "translation": "You've gotta do better than that!",
+    "quote_type": "\""
+  },
+  {
+    "original": "...?!",
+    "translation": "...?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_6#B_0>",
+    "translation": "<#E_E#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "What?!",
+    "translation": "What?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_2#B_0",
+    "translation": "#E_8#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Oh, c'mon. That's just not fair!",
+    "translation": "<KR>Oh, c'mon. That's just not fair!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[3]#M_4#B_0>",
+    "translation": "<#E[3]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Heh heh. All hail shard tech!",
+    "translation": "<K>Heh heh. All hail shard tech!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você vai ter que fazer melhor que isso!",
+    "translation": "Você vai ter que fazer melhor que isso!",
+    "quote_type": "'"
+  },
+  {
+    "original": "O quê?!",
+    "translation": "O quê?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Ah, qual é. Isso não é justo!",
+    "translation": "<KR>Ah, qual é. Isso não é justo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Heh heh. Vida longa à tecnologia de fragmentos!",
+    "translation": "<K>Heh heh. Vida longa à tecnologia de fragmentos!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B[6]",
+    "translation": "#E_2#M_2#B[6]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_0#B_0",
+    "translation": "#E_2#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "You're not getting away!",
+    "translation": "You're not getting away!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[7]#M_2#B_0>",
+    "translation": "<#E[7]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Spirit Unification!",
+    "translation": "<S5>Spirit Unification!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[6]#M_2#B_0",
+    "translation": "#E[6]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#30sL]#M_0#B[#30s7]",
+    "translation": "#E[#30sL]#M_0#B[#30s7]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[A]#M_2#B[7]>",
+    "translation": "<#E[A]#M_2#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, and THAT'S fair?!",
+    "translation": "Oh, and THAT'S fair?!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Haha. You never said I couldn't use it.",
+    "translation": "Haha. You never said I couldn't use it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Você não vai escapar!",
+    "translation": "Você não vai escapar!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Unificação Espiritual!",
+    "translation": "<S5>Unificação Espiritual!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, e ISSO é justo?!",
+    "translation": "Ah, e ISSO é justo?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Haha. Você nunca disse que eu não podia usar.",
+    "translation": "Haha. Você nunca disse que eu não podia usar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>And so the pair continued to clash blades, taking the",
+    "translation": "<C1>And so the pair continued to clash blades, taking the",
+    "quote_type": "'"
+  },
+  {
+    "original": "exercise as seriously as they would real combat.",
+    "translation": "exercise as seriously as they would real combat.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Regardless, they enjoyed themselves.",
+    "translation": "Regardless, they enjoyed themselves.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>In the end, they played dozens of rounds of their",
+    "translation": "<C1>In the end, they played dozens of rounds of their",
+    "quote_type": "'"
+  },
+  {
+    "original": "game.",
+    "translation": "game.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Phew... I can't move another rege. I'm so dead.",
+    "translation": "<K>Phew... I can't move another rege. I'm so dead.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[9]#M_A#B_0>",
+    "translation": "<#E[9]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Any more of this and our work would suffer...",
+    "translation": "<KR>Any more of this and our work would suffer...",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "So...who came out ahead? I stopped keeping track of",
+    "translation": "So...who came out ahead? I stopped keeping track of",
+    "quote_type": "'"
+  },
+  {
+    "original": "wins and losses at some point.",
+    "translation": "wins and losses at some point.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_A#B[7]>",
+    "translation": "<#E_8#M_A#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm... Why don't we just call it a draw?",
+    "translation": "Hmm... Why don't we just call it a draw?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[998]#M_A#B[70]>",
+    "translation": "<#E[998]#M_A#B[70]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I take it this is the kind of practical training you did",
+    "translation": "I take it this is the kind of practical training you did",
+    "quote_type": "'"
+  },
+  {
+    "original": "in Zephyr? It seems pretty effective, but one wrong",
+    "translation": "in Zephyr? It seems pretty effective, but one wrong",
+    "quote_type": "'"
+  },
+  {
+    "original": "move could get someone hurt.",
+    "translation": "move could get someone hurt.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0>",
+    "translation": "<#E_0#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's the sort of training I can only do because I'm",
+    "translation": "It's the sort of training I can only do because I'm",
+    "quote_type": "\""
+  },
+  {
+    "original": "doing it with you. Wasn't it fun?",
+    "translation": "doing it with you. Wasn't it fun?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[5]#M_A#B_0>",
+    "translation": "<#E[5]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thanks for doing this with me, Rean.",
+    "translation": "Thanks for doing this with me, Rean.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[11111110]#M_4#B_0>",
+    "translation": "<#E[11111110]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Please, the pleasure was all mine.",
+    "translation": "<K>Please, the pleasure was all mine.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1111118]#M_A#B_0>",
+    "translation": "<#E[1111118]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Phew... That was a good warm up for this afternoon's",
+    "translation": "Phew... That was a good warm up for this afternoon's",
+    "quote_type": "\""
+  },
+  {
+    "original": "events.",
+    "translation": "events.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[11114]#M_A#B_0>",
+    "translation": "<#E[11114]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah. And I feel like I've gotten used to working with",
+    "translation": "Yeah. And I feel like I've gotten used to working with",
+    "quote_type": "\""
+  },
+  {
+    "original": "you guys again.",
+    "translation": "you guys again.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm technically here on guild business, but I get the",
+    "translation": "I'm technically here on guild business, but I get the",
+    "quote_type": "\""
+  },
+  {
+    "original": "feeling I'm going to be operating as a member of",
+    "translation": "feeling I'm going to be operating as a member of",
+    "quote_type": "\""
+  },
+  {
+    "original": "Thors while we're here.",
+    "translation": "Thors while we're here.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_4#M_A#B_0>",
+    "translation": "<#E_4#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Thanks again, Fie.",
+    "translation": "...Thanks again, Fie.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm grateful to you and Towa for helping me out even",
+    "translation": "I'm grateful to you and Towa for helping me out even",
+    "quote_type": "\""
+  },
+  {
+    "original": "though you're in the Republic for work.",
+    "translation": "though you're in the Republic for work.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_A#B_0>",
+    "translation": "<#E[1]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, c'mon. You know you don't have to thank me.",
+    "translation": "Oh, c'mon. You know you don't have to thank me.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm a B-rank bracer and a member of Thors—just",
+    "translation": "I'm a B-rank bracer and a member of Thors—just",
+    "quote_type": "\""
+  },
+  {
+    "original": "doing my job.",
+    "translation": "doing my job.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[11111118]#M_A#B_0>",
+    "translation": "<#E[11111118]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Still, I appreciate it. Though, something tells me",
+    "translation": "Still, I appreciate it. Though, something tells me",
+    "quote_type": "'"
+  },
+  {
+    "original": "that's not all there is to it.",
+    "translation": "that's not all there is to it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_4#M_4#B_0>",
+    "translation": "<#E_4#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I heard you found yourself a little sister over here.",
+    "translation": "I heard you found yourself a little sister over here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It was that girl I met at Marduk HQ, right? Ferida?",
+    "translation": "It was that girl I met at Marduk HQ, right? Ferida?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mhmm... Except the only connection we have is our",
+    "translation": "Mhmm... Except the only connection we have is our",
+    "quote_type": "'"
+  },
+  {
+    "original": "shared big sister.",
+    "translation": "shared big sister.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_4#B_0>",
+    "translation": "<#E[1]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "We grew closer after the events of last year...",
+    "translation": "We grew closer after the events of last year...",
+    "quote_type": "'"
+  },
+  {
+    "original": "She's growing so fast... I guess I just don't want to",
+    "translation": "She's growing so fast... I guess I just don't want to",
+    "quote_type": "\""
+  },
+  {
+    "original": "lose to her.",
+    "translation": "lose to her.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_A#B_0>",
+    "translation": "<#E[3]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Er, that's not quite it. I just want to be someone she",
+    "translation": "Er, that's not quite it. I just want to be someone she",
+    "quote_type": "\""
+  },
+  {
+    "original": "can look up to.",
+    "translation": "can look up to.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[110]#M_A#B[5]>",
+    "translation": "<#E[110]#M_A#B[5]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I've only gotten as far as I have because I had help.",
+    "translation": "I've only gotten as far as I have because I had help.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_A#B[50]>",
+    "translation": "<#E[1]#M_A#B[50]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's thanks to the boss, Aida, Xeno, Leo, and of",
+    "translation": "It's thanks to the boss, Aida, Xeno, Leo, and of",
+    "quote_type": "\""
+  },
+  {
+    "original": "course you, Sara, and everyone in Class VII.",
+    "translation": "course you, Sara, and everyone in Class VII.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I want to be someone who can be there for others.",
+    "translation": "I want to be someone who can be there for others.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, that's what I've been thinking since coming",
+    "translation": "Well, that's what I've been thinking since coming",
+    "quote_type": "\""
+  },
+  {
+    "original": "here, anyway.",
+    "translation": "here, anyway.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I have to say, Fie... You're pretty darn cool.",
+    "translation": "I have to say, Fie... You're pretty darn cool.",
+    "quote_type": "\""
+  },
+  {
+    "original": "You've grown so much during the civil war and the",
+    "translation": "You've grown so much during the civil war and the",
+    "quote_type": "\""
+  },
+  {
+    "original": "Great War that now, you're one of the guild's aces.",
+    "translation": "Great War that now, you're one of the guild's aces.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[11118]#M_4#B_0>",
+    "translation": "<#E[11118]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "When we all first enrolled in Thors, you were",
+    "translation": "When we all first enrolled in Thors, you were",
+    "quote_type": "'"
+  },
+  {
+    "original": "someone I had to look out for. But now look at you...",
+    "translation": "someone I had to look out for. But now look at you...",
+    "quote_type": "'"
+  },
+  {
+    "original": "You know that was ages ago, right? I'm a completely",
+    "translation": "You know that was ages ago, right? I'm a completely",
+    "quote_type": "\""
+  },
+  {
+    "original": "different person now.",
+    "translation": "different person now.",
+    "quote_type": "'"
+  },
+  {
+    "original": "We even got drinks together after my coming-of-age",
+    "translation": "We even got drinks together after my coming-of-age",
+    "quote_type": "'"
+  },
+  {
+    "original": "ceremony.",
+    "translation": "ceremony.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_A#B[3]>",
+    "translation": "<#E_8#M_A#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah, well, sometimes it's hard not to look back when",
+    "translation": "Yeah, well, sometimes it's hard not to look back when",
+    "quote_type": "\""
+  },
+  {
+    "original": "we've known each other for so long.",
+    "translation": "we've known each other for so long.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_A#B[3]>",
+    "translation": "<#E[1]#M_A#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You even asked me to pat you on the head and",
+    "translation": "You even asked me to pat you on the head and",
+    "quote_type": "'"
+  },
+  {
+    "original": "everything.",
+    "translation": "everything.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[N]#M_2#B_0#H[1]>",
+    "translation": "<#E[N]#M_2#B_0#H[1]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Urgh...",
+    "translation": "Urgh...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_2#B_0#H[0]>",
+    "translation": "<#E[1]#M_2#B_0#H[0]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You know what? I think you deserve some revenge.",
+    "translation": "You know what? I think you deserve some revenge.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#50s118]#M_A#B[#50s07]",
+    "translation": "#E[#50s118]#M_A#B[#50s07]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[E]#M_2#B_0",
+    "translation": "#E[E]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_6#B[3]#H[1]>",
+    "translation": "<#E_E#M_6#B[3]#H[1]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Wha—?!",
+    "translation": "Wha—?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B[7]>",
+    "translation": "<#E_0#M_A#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You're the cool one, Rean.",
+    "translation": "You're the cool one, Rean.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_A#B[7]>",
+    "translation": "<#E[1]#M_A#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Even while training as a Divine Blade, you've helped",
+    "translation": "Even while training as a Divine Blade, you've helped",
+    "quote_type": "\""
+  },
+  {
+    "original": "guide so many kids as a Thors instructor.",
+    "translation": "guide so many kids as a Thors instructor.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[111111111111114]#M_A#B[7]>",
+    "translation": "<#E[111111111111114]#M_A#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I know for a fact you'll get something worthwhile out",
+    "translation": "I know for a fact you'll get something worthwhile out",
+    "quote_type": "\""
+  },
+  {
+    "original": "of this afternoon's combat exercise.",
+    "translation": "of this afternoon's combat exercise.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_2#M_A#B[7]>",
+    "translation": "<#E_2#M_A#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You've got my full support, so let's work together and",
+    "translation": "You've got my full support, so let's work together and",
+    "quote_type": "\""
+  },
+  {
+    "original": "get it done!",
+    "translation": "get it done!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[4]#M_A#B[3]#H[0]>",
+    "translation": "<#E[4]#M_A#B[3]#H[0]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fie...",
+    "translation": "Fie...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[11111111110]#M_4#B[7]>",
+    "translation": "<#E[11111111110]#M_4#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "D'you see me in a different light, now?",
+    "translation": "D'you see me in a different light, now?",
+    "quote_type": "\""
+  },
+  {
+    "original": "Having someone pat my head is a little awkward at",
+    "translation": "Having someone pat my head is a little awkward at",
+    "quote_type": "'"
+  },
+  {
+    "original": "my age...",
+    "translation": "my age...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1111110000000000000000000000000000000A]#M_4#B_0>",
+    "translation": "<#E[1111110000000000000000000000000000000A]#M_4#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, consider it long-overdue payback. Now you",
+    "translation": "Well, consider it long-overdue payback. Now you",
+    "quote_type": "'"
+  },
+  {
+    "original": "know how embarrassing it feels.",
+    "translation": "know how embarrassing it feels.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[998]#M_A#B_0>",
+    "translation": "<#E[998]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I sure do.",
+    "translation": "I sure do.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B[3]>",
+    "translation": "<#E_0#M_A#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Still, it's reassuring that you've got my back.",
+    "translation": "Still, it's reassuring that you've got my back.",
+    "quote_type": "\""
+  },
+  {
+    "original": "...Well, good.",
+    "translation": "...Well, good.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_4#B[7]>",
+    "translation": "<#E_2#M_4#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Let's do everything we can to pull this off, Rean.",
+    "translation": "Let's do everything we can to pull this off, Rean.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Your assignment from your master included.",
+    "translation": "Your assignment from your master included.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[33333332]#M_A#B_0>",
+    "translation": "<#E[33333332]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah. I'm counting on you!",
+    "translation": "Yeah. I'm counting on you!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<C1>After that, Fie and Rean rested their exhausted",
+    "translation": "<C1>After that, Fie and Rean rested their exhausted",
+    "quote_type": "'"
+  },
+  {
+    "original": "bodies...",
+    "translation": "bodies...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>...and then met up with their friends to resume work.",
+    "translation": "<C1>...and then met up with their friends to resume work.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>E assim a dupla continuou a cruzar lâminas, levando o",
+    "translation": "<C1>E assim a dupla continuou a cruzar lâminas, levando o",
+    "quote_type": "'"
+  },
+  {
+    "original": "exercício tão a sério quanto fariam num combate real.",
+    "translation": "exercício tão a sério quanto fariam num combate real.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Apesar disso, eles se divertiram.",
+    "translation": "Apesar disso, eles se divertiram.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>No final, eles jogaram dezenas de rodadas do",
+    "translation": "<C1>No final, eles jogaram dezenas de rodadas do",
+    "quote_type": "'"
+  },
+  {
+    "original": "jogo deles.",
+    "translation": "jogo deles.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ufa... Não consigo mover mais nem um rege. Tô morto.",
+    "translation": "<K>Ufa... Não consigo mover mais nem um rege. Tô morto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Mais um pouco disso e nosso trabalho seria prejudicado...",
+    "translation": "<KR>Mais um pouco disso e nosso trabalho seria prejudicado...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então... quem levou a melhor? Parei de contar as",
+    "translation": "Então... quem levou a melhor? Parei de contar as",
+    "quote_type": "'"
+  },
+  {
+    "original": "vitórias e derrotas em algum momento.",
+    "translation": "vitórias e derrotas em algum momento.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm... Por que não consideramos um empate?",
+    "translation": "Hmm... Por que não consideramos um empate?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Imagino que esse seja o tipo de treino prático que você fazia",
+    "translation": "Imagino que esse seja o tipo de treino prático que você fazia",
+    "quote_type": "'"
+  },
+  {
+    "original": "na Zephyr? Parece bem eficaz, mas um movimento errado",
+    "translation": "na Zephyr? Parece bem eficaz, mas um movimento errado",
+    "quote_type": "'"
+  },
+  {
+    "original": "e alguém poderia se machucar.",
+    "translation": "e alguém poderia se machucar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É o tipo de treino que só posso fazer porque tô",
+    "translation": "É o tipo de treino que só posso fazer porque tô",
+    "quote_type": "'"
+  },
+  {
+    "original": "fazendo com você. Não foi divertido?",
+    "translation": "fazendo com você. Não foi divertido?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Obrigada por fazer isso comigo, Rean.",
+    "translation": "Obrigada por fazer isso comigo, Rean.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Por favor, o prazer foi todo meu.",
+    "translation": "<K>Por favor, o prazer foi todo meu.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ufa... Foi um bom aquecimento pros eventos desta",
+    "translation": "Ufa... Foi um bom aquecimento pros eventos desta",
+    "quote_type": "'"
+  },
+  {
+    "original": "tarde.",
+    "translation": "tarde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É. E sinto que já me acostumei a trabalhar com",
+    "translation": "É. E sinto que já me acostumei a trabalhar com",
+    "quote_type": "'"
+  },
+  {
+    "original": "vocês de novo.",
+    "translation": "vocês de novo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tecnicamente tô aqui a negócios da guilda, mas tenho a",
+    "translation": "Tecnicamente tô aqui a negócios da guilda, mas tenho a",
+    "quote_type": "'"
+  },
+  {
+    "original": "sensação de que vou operar como um membro da",
+    "translation": "sensação de que vou operar como um membro da",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thors enquanto estivermos aqui.",
+    "translation": "Thors enquanto estivermos aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Obrigado de novo, Fie.",
+    "translation": "...Obrigado de novo, Fie.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sou grato a você e a Towa por me ajudarem, mesmo",
+    "translation": "Sou grato a você e a Towa por me ajudarem, mesmo",
+    "quote_type": "'"
+  },
+  {
+    "original": "vocês estando na República a trabalho.",
+    "translation": "vocês estando na República a trabalho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, qual é. Você sabe que não precisa me agradecer.",
+    "translation": "Ah, qual é. Você sabe que não precisa me agradecer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sou uma bracer rank B e membro da Thors—só",
+    "translation": "Sou uma bracer rank B e membro da Thors—só",
+    "quote_type": "'"
+  },
+  {
+    "original": "fazendo meu trabalho.",
+    "translation": "fazendo meu trabalho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ainda assim, eu agradeço. Embora algo me diga",
+    "translation": "Ainda assim, eu agradeço. Embora algo me diga",
+    "quote_type": "'"
+  },
+  {
+    "original": "que não é só isso.",
+    "translation": "que não é só isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ouvi dizer que você arranjou uma irmãzinha por aqui.",
+    "translation": "Ouvi dizer que você arranjou uma irmãzinha por aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Foi aquela garota que conheci no QG da Marduk, né? Ferida?",
+    "translation": "Foi aquela garota que conheci no QG da Marduk, né? Ferida?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uhum... Exceto que a única conexão que temos é nossa",
+    "translation": "Uhum... Exceto que a única conexão que temos é nossa",
+    "quote_type": "'"
+  },
+  {
+    "original": "irmãzona em comum.",
+    "translation": "irmãzona em comum.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ficamos mais próximas depois dos eventos do ano passado...",
+    "translation": "Ficamos mais próximas depois dos eventos do ano passado...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ela tá crescendo tão rápido... Acho que só não quero",
+    "translation": "Ela tá crescendo tão rápido... Acho que só não quero",
+    "quote_type": "'"
+  },
+  {
+    "original": "perder pra ela.",
+    "translation": "perder pra ela.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Er, não é bem isso. Só quero ser alguém em quem ela",
+    "translation": "Er, não é bem isso. Só quero ser alguém em quem ela",
+    "quote_type": "'"
+  },
+  {
+    "original": "possa se espelhar.",
+    "translation": "possa se espelhar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu só cheguei onde cheguei porque tive ajuda.",
+    "translation": "Eu só cheguei onde cheguei porque tive ajuda.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É graças ao chefe, Aida, Xeno, Leo, e claro",
+    "translation": "É graças ao chefe, Aida, Xeno, Leo, e claro",
+    "quote_type": "'"
+  },
+  {
+    "original": "você, a Sara e todo mundo da Classe VII.",
+    "translation": "você, a Sara e todo mundo da Classe VII.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quero ser alguém que possa estar lá pelos outros.",
+    "translation": "Quero ser alguém que possa estar lá pelos outros.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, é isso que venho pensando desde que cheguei",
+    "translation": "Bom, é isso que venho pensando desde que cheguei",
+    "quote_type": "'"
+  },
+  {
+    "original": "aqui, de qualquer forma.",
+    "translation": "aqui, de qualquer forma.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tenho que dizer, Fie... Você é legal pra caramba.",
+    "translation": "Tenho que dizer, Fie... Você é legal pra caramba.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você cresceu tanto durante a guerra civil e a",
+    "translation": "Você cresceu tanto durante a guerra civil e a",
+    "quote_type": "'"
+  },
+  {
+    "original": "Grande Guerra que agora é um dos ases da guilda.",
+    "translation": "Grande Guerra que agora é um dos ases da guilda.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quando entramos na Thors, você era",
+    "translation": "Quando entramos na Thors, você era",
+    "quote_type": "'"
+  },
+  {
+    "original": "alguém que eu tinha que cuidar. Mas olhe só pra você agora...",
+    "translation": "alguém que eu tinha que cuidar. Mas olhe só pra você agora...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sabe que isso faz séculos, né? Eu sou uma pessoa",
+    "translation": "Sabe que isso faz séculos, né? Eu sou uma pessoa",
+    "quote_type": "'"
+  },
+  {
+    "original": "completamente diferente agora.",
+    "translation": "completamente diferente agora.",
+    "quote_type": "'"
+  },
+  {
+    "original": "A gente até saiu pra beber depois da minha cerimônia",
+    "translation": "A gente até saiu pra beber depois da minha cerimônia",
+    "quote_type": "'"
+  },
+  {
+    "original": "de maioridade.",
+    "translation": "de maioridade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pois é, às vezes é difícil não olhar pra trás quando",
+    "translation": "Pois é, às vezes é difícil não olhar pra trás quando",
+    "quote_type": "'"
+  },
+  {
+    "original": "a gente se conhece há tanto tempo.",
+    "translation": "a gente se conhece há tanto tempo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você até me pediu pra fazer cafuné na sua cabeça",
+    "translation": "Você até me pediu pra fazer cafuné na sua cabeça",
+    "quote_type": "'"
+  },
+  {
+    "original": "e tudo mais.",
+    "translation": "e tudo mais.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quer saber? Acho que você merece uma vingança.",
+    "translation": "Quer saber? Acho que você merece uma vingança.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O quê—?!",
+    "translation": "O quê—?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você é o cara legal, Rean.",
+    "translation": "Você é o cara legal, Rean.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mesmo treinando como uma Lâmina Divina, você ajudou",
+    "translation": "Mesmo treinando como uma Lâmina Divina, você ajudou",
+    "quote_type": "'"
+  },
+  {
+    "original": "a guiar tantas crianças como instrutor da Thors.",
+    "translation": "a guiar tantas crianças como instrutor da Thors.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu sei de fato que você vai tirar algo valioso",
+    "translation": "Eu sei de fato que você vai tirar algo valioso",
+    "quote_type": "'"
+  },
+  {
+    "original": "desse exercício de combate desta tarde.",
+    "translation": "desse exercício de combate desta tarde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você tem meu total apoio, então vamos trabalhar juntos",
+    "translation": "Você tem meu total apoio, então vamos trabalhar juntos",
+    "quote_type": "'"
+  },
+  {
+    "original": "e fazer acontecer!",
+    "translation": "e fazer acontecer!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tá me vendo com outros olhos agora?",
+    "translation": "Tá me vendo com outros olhos agora?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ter alguém fazendo cafuné em mim é meio estranho",
+    "translation": "Ter alguém fazendo cafuné em mim é meio estranho",
+    "quote_type": "'"
+  },
+  {
+    "original": "na minha idade...",
+    "translation": "na minha idade...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, considere um troco atrasado. Agora você",
+    "translation": "Bom, considere um troco atrasado. Agora você",
+    "quote_type": "'"
+  },
+  {
+    "original": "sabe como é vergonhoso.",
+    "translation": "sabe como é vergonhoso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sei mesmo.",
+    "translation": "Sei mesmo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ainda assim, é reconfortante saber que você me apoia.",
+    "translation": "Ainda assim, é reconfortante saber que você me apoia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Bom, que ótimo.",
+    "translation": "...Bom, que ótimo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos fazer de tudo pra conseguir isso, Rean.",
+    "translation": "Vamos fazer de tudo pra conseguir isso, Rean.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inclusive a tarefa do seu mestre.",
+    "translation": "Inclusive a tarefa do seu mestre.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim. Conto com você!",
+    "translation": "Sim. Conto com você!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Depois disso, Fie e Rean descansaram seus corpos",
+    "translation": "<C1>Depois disso, Fie e Rean descansaram seus corpos",
+    "quote_type": "'"
+  },
+  {
+    "original": "exaustos...",
+    "translation": "exaustos...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>...e então encontraram seus amigos para retomar o trabalho.",
+    "translation": "<C1>...e então encontraram seus amigos para retomar o trabalho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EyecatchSoundStop",
+    "translation": "sound.EyecatchSoundStop",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0><KR>",
+    "translation": "<#E_0#M_A#B_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "So this is Auge Canyon... What magnificent scenery.",
+    "translation": "So this is Auge Canyon... What magnificent scenery.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0><K>",
+    "translation": "<#E_0#M_A#B_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yes. The air here is so clean and crisp, too.",
+    "translation": "Yes. The air here is so clean and crisp, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0><KR>",
+    "translation": "<#E_0#M_0#B_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Who woulda thought you'd get such natural beauty so",
+    "translation": "Who woulda thought you'd get such natural beauty so",
+    "quote_type": "\""
+  },
+  {
+    "original": "close to town.",
+    "translation": "close to town.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B[7]><KR>",
+    "translation": "<#E_0#M_0#B[7]><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Think I even spy a little watering hole down the",
+    "translation": "Think I even spy a little watering hole down the",
+    "quote_type": "'"
+  },
+  {
+    "original": "way, too.",
+    "translation": "way, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0><K>",
+    "translation": "<#E_8#M_0#B_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Crow, don't tell me you're thinking about going",
+    "translation": "Crow, don't tell me you're thinking about going",
+    "quote_type": "\""
+  },
+  {
+    "original": "fishing?",
+    "translation": "fishing?",
+    "quote_type": "'"
+  },
+  {
+    "original": "We've got some time. Might be good if we want to",
+    "translation": "We've got some time. Might be good if we want to",
+    "quote_type": "\""
+  },
+  {
+    "original": "take a little break.",
+    "translation": "take a little break.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Either way, the wanted monster is beyond this point.",
+    "translation": "Either way, the wanted monster is beyond this point.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Let's keep our guard up as we make our way through.",
+    "translation": "Let's keep our guard up as we make our way through.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[9]#M_0#B_0><KR>",
+    "translation": "<#E[9]#M_0#B_0><KR>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Yeah, yeah.",
+    "translation": "Yeah, yeah.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então este é o Cânion Auge... Que paisagem magnífica.",
+    "translation": "Então este é o Cânion Auge... Que paisagem magnífica.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sim. O ar aqui é tão limpo e fresco também.",
+    "translation": "Sim. O ar aqui é tão limpo e fresco também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quem diria que teria tanta beleza natural tão",
+    "translation": "Quem diria que teria tanta beleza natural tão",
+    "quote_type": "'"
+  },
+  {
+    "original": "perto da cidade.",
+    "translation": "perto da cidade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que até vi um lugar pra pescar ali",
+    "translation": "Acho que até vi um lugar pra pescar ali",
+    "quote_type": "'"
+  },
+  {
+    "original": "no caminho também.",
+    "translation": "no caminho também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Crow, não me diga que você tá pensando em ir",
+    "translation": "Crow, não me diga que você tá pensando em ir",
+    "quote_type": "'"
+  },
+  {
+    "original": "pescar?",
+    "translation": "pescar?",
+    "quote_type": "'"
+  },
+  {
+    "original": "A gente tem um tempinho. Pode ser bom se quisermos",
+    "translation": "A gente tem um tempinho. Pode ser bom se quisermos",
+    "quote_type": "'"
+  },
+  {
+    "original": "dar uma pausa.",
+    "translation": "dar uma pausa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "De qualquer forma, o monstro procurado está além deste ponto.",
+    "translation": "De qualquer forma, o monstro procurado está além deste ponto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos manter a guarda alta enquanto avançamos.",
+    "translation": "Vamos manter a guarda alta enquanto avançamos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tá, tá.",
+    "translation": "Tá, tá.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>You can use </C><I1114>+<I1126><C1> to fish in Rean's route.",
+    "translation": "<C1>You can use </C><I1114>+<I1126><C1> to fish in Rean's route.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M[2]#B_0><K>",
+    "translation": "<#E[1]#M[2]#B_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(There was that new shard tactic called <C2>Awakening",
+    "translation": "(There was that new shard tactic called <C2>Awakening",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C0>that only certain people can use...)",
+    "translation": "<C0>that only certain people can use...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M[A]#B_0><K>",
+    "translation": "<#E_0#M[A]#B_0><K>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(This may be a good chance to try it out. I should",
+    "translation": "(This may be a good chance to try it out. I should",
+    "quote_type": "'"
+  },
+  {
+    "original": "activate it if I find the right moment.)",
+    "translation": "activate it if I find the right moment.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Você pode usar </C><I1114>+<I1126><C1> para pescar na rota do Rean.",
+    "translation": "<C1>Você pode usar </C><I1114>+<I1126><C1> para pescar na rota do Rean.",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Tinha aquela nova tática de shard chamada <C2>Despertar",
+    "translation": "(Tinha aquela nova tática de shard chamada <C2>Despertar",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C0>que só certas pessoas podem usar...)",
+    "translation": "<C0>que só certas pessoas podem usar...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Essa pode ser uma boa chance de testar. Devo",
+    "translation": "(Essa pode ser uma boa chance de testar. Devo",
+    "quote_type": "'"
+  },
+  {
+    "original": "ativar se encontrar o momento certo.)",
+    "translation": "ativar se encontrar o momento certo.)",
+    "quote_type": "'"
+  }
+]

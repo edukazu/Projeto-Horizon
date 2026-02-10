@@ -1,0 +1,917 @@
+[
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_0#B_0",
+    "translation": "#E[1]#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_A#B_0",
+    "translation": "#E_0#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M[#60sW+4#70s00+5010#60sW+4#70s0]#B_0",
+    "translation": "#E_0#M[#60sW+4#70s00+5010#60sW+4#70s0]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[11111110[autoE0]]#M[#60sW+4#70s0000+5010#60sW+4#70s00+50]#B_0",
+    "translation": "#E[11111110[autoE0]]#M[#60sW+4#70s0000+5010#60sW+4#70s00+50]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[G]#M[#60sW+4#70s000+5010#60sW+4#70s00+50]#B_0",
+    "translation": "#E[G]#M[#60sW+4#70s000+5010#60sW+4#70s00+50]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[5]#M_4#B_0",
+    "translation": "#E[5]#M_4#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M[#60sW+4#70s00+501000#60sW+4#70s00+50]#B_0",
+    "translation": "#E_0#M[#60sW+4#70s00+501000#60sW+4#70s00+50]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M[#70sX232X2]#B_0",
+    "translation": "#E[9]#M[#70sX232X2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#G[2]#M_2#B_0",
+    "translation": "#L_0#G[2]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_7#G[2]#M[H]#B_0",
+    "translation": "#L_7#G[2]#M[H]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.EventSkipSound",
+    "translation": "sound.EventSkipSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#G[5]#M_2#B_0",
+    "translation": "#L_0#G[5]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[2]#M[2]#B_0>",
+    "translation": "<#L_0#G[2]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Oh. Look who it is.)",
+    "translation": "<K>(Oh. Look who it is.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Girl's Voice",
+    "translation": "Girl's Voice",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>I apologize for calling you so late.",
+    "translation": "<C1>I apologize for calling you so late.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Is now a good time to talk?",
+    "translation": "Is now a good time to talk?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Er...",
+    "translation": "<K>Er...",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[998]#M_2#B[3]",
+    "translation": "#E[998]#M_2#B[3]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[5]#M[2]#B_0>",
+    "translation": "<#L_0#G[5]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...",
+    "translation": "...",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M[2+3]#B_0",
+    "translation": "#E[1]#M[2+3]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M[2]#B_0",
+    "translation": "#E_0#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sure, no problem.",
+    "translation": "<K>Sure, no problem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Work just wrapped up for the day.",
+    "translation": "Work just wrapped up for the day.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_0#B_0>",
+    "translation": "<#E[1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Much appreciated. I'd like to follow up on the matter",
+    "translation": "<C1>Much appreciated. I'd like to follow up on the matter",
+    "quote_type": "\""
+  },
+  {
+    "original": "we previously discussed.",
+    "translation": "we previously discussed.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>The team in charge of the Garten project—the",
+    "translation": "<C1>The team in charge of the Garten project—the",
+    "quote_type": "'"
+  },
+  {
+    "original": "Crossbell branch of the Epstein Foundation—",
+    "translation": "Crossbell branch of the Epstein Foundation—",
+    "quote_type": "'"
+  },
+  {
+    "original": "contacted me.",
+    "translation": "contacted me.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0>",
+    "translation": "<#E_0#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>It seems they've successfully secured a route of attack",
+    "translation": "<C1>It seems they've successfully secured a route of attack",
+    "quote_type": "\""
+  },
+  {
+    "original": "into the Second Domain of the Grim Garten.",
+    "translation": "into the Second Domain of the Grim Garten.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[2]#M_0#B_0>",
+    "translation": "<#L_0#G[2]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><E0>That was fast. Though I guess it's only natural with a",
+    "translation": "<K><E0>That was fast. Though I guess it's only natural with a",
+    "quote_type": "\""
+  },
+  {
+    "original": "pair of geniuses on staff.",
+    "translation": "pair of geniuses on staff.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_A#B_0>",
+    "translation": "<#E_8#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Hmm... You really are well informed.",
+    "translation": "<C1>Hmm... You really are well informed.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_A#B_0>",
+    "translation": "<#E[1]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>You don't appear to have anyone else present, and",
+    "translation": "<C1>You don't appear to have anyone else present, and",
+    "quote_type": "\""
+  },
+  {
+    "original": "we're in no particular hurry.",
+    "translation": "we're in no particular hurry.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<C1>So you're welcome to address this at whatever time is",
+    "translation": "<C1>So you're welcome to address this at whatever time is",
+    "quote_type": "\""
+  },
+  {
+    "original": "convenient for you and your group from tomorrow",
+    "translation": "convenient for you and your group from tomorrow",
+    "quote_type": "'"
+  },
+  {
+    "original": "onward.",
+    "translation": "onward.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[2]#M_A#B_0>",
+    "translation": "<#L_0#G[2]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Of course, if you're busy and need to deprioritize,",
+    "translation": "<C1>Of course, if you're busy and need to deprioritize,",
+    "quote_type": "\""
+  },
+  {
+    "original": "that's perfectly fine, too.",
+    "translation": "that's perfectly fine, too.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Well...",
+    "translation": "<K>Well...",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PortraitSound",
+    "translation": "sound.PortraitSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I'd like to show a couple people around the place, so",
+    "translation": "<K>I'd like to show a couple people around the place, so",
+    "quote_type": "\""
+  },
+  {
+    "original": "we might actually get to it tonight.",
+    "translation": "we might actually get to it tonight.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Kinda busy at the moment, though. I'll give you a",
+    "translation": "<K>Kinda busy at the moment, though. I'll give you a",
+    "quote_type": "\""
+  },
+  {
+    "original": "ring if things line up.",
+    "translation": "ring if things line up.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[11111110[autoE0]]#M_A#B_0>",
+    "translation": "<#E[11111110[autoE0]]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Acknowledged. Then if you'll excuse—",
+    "translation": "<C1>Acknowledged. Then if you'll excuse—",
+    "quote_type": "\""
+  },
+  {
+    "original": "Woman's Voice",
+    "translation": "Woman's Voice",
+    "quote_type": "\""
+  },
+  {
+    "original": "<C1>Hey, Alty, where's that Xipha standard",
+    "translation": "<C1>Hey, Alty, where's that Xipha standard",
+    "quote_type": "\""
+  },
+  {
+    "original": "communication unit again?",
+    "translation": "communication unit again?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[#70s10[autoL0]]#G[2]#M_0#B[07]",
+    "translation": "#L[#70s10[autoL0]]#G[2]#M_0#B[07]",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>I just wanna give the default settings a quick check",
+    "translation": "<C1>I just wanna give the default settings a quick check",
+    "quote_type": "'"
+  },
+  {
+    "original": "before we touch down.",
+    "translation": "before we touch down.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#L_0#G[2#150w4]#M_0#B[7]>",
+    "translation": "<#L_0#G[2#150w4]#M_0#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Ah, it's, um—actually, could this wait a moment? I'm",
+    "translation": "<C1>Ah, it's, um—actually, could this wait a moment? I'm",
+    "quote_type": "\""
+  },
+  {
+    "original": "in the middle of a call right now.",
+    "translation": "in the middle of a call right now.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Whoops, sorry! I'll just bug someone else about it.",
+    "translation": "<C1>Whoops, sorry! I'll just bug someone else about it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hey, Crooow!",
+    "translation": "Hey, Crooow!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[9]#M[G+8]#B_0",
+    "translation": "#E[9]#M[G+8]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...I don't recognize that voice, but I think I can piece",
+    "translation": "<K>...I don't recognize that voice, but I think I can piece",
+    "quote_type": "\""
+  },
+  {
+    "original": "the situation together.",
+    "translation": "the situation together.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Well... I'll have to ask that you refrain from prying",
+    "translation": "<C1>Well... I'll have to ask that you refrain from prying",
+    "quote_type": "\""
+  },
+  {
+    "original": "too deeply.",
+    "translation": "too deeply.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>In any event, please get in touch if you decide to take",
+    "translation": "<C1>In any event, please get in touch if you decide to take",
+    "quote_type": "'"
+  },
+  {
+    "original": "on the Garten. Goodbye for now.",
+    "translation": "on the Garten. Goodbye for now.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[1]#M_A#B_0",
+    "translation": "#E[1]#M_A#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hoo boy... Things must be pretty hectic over there.",
+    "translation": "<K>Hoo boy... Things must be pretty hectic over there.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M[2]#B_0>",
+    "translation": "<#E[3]#M[2]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Pretty sure that was an aircraft engine I heard... No",
+    "translation": "<K>(Pretty sure that was an aircraft engine I heard... No",
+    "quote_type": "'"
+  },
+  {
+    "original": "doubt they're making their way on-site right now.)",
+    "translation": "doubt they're making their way on-site right now.)",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M[0]#B_0>",
+    "translation": "<#E_8#M[0]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Stuff's probably about to go down here, too, but I",
+    "translation": "(Stuff's probably about to go down here, too, but I",
+    "quote_type": "\""
+  },
+  {
+    "original": "oughta squeeze in some virtual reality work when",
+    "translation": "oughta squeeze in some virtual reality work when",
+    "quote_type": "'"
+  },
+  {
+    "original": "I can.)",
+    "translation": "I can.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M[0]#B_0>",
+    "translation": "<#E[1]#M[0]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Should be able to access it from any of those remote",
+    "translation": "(Should be able to access it from any of those remote",
+    "quote_type": "'"
+  },
+  {
+    "original": "portals out and about.)",
+    "translation": "portals out and about.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Ah. Olha só quem é.)",
+    "translation": "<K>(Ah. Olha só quem é.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Voz de Garota",
+    "translation": "Voz de Garota",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Peço desculpas por ligar tão tarde.",
+    "translation": "<C1>Peço desculpas por ligar tão tarde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pode falar agora?",
+    "translation": "Pode falar agora?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Claro, sem problemas.",
+    "translation": "<K>Claro, sem problemas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O trabalho acabou de encerrar por hoje.",
+    "translation": "O trabalho acabou de encerrar por hoje.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Agradeço muito. Eu gostaria de dar andamento ao assunto",
+    "translation": "<C1>Agradeço muito. Eu gostaria de dar andamento ao assunto",
+    "quote_type": "'"
+  },
+  {
+    "original": "que discutimos anteriormente.",
+    "translation": "que discutimos anteriormente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>A equipe responsável pelo projeto Garten — a",
+    "translation": "<C1>A equipe responsável pelo projeto Garten — a",
+    "quote_type": "'"
+  },
+  {
+    "original": "filial de Crossbell da Fundação Epstein —",
+    "translation": "filial de Crossbell da Fundação Epstein —",
+    "quote_type": "'"
+  },
+  {
+    "original": "entrou em contato comigo.",
+    "translation": "entrou em contato comigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Parece que conseguiram garantir uma rota de ataque",
+    "translation": "<C1>Parece que conseguiram garantir uma rota de ataque",
+    "quote_type": "'"
+  },
+  {
+    "original": "para o Segundo Domínio do Grim Garten.",
+    "translation": "para o Segundo Domínio do Grim Garten.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><E0>Isso foi rápido. Mas acho que é natural com",
+    "translation": "<K><E0>Isso foi rápido. Mas acho que é natural com",
+    "quote_type": "'"
+  },
+  {
+    "original": "uma dupla de gênios na equipe.",
+    "translation": "uma dupla de gênios na equipe.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Hmm... Você realmente está bem informado.",
+    "translation": "<C1>Hmm... Você realmente está bem informado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Não parece ter mais ninguém aí com você, e",
+    "translation": "<C1>Não parece ter mais ninguém aí com você, e",
+    "quote_type": "'"
+  },
+  {
+    "original": "não estamos com pressa.",
+    "translation": "não estamos com pressa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Então podem lidar com isso no horário que for",
+    "translation": "<C1>Então podem lidar com isso no horário que for",
+    "quote_type": "'"
+  },
+  {
+    "original": "mais conveniente para você e seu grupo a partir",
+    "translation": "mais conveniente para você e seu grupo a partir",
+    "quote_type": "'"
+  },
+  {
+    "original": "de amanhã.",
+    "translation": "de amanhã.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Claro, se estiverem ocupados e precisarem despriorizar,",
+    "translation": "<C1>Claro, se estiverem ocupados e precisarem despriorizar,",
+    "quote_type": "'"
+  },
+  {
+    "original": "tudo bem também.",
+    "translation": "tudo bem também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Bem...",
+    "translation": "<K>Bem...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Eu queria mostrar o lugar pra umas pessoas, então",
+    "translation": "<K>Eu queria mostrar o lugar pra umas pessoas, então",
+    "quote_type": "'"
+  },
+  {
+    "original": "talvez a gente dê uma olhada ainda hoje à noite.",
+    "translation": "talvez a gente dê uma olhada ainda hoje à noite.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Só tô meio ocupado agora. Eu te dou um",
+    "translation": "<K>Só tô meio ocupado agora. Eu te dou um",
+    "quote_type": "'"
+  },
+  {
+    "original": "toque se as coisas se acertarem.",
+    "translation": "toque se as coisas se acertarem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Entendido. Então com sua licença—",
+    "translation": "<C1>Entendido. Então com sua licença—",
+    "quote_type": "'"
+  },
+  {
+    "original": "Voz de Mulher",
+    "translation": "Voz de Mulher",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Ei, Alty, cadê aquela unidade de comunicação",
+    "translation": "<C1>Ei, Alty, cadê aquela unidade de comunicação",
+    "quote_type": "'"
+  },
+  {
+    "original": "padrão da Xipha mesmo?",
+    "translation": "padrão da Xipha mesmo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Só quero dar uma checada rápida nas configurações padrão",
+    "translation": "<C1>Só quero dar uma checada rápida nas configurações padrão",
+    "quote_type": "'"
+  },
+  {
+    "original": "antes de a gente pousar.",
+    "translation": "antes de a gente pousar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Ah, é, hum—na verdade, isso pode esperar? Estou",
+    "translation": "<C1>Ah, é, hum—na verdade, isso pode esperar? Estou",
+    "quote_type": "'"
+  },
+  {
+    "original": "no meio de uma ligação agora.",
+    "translation": "no meio de uma ligação agora.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Opa, foi mal! Vou perturbar outra pessoa então.",
+    "translation": "<C1>Opa, foi mal! Vou perturbar outra pessoa então.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ei, Crooow!",
+    "translation": "Ei, Crooow!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...Não reconheço essa voz, mas acho que consigo",
+    "translation": "<K>...Não reconheço essa voz, mas acho que consigo",
+    "quote_type": "'"
+  },
+  {
+    "original": "entender a situação.",
+    "translation": "entender a situação.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Bem... vou ter que pedir para não investigar",
+    "translation": "<C1>Bem... vou ter que pedir para não investigar",
+    "quote_type": "'"
+  },
+  {
+    "original": "muito a fundo.",
+    "translation": "muito a fundo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>De qualquer forma, entre em contato se decidirem",
+    "translation": "<C1>De qualquer forma, entre em contato se decidirem",
+    "quote_type": "'"
+  },
+  {
+    "original": "encarar o Garten. Adeus por enquanto.",
+    "translation": "encarar o Garten. Adeus por enquanto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Vixe... As coisas devem estar bem agitadas por lá.",
+    "translation": "<K>Vixe... As coisas devem estar bem agitadas por lá.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Tenho quase certeza que ouvi o motor de uma aeronave... Sem",
+    "translation": "<K>(Tenho quase certeza que ouvi o motor de uma aeronave... Sem",
+    "quote_type": "'"
+  },
+  {
+    "original": "dúvida estão indo pro local agora mesmo.)",
+    "translation": "dúvida estão indo pro local agora mesmo.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "(As coisas provavelmente vão esquentar por aqui também, mas eu",
+    "translation": "(As coisas provavelmente vão esquentar por aqui também, mas eu",
+    "quote_type": "'"
+  },
+  {
+    "original": "deveria encaixar um trabalho de realidade virtual quando",
+    "translation": "deveria encaixar um trabalho de realidade virtual quando",
+    "quote_type": "'"
+  },
+  {
+    "original": "eu puder.)",
+    "translation": "eu puder.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Deve dar pra acessar de qualquer um daqueles portais",
+    "translation": "(Deve dar pra acessar de qualquer um daqueles portais",
+    "quote_type": "'"
+  },
+  {
+    "original": "remotos por aí.)",
+    "translation": "remotos por aí.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M[00100100100110010]#B_0",
+    "translation": "#E_0#M[00100100100110010]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>After that, Van and Renne rode the subway across the",
+    "translation": "<C1>After that, Van and Renne rode the subway across the",
+    "quote_type": "'"
+  },
+  {
+    "original": "capital, gathering hints as they went along.",
+    "translation": "capital, gathering hints as they went along.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Depois disso, Van e Renne pegaram o metrô pela",
+    "translation": "<C1>Depois disso, Van e Renne pegaram o metrô pela",
+    "quote_type": "'"
+  },
+  {
+    "original": "capital, reunindo pistas pelo caminho.",
+    "translation": "capital, reunindo pistas pelo caminho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M[2]#B_0",
+    "translation": "#E_2#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>'This is the final riddle.'",
+    "translation": "<C1>'This is the final riddle.'",
+    "quote_type": "\""
+  },
+  {
+    "original": "<C1>'The hidden treasure can be found where the kitty",
+    "translation": "<C1>'The hidden treasure can be found where the kitty",
+    "quote_type": "\""
+  },
+  {
+    "original": "and the spriggan first met.'",
+    "translation": "and the spriggan first met.'",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_E#M[2]#B_0",
+    "translation": "#E_E#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Now hold on a second.",
+    "translation": "<K>Now hold on a second.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_0#B_0>",
+    "translation": "<#E[9]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh. The other riddles have been rather indirect, but",
+    "translation": "Heh. The other riddles have been rather indirect, but",
+    "quote_type": "'"
+  },
+  {
+    "original": "this one gets straight to the point.",
+    "translation": "this one gets straight to the point.",
+    "quote_type": "'"
+  },
+  {
+    "original": "'Where the kitty and the spriggan first met.' Do you",
+    "translation": "'Where the kitty and the spriggan first met.' Do you",
+    "quote_type": "\""
+  },
+  {
+    "original": "remember, Van?",
+    "translation": "remember, Van?",
+    "quote_type": "'"
+  },
+  {
+    "original": "How could I forget?",
+    "translation": "How could I forget?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Let's not waste any more time.",
+    "translation": "Let's not waste any more time.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Right.",
+    "translation": "Right.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[8]#M[A]#B[7]>",
+    "translation": "<#E[8]#M[A]#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Ever the trickster, I swear...)",
+    "translation": "(Ever the trickster, I swear...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>'Esta é a charada final.'",
+    "translation": "<C1>'Esta é a charada final.'",
+    "quote_type": "\""
+  },
+  {
+    "original": "<C1>'O tesouro escondido pode ser encontrado onde a gatinha",
+    "translation": "<C1>'O tesouro escondido pode ser encontrado onde a gatinha",
+    "quote_type": "\""
+  },
+  {
+    "original": "e o spriggan se encontraram pela primeira vez.'",
+    "translation": "e o spriggan se encontraram pela primeira vez.'",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Agora espera um segundo.",
+    "translation": "<K>Agora espera um segundo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh. As outras charadas foram bem indiretas, mas",
+    "translation": "Heh. As outras charadas foram bem indiretas, mas",
+    "quote_type": "'"
+  },
+  {
+    "original": "essa vai direto ao ponto.",
+    "translation": "essa vai direto ao ponto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "'Onde a gatinha e o spriggan se encontraram pela primeira vez.' Você",
+    "translation": "'Onde a gatinha e o spriggan se encontraram pela primeira vez.' Você",
+    "quote_type": "\""
+  },
+  {
+    "original": "se lembra, Van?",
+    "translation": "se lembra, Van?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como eu poderia esquecer?",
+    "translation": "Como eu poderia esquecer?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não vamos perder mais tempo.",
+    "translation": "Não vamos perder mais tempo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Certo.",
+    "translation": "Certo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Sempre pregando peças, fala sério...)",
+    "translation": "(Sempre pregando peças, fala sério...)",
+    "quote_type": "'"
+  }
+]

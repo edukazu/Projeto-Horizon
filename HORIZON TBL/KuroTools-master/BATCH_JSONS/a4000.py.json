@@ -1,0 +1,5087 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "a4000.Dummy_talk1",
+    "translation": "a4000.Dummy_talk1",
+    "quote_type": "'"
+  },
+  {
+    "original": "a4000.Dummy_talk2",
+    "translation": "a4000.Dummy_talk2",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.TestParySet_M2100",
+    "translation": "debug.TestParySet_M2100",
+    "quote_type": "'"
+  },
+  {
+    "original": "In progress & set equipment",
+    "translation": "In progress & set equipment",
+    "quote_type": "'"
+  },
+  {
+    "original": "00-01: Old Sewer System",
+    "translation": "00-01: Old Sewer System",
+    "quote_type": "'"
+  },
+  {
+    "original": "00-02: Military Facilities",
+    "translation": "00-02: Military Facilities",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-00: Otogi no Niwa Castle (before the curtain)",
+    "translation": "FD-00: Otogi no Niwa Castle (before the curtain)",
+    "quote_type": "'"
+  },
+  {
+    "original": "01a-00: Messeldam",
+    "translation": "01a-00: Messeldam",
+    "quote_type": "'"
+  },
+  {
+    "original": "01a-01: Zecht Arms Branch Office",
+    "translation": "01a-01: Zecht Arms Branch Office",
+    "quote_type": "'"
+  },
+  {
+    "original": "01a-02: Coastal Cove",
+    "translation": "01a-02: Coastal Cove",
+    "quote_type": "'"
+  },
+  {
+    "original": "01b-01: Dirke Memorial Park (1)",
+    "translation": "01b-01: Dirke Memorial Park (1)",
+    "quote_type": "'"
+  },
+  {
+    "original": "01b-02: Black Ruined Street Disposal Zone",
+    "translation": "01b-02: Black Ruined Street Disposal Zone",
+    "quote_type": "'"
+  },
+  {
+    "original": "02a-01: Inside Taoyuan Restaurant",
+    "translation": "02a-01: Inside Taoyuan Restaurant",
+    "quote_type": "'"
+  },
+  {
+    "original": "02a-02: Anomalous Eroded Cave",
+    "translation": "02a-02: Anomalous Eroded Cave",
+    "quote_type": "'"
+  },
+  {
+    "original": "02a-03: Inside the Great Spire",
+    "translation": "02a-03: Inside the Great Spire",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-01: Abandoned subway line",
+    "translation": "02b-01: Abandoned subway line",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-02: Märchen Garten, special",
+    "translation": "02b-02: Märchen Garten, special",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-03: Aramis Academy",
+    "translation": "02b-03: Aramis Academy",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-04: Aramis Underground Auditorium",
+    "translation": "02b-04: Aramis Underground Auditorium",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-01: Nemeth Island, wandering",
+    "translation": "ex-01: Nemeth Island, wandering",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-01: Nemeth Island, morning EV battle",
+    "translation": "ex-01: Nemeth Island, morning EV battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-02: Nemeth Island, afternoon EV battle",
+    "translation": "ex-02: Nemeth Island, afternoon EV battle",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-03: EV battle at evening, Nemeth Island",
+    "translation": "ex-03: EV battle at evening, Nemeth Island",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-04: Nemeth Island, center",
+    "translation": "ex-04: Nemeth Island, center",
+    "quote_type": "'"
+  },
+  {
+    "original": "03a-01: Act 3-A, Blacklight District disposal section",
+    "translation": "03a-01: Act 3-A, Blacklight District disposal section",
+    "quote_type": "'"
+  },
+  {
+    "original": "03a-02: Act 3-A, Longlai Waterfall",
+    "translation": "03a-02: Act 3-A, Longlai Waterfall",
+    "quote_type": "'"
+  },
+  {
+    "original": "03b-01: Act 3-B, Grand Circuit",
+    "translation": "03b-01: Act 3-B, Grand Circuit",
+    "quote_type": "'"
+  },
+  {
+    "original": "03b-02: Act 3-B, Memorial Park (Alt)",
+    "translation": "03b-02: Act 3-B, Memorial Park (Alt)",
+    "quote_type": "'"
+  },
+  {
+    "original": "03c-01: Act 3-C, Underground ruins in front of station",
+    "translation": "03c-01: Act 3-C, Underground ruins in front of station",
+    "quote_type": "'"
+  },
+  {
+    "original": "03c-02: Act 3-C, Vashtar Palace",
+    "translation": "03c-02: Act 3-C, Vashtar Palace",
+    "quote_type": "'"
+  },
+  {
+    "original": "03d-01: Act 3-D, Tunnel road",
+    "translation": "03d-01: Act 3-D, Tunnel road",
+    "quote_type": "'"
+  },
+  {
+    "original": "03d-02: Act 3-D, Riverside basement",
+    "translation": "03d-02: Act 3-D, Riverside basement",
+    "quote_type": "'"
+  },
+  {
+    "original": "03d-03: Act 3-D, Crail Hills",
+    "translation": "03d-03: Act 3-D, Crail Hills",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-01: Act 3-E, Old Town",
+    "translation": "03e-01: Act 3-E, Old Town",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-02: Act 3-E, Mysterious space",
+    "translation": "03e-02: Act 3-E, Mysterious space",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-03: Act 3-E, Electro-space",
+    "translation": "03e-03: Act 3-E, Electro-space",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-04: Act 3-E, Military Facilities",
+    "translation": "03e-04: Act 3-E, Military Facilities",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-05: Act 3-E, Station Avenue",
+    "translation": "03e-05: Act 3-E, Station Avenue",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-06: Act 3-E, Trion Mall",
+    "translation": "03e-06: Act 3-E, Trion Mall",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-07: Act 3-E, Seiden District",
+    "translation": "03e-07: Act 3-E, Seiden District",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-08: Act 3-E, Vantail District",
+    "translation": "03e-08: Act 3-E, Vantail District",
+    "quote_type": "'"
+  },
+  {
+    "original": "03f-01: Act 3-F, Dirke Memorial Park",
+    "translation": "03f-01: Act 3-F, Dirke Memorial Park",
+    "quote_type": "'"
+  },
+  {
+    "original": "03f-02: Act 3-F, Gardenmaster Area",
+    "translation": "03f-02: Act 3-F, Gardenmaster Area",
+    "quote_type": "'"
+  },
+  {
+    "original": "04-01: Finale, Blacklight District disposal section",
+    "translation": "04-01: Finale, Blacklight District disposal section",
+    "quote_type": "'"
+  },
+  {
+    "original": "04-01: Finale, Final Dungeon",
+    "translation": "04-01: Finale, Final Dungeon",
+    "quote_type": "'"
+  },
+  {
+    "original": "04-01: Finale, Final Boss",
+    "translation": "04-01: Finale, Final Boss",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-01: Märchen Garten: Floor1",
+    "translation": "FD-01: Märchen Garten: Floor1",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-02: Märchen Garten: Floor2",
+    "translation": "FD-02: Märchen Garten: Floor2",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-03: Märchen Garten: Floor3",
+    "translation": "FD-03: Märchen Garten: Floor3",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-04: Märchen Garten: Floor4",
+    "translation": "FD-04: Märchen Garten: Floor4",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-05: Märchen Garten: Floor5",
+    "translation": "FD-05: Märchen Garten: Floor5",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-06: Märchen Garten: Floor6",
+    "translation": "FD-06: Märchen Garten: Floor6",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-07: Märchen Garten: Floor7",
+    "translation": "FD-07: Märchen Garten: Floor7",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-08: Märchen Garten: Floor8",
+    "translation": "FD-08: Märchen Garten: Floor8",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-09: Märchen Garten: Floor9",
+    "translation": "FD-09: Märchen Garten: Floor9",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-10: Märchen Garten: Floor10",
+    "translation": "FD-10: Märchen Garten: Floor10",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-11: Märchen Garten: Floor11",
+    "translation": "FD-11: Märchen Garten: Floor11",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-12: Märchen Garten: Floor12",
+    "translation": "FD-12: Märchen Garten: Floor12",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-13: Märchen Garten: Floor13",
+    "translation": "FD-13: Märchen Garten: Floor13",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-14: Märchen Garten: Floor14",
+    "translation": "FD-14: Märchen Garten: Floor14",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-15: Märchen Garten: Floor15",
+    "translation": "FD-15: Märchen Garten: Floor15",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-16: Märchen Garten: Floor16",
+    "translation": "FD-16: Märchen Garten: Floor16",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST1: Enemies for battle verification",
+    "translation": "TEST1: Enemies for battle verification",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST2: Humanoid roaming enemy 01",
+    "translation": "TEST2: Humanoid roaming enemy 01",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST3: Humanoid roaming enemy 02",
+    "translation": "TEST3: Humanoid roaming enemy 02",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST4: Humanoid for Quest (1)",
+    "translation": "TEST4: Humanoid for Quest (1)",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST5: For Quests, Gangster",
+    "translation": "TEST5: For Quests, Gangster",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST6: July addition (1)",
+    "translation": "TEST6: July addition (1)",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST7: July addition (2)",
+    "translation": "TEST7: July addition (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST8: August addition and color change",
+    "translation": "TEST8: August addition and color change",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Battle Verification</C>",
+    "translation": "<K><C1>Battle Verification</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Humanoid Series (1)</C>",
+    "translation": "<K><C1>Humanoid Series (1)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Humanoid Series (2)</C>",
+    "translation": "<K><C1>Humanoid Series (2)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Event combat</C>",
+    "translation": "<K><C1>Event combat</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[HUNTER SERIES</C>",
+    "translation": "<K><C1>[HUNTER SERIES</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0500: [Introduction] The Old Sewerage System</C>",
+    "translation": "<K><C1>[d0500: [Introduction] The Old Sewerage System</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0800: [Introduction] Military Facilities</C>",
+    "translation": "<K><C1>[d0800: [Introduction] Military Facilities</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d****: [Before the Curtain] Märchen Garten, Level",
+    "translation": "<K><C1>[d****: [Before the Curtain] Märchen Garten, Level",
+    "quote_type": "'"
+  },
+  {
+    "original": "1]</C>",
+    "translation": "1]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[t6000: [Act 1, Regional] Messeldam.</C>",
+    "translation": "<K><C1>[t6000: [Act 1, Regional] Messeldam.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1000: [Act 1, Regional] Zecht Arms Branch",
+    "translation": "<K><C1>[d1000: [Act 1, Regional] Zecht Arms Branch",
+    "quote_type": "'"
+  },
+  {
+    "original": "Office]</C>",
+    "translation": "Office]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1100: [Act 1, Regional] Coastal Inlet]</C>",
+    "translation": "<K><C1>[d1100: [Act 1, Regional] Coastal Inlet]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>m3010: [Act 1, Capital] Dirke Memorial Park (1)</C>",
+    "translation": "<K><C1>m3010: [Act 1, Capital] Dirke Memorial Park (1)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1500: [Act 1, Capital] Black Exile Street Disposal",
+    "translation": "<K><C1>[d1500: [Act 1, Capital] Black Exile Street Disposal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Zone]</C>",
+    "translation": "Zone]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2000: [Act 2, Region] Inside Taoyuan Restaurant].</C>",
+    "translation": "<K><C1>[d2000: [Act 2, Region] Inside Taoyuan Restaurant].</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2100: [Act 2, Region] Eroded Cave (mutation)</C>",
+    "translation": "<K><C1>[d2100: [Act 2, Region] Eroded Cave (mutation)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>D2200: [Act 2, Regional] Inside the Great Spire</C>",
+    "translation": "<K><C1>D2200: [Act 2, Regional] Inside the Great Spire</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>m6000: [Act 2, Capital] Discontinued Subway Lines.</C>",
+    "translation": "<K><C1>m6000: [Act 2, Capital] Discontinued Subway Lines.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>d0309: [Act 2, Capital] Otogi no Niwa Castle EX01]</C>",
+    "translation": "<K><C1>d0309: [Act 2, Capital] Otogi no Niwa Castle EX01]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2500: [Act 2, Capital] Aramis Academy]</C>",
+    "translation": "<K><C1>[d2500: [Act 2, Capital] Aramis Academy]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2500: [Act 2, Capital] Aramis Underground",
+    "translation": "<K><C1>[d2500: [Act 2, Capital] Aramis Underground",
+    "quote_type": "'"
+  },
+  {
+    "original": "Auditorium]</C>",
+    "translation": "Auditorium]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3000: [Fragments] Nemeth Island, Prowl]</C>",
+    "translation": "<K><C1>[d3000: [Fragments] Nemeth Island, Prowl]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3000: [Fragments] Nemeth Island, Morning EV",
+    "translation": "<K><C1>[d3000: [Fragments] Nemeth Island, Morning EV",
+    "quote_type": "'"
+  },
+  {
+    "original": "Combat]</C>",
+    "translation": "Combat]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3000: [Fragments] Nemeth Island, Afternoon EV",
+    "translation": "<K><C1>[d3000: [Fragments] Nemeth Island, Afternoon EV",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3000: [Fragments] Nemeth Island, Evening &",
+    "translation": "<K><C1>[d3000: [Fragments] Nemeth Island, Evening &",
+    "quote_type": "'"
+  },
+  {
+    "original": "Night EV Combat]</C>",
+    "translation": "Night EV Combat]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3400: [Fragments] Nemeth Island, central part]</C>",
+    "translation": "<K><C1>[d3400: [Fragments] Nemeth Island, central part]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1500: [Act 3-A] Blacklight District disposal",
+    "translation": "<K><C1>[d1500: [Act 3-A] Blacklight District disposal",
+    "quote_type": "'"
+  },
+  {
+    "original": "section]</C>",
+    "translation": "section]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>d1500: [Act 3-A] Long Lai Waterfall]</C>",
+    "translation": "<K><C1>d1500: [Act 3-A] Long Lai Waterfall]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c2200: [Act 3-B] Grand Circuit]</C>",
+    "translation": "<K><C1>[c2200: [Act 3-B] Grand Circuit]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[D3550: [Act 3-B] Memorial Park (mutation)]</C>",
+    "translation": "<K><C1>[D3550: [Act 3-B] Memorial Park (mutation)]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[m0100: [Act 3-C] Underground ruins in front of the",
+    "translation": "<K><C1>[m0100: [Act 3-C] Underground ruins in front of the",
+    "quote_type": "'"
+  },
+  {
+    "original": "station]</C>",
+    "translation": "station]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3600: [Act 3-C] Vashtar Palace]</C>",
+    "translation": "<K><C1>[d3600: [Act 3-C] Vashtar Palace]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[l3110: [Act 3-D] Tunnel Road]</C>",
+    "translation": "<K><C1>[l3110: [Act 3-D] Tunnel Road]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[m0000: [Act 3-D] Riverside Underground]</C>",
+    "translation": "<K><C1>[m0000: [Act 3-D] Riverside Underground]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3700: [Act 3-D] Crail Hills]</C>",
+    "translation": "<K><C1>[d3700: [Act 3-D] Crail Hills]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c0000: [Act 3-E] Old Town]</C>",
+    "translation": "<K><C1>[c0000: [Act 3-E] Old Town]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[e2500: [Act 3-E] Mysterious Space]</C>",
+    "translation": "<K><C1>[e2500: [Act 3-E] Mysterious Space]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3650: [Act 3-E] The Electric World]</C>",
+    "translation": "<K><C1>[d3650: [Act 3-E] The Electric World]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0800: [Act 3-E] Military Facilities]</C>",
+    "translation": "<K><C1>[d0800: [Act 3-E] Military Facilities]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c0400: [Act 3-E] Station Avenue]</C>",
+    "translation": "<K><C1>[c0400: [Act 3-E] Station Avenue]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c1800: [Act 3-E] Trion Mall]</C>",
+    "translation": "<K><C1>[c1800: [Act 3-E] Trion Mall]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c0800: [Act 3-E] Seiden District]</C>",
+    "translation": "<K><C1>[c0800: [Act 3-E] Seiden District]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c1000: [Act 3-E] Vantail District]</C>",
+    "translation": "<K><C1>[c1000: [Act 3-E] Vantail District]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d****: [Act 3] Route F</C>",
+    "translation": "<K><C1>[d****: [Act 3] Route F</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3800: [Act 3, F] The Realm of the Gardenmaster]</C>",
+    "translation": "<K><C1>[d3800: [Act 3, F] The Realm of the Gardenmaster]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d****: [Act 3] Last]</C>",
+    "translation": "<K><C1>[d****: [Act 3] Last]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d4000: [Finale] Final Dungeon]</C>",
+    "translation": "<K><C1>[d4000: [Finale] Final Dungeon]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d4000: [Finale] Final Battle]</C>",
+    "translation": "<K><C1>[d4000: [Finale] Final Battle]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0100-d0190: [Märchen Garten] Floor1]</C>",
+    "translation": "<K><C1>[d0100-d0190: [Märchen Garten] Floor1]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0100-d0190: [Märchen Garten] Floor2]</C>",
+    "translation": "<K><C1>[d0100-d0190: [Märchen Garten] Floor2]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0200-d0290: [Märchen Garten] Floor3]</C>",
+    "translation": "<K><C1>[d0200-d0290: [Märchen Garten] Floor3]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0200-d0290: [Märchen Garten] Floor4]</C>",
+    "translation": "<K><C1>[d0200-d0290: [Märchen Garten] Floor4]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0300-d0390: [Märchen Garten] Floor5]</C>",
+    "translation": "<K><C1>[d0300-d0390: [Märchen Garten] Floor5]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0300-d0390: [Märchen Garten] Floor6]</C>",
+    "translation": "<K><C1>[d0300-d0390: [Märchen Garten] Floor6]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0201-d0290: [Märchen Garten] Floor7]</C>",
+    "translation": "<K><C1>[d0201-d0290: [Märchen Garten] Floor7]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0301-d0390: [Märchen Garten] Floor8]</C>",
+    "translation": "<K><C1>[d0301-d0390: [Märchen Garten] Floor8]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0101-d0190: [Märchen Garten] Floor9]</C>",
+    "translation": "<K><C1>[d0101-d0190: [Märchen Garten] Floor9]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0401-d0491: [Märchen Garten] Floor10]</C>",
+    "translation": "<K><C1>[d0401-d0491: [Märchen Garten] Floor10]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0201-d0291: [Märchen Garten] Floor11]</C>",
+    "translation": "<K><C1>[d0201-d0291: [Märchen Garten] Floor11]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0300-d0390: [Märchen Garten] Floor12]</C>",
+    "translation": "<K><C1>[d0300-d0390: [Märchen Garten] Floor12]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0401-d0491: [Märchen Garten] Floor13]</C>",
+    "translation": "<K><C1>[d0401-d0491: [Märchen Garten] Floor13]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0200-d0290: [Märchen Garten] Floor14]</C>",
+    "translation": "<K><C1>[d0200-d0290: [Märchen Garten] Floor14]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0301-d0391: [Märchen Garten] Floor15]</C>",
+    "translation": "<K><C1>[d0301-d0391: [Märchen Garten] Floor15]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0400-d0490: [Märchen Garten] Floor16]</C>",
+    "translation": "<K><C1>[d0400-d0490: [Märchen Garten] Floor16]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Quest Use Gangster]</C>",
+    "translation": "<K><C1>[Quest Use Gangster]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[July Color Change 1]</C>",
+    "translation": "<K><C1>[July Color Change 1]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Additional color-changing enemies]</C>",
+    "translation": "<K><C1>[Additional color-changing enemies]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_00_a_SetEquipDEBUG",
+    "translation": "debug.ED9_2_00_a_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_00_b_SetEquipDEBUG",
+    "translation": "debug.ED9_2_00_b_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_01A_a_SetEquipDEBUG",
+    "translation": "debug.ED9_2_01A_a_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_01A_b_SetEquipDEBUG",
+    "translation": "debug.ED9_2_01A_b_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_01B_a_SetEquipDEBUG",
+    "translation": "debug.ED9_2_01B_a_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_01B_b_SetEquipDEBUG",
+    "translation": "debug.ED9_2_01B_b_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_02A_a_SetEquipDEBUG",
+    "translation": "debug.ED9_2_02A_a_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_02A_b_SetEquipDEBUG",
+    "translation": "debug.ED9_2_02A_b_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_02B_a_SetEquipDEBUG",
+    "translation": "debug.ED9_2_02B_a_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_02B_b_SetEquipDEBUG",
+    "translation": "debug.ED9_2_02B_b_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_03_a_SetEquipDEBUG",
+    "translation": "debug.ED9_2_03_a_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_03_b_SetEquipDEBUG",
+    "translation": "debug.ED9_2_03_b_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "debug.ED9_2_03_c_SetEquipDEBUG",
+    "translation": "debug.ED9_2_03_c_SetEquipDEBUG",
+    "quote_type": "'"
+  },
+  {
+    "original": "Em progresso e equip. definido",
+    "translation": "Em progresso e equip. definido",
+    "quote_type": "'"
+  },
+  {
+    "original": "00-01: Antigo Sistema de Esgoto",
+    "translation": "00-01: Antigo Sistema de Esgoto",
+    "quote_type": "'"
+  },
+  {
+    "original": "00-02: Instalações Militares",
+    "translation": "00-02: Instalações Militares",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-00: Castelo Otogi no Niwa (antes da cortina)",
+    "translation": "FD-00: Castelo Otogi no Niwa (antes da cortina)",
+    "quote_type": "'"
+  },
+  {
+    "original": "01a-01: Filial da Zecht Arms",
+    "translation": "01a-01: Filial da Zecht Arms",
+    "quote_type": "'"
+  },
+  {
+    "original": "01a-02: Enseada Costeira",
+    "translation": "01a-02: Enseada Costeira",
+    "quote_type": "'"
+  },
+  {
+    "original": "01b-01: Parque Memorial Dirke (1)",
+    "translation": "01b-01: Parque Memorial Dirke (1)",
+    "quote_type": "'"
+  },
+  {
+    "original": "01b-02: Zona de Descarte da Rua Negra em Ruínas",
+    "translation": "01b-02: Zona de Descarte da Rua Negra em Ruínas",
+    "quote_type": "'"
+  },
+  {
+    "original": "02a-01: Dentro do Restaurante Taoyuan",
+    "translation": "02a-01: Dentro do Restaurante Taoyuan",
+    "quote_type": "'"
+  },
+  {
+    "original": "02a-02: Caverna Erodida Anômala",
+    "translation": "02a-02: Caverna Erodida Anômala",
+    "quote_type": "'"
+  },
+  {
+    "original": "02a-03: Dentro da Grande Agulha",
+    "translation": "02a-03: Dentro da Grande Agulha",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-01: Linha de metrô abandonada",
+    "translation": "02b-01: Linha de metrô abandonada",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-02: Märchen Garten, especial",
+    "translation": "02b-02: Märchen Garten, especial",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-03: Academia Aramis",
+    "translation": "02b-03: Academia Aramis",
+    "quote_type": "'"
+  },
+  {
+    "original": "02b-04: Auditório Subterrâneo da Aramis",
+    "translation": "02b-04: Auditório Subterrâneo da Aramis",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-01: Ilha Nemeth, vagando",
+    "translation": "ex-01: Ilha Nemeth, vagando",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-01: Ilha Nemeth, batalha de evento manhã",
+    "translation": "ex-01: Ilha Nemeth, batalha de evento manhã",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-02: Ilha Nemeth, batalha de evento tarde",
+    "translation": "ex-02: Ilha Nemeth, batalha de evento tarde",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-03: Batalha de evento ao anoitecer, Ilha Nemeth",
+    "translation": "ex-03: Batalha de evento ao anoitecer, Ilha Nemeth",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-04: Ilha Nemeth, centro",
+    "translation": "ex-04: Ilha Nemeth, centro",
+    "quote_type": "'"
+  },
+  {
+    "original": "03a-01: Ato 3-A, seção de descarte do Distrito Blacklight",
+    "translation": "03a-01: Ato 3-A, seção de descarte do Distrito Blacklight",
+    "quote_type": "'"
+  },
+  {
+    "original": "03a-02: Ato 3-A, Cachoeira de Longlai",
+    "translation": "03a-02: Ato 3-A, Cachoeira de Longlai",
+    "quote_type": "'"
+  },
+  {
+    "original": "03b-01: Ato 3-B, Grande Circuito",
+    "translation": "03b-01: Ato 3-B, Grande Circuito",
+    "quote_type": "'"
+  },
+  {
+    "original": "03b-02: Ato 3-B, Parque Memorial (Alt)",
+    "translation": "03b-02: Ato 3-B, Parque Memorial (Alt)",
+    "quote_type": "'"
+  },
+  {
+    "original": "03c-01: Ato 3-C, Ruínas subterrâneas em frente à estação",
+    "translation": "03c-01: Ato 3-C, Ruínas subterrâneas em frente à estação",
+    "quote_type": "'"
+  },
+  {
+    "original": "03c-02: Ato 3-C, Palácio Vashtar",
+    "translation": "03c-02: Ato 3-C, Palácio Vashtar",
+    "quote_type": "'"
+  },
+  {
+    "original": "03d-01: Ato 3-D, Estrada do túnel",
+    "translation": "03d-01: Ato 3-D, Estrada do túnel",
+    "quote_type": "'"
+  },
+  {
+    "original": "03d-02: Ato 3-D, Subsolo de Riverside",
+    "translation": "03d-02: Ato 3-D, Subsolo de Riverside",
+    "quote_type": "'"
+  },
+  {
+    "original": "03d-03: Ato 3-D, Colinas Crail",
+    "translation": "03d-03: Ato 3-D, Colinas Crail",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-01: Ato 3-E, Cidade Velha",
+    "translation": "03e-01: Ato 3-E, Cidade Velha",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-02: Ato 3-E, Espaço misterioso",
+    "translation": "03e-02: Ato 3-E, Espaço misterioso",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-03: Ato 3-E, Eletro-espaço",
+    "translation": "03e-03: Ato 3-E, Eletro-espaço",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-04: Ato 3-E, Instalações Militares",
+    "translation": "03e-04: Ato 3-E, Instalações Militares",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-05: Ato 3-E, Avenida da Estação",
+    "translation": "03e-05: Ato 3-E, Avenida da Estação",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-06: Ato 3-E, Shopping Trion",
+    "translation": "03e-06: Ato 3-E, Shopping Trion",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-07: Ato 3-E, Distrito Seiden",
+    "translation": "03e-07: Ato 3-E, Distrito Seiden",
+    "quote_type": "'"
+  },
+  {
+    "original": "03e-08: Ato 3-E, Distrito Vantail",
+    "translation": "03e-08: Ato 3-E, Distrito Vantail",
+    "quote_type": "'"
+  },
+  {
+    "original": "03f-01: Ato 3-F, Parque Memorial Dirke",
+    "translation": "03f-01: Ato 3-F, Parque Memorial Dirke",
+    "quote_type": "'"
+  },
+  {
+    "original": "03f-02: Ato 3-F, Área do Mestre do Jardim",
+    "translation": "03f-02: Ato 3-F, Área do Mestre do Jardim",
+    "quote_type": "'"
+  },
+  {
+    "original": "04-01: Final, seção de descarte do Distrito Blacklight",
+    "translation": "04-01: Final, seção de descarte do Distrito Blacklight",
+    "quote_type": "'"
+  },
+  {
+    "original": "04-01: Final, Masmorra Final",
+    "translation": "04-01: Final, Masmorra Final",
+    "quote_type": "'"
+  },
+  {
+    "original": "04-01: Final, Chefão Final",
+    "translation": "04-01: Final, Chefão Final",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-01: Märchen Garten: Andar 1",
+    "translation": "FD-01: Märchen Garten: Andar 1",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-02: Märchen Garten: Andar 2",
+    "translation": "FD-02: Märchen Garten: Andar 2",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-03: Märchen Garten: Andar 3",
+    "translation": "FD-03: Märchen Garten: Andar 3",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-04: Märchen Garten: Andar 4",
+    "translation": "FD-04: Märchen Garten: Andar 4",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-05: Märchen Garten: Andar 5",
+    "translation": "FD-05: Märchen Garten: Andar 5",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-06: Märchen Garten: Andar 6",
+    "translation": "FD-06: Märchen Garten: Andar 6",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-07: Märchen Garten: Andar 7",
+    "translation": "FD-07: Märchen Garten: Andar 7",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-08: Märchen Garten: Andar 8",
+    "translation": "FD-08: Märchen Garten: Andar 8",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-09: Märchen Garten: Andar 9",
+    "translation": "FD-09: Märchen Garten: Andar 9",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-10: Märchen Garten: Andar 10",
+    "translation": "FD-10: Märchen Garten: Andar 10",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-11: Märchen Garten: Andar 11",
+    "translation": "FD-11: Märchen Garten: Andar 11",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-12: Märchen Garten: Andar 12",
+    "translation": "FD-12: Märchen Garten: Andar 12",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-13: Märchen Garten: Andar 13",
+    "translation": "FD-13: Märchen Garten: Andar 13",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-14: Märchen Garten: Andar 14",
+    "translation": "FD-14: Märchen Garten: Andar 14",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-15: Märchen Garten: Andar 15",
+    "translation": "FD-15: Märchen Garten: Andar 15",
+    "quote_type": "'"
+  },
+  {
+    "original": "FD-16: Märchen Garten: Andar 16",
+    "translation": "FD-16: Märchen Garten: Andar 16",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST1: Inimigos para verificação de batalha",
+    "translation": "TEST1: Inimigos para verificação de batalha",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST2: Inimigo humanoide vagando 01",
+    "translation": "TEST2: Inimigo humanoide vagando 01",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST3: Inimigo humanoide vagando 02",
+    "translation": "TEST3: Inimigo humanoide vagando 02",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST4: Humanoide para Missão (1)",
+    "translation": "TEST4: Humanoide para Missão (1)",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST5: Para Missões, Gângster",
+    "translation": "TEST5: Para Missões, Gângster",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST6: Adição de julho (1)",
+    "translation": "TEST6: Adição de julho (1)",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST7: Adição de julho (2)",
+    "translation": "TEST7: Adição de julho (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "TEST8: Adição de agosto e mudança de cor",
+    "translation": "TEST8: Adição de agosto e mudança de cor",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Verificação de Batalha</C>",
+    "translation": "<K><C1>Verificação de Batalha</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Série Humanoide (1)</C>",
+    "translation": "<K><C1>Série Humanoide (1)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Série Humanoide (2)</C>",
+    "translation": "<K><C1>Série Humanoide (2)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>Combate de evento</C>",
+    "translation": "<K><C1>Combate de evento</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[SÉRIE CAÇADORES</C>",
+    "translation": "<K><C1>[SÉRIE CAÇADORES</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0500: [Introdução] O Antigo Sistema de Esgoto</C>",
+    "translation": "<K><C1>[d0500: [Introdução] O Antigo Sistema de Esgoto</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0800: [Introdução] Instalações Militares</C>",
+    "translation": "<K><C1>[d0800: [Introdução] Instalações Militares</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d****: [Antes da Cortina] Märchen Garten, Nível",
+    "translation": "<K><C1>[d****: [Antes da Cortina] Märchen Garten, Nível",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[t6000: [Ato 1, Regional] Messeldam.</C>",
+    "translation": "<K><C1>[t6000: [Ato 1, Regional] Messeldam.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1000: [Ato 1, Regional] Filial da Zecht",
+    "translation": "<K><C1>[d1000: [Ato 1, Regional] Filial da Zecht",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arms]</C>",
+    "translation": "Arms]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1100: [Ato 1, Regional] Enseada Costeira]</C>",
+    "translation": "<K><C1>[d1100: [Ato 1, Regional] Enseada Costeira]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>m3010: [Ato 1, Capital] Parque Memorial Dirke (1)</C>",
+    "translation": "<K><C1>m3010: [Ato 1, Capital] Parque Memorial Dirke (1)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1500: [Ato 1, Capital] Zona de Descarte da Rua do",
+    "translation": "<K><C1>[d1500: [Ato 1, Capital] Zona de Descarte da Rua do",
+    "quote_type": "'"
+  },
+  {
+    "original": "Exílio Negro]</C>",
+    "translation": "Exílio Negro]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2000: [Ato 2, Regional] Dentro do Restaurante Taoyuan].</C>",
+    "translation": "<K><C1>[d2000: [Ato 2, Regional] Dentro do Restaurante Taoyuan].</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2100: [Ato 2, Regional] Caverna Erodida (mutação)</C>",
+    "translation": "<K><C1>[d2100: [Ato 2, Regional] Caverna Erodida (mutação)</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>D2200: [Ato 2, Regional] Dentro da Grande Agulha</C>",
+    "translation": "<K><C1>D2200: [Ato 2, Regional] Dentro da Grande Agulha</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>m6000: [Ato 2, Capital] Linhas de Metrô Desativadas.</C>",
+    "translation": "<K><C1>m6000: [Ato 2, Capital] Linhas de Metrô Desativadas.</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>d0309: [Ato 2, Capital] Castelo Otogi no Niwa EX01]</C>",
+    "translation": "<K><C1>d0309: [Ato 2, Capital] Castelo Otogi no Niwa EX01]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2500: [Ato 2, Capital] Academia Aramis]</C>",
+    "translation": "<K><C1>[d2500: [Ato 2, Capital] Academia Aramis]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d2500: [Ato 2, Capital] Auditório Subterrâneo da",
+    "translation": "<K><C1>[d2500: [Ato 2, Capital] Auditório Subterrâneo da",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aramis]</C>",
+    "translation": "Aramis]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3000: [Fragmentos] Ilha Nemeth, Prowl]</C>",
+    "translation": "<K><C1>[d3000: [Fragmentos] Ilha Nemeth, Prowl]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3000: [Fragmentos] Ilha Nemeth, Combate de",
+    "translation": "<K><C1>[d3000: [Fragmentos] Ilha Nemeth, Combate de",
+    "quote_type": "'"
+  },
+  {
+    "original": "Evento da Manhã]</C>",
+    "translation": "Evento da Manhã]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Evento da Tarde]</C>",
+    "translation": "Evento da Tarde]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3000: [Fragmentos] Ilha Nemeth, Combate de Evento",
+    "translation": "<K><C1>[d3000: [Fragmentos] Ilha Nemeth, Combate de Evento",
+    "quote_type": "'"
+  },
+  {
+    "original": "Noite e Anoitecer]</C>",
+    "translation": "Noite e Anoitecer]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3400: [Fragmentos] Ilha Nemeth, parte central]</C>",
+    "translation": "<K><C1>[d3400: [Fragmentos] Ilha Nemeth, parte central]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d1500: [Ato 3-A] Seção de descarte do Distrito",
+    "translation": "<K><C1>[d1500: [Ato 3-A] Seção de descarte do Distrito",
+    "quote_type": "'"
+  },
+  {
+    "original": "Blacklight]</C>",
+    "translation": "Blacklight]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>d1500: [Ato 3-A] Cachoeira de Long Lai]</C>",
+    "translation": "<K><C1>d1500: [Ato 3-A] Cachoeira de Long Lai]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c2200: [Ato 3-B] Grande Circuito]</C>",
+    "translation": "<K><C1>[c2200: [Ato 3-B] Grande Circuito]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[D3550: [Ato 3-B] Parque Memorial (mutação)]</C>",
+    "translation": "<K><C1>[D3550: [Ato 3-B] Parque Memorial (mutação)]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[m0100: [Ato 3-C] Ruínas subterrâneas em frente à",
+    "translation": "<K><C1>[m0100: [Ato 3-C] Ruínas subterrâneas em frente à",
+    "quote_type": "'"
+  },
+  {
+    "original": "estação]</C>",
+    "translation": "estação]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3600: [Ato 3-C] Palácio Vashtar]</C>",
+    "translation": "<K><C1>[d3600: [Ato 3-C] Palácio Vashtar]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[l3110: [Ato 3-D] Estrada do Túnel]</C>",
+    "translation": "<K><C1>[l3110: [Ato 3-D] Estrada do Túnel]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[m0000: [Ato 3-D] Subsolo de Riverside]</C>",
+    "translation": "<K><C1>[m0000: [Ato 3-D] Subsolo de Riverside]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3700: [Ato 3-D] Colinas Crail]</C>",
+    "translation": "<K><C1>[d3700: [Ato 3-D] Colinas Crail]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c0000: [Ato 3-E] Cidade Velha]</C>",
+    "translation": "<K><C1>[c0000: [Ato 3-E] Cidade Velha]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[e2500: [Ato 3-E] Espaço Misterioso]</C>",
+    "translation": "<K><C1>[e2500: [Ato 3-E] Espaço Misterioso]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3650: [Ato 3-E] O Mundo Elétrico]</C>",
+    "translation": "<K><C1>[d3650: [Ato 3-E] O Mundo Elétrico]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0800: [Ato 3-E] Instalações Militares]</C>",
+    "translation": "<K><C1>[d0800: [Ato 3-E] Instalações Militares]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c0400: [Ato 3-E] Avenida da Estação]</C>",
+    "translation": "<K><C1>[c0400: [Ato 3-E] Avenida da Estação]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c1800: [Ato 3-E] Shopping Trion]</C>",
+    "translation": "<K><C1>[c1800: [Ato 3-E] Shopping Trion]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c0800: [Ato 3-E] Distrito Seiden]</C>",
+    "translation": "<K><C1>[c0800: [Ato 3-E] Distrito Seiden]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[c1000: [Ato 3-E] Distrito Vantail]</C>",
+    "translation": "<K><C1>[c1000: [Ato 3-E] Distrito Vantail]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d****: [Ato 3] Rota F</C>",
+    "translation": "<K><C1>[d****: [Ato 3] Rota F</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d3800: [Ato 3, F] O Reino do Mestre do Jardim]</C>",
+    "translation": "<K><C1>[d3800: [Ato 3, F] O Reino do Mestre do Jardim]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d****: [Ato 3] Último]</C>",
+    "translation": "<K><C1>[d****: [Ato 3] Último]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d4000: [Final] Masmorra Final]</C>",
+    "translation": "<K><C1>[d4000: [Final] Masmorra Final]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d4000: [Final] Batalha Final]</C>",
+    "translation": "<K><C1>[d4000: [Final] Batalha Final]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0100-d0190: [Märchen Garten] Andar 1]</C>",
+    "translation": "<K><C1>[d0100-d0190: [Märchen Garten] Andar 1]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0100-d0190: [Märchen Garten] Andar 2]</C>",
+    "translation": "<K><C1>[d0100-d0190: [Märchen Garten] Andar 2]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0200-d0290: [Märchen Garten] Andar 3]</C>",
+    "translation": "<K><C1>[d0200-d0290: [Märchen Garten] Andar 3]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0200-d0290: [Märchen Garten] Andar 4]</C>",
+    "translation": "<K><C1>[d0200-d0290: [Märchen Garten] Andar 4]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0300-d0390: [Märchen Garten] Andar 5]</C>",
+    "translation": "<K><C1>[d0300-d0390: [Märchen Garten] Andar 5]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0300-d0390: [Märchen Garten] Andar 6]</C>",
+    "translation": "<K><C1>[d0300-d0390: [Märchen Garten] Andar 6]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0201-d0290: [Märchen Garten] Andar 7]</C>",
+    "translation": "<K><C1>[d0201-d0290: [Märchen Garten] Andar 7]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0301-d0390: [Märchen Garten] Andar 8]</C>",
+    "translation": "<K><C1>[d0301-d0390: [Märchen Garten] Andar 8]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0101-d0190: [Märchen Garten] Andar 9]</C>",
+    "translation": "<K><C1>[d0101-d0190: [Märchen Garten] Andar 9]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0401-d0491: [Märchen Garten] Andar 10]</C>",
+    "translation": "<K><C1>[d0401-d0491: [Märchen Garten] Andar 10]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0201-d0291: [Märchen Garten] Andar 11]</C>",
+    "translation": "<K><C1>[d0201-d0291: [Märchen Garten] Andar 11]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0300-d0390: [Märchen Garten] Andar 12]</C>",
+    "translation": "<K><C1>[d0300-d0390: [Märchen Garten] Andar 12]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0401-d0491: [Märchen Garten] Andar 13]</C>",
+    "translation": "<K><C1>[d0401-d0491: [Märchen Garten] Andar 13]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0200-d0290: [Märchen Garten] Andar 14]</C>",
+    "translation": "<K><C1>[d0200-d0290: [Märchen Garten] Andar 14]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0301-d0391: [Märchen Garten] Andar 15]</C>",
+    "translation": "<K><C1>[d0301-d0391: [Märchen Garten] Andar 15]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[d0400-d0490: [Märchen Garten] Andar 16]</C>",
+    "translation": "<K><C1>[d0400-d0490: [Märchen Garten] Andar 16]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Uso de Missão Gângster]</C>",
+    "translation": "<K><C1>[Uso de Missão Gângster]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Mudança de Cor de Julho 1]</C>",
+    "translation": "<K><C1>[Mudança de Cor de Julho 1]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K><C1>[Inimigos adicionais de mudança de cor]</C>",
+    "translation": "<K><C1>[Inimigos adicionais de mudança de cor]</C>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Into work now",
+    "translation": "Into work now",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Al Birgasso",
+    "translation": "Enemy01: Al Birgasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Aura Geist",
+    "translation": "Enemy02: Aura Geist",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Lily Mover",
+    "translation": "Enemy03: Lily Mover",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Mitsume Drome",
+    "translation": "Enemy04: Mitsume Drome",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Peck Chaser",
+    "translation": "Enemy05: Peck Chaser",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Wasplitter",
+    "translation": "Enemy06: Wasplitter",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Alvis",
+    "translation": "BOSS01: Alvis",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Kaela",
+    "translation": "BOSS02: Kaela",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Hercules",
+    "translation": "BOSS03: Hercules",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mãos à obra agora",
+    "translation": "Mãos à obra agora",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Al Birgasso",
+    "translation": "Inimigo01: Al Birgasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: Aura Geist",
+    "translation": "Inimigo02: Aura Geist",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo03: Lily Mover",
+    "translation": "Inimigo03: Lily Mover",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo04: Mitsume Drome",
+    "translation": "Inimigo04: Mitsume Drome",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo05: Peck Chaser",
+    "translation": "Inimigo05: Peck Chaser",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo06: Wasplitter",
+    "translation": "Inimigo06: Wasplitter",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO01: Alvis",
+    "translation": "CHEFÃO01: Alvis",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO02: Kaela",
+    "translation": "CHEFÃO02: Kaela",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO03: Hercules",
+    "translation": "CHEFÃO03: Hercules",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Gangster, guns",
+    "translation": "Enemy01: Gangster, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Gangster, guns",
+    "translation": "Enemy02: Gangster, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Gangster and Nail Bat",
+    "translation": "Enemy03: Gangster and Nail Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Half-gray machete",
+    "translation": "Enemy04: Half-gray machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Gangster and Nail Bat",
+    "translation": "Enemy05: Gangster and Nail Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Half-gray machete",
+    "translation": "Enemy06: Half-gray machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Heiyue constituent",
+    "translation": "Enemy07: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Heiyue constituent",
+    "translation": "Enemy08: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Heiyue xiongshou unit",
+    "translation": "BOSS01: Heiyue xiongshou unit",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Rai family xiongshou",
+    "translation": "BOSS02: Rai family xiongshou",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Hunters collapse, guns",
+    "translation": "BOSS03: Hunters collapse, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Hunters collapse, sword",
+    "translation": "BOSS04: Hunters collapse, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Gângster, armas",
+    "translation": "Inimigo01: Gângster, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: Gângster, armas",
+    "translation": "Inimigo02: Gângster, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo03: Gângster e Taco com Pregos",
+    "translation": "Inimigo03: Gângster e Taco com Pregos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo04: Machete Meio-Cinza",
+    "translation": "Inimigo04: Machete Meio-Cinza",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo05: Gângster e Taco com Pregos",
+    "translation": "Inimigo05: Gângster e Taco com Pregos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo06: Machete Meio-Cinza",
+    "translation": "Inimigo06: Machete Meio-Cinza",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo07: Membro da Heiyue",
+    "translation": "Inimigo07: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo08: Membro da Heiyue",
+    "translation": "Inimigo08: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO01: Unidade Xiongshou da Heiyue",
+    "translation": "CHEFÃO01: Unidade Xiongshou da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO02: Xiongshou da família Rai",
+    "translation": "CHEFÃO02: Xiongshou da família Rai",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO03: Colapso dos Caçadores, armas",
+    "translation": "CHEFÃO03: Colapso dos Caçadores, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO04: Colapso dos Caçadores, espada",
+    "translation": "CHEFÃO04: Colapso dos Caçadores, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Zecht Arms soldier, gun",
+    "translation": "Enemy01: Zecht Arms soldier, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Zecht Arms soldier, sword",
+    "translation": "Enemy02: Zecht Arms soldier, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: The Scorpions of Zahat, guns",
+    "translation": "Enemy03: The Scorpions of Zahat, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: The Scorpions of Zahat, sword",
+    "translation": "Enemy04: The Scorpions of Zahat, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Eisenschild soldiers, guns",
+    "translation": "Enemy05: Eisenschild soldiers, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Eisenschild Soldier - Sword",
+    "translation": "Enemy06: Eisenschild Soldier - Sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: MK Guard",
+    "translation": "Enemy07: MK Guard",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: MK Guard",
+    "translation": "Enemy08: MK Guard",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Hercules gamma, gun",
+    "translation": "BOSS01: Hercules gamma, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Hercules gamma, sword",
+    "translation": "BOSS02: Hercules gamma, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Hercules beta, gun",
+    "translation": "BOSS03: Hercules beta, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Hercules beta, sword",
+    "translation": "BOSS04: Hercules beta, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Republican soldier, gun",
+    "translation": "BOSS05: Republican soldier, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Soldado da Zecht Arms, arma",
+    "translation": "Inimigo01: Soldado da Zecht Arms, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: Soldado da Zecht Arms, espada",
+    "translation": "Inimigo02: Soldado da Zecht Arms, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo03: Os Escorpiões de Zahat, armas",
+    "translation": "Inimigo03: Os Escorpiões de Zahat, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo04: Os Escorpiões de Zahat, espada",
+    "translation": "Inimigo04: Os Escorpiões de Zahat, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo05: Soldados da Eisenschild, armas",
+    "translation": "Inimigo05: Soldados da Eisenschild, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo06: Soldado da Eisenschild - Espada",
+    "translation": "Inimigo06: Soldado da Eisenschild - Espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo07: Guarda da MK",
+    "translation": "Inimigo07: Guarda da MK",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo08: Guarda da MK",
+    "translation": "Inimigo08: Guarda da MK",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO01: Hercules gama, arma",
+    "translation": "CHEFÃO01: Hercules gama, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO02: Hercules gama, espada",
+    "translation": "CHEFÃO02: Hercules gama, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO03: Hercules beta, arma",
+    "translation": "CHEFÃO03: Hercules beta, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO04: Hercules beta, espada",
+    "translation": "CHEFÃO04: Hercules beta, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO05: Soldado Republicano, arma",
+    "translation": "CHEFÃO05: Soldado Republicano, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Concealed Monk Soldier",
+    "translation": "Enemy01: Concealed Monk Soldier",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: ◆Young Man, green hair vest",
+    "translation": "Enemy02: ◆Young Man, green hair vest",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: ◆Young Man, blond hair, Y-shirt",
+    "translation": "Enemy03: ◆Young Man, blond hair, Y-shirt",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Lee Lien",
+    "translation": "Enemy04: Lee Lien",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Schenley",
+    "translation": "Enemy05: Schenley",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: ◆Devancy eldest son",
+    "translation": "Enemy06: ◆Devancy eldest son",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: ◆Devancy second son",
+    "translation": "Enemy07: ◆Devancy second son",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆Devancy third man",
+    "translation": "Enemy08: ◆Devancy third man",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Monge Soldado Oculto",
+    "translation": "Inimigo01: Monge Soldado Oculto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: ◆Jovem, colete e cabelo verde",
+    "translation": "Inimigo02: ◆Jovem, colete e cabelo verde",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo03: ◆Jovem, loiro, camisa social",
+    "translation": "Inimigo03: ◆Jovem, loiro, camisa social",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo04: Lee Lien",
+    "translation": "Inimigo04: Lee Lien",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo05: Schenley",
+    "translation": "Inimigo05: Schenley",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo06: ◆Filho mais velho da Devancy",
+    "translation": "Inimigo06: ◆Filho mais velho da Devancy",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo07: ◆Segundo filho da Devancy",
+    "translation": "Inimigo07: ◆Segundo filho da Devancy",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo08: ◆Terceiro homem da Devancy",
+    "translation": "Inimigo08: ◆Terceiro homem da Devancy",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Hunting collapse, guns",
+    "translation": "Enemy01: Hunting collapse, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Hunting Collapse, Sword",
+    "translation": "Enemy01: Hunting Collapse, Sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: The Scorpions of Zahat, guns",
+    "translation": "Enemy01: The Scorpions of Zahat, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: The Scorpions of Zahat, sword",
+    "translation": "Enemy01: The Scorpions of Zahat, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Colapso dos Caçadores, armas",
+    "translation": "Inimigo01: Colapso dos Caçadores, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Colapso dos Caçadores, Espada",
+    "translation": "Inimigo01: Colapso dos Caçadores, Espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Os Escorpiões de Zahat, armas",
+    "translation": "Inimigo01: Os Escorpiões de Zahat, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Os Escorpiões de Zahat, espada",
+    "translation": "Inimigo01: Os Escorpiões de Zahat, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: DRS Zoonay",
+    "translation": "Enemy01: DRS Zoonay",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Marys Head",
+    "translation": "Enemy02: Marys Head",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Sticky Bomb",
+    "translation": "Enemy03: Sticky Bomb",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Gangster and Nail Bat",
+    "translation": "Enemy04: Gangster and Nail Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Half-gray machete",
+    "translation": "Enemy05: Half-gray machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Gangster and Nail Bat",
+    "translation": "Enemy06: Gangster and Nail Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Semi-gre machete",
+    "translation": "Enemy07: Semi-gre machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Jeffrey",
+    "translation": "BOSS01: Jeffrey",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Gangster, gun",
+    "translation": "BOSS02: Gangster, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Half-gray machete",
+    "translation": "BOSS03: Half-gray machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Gangster, Nail Bat",
+    "translation": "BOSS04: Gangster, Nail Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: DRS Zoonay",
+    "translation": "Inimigo01: DRS Zoonay",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: Marys Head",
+    "translation": "Inimigo02: Marys Head",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo03: Bomba Adesiva",
+    "translation": "Inimigo03: Bomba Adesiva",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo04: Gângster e Taco com Pregos",
+    "translation": "Inimigo04: Gângster e Taco com Pregos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo05: Machete Meio-Cinza",
+    "translation": "Inimigo05: Machete Meio-Cinza",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo06: Gângster e Taco com Pregos",
+    "translation": "Inimigo06: Gângster e Taco com Pregos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo07: Machete Meio-Cinza",
+    "translation": "Inimigo07: Machete Meio-Cinza",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO01: Jeffrey",
+    "translation": "CHEFÃO01: Jeffrey",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO02: Gângster, arma",
+    "translation": "CHEFÃO02: Gângster, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO03: Machete Meio-Cinza",
+    "translation": "CHEFÃO03: Machete Meio-Cinza",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO04: Gângster, Taco com Pregos",
+    "translation": "CHEFÃO04: Gângster, Taco com Pregos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Packard 360S",
+    "translation": "Enemy01: Packard 360S",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Assault Gunner DII",
+    "translation": "Enemy02: Assault Gunner DII",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Grendel Zolga ◆1",
+    "translation": "BOSS01: Grendel Zolga ◆1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Packard 360S",
+    "translation": "Inimigo01: Packard 360S",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: Assault Gunner DII",
+    "translation": "Inimigo02: Assault Gunner DII",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO01: Grendel Zolga ◆1",
+    "translation": "CHEFÃO01: Grendel Zolga ◆1",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Mos Hiro",
+    "translation": "Enemy01: Mos Hiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Al Birgasso",
+    "translation": "Enemy02: Al Birgasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Shireen Nora",
+    "translation": "Enemy03: Shireen Nora",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Aura Geist",
+    "translation": "Enemy04: Aura Geist",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Dear Forestier",
+    "translation": "Enemy05: Dear Forestier",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Mitsume Drome",
+    "translation": "Enemy06: Mitsume Drome",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Deva Alphonse",
+    "translation": "Enemy07: Deva Alphonse",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Peck Chaser",
+    "translation": "Enemy08: Peck Chaser",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Goth Beast",
+    "translation": "BOSS01: Goth Beast",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Mos Hiro",
+    "translation": "Inimigo01: Mos Hiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: Al Birgasso",
+    "translation": "Inimigo02: Al Birgasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo03: Shireen Nora",
+    "translation": "Inimigo03: Shireen Nora",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo04: Aura Geist",
+    "translation": "Inimigo04: Aura Geist",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo05: Dear Forestier",
+    "translation": "Inimigo05: Dear Forestier",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo06: Mitsume Drome",
+    "translation": "Inimigo06: Mitsume Drome",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo07: Deva Alphonse",
+    "translation": "Inimigo07: Deva Alphonse",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo08: Peck Chaser",
+    "translation": "Inimigo08: Peck Chaser",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO01: Goth Beast",
+    "translation": "CHEFÃO01: Goth Beast",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Mystery man, gun",
+    "translation": "BOSS01: Mystery man, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Stanrod Man of Mystery",
+    "translation": "BOSS02: Stanrod Man of Mystery",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO01: Homem misterioso, arma",
+    "translation": "CHEFÃO01: Homem misterioso, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "CHEFÃO02: Homem Misterioso com Bastão de Choque",
+    "translation": "CHEFÃO02: Homem Misterioso com Bastão de Choque",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Dope Seeker",
+    "translation": "Enemy01: Dope Seeker",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Raisenborg NA",
+    "translation": "Enemy02: Raisenborg NA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Raisenborg FA",
+    "translation": "Enemy03: Raisenborg FA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Assault Doven",
+    "translation": "Enemy04: Assault Doven",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Reisenborg MA",
+    "translation": "Enemy05: Reisenborg MA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Zecht Arms soldier, gun",
+    "translation": "Enemy06: Zecht Arms soldier, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Zecht Arms soldier, sword",
+    "translation": "Enemy07: Zecht Arms soldier, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Zecht Arms soldier, gun",
+    "translation": "BOSS01: Zecht Arms soldier, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Zecht Arms soldier, sword",
+    "translation": "BOSS02: Zecht Arms soldier, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03:Hungry Bug MF-C",
+    "translation": "BOSS03:Hungry Bug MF-C",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo01: Dope Seeker",
+    "translation": "Inimigo01: Dope Seeker",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo02: Raisenborg NA",
+    "translation": "Inimigo02: Raisenborg NA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Inimigo03: Raisenborg FA",
+    "translation": "Inimigo03: Raisenborg FA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Doven de Assalto",
+    "translation": "Enemy04: Doven de Assalto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Soldado da Zecht Arms, arma",
+    "translation": "Enemy06: Soldado da Zecht Arms, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Soldado da Zecht Arms, espada",
+    "translation": "Enemy07: Soldado da Zecht Arms, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Soldado da Zecht Arms, arma",
+    "translation": "BOSS01: Soldado da Zecht Arms, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Soldado da Zecht Arms, espada",
+    "translation": "BOSS02: Soldado da Zecht Arms, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Inseto Faminto MF-C",
+    "translation": "BOSS03: Inseto Faminto MF-C",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Watali Armor",
+    "translation": "Enemy01: Watali Armor",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Nagatsueso",
+    "translation": "Enemy02: Nagatsueso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Dirt drawme",
+    "translation": "Enemy03: Dirt drawme",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Tardigrade",
+    "translation": "Enemy04: Tardigrade",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS0-3: Concealed Monks Soldiers",
+    "translation": "BOSS0-3: Concealed Monks Soldiers",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS0-2: Ix.",
+    "translation": "BOSS0-2: Ix.",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS 0-1: Ashladd.",
+    "translation": "BOSS 0-1: Ashladd.",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS00: Gandharva Omega",
+    "translation": "BOSS00: Gandharva Omega",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Sneak Gunner GO",
+    "translation": "BOSS01: Sneak Gunner GO",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Sneak Gunner RO",
+    "translation": "BOSS02: Sneak Gunner RO",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Sneak Gunner MO",
+    "translation": "BOSS03: Sneak Gunner MO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Armadura Watali",
+    "translation": "Enemy01: Armadura Watali",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Dirt Drawme",
+    "translation": "Enemy03: Dirt Drawme",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Tardígrado",
+    "translation": "Enemy04: Tardígrado",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS0-3: Soldados Monges Ocultos",
+    "translation": "BOSS0-3: Soldados Monges Ocultos",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS00: Gandharva Ômega",
+    "translation": "BOSS00: Gandharva Ômega",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Maggot Abyss",
+    "translation": "Enemy01: Maggot Abyss",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Dogneck Flyer",
+    "translation": "Enemy02: Dogneck Flyer",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Bomb weed",
+    "translation": "Enemy03: Bomb weed",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Abyss Worm",
+    "translation": "Enemy04: Abyss Worm",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Revenant Roper",
+    "translation": "Enemy05: Revenant Roper",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Gashaskar Abyss",
+    "translation": "BOSS01: Gashaskar Abyss",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Abyss worm",
+    "translation": "BOSS02: Abyss worm",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Maggot Abyss",
+    "translation": "BOSS03: Maggot Abyss",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Larva do Abismo",
+    "translation": "Enemy01: Larva do Abismo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Voador Dogneck",
+    "translation": "Enemy02: Voador Dogneck",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Erva Explosiva",
+    "translation": "Enemy03: Erva Explosiva",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Verme do Abismo",
+    "translation": "Enemy04: Verme do Abismo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Roper Regresso",
+    "translation": "Enemy05: Roper Regresso",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Gashaskar do Abismo",
+    "translation": "BOSS01: Gashaskar do Abismo",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Verme do Abismo",
+    "translation": "BOSS02: Verme do Abismo",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Larva do Abismo",
+    "translation": "BOSS03: Larva do Abismo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Barbaro Marder",
+    "translation": "Enemy01: Barbaro Marder",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Hell Bridal",
+    "translation": "Enemy02: Hell Bridal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Brad Plantal",
+    "translation": "Enemy03: Brad Plantal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Sinister Warden",
+    "translation": "Enemy04: Sinister Warden",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Demi-Grendels TEMP A",
+    "translation": "BOSS01: ◆Demi-Grendels TEMP A",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: ◆Demi-Grendels TEMP",
+    "translation": "BOSS02: ◆Demi-Grendels TEMP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Noiva Infernal",
+    "translation": "Enemy02: Noiva Infernal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Planta Sangrenta",
+    "translation": "Enemy03: Planta Sangrenta",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Carcereiro Sinistro",
+    "translation": "Enemy04: Carcereiro Sinistro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Heiyue constituent",
+    "translation": "Enemy01: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Heiyue constituent",
+    "translation": "Enemy02: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Geluon",
+    "translation": "Enemy03: Geluon",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Rai family xiongshou",
+    "translation": "BOSS01: Rai family xiongshou",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Heiyue constituent",
+    "translation": "BOSS02: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Heiyue constituent",
+    "translation": "BOSS03: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Membro da Heiyue",
+    "translation": "Enemy01: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Membro da Heiyue",
+    "translation": "Enemy02: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Xiongshou da família Rai",
+    "translation": "BOSS01: Xiongshou da família Rai",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Membro da Heiyue",
+    "translation": "BOSS02: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Membro da Heiyue",
+    "translation": "BOSS03: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Blood Monad",
+    "translation": "Enemy01: Blood Monad",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Aqua Hazard",
+    "translation": "Enemy02: Aqua Hazard",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Tarabulus",
+    "translation": "Enemy03: Tarabulus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Harrison Sansho",
+    "translation": "Enemy04: Harrison Sansho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Health Nails",
+    "translation": "Enemy05: Health Nails",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Kurogane",
+    "translation": "BOSS01: Kurogane",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Gao Lan",
+    "translation": "BOSS02: Gao Lan",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Shizuna",
+    "translation": "BOSS03: Shizuna",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Heiyue constituent",
+    "translation": "BOSS04: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Heiyue constituent",
+    "translation": "BOSS05: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS06: Rai family xiongshou",
+    "translation": "BOSS06: Rai family xiongshou",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Mônada de Sangue",
+    "translation": "Enemy01: Mônada de Sangue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Perigo Aquático",
+    "translation": "Enemy02: Perigo Aquático",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Garras da Saúde",
+    "translation": "Enemy05: Garras da Saúde",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Membro da Heiyue",
+    "translation": "BOSS04: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Membro da Heiyue",
+    "translation": "BOSS05: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS06: Xiongshou da família Rai",
+    "translation": "BOSS06: Xiongshou da família Rai",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Sneak Gunner GO",
+    "translation": "Enemy01: Sneak Gunner GO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Sneak Gunner RO",
+    "translation": "Enemy02: Sneak Gunner RO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Sneak Gunner MO",
+    "translation": "Enemy03: Sneak Gunner MO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Heiyue Constituent",
+    "translation": "Enemy04: Heiyue Constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Heiyue constituent",
+    "translation": "Enemy05: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Hungry Bug MF-LB",
+    "translation": "Enemy06: Hungry Bug MF-LB",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Lizambar Ouka",
+    "translation": "Enemy07: Lizambar Ouka",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Cao Li",
+    "translation": "BOSS02: Cao Li",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Yorda",
+    "translation": "BOSS03: Yorda",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Membro da Heiyue",
+    "translation": "Enemy04: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Membro da Heiyue",
+    "translation": "Enemy05: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Inseto Faminto MF-LB",
+    "translation": "Enemy06: Inseto Faminto MF-LB",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Vampire Bat",
+    "translation": "Enemy01: Vampire Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Canyon Drome",
+    "translation": "Enemy02: Canyon Drome",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Crash Garm",
+    "translation": "Enemy03: Crash Garm",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Oboroge nakage",
+    "translation": "Enemy04: Oboroge nakage",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Needle Scorp",
+    "translation": "Enemy05: Needle Scorp",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Hydra-Nubia",
+    "translation": "BOSS01: Hydra-Nubia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Morcego Vampiro",
+    "translation": "Enemy01: Morcego Vampiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Drome do Cânion",
+    "translation": "Enemy02: Drome do Cânion",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Garm de Colisão",
+    "translation": "Enemy03: Garm de Colisão",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Oboroge Nakage",
+    "translation": "Enemy04: Oboroge Nakage",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Escorpião de Agulha",
+    "translation": "Enemy05: Escorpião de Agulha",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Hidra-Núbia",
+    "translation": "BOSS01: Hidra-Núbia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: ◆Nagatsue Eso (2)",
+    "translation": "Enemy01: ◆Nagatsue Eso (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Creepink Sheep",
+    "translation": "Enemy02: Creepink Sheep",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Timo Arcana",
+    "translation": "Enemy03: Timo Arcana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Aldarru Frau",
+    "translation": "Enemy04: Aldarru Frau",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Ovelha Rosa Assustadora",
+    "translation": "Enemy02: Ovelha Rosa Assustadora",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Terrorist soldiers",
+    "translation": "BOSS01: Terrorist soldiers",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Terrorist leader",
+    "translation": "BOSS02: Terrorist leader",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Soldados terroristas",
+    "translation": "BOSS01: Soldados terroristas",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Líder terrorista",
+    "translation": "BOSS02: Líder terrorista",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Wondersoul",
+    "translation": "Enemy01: Wondersoul",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Mizerambler",
+    "translation": "Enemy02: Mizerambler",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Sylvan Banshee",
+    "translation": "Enemy03: Sylvan Banshee",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Adopter",
+    "translation": "Enemy04: Adopter",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Rubbletroll",
+    "translation": "Enemy05: Rubbletroll",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Ol Gadia",
+    "translation": "Enemy06: Ol Gadia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: ◆Assassin of Gardens man",
+    "translation": "Enemy07: ◆Assassin of Gardens man",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆Assassin of Gardens Woman",
+    "translation": "Enemy08: ◆Assassin of Gardens Woman",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Gardenmaster",
+    "translation": "BOSS03: Gardenmaster",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Banshee da Floresta",
+    "translation": "Enemy03: Banshee da Floresta",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Troll de Entulho",
+    "translation": "Enemy05: Troll de Entulho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: ◆Assassino do Jardim (homem)",
+    "translation": "Enemy07: ◆Assassino do Jardim (homem)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆Assassina do Jardim (mulher)",
+    "translation": "Enemy08: ◆Assassina do Jardim (mulher)",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Mestre do Jardim",
+    "translation": "BOSS03: Mestre do Jardim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Mirzur Larghe",
+    "translation": "Enemy01: Mirzur Larghe",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Stonefly",
+    "translation": "Enemy02: Stonefly",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Doble",
+    "translation": "Enemy03: Doble",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Spark Herb",
+    "translation": "Enemy04: Spark Herb",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Diva Bird",
+    "translation": "Enemy05: Diva Bird",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Rockbuster",
+    "translation": "Enemy06: Rockbuster",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Omega Armor",
+    "translation": "Enemy07: Omega Armor",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Dual head dyno",
+    "translation": "Enemy08: Dual head dyno",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Shireen",
+    "translation": "BOSS01: Shireen",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Massibrus",
+    "translation": "BOSS02: Massibrus",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Vinous mantrap",
+    "translation": "BOSS03: Vinous mantrap",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Mosca de Pedra",
+    "translation": "Enemy02: Mosca de Pedra",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Erva Faísca",
+    "translation": "Enemy04: Erva Faísca",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Pássaro Diva",
+    "translation": "Enemy05: Pássaro Diva",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Quebra-Rocha",
+    "translation": "Enemy06: Quebra-Rocha",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Armadura Ômega",
+    "translation": "Enemy07: Armadura Ômega",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Dino de duas cabeças",
+    "translation": "Enemy08: Dino de duas cabeças",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Armadilha Vinosa",
+    "translation": "BOSS03: Armadilha Vinosa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Zin the Immovable",
+    "translation": "Enemy01: Zin the Immovable",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Elaine",
+    "translation": "Enemy02: Elaine",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Heiyue xiongshou unit",
+    "translation": "BOSS03: Heiyue xiongshou unit",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Gao Lan",
+    "translation": "BOSS04: Gao Lan",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Cao Li",
+    "translation": "BOSS05: Cao Li",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Zin, o Imóvel",
+    "translation": "Enemy01: Zin, o Imóvel",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Unidade Xiongshou da Heiyue",
+    "translation": "BOSS03: Unidade Xiongshou da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Prince Sherid the Crown Prince",
+    "translation": "Enemy01: Prince Sherid the Crown Prince",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Naje",
+    "translation": "Enemy02: Naje",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Qasim",
+    "translation": "BOSS01: Qasim",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: MK guards, guns",
+    "translation": "BOSS02: MK guards, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: MK guard, sword",
+    "translation": "BOSS03: MK guard, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Shizuna",
+    "translation": "BOSS04: Shizuna",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Kurogane",
+    "translation": "BOSS05: Kurogane",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Príncipe Herdeiro Sherid",
+    "translation": "Enemy01: Príncipe Herdeiro Sherid",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Guardas da MK, armas",
+    "translation": "BOSS02: Guardas da MK, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Guarda da MK, espada",
+    "translation": "BOSS03: Guarda da MK, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Ashladd",
+    "translation": "Enemy01: Ashladd",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Celis Ortesia",
+    "translation": "Enemy02: Celis Ortesia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Leon Balthazar",
+    "translation": "Enemy03: Leon Balthazar",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Renne Bright",
+    "translation": "BOSS01: Renne Bright",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Walter the Direwolf",
+    "translation": "BOSS02: Walter the Direwolf",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Golden Butterfly Lucrezia the Golden Butterfly",
+    "translation": "BOSS03: Golden Butterfly Lucrezia the Golden Butterfly",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: ◆Angelized Quatre",
+    "translation": "BOSS04: ◆Angelized Quatre",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Walter, o Lobo Atroz",
+    "translation": "BOSS02: Walter, o Lobo Atroz",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Borboleta Dourada Lucrezia",
+    "translation": "BOSS03: Borboleta Dourada Lucrezia",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: ◆Quatre Angelical",
+    "translation": "BOSS04: ◆Quatre Angelical",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Competition",
+    "translation": "Enemy01: Competition",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Brady Sickle",
+    "translation": "Enemy02: Brady Sickle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Val Gem",
+    "translation": "Enemy03: Val Gem",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Malebranche",
+    "translation": "Enemy04: Malebranche",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: A-Men",
+    "translation": "Enemy05: A-Men",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Angelized Quatre",
+    "translation": "BOSS01: ◆Angelized Quatre",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Elroy Harwood",
+    "translation": "BOSS02: Elroy Harwood",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Ix",
+    "translation": "BOSS03: Ix",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Yorda",
+    "translation": "BOSS04: Yorda",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Grendel",
+    "translation": "BOSS05: Grendel",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS06: ◆Demi-Grendels TEMP A",
+    "translation": "BOSS06: ◆Demi-Grendels TEMP A",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Competição",
+    "translation": "Enemy01: Competição",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Foice Brady",
+    "translation": "Enemy02: Foice Brady",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Joia Val",
+    "translation": "Enemy03: Joia Val",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Quatre Angelical",
+    "translation": "BOSS01: ◆Quatre Angelical",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Thanatos Bat",
+    "translation": "Enemy01: Thanatos Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Scarlet Massacre",
+    "translation": "Enemy02: Scarlet Massacre",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Command Doven",
+    "translation": "Enemy03: Command Doven",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Brady Hornet",
+    "translation": "Enemy04: Brady Hornet",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Heiyue constituent",
+    "translation": "BOSS01: Heiyue constituent",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Morcego Thanatos",
+    "translation": "Enemy01: Morcego Thanatos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Massacre Escarlate",
+    "translation": "Enemy02: Massacre Escarlate",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Doven de Comando",
+    "translation": "Enemy03: Doven de Comando",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Vespa Brady",
+    "translation": "Enemy04: Vespa Brady",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Membro da Heiyue",
+    "translation": "BOSS01: Membro da Heiyue",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Kurogane",
+    "translation": "BOSS02: Kurogane",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Yakounonue",
+    "translation": "BOSS03: Yakounonue",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Terrorist leader",
+    "translation": "BOSS01: Terrorist leader",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Terrorist soldiers",
+    "translation": "BOSS02: Terrorist soldiers",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Líder terrorista",
+    "translation": "BOSS01: Líder terrorista",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Soldados terroristas",
+    "translation": "BOSS02: Soldados terroristas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Killer Sector",
+    "translation": "Enemy01: Killer Sector",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Dead Casablanca",
+    "translation": "Enemy02: Dead Casablanca",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Demi-cerberus",
+    "translation": "Enemy03: Demi-cerberus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆Sticky Bomb (2)",
+    "translation": "Enemy04: ◆Sticky Bomb (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Madhuaknab",
+    "translation": "Enemy05: Madhuaknab",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Damia-Girion",
+    "translation": "BOSS01: Damia-Girion",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Setor Assassino",
+    "translation": "Enemy01: Setor Assassino",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Casablanca Morta",
+    "translation": "Enemy02: Casablanca Morta",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Semi-Cérbero",
+    "translation": "Enemy03: Semi-Cérbero",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆Bomba Adesiva (2)",
+    "translation": "Enemy04: ◆Bomba Adesiva (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Ball Bat",
+    "translation": "Enemy01: Ball Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Sylvan Banshee",
+    "translation": "Enemy02: Sylvan Banshee",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Zelendil",
+    "translation": "Enemy03: Zelendil",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Morcego Bola",
+    "translation": "Enemy01: Morcego Bola",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Banshee da Floresta",
+    "translation": "Enemy02: Banshee da Floresta",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Gigue",
+    "translation": "Enemy01: Gigue",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Hell Wizard",
+    "translation": "Enemy02: Hell Wizard",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Covert Monk Soldier",
+    "translation": "Enemy03: Covert Monk Soldier",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Gardimimus",
+    "translation": "Enemy04: Gardimimus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Gabreon",
+    "translation": "Enemy05: Gabreon",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Ashladd",
+    "translation": "BOSS01: Ashladd",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Celis Ortesia",
+    "translation": "BOSS02: Celis Ortesia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Mago Infernal",
+    "translation": "Enemy02: Mago Infernal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Soldado Monge Encoberto",
+    "translation": "Enemy03: Soldado Monge Encoberto",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Qasim",
+    "translation": "BOSS02: Qasim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Hell Bridal",
+    "translation": "Enemy01: Hell Bridal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: ECR Zoonay",
+    "translation": "Enemy02: ECR Zoonay",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Armor Cruncher",
+    "translation": "Enemy03: Armor Cruncher",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Lodz",
+    "translation": "Enemy04: Lodz",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Armored Bugbear",
+    "translation": "Enemy05: Armored Bugbear",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Noiva Infernal",
+    "translation": "Enemy01: Noiva Infernal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Triturador de Armadura",
+    "translation": "Enemy03: Triturador de Armadura",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Bugbear Blindado",
+    "translation": "Enemy05: Bugbear Blindado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Luminous Rat",
+    "translation": "Enemy01: Luminous Rat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Sekisei Tobi Cat",
+    "translation": "Enemy02: Sekisei Tobi Cat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Grapple Doven",
+    "translation": "Enemy03: Grapple Doven",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Blade Bear",
+    "translation": "Enemy04: Blade Bear",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Zoria Seeds",
+    "translation": "Enemy05: Zoria Seeds",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Kruga Warrior, Gun",
+    "translation": "Enemy06: Kruga Warrior, Gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Kruga warrior, sword",
+    "translation": "Enemy07: Kruga warrior, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Risette",
+    "translation": "BOSS02: Risette",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Feri",
+    "translation": "BOSS03: Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Rohr-Gryam",
+    "translation": "BOSS04: Rohr-Gryam",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Rato Luminoso",
+    "translation": "Enemy01: Rato Luminoso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Gato Saltador Sekisei",
+    "translation": "Enemy02: Gato Saltador Sekisei",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Doven de Agarrar",
+    "translation": "Enemy03: Doven de Agarrar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Urso de Lâmina",
+    "translation": "Enemy04: Urso de Lâmina",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Sementes Zoria",
+    "translation": "Enemy05: Sementes Zoria",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Guerreiro Kruga, Arma",
+    "translation": "Enemy06: Guerreiro Kruga, Arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Guerreiro Kruga, Espada",
+    "translation": "Enemy07: Guerreiro Kruga, Espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: The Scorpions of Zahat, sword",
+    "translation": "Enemy02: The Scorpions of Zahat, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Os Escorpiões de Zahat, espada",
+    "translation": "Enemy02: Os Escorpiões de Zahat, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Genatus-Nubia",
+    "translation": "BOSS01: Genatus-Nubia",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Genatus-Núbia",
+    "translation": "BOSS01: Genatus-Núbia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Cubill",
+    "translation": "Enemy04: Cubill",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Cubellion",
+    "translation": "Enemy05: Cubellion",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Cubellion True",
+    "translation": "BOSS01: Cubellion True",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Verethragna, King of Thunder Beasts",
+    "translation": "BOSS02: Verethragna, King of Thunder Beasts",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Cubellion Verdadeiro",
+    "translation": "BOSS01: Cubellion Verdadeiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Verethragna, Rei das Bestas do Trovão",
+    "translation": "BOSS02: Verethragna, Rei das Bestas do Trovão",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Assault Gunner",
+    "translation": "Enemy01: Assault Gunner",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Hungry Bug MF",
+    "translation": "Enemy02: Hungry Bug MF",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Gandharva",
+    "translation": "Enemy03: Gandharva",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Alvis",
+    "translation": "BOSS02: Alvis",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Kaela",
+    "translation": "BOSS03: Kaela",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Hercules gamma",
+    "translation": "BOSS04: Hercules gamma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Atirador de Assalto",
+    "translation": "Enemy01: Atirador de Assalto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Inseto Faminto MF",
+    "translation": "Enemy02: Inseto Faminto MF",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Hércules Gama",
+    "translation": "BOSS04: Hércules Gama",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Assault Doven",
+    "translation": "BOSS01: Assault Doven",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Zecht Arms soldier, gun",
+    "translation": "BOSS02: Zecht Arms soldier, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Zecht Arms soldier, sword",
+    "translation": "BOSS03: Zecht Arms soldier, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Doven de Assalto",
+    "translation": "BOSS01: Doven de Assalto",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Soldado da Zecht Arms, arma",
+    "translation": "BOSS02: Soldado da Zecht Arms, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Soldado da Zecht Arms, espada",
+    "translation": "BOSS03: Soldado da Zecht Arms, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Republic Tanks",
+    "translation": "Enemy01: Republic Tanks",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Republican soldier, gun",
+    "translation": "Enemy02: Republican soldier, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Commander Geraint regimental commander",
+    "translation": "BOSS01: Commander Geraint regimental commander",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Eisenschild soldiers, guns",
+    "translation": "BOSS02: Eisenschild soldiers, guns",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Eisenschild soldier, sword",
+    "translation": "BOSS03: Eisenschild soldier, sword",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Tanques da República",
+    "translation": "Enemy01: Tanques da República",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Soldado republicano, arma",
+    "translation": "Enemy02: Soldado republicano, arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Comandante Regimental Geraint",
+    "translation": "BOSS01: Comandante Regimental Geraint",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Soldados da Eisenschild, armas",
+    "translation": "BOSS02: Soldados da Eisenschild, armas",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Soldado da Eisenschild, espada",
+    "translation": "BOSS03: Soldado da Eisenschild, espada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Warrant Officer Cody",
+    "translation": "Enemy01: Warrant Officer Cody",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Hercules beta",
+    "translation": "Enemy02: Hercules beta",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Assault frame",
+    "translation": "BOSS01: Assault frame",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Hercules gamma",
+    "translation": "BOSS02: Hercules gamma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Subtenente Cody",
+    "translation": "Enemy01: Subtenente Cody",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Hércules Beta",
+    "translation": "Enemy02: Hércules Beta",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Frame de Assalto",
+    "translation": "BOSS01: Frame de Assalto",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Hércules Gama",
+    "translation": "BOSS02: Hércules Gama",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Zin the Immovable",
+    "translation": "BOSS01: Zin the Immovable",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Warrant Officer Cody",
+    "translation": "BOSS02: Warrant Officer Cody",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Kirika Laurent",
+    "translation": "BOSS03: Kirika Laurent",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Zin, o Imóvel",
+    "translation": "BOSS01: Zin, o Imóvel",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Subtenente Cody",
+    "translation": "BOSS02: Subtenente Cody",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Armor of Arioch",
+    "translation": "BOSS01: ◆Armor of Arioch",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Ishtanti",
+    "translation": "BOSS02: Ishtanti",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Armadura de Arioch",
+    "translation": "BOSS01: ◆Armadura de Arioch",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: ◆Mos. Hiro②.",
+    "translation": "Enemy01: ◆Mos. Hiro②.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Wormhood",
+    "translation": "Enemy02: Wormhood",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Adopter Grid",
+    "translation": "Enemy03: Adopter Grid",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆Deva Alphonse (2)",
+    "translation": "Enemy04: ◆Deva Alphonse (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Amadella Masina",
+    "translation": "Enemy05: Amadella Masina",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Jahana Frau",
+    "translation": "Enemy06: Jahana Frau",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: ◆A-Men (2)",
+    "translation": "Enemy07: ◆A-Men (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Findias Nuada",
+    "translation": "Enemy08: Findias Nuada",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Swin",
+    "translation": "BOSS01: Swin",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: ◆Demi-Grendels TEMP",
+    "translation": "BOSS03: ◆Demi-Grendels TEMP",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Gardenmaster",
+    "translation": "BOSS04: Gardenmaster",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS06: Auguste Dogma",
+    "translation": "BOSS06: Auguste Dogma",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Grade Adopter",
+    "translation": "Enemy03: Grade Adopter",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Mestre do Jardim",
+    "translation": "BOSS04: Mestre do Jardim",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS06: Dogma de Auguste",
+    "translation": "BOSS06: Dogma de Auguste",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: ◆Deva Alphonse (2)",
+    "translation": "Enemy01: ◆Deva Alphonse (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: ◆Cubill (2)",
+    "translation": "Enemy01: ◆Cubill (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Behold Demon",
+    "translation": "Enemy02: Behold Demon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Vice Crown",
+    "translation": "Enemy03: Vice Crown",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆ Rubbletroll (2)",
+    "translation": "Enemy04: ◆ Rubbletroll (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: ◆Cubellion (2)",
+    "translation": "Enemy05: ◆Cubellion (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: ◆Demi-Grendels TEMP",
+    "translation": "Enemy06: ◆Demi-Grendels TEMP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: ◆Demi-Grendels TEMP",
+    "translation": "Enemy07: ◆Demi-Grendels TEMP",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆Demi-Grendels TEMP",
+    "translation": "Enemy08: ◆Demi-Grendels TEMP",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: IX",
+    "translation": "BOSS01: IX",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Yorda",
+    "translation": "BOSS02: Yorda",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Elroy Harwood",
+    "translation": "BOSS03: Elroy Harwood",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Demônio Observador",
+    "translation": "Enemy02: Demônio Observador",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Vice-Coroa",
+    "translation": "Enemy03: Vice-Coroa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆ Troll de Entulho (2)",
+    "translation": "Enemy04: ◆ Troll de Entulho (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Grendel Zolga",
+    "translation": "Enemy01: Grendel Zolga",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Aida-Gura",
+    "translation": "Enemy02: Aida-Gura",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: The Fiend \"Tyrant",
+    "translation": "Enemy03: The Fiend \"Tyrant",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Overlord Dantès",
+    "translation": "Enemy04: Overlord Dantès",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Melchior the Witch",
+    "translation": "Enemy05: Melchior the Witch",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Grendel Zolga SIN",
+    "translation": "BOSS01: Grendel Zolga SIN",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Grendel",
+    "translation": "BOSS02: Grendel",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Grendel",
+    "translation": "BOSS03: Grendel",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: O Demônio \"Tirano\"",
+    "translation": "Enemy03: O Demônio \"Tirano\"",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Suserano Dantès",
+    "translation": "Enemy04: Suserano Dantès",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Melchior, a Bruxa",
+    "translation": "Enemy05: Melchior, a Bruxa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Shireen Nora",
+    "translation": "Enemy01: Shireen Nora",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Mos Hiro",
+    "translation": "Enemy02: Mos Hiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Mitsume Drome",
+    "translation": "Enemy03: Mitsume Drome",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Dear Forestier",
+    "translation": "Enemy04: Dear Forestier",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Deva Alphonse",
+    "translation": "Enemy05: Deva Alphonse",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Aura Geist",
+    "translation": "Enemy01: Aura Geist",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Peck Chaser",
+    "translation": "Enemy02: Peck Chaser",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Mos Hiro",
+    "translation": "Enemy04: Mos Hiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Mitsume Drome",
+    "translation": "Enemy05: Mitsume Drome",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Dear Forestier",
+    "translation": "Enemy06: Dear Forestier",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Galdimimimus (wind)",
+    "translation": "BOSS01: ◆Galdimimimus (wind)",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: ◆Galdimimimus (lightning)",
+    "translation": "BOSS02: ◆Galdimimimus (lightning)",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Galdimimimus (vento)",
+    "translation": "BOSS01: ◆Galdimimimus (vento)",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: ◆Galdimimimus (raio)",
+    "translation": "BOSS02: ◆Galdimimimus (raio)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Tobineco",
+    "translation": "Enemy01: Tobineco",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Bilgasso",
+    "translation": "Enemy02: Bilgasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Neofall Eagle",
+    "translation": "Enemy03: Neofall Eagle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Fazerbil Gasso",
+    "translation": "Enemy04: Fazerbil Gasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Mytholomega",
+    "translation": "Enemy05: Mytholomega",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Imperial Death",
+    "translation": "BOSS01: Imperial Death",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Águia Neofall",
+    "translation": "Enemy03: Águia Neofall",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Morte Imperial",
+    "translation": "BOSS01: Morte Imperial",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Karakuri Doyle",
+    "translation": "Enemy01: Karakuri Doyle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Dark Garm",
+    "translation": "Enemy02: Dark Garm",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Raging Tasks",
+    "translation": "Enemy03: Raging Tasks",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Tobineco",
+    "translation": "Enemy04: Tobineco",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Bilgasso",
+    "translation": "Enemy05: Bilgasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Neofall Eagle",
+    "translation": "Enemy06: Neofall Eagle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Fazerbil Gasso",
+    "translation": "Enemy07: Fazerbil Gasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Mytholomega",
+    "translation": "Enemy08: Mytholomega",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Brockenrider",
+    "translation": "BOSS01: Brockenrider",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Garm Sombrio",
+    "translation": "Enemy02: Garm Sombrio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Tarefas Furiosas",
+    "translation": "Enemy03: Tarefas Furiosas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Águia Neofall",
+    "translation": "Enemy06: Águia Neofall",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Cavaleiro Brocken",
+    "translation": "BOSS01: Cavaleiro Brocken",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Fizzle Router",
+    "translation": "Enemy01: Fizzle Router",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Pul Plantar",
+    "translation": "Enemy02: Pul Plantar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Shiga clams",
+    "translation": "Enemy03: Shiga clams",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Iglis Rana",
+    "translation": "Enemy04: Iglis Rana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Vetalevia",
+    "translation": "Enemy05: Vetalevia",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Crystal Rana",
+    "translation": "BOSS01: Crystal Rana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Roteador Fizzle",
+    "translation": "Enemy01: Roteador Fizzle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Ostras Shiga",
+    "translation": "Enemy03: Ostras Shiga",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Cristal Rana",
+    "translation": "BOSS01: Cristal Rana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Hitsujin",
+    "translation": "Enemy01: Hitsujin",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Giant Slug",
+    "translation": "Enemy02: Giant Slug",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Needlescorp.",
+    "translation": "Enemy03: Needlescorp.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Fizzle Router",
+    "translation": "Enemy04: Fizzle Router",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Pul Plantar",
+    "translation": "Enemy05: Pul Plantar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Shiga clams",
+    "translation": "Enemy06: Shiga clams",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Iglis Rana",
+    "translation": "Enemy07: Iglis Rana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Vetalevia",
+    "translation": "Enemy08: Vetalevia",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Adamantis",
+    "translation": "BOSS01: Adamantis",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Lesma Gigante",
+    "translation": "Enemy02: Lesma Gigante",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Roteador Fizzle",
+    "translation": "Enemy04: Roteador Fizzle",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Ostras Shiga",
+    "translation": "Enemy06: Ostras Shiga",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Avolzado",
+    "translation": "Enemy01: Avolzado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Lily Mover",
+    "translation": "Enemy02: Lily Mover",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Neon Vetalevia",
+    "translation": "Enemy03: Neon Vetalevia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Forest Garm",
+    "translation": "Enemy04: Forest Garm",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Desert Gazer",
+    "translation": "Enemy05: Desert Gazer",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Gerdimanas",
+    "translation": "Enemy06: Gerdimanas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Rag Venenosa",
+    "translation": "Enemy07: Rag Venenosa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Motherville Gasso",
+    "translation": "Enemy08: Motherville Gasso",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Behemodyne",
+    "translation": "BOSS01: Behemodyne",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Movedor de Lírios",
+    "translation": "Enemy02: Movedor de Lírios",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Vetalevia Neon",
+    "translation": "Enemy03: Vetalevia Neon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Garm da Floresta",
+    "translation": "Enemy04: Garm da Floresta",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Observador do Deserto",
+    "translation": "Enemy05: Observador do Deserto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Hassimu",
+    "translation": "Enemy02: Hassimu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Las Virgassos",
+    "translation": "Enemy03: Las Virgassos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Hagure Hitsujin",
+    "translation": "Enemy04: Hagure Hitsujin",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Swamp Necker",
+    "translation": "Enemy05: Swamp Necker",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Rick Drury",
+    "translation": "Enemy06: Rick Drury",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Gaze Zhu",
+    "translation": "Enemy07: Gaze Zhu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Mbang Ba",
+    "translation": "Enemy08: Mbang Ba",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Golden Beast",
+    "translation": "BOSS01: ◆Golden Beast",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Necker do Pântano",
+    "translation": "Enemy05: Necker do Pântano",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: ◆Besta Dourada",
+    "translation": "BOSS01: ◆Besta Dourada",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Mummy Bat",
+    "translation": "Enemy01: Mummy Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Fly Mogat",
+    "translation": "Enemy02: Fly Mogat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Misfortune Teller",
+    "translation": "Enemy03: Misfortune Teller",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Manticore",
+    "translation": "Enemy04: Manticore",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Peshnaiknap",
+    "translation": "Enemy05: Peshnaiknap",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Velvet Demon",
+    "translation": "Enemy06: Velvet Demon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Air Giant",
+    "translation": "Enemy07: Air Giant",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Daemon Road",
+    "translation": "Enemy08: Daemon Road",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Arc de Abolos",
+    "translation": "BOSS01: Arc de Abolos",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Morcego Múmia",
+    "translation": "Enemy01: Morcego Múmia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Vidente do Infortúnio",
+    "translation": "Enemy03: Vidente do Infortúnio",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Mantícora",
+    "translation": "Enemy04: Mantícora",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Demônio de Veludo",
+    "translation": "Enemy06: Demônio de Veludo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Gigante Aéreo",
+    "translation": "Enemy07: Gigante Aéreo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Saba Query",
+    "translation": "Enemy01: Saba Query",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Death Tulip",
+    "translation": "Enemy02: Death Tulip",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Tavizin",
+    "translation": "Enemy03: Tavizin",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Necrogarm",
+    "translation": "Enemy04: Necrogarm",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Injuns Rana",
+    "translation": "Enemy06: Injuns Rana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Armored Bear",
+    "translation": "Enemy07: Armored Bear",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆ Dual head dyno",
+    "translation": "Enemy08: ◆ Dual head dyno",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Murakumononoe",
+    "translation": "BOSS01: Murakumononoe",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Tulipa da Morte",
+    "translation": "Enemy02: Tulipa da Morte",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Urso Blindado",
+    "translation": "Enemy07: Urso Blindado",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆ Dino de duas cabeças",
+    "translation": "Enemy08: ◆ Dino de duas cabeças",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Gig Aldera",
+    "translation": "Enemy02: Gig Aldera",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Hell Wizard",
+    "translation": "Enemy03: Hell Wizard",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Deva Alphonse",
+    "translation": "Enemy04: Deva Alphonse",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Voldemivia",
+    "translation": "Enemy05: Voldemivia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Regina Geist",
+    "translation": "Enemy06: Regina Geist",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Gabreon",
+    "translation": "Enemy07: Gabreon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Ol Gadia",
+    "translation": "Enemy08: Ol Gadia",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Amdo-Jillius",
+    "translation": "BOSS01: Amdo-Jillius",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Mago Infernal",
+    "translation": "Enemy03: Mago Infernal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Grime Crab",
+    "translation": "Enemy02: Grime Crab",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Metal Armor",
+    "translation": "Enemy03: Metal Armor",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Massibrus",
+    "translation": "Enemy04: Massibrus",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: ◆Yellow Bomb",
+    "translation": "Enemy05: ◆Yellow Bomb",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Mist Flower",
+    "translation": "Enemy06: Mist Flower",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Dither Scorp",
+    "translation": "Enemy07: Dither Scorp",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Octozaan",
+    "translation": "Enemy08: Octozaan",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Caranguejo Grime",
+    "translation": "Enemy02: Caranguejo Grime",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Armadura de Metal",
+    "translation": "Enemy03: Armadura de Metal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: ◆Bomba Amarela",
+    "translation": "Enemy05: ◆Bomba Amarela",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Flor de Névoa",
+    "translation": "Enemy06: Flor de Névoa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Escorpião Dither",
+    "translation": "Enemy07: Escorpião Dither",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Mukashitobi cat",
+    "translation": "Enemy02: Mukashitobi cat",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Nagatsueso",
+    "translation": "Enemy03: Nagatsueso",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Nijiroboon",
+    "translation": "Enemy04: Nijiroboon",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Terrifying Fungi",
+    "translation": "Enemy05: Terrifying Fungi",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Nishkivetalevia",
+    "translation": "Enemy06: Nishkivetalevia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: ◆Gaze Zhu",
+    "translation": "Enemy07: ◆Gaze Zhu",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆A-Men",
+    "translation": "Enemy08: ◆A-Men",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Gilles-Graiffa",
+    "translation": "BOSS01: Gilles-Graiffa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Gato Mukashitobi",
+    "translation": "Enemy02: Gato Mukashitobi",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Fungos Aterrorizantes",
+    "translation": "Enemy05: Fungos Aterrorizantes",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Packard 360R",
+    "translation": "Enemy01: Packard 360R",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Dope Seeker",
+    "translation": "Enemy02: Dope Seeker",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Reisenborg NA",
+    "translation": "Enemy03: Reisenborg NA",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Assault Gunner",
+    "translation": "Enemy04: Assault Gunner",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Hungry Bug MF",
+    "translation": "Enemy05: Hungry Bug MF",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Hungry Bug MF-LBII",
+    "translation": "Enemy06: Hungry Bug MF-LBII",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Gandharva",
+    "translation": "Enemy07: Gandharva",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Lizambar Ouka",
+    "translation": "Enemy08: Lizambar Ouka",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: D-Bestia",
+    "translation": "BOSS01: D-Bestia",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Buscador de Drogas",
+    "translation": "Enemy02: Buscador de Drogas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Atirador de Assalto",
+    "translation": "Enemy04: Atirador de Assalto",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Inseto Faminto MF",
+    "translation": "Enemy05: Inseto Faminto MF",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Inseto Faminto MF-LBII",
+    "translation": "Enemy06: Inseto Faminto MF-LBII",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Mizerambler",
+    "translation": "Enemy01: Mizerambler",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Luminous Lana",
+    "translation": "Enemy02: Luminous Lana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Scylla Plantar",
+    "translation": "Enemy03: Scylla Plantar",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Abyssalum",
+    "translation": "Enemy04: Abyssalum",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Dueling Crowns",
+    "translation": "Enemy05: Dueling Crowns",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Galgo-Rohm",
+    "translation": "Enemy06: Galgo-Rohm",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Rubbletroll",
+    "translation": "Enemy07: Rubbletroll",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Wasplitter",
+    "translation": "Enemy08: Wasplitter",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Volga-Dahak",
+    "translation": "BOSS01: Volga-Dahak",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Reflective Material I",
+    "translation": "BOSS02: Reflective Material I",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Reflective Material II",
+    "translation": "BOSS03: Reflective Material II",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Lana Luminosa",
+    "translation": "Enemy02: Lana Luminosa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Coroas Duelistas",
+    "translation": "Enemy05: Coroas Duelistas",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Troll de Entulho",
+    "translation": "Enemy07: Troll de Entulho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: Vespa Divisora",
+    "translation": "Enemy08: Vespa Divisora",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Material Reflexivo I",
+    "translation": "BOSS02: Material Reflexivo I",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Material Reflexivo II",
+    "translation": "BOSS03: Material Reflexivo II",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: ◆Dark Moth Hiro",
+    "translation": "Enemy01: ◆Dark Moth Hiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Gig Blank",
+    "translation": "Enemy03: Gig Blank",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆Adopter Grid",
+    "translation": "Enemy04: ◆Adopter Grid",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Hecate Frau",
+    "translation": "Enemy06: Hecate Frau",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Eveleth",
+    "translation": "Enemy07: Eveleth",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS01: Metatros=Zion",
+    "translation": "BOSS01: Metatros=Zion",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Valor Singh",
+    "translation": "BOSS02: Valor Singh",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: ◆Mariposa Sombria Hiro",
+    "translation": "Enemy01: ◆Mariposa Sombria Hiro",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆Grid Adotivo",
+    "translation": "Enemy04: ◆Grid Adotivo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Jeffrey",
+    "translation": "Enemy01: Jeffrey",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Semi-Greasy Machete",
+    "translation": "Enemy02: Semi-Greasy Machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Half-gray machete",
+    "translation": "BOSS02: Half-gray machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Gangster, Nail Bat",
+    "translation": "BOSS03: Gangster, Nail Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Gangster, gun",
+    "translation": "BOSS04: Gangster, gun",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Gangster, Nail Bat",
+    "translation": "BOSS05: Gangster, Nail Bat",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS06: Half-gray machete",
+    "translation": "BOSS06: Half-gray machete",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Machete Meio-Gorduroso",
+    "translation": "Enemy02: Machete Meio-Gorduroso",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: Machete Meio-Cinza",
+    "translation": "BOSS02: Machete Meio-Cinza",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Gangster, Taco c/ Pregos",
+    "translation": "BOSS03: Gangster, Taco c/ Pregos",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS04: Gangster, Arma",
+    "translation": "BOSS04: Gangster, Arma",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS05: Gangster, Taco c/ Pregos",
+    "translation": "BOSS05: Gangster, Taco c/ Pregos",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS06: Machete Meio-Cinza",
+    "translation": "BOSS06: Machete Meio-Cinza",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: ◆Nagatsue Eso (2)",
+    "translation": "Enemy02: ◆Nagatsue Eso (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Sneak Gunner GO",
+    "translation": "Enemy04: Sneak Gunner GO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Sneak Gunner RO",
+    "translation": "Enemy05: Sneak Gunner RO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Sneak Gunner MO",
+    "translation": "Enemy06: Sneak Gunner MO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy08: ◆Mos. Hiro②.",
+    "translation": "Enemy08: ◆Mos. Hiro②.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Atirador Furtivo GO",
+    "translation": "Enemy04: Atirador Furtivo GO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Atirador Furtivo RO",
+    "translation": "Enemy05: Atirador Furtivo RO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Atirador Furtivo MO",
+    "translation": "Enemy06: Atirador Furtivo MO",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: ◆Cubellion (2)",
+    "translation": "Enemy02: ◆Cubellion (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: ◆ Rubbletroll (2)",
+    "translation": "Enemy03: ◆ Rubbletroll (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: ◆Doble (2)",
+    "translation": "Enemy04: ◆Doble (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Gandharva Origin",
+    "translation": "Enemy05: Gandharva Origin",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: ◆Golden Beast",
+    "translation": "Enemy06: ◆Golden Beast",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Crystal Rana",
+    "translation": "BOSS03: Crystal Rana",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: ◆Troll de Entulho (2)",
+    "translation": "Enemy03: ◆Troll de Entulho (2)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Gandharva Origem",
+    "translation": "Enemy05: Gandharva Origem",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: ◆Besta Dourada",
+    "translation": "Enemy06: ◆Besta Dourada",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Rana de Cristal",
+    "translation": "BOSS03: Rana de Cristal",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Moon Shadow Butterfly",
+    "translation": "Enemy01: Moon Shadow Butterfly",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Adopter Dust",
+    "translation": "Enemy02: Adopter Dust",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Twin Baxim",
+    "translation": "Enemy03: Twin Baxim",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Chark Bombs",
+    "translation": "Enemy04: Chark Bombs",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Red Peacock",
+    "translation": "Enemy05: Red Peacock",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Crimson Ray",
+    "translation": "Enemy06: Crimson Ray",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy07: Lizambar Akatsuki",
+    "translation": "Enemy07: Lizambar Akatsuki",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS02: D-Bestia",
+    "translation": "BOSS02: D-Bestia",
+    "quote_type": "'"
+  },
+  {
+    "original": "BOSS03: Volga-Dahak",
+    "translation": "BOSS03: Volga-Dahak",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy01: Borboleta Sombra da Lua",
+    "translation": "Enemy01: Borboleta Sombra da Lua",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy02: Poeira Adotiva",
+    "translation": "Enemy02: Poeira Adotiva",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy03: Baxim Gêmeo",
+    "translation": "Enemy03: Baxim Gêmeo",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy04: Bombas Chark",
+    "translation": "Enemy04: Bombas Chark",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy05: Pavão Vermelho",
+    "translation": "Enemy05: Pavão Vermelho",
+    "quote_type": "'"
+  },
+  {
+    "original": "Enemy06: Raio Carmesim",
+    "translation": "Enemy06: Raio Carmesim",
+    "quote_type": "'"
+  }
+]

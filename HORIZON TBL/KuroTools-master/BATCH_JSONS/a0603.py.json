@@ -1,0 +1,4367 @@
+[
+  {
+    "original": "system.OnTalkBegin",
+    "translation": "system.OnTalkBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkBeginCam",
+    "translation": "system.OnTalkBeginCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEndCam",
+    "translation": "system.OnTalkEndCam",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnTalkEnd",
+    "translation": "system.OnTalkEnd",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.SetTalkFlag",
+    "translation": "system.SetTalkFlag",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van only",
+    "translation": "Van only",
+    "quote_type": "'"
+  },
+  {
+    "original": "Agnès only",
+    "translation": "Agnès only",
+    "quote_type": "'"
+  },
+  {
+    "original": "Feri only",
+    "translation": "Feri only",
+    "quote_type": "'"
+  },
+  {
+    "original": "3-person party",
+    "translation": "3-person party",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>Do not use party switching at ",
+    "translation": "<C2>Do not use party switching at ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>L1 if set to a one-person party. ",
+    "translation": "<C2>L1 if set to a one-person party. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "*Because the current specification is not supposed to",
+    "translation": "*Because the current specification is not supposed to",
+    "quote_type": "'"
+  },
+  {
+    "original": "be used.",
+    "translation": "be used.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Apenas Van",
+    "translation": "Apenas Van",
+    "quote_type": "'"
+  },
+  {
+    "original": "Apenas Agnès",
+    "translation": "Apenas Agnès",
+    "quote_type": "'"
+  },
+  {
+    "original": "Apenas Feri",
+    "translation": "Apenas Feri",
+    "quote_type": "'"
+  },
+  {
+    "original": "Grupo de 3 pessoas",
+    "translation": "Grupo de 3 pessoas",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>Não use a troca de grupo no ",
+    "translation": "<C2>Não use a troca de grupo no ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C2>L1 se estiver definido como grupo de uma pessoa. ",
+    "translation": "<C2>L1 se estiver definido como grupo de uma pessoa. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "*Porque a especificação atual não deve",
+    "translation": "*Porque a especificação atual não deve",
+    "quote_type": "'"
+  },
+  {
+    "original": "ser usada.",
+    "translation": "ser usada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Still, a bus being attacked by a monster ",
+    "translation": "Still, a bus being attacked by a monster ",
+    "quote_type": "'"
+  },
+  {
+    "original": "is a rarity these days.",
+    "translation": "is a rarity these days.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It would be a great help to us ",
+    "translation": "It would be a great help to us ",
+    "quote_type": "'"
+  },
+  {
+    "original": "if we had a ranger in the village at a time like this ......",
+    "translation": "if we had a ranger in the village at a time like this ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "The rumored A-level kid came in before, and I was so",
+    "translation": "The rumored A-level kid came in before, and I was so",
+    "quote_type": "'"
+  },
+  {
+    "original": "impressed with his swordsmanship ",
+    "translation": "impressed with his swordsmanship ",
+    "quote_type": "'"
+  },
+  {
+    "original": "even though he was on duty.",
+    "translation": "even though he was on duty.",
+    "quote_type": "'"
+  },
+  {
+    "original": "As for the bus accident, for now, ",
+    "translation": "As for the bus accident, for now, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm glad to hear that no one was injured.",
+    "translation": "I'm glad to hear that no one was injured.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'd better issue a report about those monsters, too.",
+    "translation": "I'd better issue a report about those monsters, too.",
+    "quote_type": "\""
+  },
+  {
+    "original": "This village has a nice peaceful atmosphere, ",
+    "translation": "This village has a nice peaceful atmosphere, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm glad there were no casualties caused by monsters.",
+    "translation": "I'm glad there were no casualties caused by monsters.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ainda assim, um ônibus ser atacado por um monstro ",
+    "translation": "Ainda assim, um ônibus ser atacado por um monstro ",
+    "quote_type": "'"
+  },
+  {
+    "original": "é raridade hoje em dia.",
+    "translation": "é raridade hoje em dia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Seria uma grande ajuda pra nós ",
+    "translation": "Seria uma grande ajuda pra nós ",
+    "quote_type": "'"
+  },
+  {
+    "original": "se tivéssemos um guarda na vila numa hora dessas ......",
+    "translation": "se tivéssemos um guarda na vila numa hora dessas ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aquele garoto de nível A dos rumores veio antes, e fiquei tão",
+    "translation": "Aquele garoto de nível A dos rumores veio antes, e fiquei tão",
+    "quote_type": "'"
+  },
+  {
+    "original": "impressionado com a habilidade de espada dele ",
+    "translation": "impressionado com a habilidade de espada dele ",
+    "quote_type": "'"
+  },
+  {
+    "original": "mesmo ele estando em serviço.",
+    "translation": "mesmo ele estando em serviço.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quanto ao acidente do ônibus, por enquanto, ",
+    "translation": "Quanto ao acidente do ônibus, por enquanto, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "fico feliz em saber que ninguém se feriu.",
+    "translation": "fico feliz em saber que ninguém se feriu.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É melhor eu emitir um relatório sobre esses monstros também.",
+    "translation": "É melhor eu emitir um relatório sobre esses monstros também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essa vila tem uma atmosfera bem pacífica, ",
+    "translation": "Essa vila tem uma atmosfera bem pacífica, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "que bom que não houve vítimas por causa dos monstros.",
+    "translation": "que bom que não houve vítimas por causa dos monstros.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sorry, but I gotta focus on repairing this bus",
+    "translation": "Sorry, but I gotta focus on repairing this bus",
+    "quote_type": "'"
+  },
+  {
+    "original": "right now.",
+    "translation": "right now.",
+    "quote_type": "'"
+  },
+  {
+    "original": "If you need anything, just talk to my apprentice in the",
+    "translation": "If you need anything, just talk to my apprentice in the",
+    "quote_type": "'"
+  },
+  {
+    "original": "workshop at the back.",
+    "translation": "workshop at the back.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm half a person, but I can at least handle Orbment",
+    "translation": "I'm half a person, but I can at least handle Orbment",
+    "quote_type": "\""
+  },
+  {
+    "original": "Settings ",
+    "translation": "Settings ",
+    "quote_type": "'"
+  },
+  {
+    "original": "with no problem.",
+    "translation": "with no problem.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Just give her the chance to hone her skills, won't you?",
+    "translation": "Just give her the chance to hone her skills, won't you?",
+    "quote_type": "\""
+  },
+  {
+    "original": "If you're looking for my workshop, it's at the back of",
+    "translation": "If you're looking for my workshop, it's at the back of",
+    "quote_type": "\""
+  },
+  {
+    "original": "the church.",
+    "translation": "the church.",
+    "quote_type": "'"
+  },
+  {
+    "original": "My apprentice should be there keeping an eye on the",
+    "translation": "My apprentice should be there keeping an eye on the",
+    "quote_type": "'"
+  },
+  {
+    "original": "store, so talk to her if you need anything.",
+    "translation": "store, so talk to her if you need anything.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Foi mal, mas tenho que focar no conserto desse ônibus",
+    "translation": "Foi mal, mas tenho que focar no conserto desse ônibus",
+    "quote_type": "'"
+  },
+  {
+    "original": "agora mesmo.",
+    "translation": "agora mesmo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se precisar de algo, é só falar com minha aprendiz na",
+    "translation": "Se precisar de algo, é só falar com minha aprendiz na",
+    "quote_type": "'"
+  },
+  {
+    "original": "oficina lá nos fundos.",
+    "translation": "oficina lá nos fundos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sou meio inexperiente, mas pelo menos com as Configurações de",
+    "translation": "Sou meio inexperiente, mas pelo menos com as Configurações de",
+    "quote_type": "'"
+  },
+  {
+    "original": "Orbment ",
+    "translation": "Orbment ",
+    "quote_type": "'"
+  },
+  {
+    "original": "eu lido sem problemas.",
+    "translation": "eu lido sem problemas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dê a ela a chance de aprimorar as habilidades, tá?",
+    "translation": "Dê a ela a chance de aprimorar as habilidades, tá?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se estiver procurando minha oficina, fica atrás da",
+    "translation": "Se estiver procurando minha oficina, fica atrás da",
+    "quote_type": "'"
+  },
+  {
+    "original": "igreja.",
+    "translation": "igreja.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Minha aprendiz deve estar lá cuidando da",
+    "translation": "Minha aprendiz deve estar lá cuidando da",
+    "quote_type": "'"
+  },
+  {
+    "original": "loja, então fale com ela se precisar de algo.",
+    "translation": "loja, então fale com ela se precisar de algo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I didn't realize that the monster attacked me while I",
+    "translation": "I didn't realize that the monster attacked me while I",
+    "quote_type": "\""
+  },
+  {
+    "original": "was having engine trouble. ...... ",
+    "translation": "was having engine trouble. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "There was something weird about that monster, and",
+    "translation": "There was something weird about that monster, and",
+    "quote_type": "'"
+  },
+  {
+    "original": "to be honest, it was scary.",
+    "translation": "to be honest, it was scary.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm glad none of the ...... passengers were injured, but",
+    "translation": "I'm glad none of the ...... passengers were injured, but",
+    "quote_type": "\""
+  },
+  {
+    "original": "I wonder if that means they were exposed to ",
+    "translation": "I wonder if that means they were exposed to ",
+    "quote_type": "'"
+  },
+  {
+    "original": "danger. ......",
+    "translation": "danger. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "It was inevitable, right? I won't be held responsible,",
+    "translation": "It was inevitable, right? I won't be held responsible,",
+    "quote_type": "\""
+  },
+  {
+    "original": "will I?",
+    "translation": "will I?",
+    "quote_type": "'"
+  },
+  {
+    "original": "But while it's not my fault ",
+    "translation": "But while it's not my fault ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm sorry about the Delay ......",
+    "translation": "I'm sorry about the Delay ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm afraid of complaints, but I'm a little relieved that",
+    "translation": "I'm afraid of complaints, but I'm a little relieved that",
+    "quote_type": "\""
+  },
+  {
+    "original": "the person ",
+    "translation": "the person ",
+    "quote_type": "'"
+  },
+  {
+    "original": "who is doing the repairs seems to be doing a",
+    "translation": "who is doing the repairs seems to be doing a",
+    "quote_type": "'"
+  },
+  {
+    "original": "good job.",
+    "translation": "good job.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não percebi que o monstro me atacou enquanto eu",
+    "translation": "Não percebi que o monstro me atacou enquanto eu",
+    "quote_type": "'"
+  },
+  {
+    "original": "estava com problemas no motor. ...... ",
+    "translation": "estava com problemas no motor. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tinha algo estranho naquele monstro e,",
+    "translation": "Tinha algo estranho naquele monstro e,",
+    "quote_type": "'"
+  },
+  {
+    "original": "pra ser sincero, foi assustador.",
+    "translation": "pra ser sincero, foi assustador.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fico feliz que nenhum dos ...... passageiros se feriu, mas",
+    "translation": "Fico feliz que nenhum dos ...... passageiros se feriu, mas",
+    "quote_type": "'"
+  },
+  {
+    "original": "me pergunto se isso significa que foram expostos ao ",
+    "translation": "me pergunto se isso significa que foram expostos ao ",
+    "quote_type": "'"
+  },
+  {
+    "original": "perigo. ......",
+    "translation": "perigo. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Foi inevitável, né? Não vou ser responsabilizado,",
+    "translation": "Foi inevitável, né? Não vou ser responsabilizado,",
+    "quote_type": "'"
+  },
+  {
+    "original": "vou?",
+    "translation": "vou?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas embora não seja minha culpa, ",
+    "translation": "Mas embora não seja minha culpa, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "sinto muito pelo Atraso ......",
+    "translation": "sinto muito pelo Atraso ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tenho medo de reclamações, mas estou meio aliviado que",
+    "translation": "Tenho medo de reclamações, mas estou meio aliviado que",
+    "quote_type": "'"
+  },
+  {
+    "original": "a pessoa ",
+    "translation": "a pessoa ",
+    "quote_type": "'"
+  },
+  {
+    "original": "que está fazendo os reparos parece estar fazendo um",
+    "translation": "que está fazendo os reparos parece estar fazendo um",
+    "quote_type": "'"
+  },
+  {
+    "original": "bom trabalho.",
+    "translation": "bom trabalho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It was a great trip to Remiferia. ",
+    "translation": "It was a great trip to Remiferia. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I didn't expect to be stranded by an accident. ......",
+    "translation": "I didn't expect to be stranded by an accident. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "Oh, well. Doing some sightseeing in this village",
+    "translation": "Oh, well. Doing some sightseeing in this village",
+    "quote_type": "'"
+  },
+  {
+    "original": "should lift my spirits.",
+    "translation": "should lift my spirits.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Every place has something to offer, ",
+    "translation": "Every place has something to offer, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "that's why I can't stop traveling.",
+    "translation": "that's why I can't stop traveling.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Staying in the village is nothing if you consider ",
+    "translation": "Staying in the village is nothing if you consider ",
+    "quote_type": "'"
+  },
+  {
+    "original": "that you have one more destination to travel to at",
+    "translation": "that you have one more destination to travel to at",
+    "quote_type": "'"
+  },
+  {
+    "original": "this time.",
+    "translation": "this time.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I travel practically every month anyway.",
+    "translation": "I travel practically every month anyway.",
+    "quote_type": "'"
+  },
+  {
+    "original": "By the way, I was in Crossbell last month. ",
+    "translation": "By the way, I was in Crossbell last month. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "The theme park there is worth a visit.",
+    "translation": "The theme park there is worth a visit.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Foi uma ótima viagem para Remiferia. ",
+    "translation": "Foi uma ótima viagem para Remiferia. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não esperava ficar preso por um acidente. ......",
+    "translation": "Não esperava ficar preso por um acidente. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fazer o quê. Dar uma volta nessa vila",
+    "translation": "Fazer o quê. Dar uma volta nessa vila",
+    "quote_type": "'"
+  },
+  {
+    "original": "deve animar meu ânimo.",
+    "translation": "deve animar meu ânimo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Todo lugar tem algo a oferecer, ",
+    "translation": "Todo lugar tem algo a oferecer, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "é por isso que não consigo parar de viajar.",
+    "translation": "é por isso que não consigo parar de viajar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ficar na vila não é nada se você considerar ",
+    "translation": "Ficar na vila não é nada se você considerar ",
+    "quote_type": "'"
+  },
+  {
+    "original": "que tem mais um destino para viajar ",
+    "translation": "que tem mais um destino para viajar ",
+    "quote_type": "'"
+  },
+  {
+    "original": "agora.",
+    "translation": "agora.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu viajo praticamente todo mês mesmo.",
+    "translation": "Eu viajo praticamente todo mês mesmo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aliás, estive em Crossbell mês passado. ",
+    "translation": "Aliás, estive em Crossbell mês passado. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "O parque temático de lá vale a visita.",
+    "translation": "O parque temático de lá vale a visita.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... hihi! ",
+    "translation": "...... hihi! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "No, no, I'm not, I'm ......",
+    "translation": "No, no, I'm not, I'm ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "No, no ...... it's still nothing ...... ",
+    "translation": "No, no ...... it's still nothing ...... ",
+    "quote_type": "\""
+  },
+  {
+    "original": "or leave me alone ...... please ......",
+    "translation": "or leave me alone ...... please ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_7#M_8#B_0>",
+    "translation": "<#E_7#M_8#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Huh? Was he looking at me?)",
+    "translation": "<K>(Huh? Was he looking at me?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>(Apparently you are frightened ...... ",
+    "translation": "<KR>(Apparently you are frightened ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": " Do I know you?)",
+    "translation": " Do I know you?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Nope, no idea who he is.)",
+    "translation": "<K>(Nope, no idea who he is.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Well, something's up with him but we've got other",
+    "translation": "<K>(Well, something's up with him but we've got other",
+    "quote_type": "\""
+  },
+  {
+    "original": "priorities.)",
+    "translation": "priorities.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Let's leave him be for now.)",
+    "translation": "<K>(Let's leave him be for now.)",
+    "quote_type": "\""
+  },
+  {
+    "original": "This place is already ......? ",
+    "translation": "This place is already ......? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "No, but I don't think so. ......, but I'm not a freebie.",
+    "translation": "No, but I don't think so. ......, but I'm not a freebie.",
+    "quote_type": "\""
+  },
+  {
+    "original": "......",
+    "translation": "......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(You wouldn't be that scared if you had nothing",
+    "translation": "<K>(You wouldn't be that scared if you had nothing",
+    "quote_type": "\""
+  },
+  {
+    "original": "to hide...)",
+    "translation": "to hide...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Best to keep an eye on him, I suppose.)",
+    "translation": "<K>(Best to keep an eye on him, I suppose.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não, não, eu não sou, eu sou ......",
+    "translation": "Não, não, eu não sou, eu sou ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não, não ...... não é nada ...... ",
+    "translation": "Não, não ...... não é nada ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ou me deixem em paz ...... por favor ......",
+    "translation": "ou me deixem em paz ...... por favor ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Hã? Ele estava olhando pra mim?)",
+    "translation": "<K>(Hã? Ele estava olhando pra mim?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>(Aparentemente você está assustado ...... ",
+    "translation": "<KR>(Aparentemente você está assustado ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": " Eu te conheço?)",
+    "translation": " Eu te conheço?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Não, nem ideia de quem ele é.)",
+    "translation": "<K>(Não, nem ideia de quem ele é.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Bem, tem algo rolando com ele, mas temos outras",
+    "translation": "<K>(Bem, tem algo rolando com ele, mas temos outras",
+    "quote_type": "'"
+  },
+  {
+    "original": "prioridades.)",
+    "translation": "prioridades.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Vamos deixar ele quieto por enquanto.)",
+    "translation": "<K>(Vamos deixar ele quieto por enquanto.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Este lugar já é ......? ",
+    "translation": "Este lugar já é ......? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não, mas acho que não. ......, mas não sou brinde.",
+    "translation": "Não, mas acho que não. ......, mas não sou brinde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Você não estaria tão assustado se não tivesse nada",
+    "translation": "<K>(Você não estaria tão assustado se não tivesse nada",
+    "quote_type": "'"
+  },
+  {
+    "original": "a esconder...)",
+    "translation": "a esconder...)",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>(Melhor ficar de olho nele, eu acho.)",
+    "translation": "<K>(Melhor ficar de olho nele, eu acho.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "As for myself, I'm a fisherman from the Republic's",
+    "translation": "As for myself, I'm a fisherman from the Republic's",
+    "quote_type": "\""
+  },
+  {
+    "original": "branch of the Fisherman's Guild.",
+    "translation": "branch of the Fisherman's Guild.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I arrived here yesterday to assess the water quality and",
+    "translation": "I arrived here yesterday to assess the water quality and",
+    "quote_type": "'"
+  },
+  {
+    "original": "develop some new fishing spots, but...",
+    "translation": "develop some new fishing spots, but...",
+    "quote_type": "'"
+  },
+  {
+    "original": "I came back from fishing to find there'd been some",
+    "translation": "I came back from fishing to find there'd been some",
+    "quote_type": "\""
+  },
+  {
+    "original": "sort of incident.",
+    "translation": "sort of incident.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's probably best to stay inside for now.",
+    "translation": "It's probably best to stay inside for now.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I've had a bicycle since last year, ",
+    "translation": "I've had a bicycle since last year, ",
+    "quote_type": "\""
+  },
+  {
+    "original": "and it's made these out-of-town activities even more",
+    "translation": "and it's made these out-of-town activities even more",
+    "quote_type": "\""
+  },
+  {
+    "original": "enjoyable.",
+    "translation": "enjoyable.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Biking itself is fun and is fast becoming my second ",
+    "translation": "Biking itself is fun and is fast becoming my second ",
+    "quote_type": "'"
+  },
+  {
+    "original": "favorite hobby after fishing.",
+    "translation": "favorite hobby after fishing.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It even seems like the way to choose a fishing spot",
+    "translation": "It even seems like the way to choose a fishing spot",
+    "quote_type": "'"
+  },
+  {
+    "original": "these days is ",
+    "translation": "these days is ",
+    "quote_type": "'"
+  },
+  {
+    "original": "with bicycles.",
+    "translation": "with bicycles.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quanto a mim, sou um pescador da filial da República",
+    "translation": "Quanto a mim, sou um pescador da filial da República",
+    "quote_type": "'"
+  },
+  {
+    "original": "da Guilda dos Pescadores.",
+    "translation": "da Guilda dos Pescadores.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Cheguei ontem para avaliar a qualidade da água e",
+    "translation": "Cheguei ontem para avaliar a qualidade da água e",
+    "quote_type": "'"
+  },
+  {
+    "original": "desenvolver novos pontos de pesca, mas...",
+    "translation": "desenvolver novos pontos de pesca, mas...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Voltei da pesca e descobri que rolou algum",
+    "translation": "Voltei da pesca e descobri que rolou algum",
+    "quote_type": "'"
+  },
+  {
+    "original": "tipo de incidente.",
+    "translation": "tipo de incidente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Provavelmente é melhor ficar aqui dentro por enquanto.",
+    "translation": "Provavelmente é melhor ficar aqui dentro por enquanto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tenho uma bicicleta desde o ano passado, ",
+    "translation": "Tenho uma bicicleta desde o ano passado, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "e ela tornou essas atividades fora da cidade ainda mais",
+    "translation": "e ela tornou essas atividades fora da cidade ainda mais",
+    "quote_type": "'"
+  },
+  {
+    "original": "divertidas.",
+    "translation": "divertidas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pedalar é divertido e está virando rapidinho meu segundo ",
+    "translation": "Pedalar é divertido e está virando rapidinho meu segundo ",
+    "quote_type": "'"
+  },
+  {
+    "original": "hobby favorito depois da pesca.",
+    "translation": "hobby favorito depois da pesca.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece até que o jeito de escolher um ponto de pesca",
+    "translation": "Parece até que o jeito de escolher um ponto de pesca",
+    "quote_type": "'"
+  },
+  {
+    "original": "hoje em dia é ",
+    "translation": "hoje em dia é ",
+    "quote_type": "'"
+  },
+  {
+    "original": "usando bicicletas.",
+    "translation": "usando bicicletas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hey, did you see the green-haired hottie in the bus",
+    "translation": "Hey, did you see the green-haired hottie in the bus",
+    "quote_type": "'"
+  },
+  {
+    "original": "crowd? ",
+    "translation": "crowd? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "He's not the type of guy you see around here, so it's",
+    "translation": "He's not the type of guy you see around here, so it's",
+    "quote_type": "\""
+  },
+  {
+    "original": "really refreshing!",
+    "translation": "really refreshing!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Are fashionable people like that normal in the city? ",
+    "translation": "Are fashionable people like that normal in the city? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Woo, this makes me want to save up and emigrate!",
+    "translation": "Woo, this makes me want to save up and emigrate!",
+    "quote_type": "'"
+  },
+  {
+    "original": "If he was on the busn maybe he stopped by the inn.",
+    "translation": "If he was on the busn maybe he stopped by the inn.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Then maybe Ran is talking to that guy or something. ",
+    "translation": "Then maybe Ran is talking to that guy or something. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll ask him later where he went.",
+    "translation": "I'll ask him later where he went.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ei, você viu aquele gatinho de cabelo verde na galera",
+    "translation": "Ei, você viu aquele gatinho de cabelo verde na galera",
+    "quote_type": "'"
+  },
+  {
+    "original": "do ônibus? ",
+    "translation": "do ônibus? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ele não é do tipo que a gente vê por aqui, então é",
+    "translation": "Ele não é do tipo que a gente vê por aqui, então é",
+    "quote_type": "'"
+  },
+  {
+    "original": "uma novidade e tanto!",
+    "translation": "uma novidade e tanto!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gente estilosa assim é normal na cidade grande? ",
+    "translation": "Gente estilosa assim é normal na cidade grande? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uhu, isso me dá vontade de juntar uma grana e me mudar!",
+    "translation": "Uhu, isso me dá vontade de juntar uma grana e me mudar!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se ele estava no ônibus talvez tenha passado na pousada.",
+    "translation": "Se ele estava no ônibus talvez tenha passado na pousada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então talvez o Ran esteja falando com aquele cara. ",
+    "translation": "Então talvez o Ran esteja falando com aquele cara. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou perguntar pra ele depois para onde ele foi.",
+    "translation": "Vou perguntar pra ele depois para onde ele foi.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Welcome to the Crail Chapel ...... ",
+    "translation": "Welcome to the Crail Chapel ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, what can I do for you?",
+    "translation": "Oh, what can I do for you?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>O-Oh. No, just... Are you from the Central East,",
+    "translation": "<K>O-Oh. No, just... Are you from the Central East,",
+    "quote_type": "'"
+  },
+  {
+    "original": "by chance?",
+    "translation": "by chance?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_A#B_0>",
+    "translation": "<#E[1]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>It's a little surprising to see you working in a church",
+    "translation": "<K>It's a little surprising to see you working in a church",
+    "quote_type": "\""
+  },
+  {
+    "original": "around here.",
+    "translation": "around here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, tourists sometimes find it a bit surprising as well.",
+    "translation": "Ah, tourists sometimes find it a bit surprising as well.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I might not look like it, but I was actually born and",
+    "translation": "I might not look like it, but I was actually born and",
+    "quote_type": "'"
+  },
+  {
+    "original": "raised in this village.",
+    "translation": "raised in this village.",
+    "quote_type": "'"
+  },
+  {
+    "original": "When I returned from Dharma country after",
+    "translation": "When I returned from Dharma country after",
+    "quote_type": "'"
+  },
+  {
+    "original": "completing my training, I was approached by ",
+    "translation": "completing my training, I was approached by ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Central East temples such as the capital ......",
+    "translation": "Central East temples such as the capital ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "I was only determined ",
+    "translation": "I was only determined ",
+    "quote_type": "'"
+  },
+  {
+    "original": "to become a Sister for my birthplace.",
+    "translation": "to become a Sister for my birthplace.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_A#B_0>",
+    "translation": "<#E_E#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Wow, talk about being loyal to your routes.",
+    "translation": "<K>Wow, talk about being loyal to your routes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[F]#M_A#B_0>",
+    "translation": "<#E[F]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Well, I guess these places have some pretty old",
+    "translation": "<K>Well, I guess these places have some pretty old",
+    "quote_type": "'"
+  },
+  {
+    "original": "immigrant families ",
+    "translation": "immigrant families ",
+    "quote_type": "'"
+  },
+  {
+    "original": "familiar with them.",
+    "translation": "familiar with them.",
+    "quote_type": "'"
+  },
+  {
+    "original": "That's right. Everyone in this village is like family.",
+    "translation": "That's right. Everyone in this village is like family.",
+    "quote_type": "\""
+  },
+  {
+    "original": "As fellows in this village, other differences are fairly",
+    "translation": "As fellows in this village, other differences are fairly",
+    "quote_type": "'"
+  },
+  {
+    "original": "minor in comparison.",
+    "translation": "minor in comparison.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_E#M_8#B_0>",
+    "translation": "<#E_E#M_8#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I see... So this village is like one big family, too.",
+    "translation": "<K>I see... So this village is like one big family, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>It is different from the village of Kruga, but that is",
+    "translation": "<K>It is different from the village of Kruga, but that is",
+    "quote_type": "'"
+  },
+  {
+    "original": "why I felt a sense of unity without walls ",
+    "translation": "why I felt a sense of unity without walls ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Many people recommended going to chapels and",
+    "translation": "Many people recommended going to chapels and",
+    "quote_type": "'"
+  },
+  {
+    "original": "temples in larger towns ",
+    "translation": "temples in larger towns ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", but I've never regretted it.",
+    "translation": ", but I've never regretted it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I can watch over my father, my brother, and the",
+    "translation": "I can watch over my father, my brother, and the",
+    "quote_type": "'"
+  },
+  {
+    "original": "people of the village who have been so kind to me ",
+    "translation": "people of the village who have been so kind to me ",
+    "quote_type": "'"
+  },
+  {
+    "original": "from this chapel.",
+    "translation": "from this chapel.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem-vindo à Capela de Crail ...... ",
+    "translation": "Bem-vindo à Capela de Crail ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, o que posso fazer por você?",
+    "translation": "Ah, o que posso fazer por você?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ah. Não, só... Você é do Centro-Leste,",
+    "translation": "<K>Ah. Não, só... Você é do Centro-Leste,",
+    "quote_type": "'"
+  },
+  {
+    "original": "por acaso?",
+    "translation": "por acaso?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É um pouco surpreendente ver você trabalhando numa igreja",
+    "translation": "<K>É um pouco surpreendente ver você trabalhando numa igreja",
+    "quote_type": "'"
+  },
+  {
+    "original": "por aqui.",
+    "translation": "por aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, os turistas às vezes também acham meio surpreendente.",
+    "translation": "Ah, os turistas às vezes também acham meio surpreendente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu posso não ter cara, mas na verdade nasci e",
+    "translation": "Eu posso não ter cara, mas na verdade nasci e",
+    "quote_type": "'"
+  },
+  {
+    "original": "fui criada nesta vila.",
+    "translation": "fui criada nesta vila.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quando voltei do país de Dharma após",
+    "translation": "Quando voltei do país de Dharma após",
+    "quote_type": "'"
+  },
+  {
+    "original": "completar meu treinamento, fui contatada por ",
+    "translation": "completar meu treinamento, fui contatada por ",
+    "quote_type": "'"
+  },
+  {
+    "original": "templos do Centro-Leste, como os da capital ......",
+    "translation": "templos do Centro-Leste, como os da capital ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas eu estava determinada ",
+    "translation": "Mas eu estava determinada ",
+    "quote_type": "'"
+  },
+  {
+    "original": "a me tornar uma Irmã na minha terra natal.",
+    "translation": "a me tornar uma Irmã na minha terra natal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Nossa, isso que é ser fiel às suas raízes.",
+    "translation": "<K>Nossa, isso que é ser fiel às suas raízes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Bem, acho que esses lugares têm umas famílias de",
+    "translation": "<K>Bem, acho que esses lugares têm umas famílias de",
+    "quote_type": "'"
+  },
+  {
+    "original": "imigrantes bem antigas ",
+    "translation": "imigrantes bem antigas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "já acostumadas por aqui.",
+    "translation": "já acostumadas por aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isso mesmo. Todo mundo nesta vila é como uma família.",
+    "translation": "Isso mesmo. Todo mundo nesta vila é como uma família.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como companheiros de vila, outras diferenças são bem",
+    "translation": "Como companheiros de vila, outras diferenças são bem",
+    "quote_type": "'"
+  },
+  {
+    "original": "pequenas em comparação.",
+    "translation": "pequenas em comparação.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Entendi... Então esta vila também é como uma grande família.",
+    "translation": "<K>Entendi... Então esta vila também é como uma grande família.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É diferente da vila de Kruga, mas é por isso",
+    "translation": "<K>É diferente da vila de Kruga, mas é por isso",
+    "quote_type": "'"
+  },
+  {
+    "original": "que senti um senso de união sem muros ",
+    "translation": "que senti um senso de união sem muros ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Muita gente recomendou ir para capelas e",
+    "translation": "Muita gente recomendou ir para capelas e",
+    "quote_type": "'"
+  },
+  {
+    "original": "templos em cidades maiores ",
+    "translation": "templos em cidades maiores ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", mas nunca me arrependi.",
+    "translation": ", mas nunca me arrependi.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Posso zelar pelo meu pai, meu irmão e pelas",
+    "translation": "Posso zelar pelo meu pai, meu irmão e pelas",
+    "quote_type": "'"
+  },
+  {
+    "original": "pessoas da vila que foram tão gentis comigo ",
+    "translation": "pessoas da vila que foram tão gentis comigo ",
+    "quote_type": "'"
+  },
+  {
+    "original": "aqui desta capela.",
+    "translation": "aqui desta capela.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I work as a hunter around 'ere.",
+    "translation": "I work as a hunter around 'ere.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I just got back from an expedition ...... ",
+    "translation": "I just got back from an expedition ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "and guess what bus was attacked by a monster?",
+    "translation": "and guess what bus was attacked by a monster?",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's also the hunter's role to counteract monsters. ",
+    "translation": "It's also the hunter's role to counteract monsters. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'll explore the neighborhood later.",
+    "translation": "I'll explore the neighborhood later.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I didn't see the accident first hand, but from what I",
+    "translation": "I didn't see the accident first hand, but from what I",
+    "quote_type": "\""
+  },
+  {
+    "original": "hear ",
+    "translation": "hear ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm concerned that there's something wrong with the",
+    "translation": "I'm concerned that there's something wrong with the",
+    "quote_type": "\""
+  },
+  {
+    "original": "monster.",
+    "translation": "monster.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I hope my fears are unfounded, but I have a bad",
+    "translation": "I hope my fears are unfounded, but I have a bad",
+    "quote_type": "'"
+  },
+  {
+    "original": "feeling about this. ...... ",
+    "translation": "feeling about this. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "The beasts seem to be scared out of their minds.",
+    "translation": "The beasts seem to be scared out of their minds.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu trabalho como caçador por aqui.",
+    "translation": "Eu trabalho como caçador por aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acabei de voltar de uma expedição ...... ",
+    "translation": "Acabei de voltar de uma expedição ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "e adivinha só, o ônibus foi atacado por um monstro?",
+    "translation": "e adivinha só, o ônibus foi atacado por um monstro?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Também é papel do caçador combater monstros. ",
+    "translation": "Também é papel do caçador combater monstros. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou dar uma explorada na região mais tarde.",
+    "translation": "Vou dar uma explorada na região mais tarde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não vi o acidente pessoalmente, mas pelo que",
+    "translation": "Não vi o acidente pessoalmente, mas pelo que",
+    "quote_type": "'"
+  },
+  {
+    "original": "ouvi, ",
+    "translation": "ouvi, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estou preocupado que tem algo errado com o",
+    "translation": "estou preocupado que tem algo errado com o",
+    "quote_type": "'"
+  },
+  {
+    "original": "monstro.",
+    "translation": "monstro.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Espero que seja coisa da minha cabeça, mas tenho um mau",
+    "translation": "Espero que seja coisa da minha cabeça, mas tenho um mau",
+    "quote_type": "'"
+  },
+  {
+    "original": "pressentimento. ...... ",
+    "translation": "pressentimento. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "As feras parecem estar morrendo de medo.",
+    "translation": "As feras parecem estar morrendo de medo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whine... Grrr...",
+    "translation": "Whine... Grrr...",
+    "quote_type": "'"
+  },
+  {
+    "original": "As you can see, my doggie is in ",
+    "translation": "As you can see, my doggie is in ",
+    "quote_type": "'"
+  },
+  {
+    "original": "alert mode, too.",
+    "translation": "alert mode, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Rrrrr... Woof!",
+    "translation": "Rrrrr... Woof!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Huuu... Grrr...",
+    "translation": "Huuu... Grrr...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como pode ver, meu cãozinho também está em ",
+    "translation": "Como pode ver, meu cãozinho também está em ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estado de alerta.",
+    "translation": "estado de alerta.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Grrrr... Au!",
+    "translation": "Grrrr... Au!",
+    "quote_type": "'"
+  },
+  {
+    "original": "We're of Eastern descent, and it seems my ancestors",
+    "translation": "We're of Eastern descent, and it seems my ancestors",
+    "quote_type": "\""
+  },
+  {
+    "original": "had ",
+    "translation": "had ",
+    "quote_type": "'"
+  },
+  {
+    "original": "a reasonable Eastern blacksmith.",
+    "translation": "a reasonable Eastern blacksmith.",
+    "quote_type": "'"
+  },
+  {
+    "original": "My daughter was inspired by his memoirs to pursue a",
+    "translation": "My daughter was inspired by his memoirs to pursue a",
+    "quote_type": "'"
+  },
+  {
+    "original": "career as a craftsman. ",
+    "translation": "career as a craftsman. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm training as a technician at the workshop.",
+    "translation": "I'm training as a technician at the workshop.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I don't deny my daughter's dream, but I also think",
+    "translation": "I don't deny my daughter's dream, but I also think",
+    "quote_type": "\""
+  },
+  {
+    "original": "that today's workshop and the blacksmith of the past",
+    "translation": "that today's workshop and the blacksmith of the past",
+    "quote_type": "\""
+  },
+  {
+    "original": "are different ",
+    "translation": "are different ",
+    "quote_type": "'"
+  },
+  {
+    "original": "even for the same craftsman. ......",
+    "translation": "even for the same craftsman. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "By the way, I don't particularly know anything about",
+    "translation": "By the way, I don't particularly know anything about",
+    "quote_type": "\""
+  },
+  {
+    "original": "forging or ",
+    "translation": "forging or ",
+    "quote_type": "'"
+  },
+  {
+    "original": "tinkering with machines myself.",
+    "translation": "tinkering with machines myself.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, I've been told ",
+    "translation": "Well, I've been told ",
+    "quote_type": "\""
+  },
+  {
+    "original": "that I'm good at routine farm equipment",
+    "translation": "that I'm good at routine farm equipment",
+    "quote_type": "\""
+  },
+  {
+    "original": "maintenance, but I don't think I'm buying ...... too",
+    "translation": "maintenance, but I don't think I'm buying ...... too",
+    "quote_type": "\""
+  },
+  {
+    "original": "much quicksand.",
+    "translation": "much quicksand.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Somos de descendência oriental, e parece que meus ancestrais",
+    "translation": "Somos de descendência oriental, e parece que meus ancestrais",
+    "quote_type": "'"
+  },
+  {
+    "original": "tinham ",
+    "translation": "tinham ",
+    "quote_type": "'"
+  },
+  {
+    "original": "um ferreiro oriental bem razoável.",
+    "translation": "um ferreiro oriental bem razoável.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Minha filha se inspirou nas memórias dele para seguir",
+    "translation": "Minha filha se inspirou nas memórias dele para seguir",
+    "quote_type": "'"
+  },
+  {
+    "original": "carreira de artesã. ",
+    "translation": "carreira de artesã. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estou treinando como técnico na oficina.",
+    "translation": "Estou treinando como técnico na oficina.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não nego o sonho da minha filha, mas também acho",
+    "translation": "Não nego o sonho da minha filha, mas também acho",
+    "quote_type": "'"
+  },
+  {
+    "original": "que as oficinas de hoje e a ferraria do passado",
+    "translation": "que as oficinas de hoje e a ferraria do passado",
+    "quote_type": "'"
+  },
+  {
+    "original": "são diferentes, ",
+    "translation": "são diferentes, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "mesmo para o mesmo artesão. ......",
+    "translation": "mesmo para o mesmo artesão. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aliás, eu não manjo nada de",
+    "translation": "Aliás, eu não manjo nada de",
+    "quote_type": "'"
+  },
+  {
+    "original": "forja ou de ",
+    "translation": "forja ou de ",
+    "quote_type": "'"
+  },
+  {
+    "original": "mexer com máquinas.",
+    "translation": "mexer com máquinas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, me disseram ",
+    "translation": "Bom, me disseram ",
+    "quote_type": "'"
+  },
+  {
+    "original": "que sou bom na manutenção do equipamento",
+    "translation": "que sou bom na manutenção do equipamento",
+    "quote_type": "'"
+  },
+  {
+    "original": "agrícola, mas não acho que tô me metendo ...... em",
+    "translation": "agrícola, mas não acho que tô me metendo ...... em",
+    "quote_type": "'"
+  },
+  {
+    "original": "camisa de onze varas.",
+    "translation": "camisa de onze varas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Did you enjoy our village's famous galettes?",
+    "translation": "Did you enjoy our village's famous galettes?",
+    "quote_type": "\""
+  },
+  {
+    "original": "The use of buckwheat flour of Eastern origin in",
+    "translation": "The use of buckwheat flour of Eastern origin in",
+    "quote_type": "'"
+  },
+  {
+    "original": "galette is not surprising ",
+    "translation": "galette is not surprising ",
+    "quote_type": "'"
+  },
+  {
+    "original": "but ......",
+    "translation": "but ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "It seems that it was my family's ",
+    "translation": "It seems that it was my family's ",
+    "quote_type": "\""
+  },
+  {
+    "original": "ancestors who brought buckwheat flour into the",
+    "translation": "ancestors who brought buckwheat flour into the",
+    "quote_type": "'"
+  },
+  {
+    "original": "country.",
+    "translation": "country.",
+    "quote_type": "'"
+  },
+  {
+    "original": "My husband and I manage the buckwheat milling.",
+    "translation": "My husband and I manage the buckwheat milling.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Regardless of your ancestry, ",
+    "translation": "Regardless of your ancestry, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm proud of the work you do to support the village's",
+    "translation": "I'm proud of the work you do to support the village's",
+    "quote_type": "\""
+  },
+  {
+    "original": "specialties.",
+    "translation": "specialties.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você curtiu as famosas galettes da nossa vila?",
+    "translation": "Você curtiu as famosas galettes da nossa vila?",
+    "quote_type": "'"
+  },
+  {
+    "original": "O uso de farinha de trigo sarraceno de origem oriental na",
+    "translation": "O uso de farinha de trigo sarraceno de origem oriental na",
+    "quote_type": "'"
+  },
+  {
+    "original": "galette não é surpresa ",
+    "translation": "galette não é surpresa ",
+    "quote_type": "'"
+  },
+  {
+    "original": "mas ......",
+    "translation": "mas ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece que foram os ancestrais da ",
+    "translation": "Parece que foram os ancestrais da ",
+    "quote_type": "'"
+  },
+  {
+    "original": "minha família que trouxeram a farinha de trigo sarraceno para o",
+    "translation": "minha família que trouxeram a farinha de trigo sarraceno para o",
+    "quote_type": "'"
+  },
+  {
+    "original": "país.",
+    "translation": "país.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meu marido e eu cuidamos da moagem do trigo.",
+    "translation": "Meu marido e eu cuidamos da moagem do trigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Independente da sua ancestralidade, ",
+    "translation": "Independente da sua ancestralidade, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "tenho orgulho do trabalho que você faz para apoiar as",
+    "translation": "tenho orgulho do trabalho que você faz para apoiar as",
+    "quote_type": "'"
+  },
+  {
+    "original": "especialidades da vila.",
+    "translation": "especialidades da vila.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, welcome to our village! ",
+    "translation": "Oh, welcome to our village! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I was just preparing the fertilizer!",
+    "translation": "I was just preparing the fertilizer!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Lately all I've been known for is galettes, but ",
+    "translation": "Lately all I've been known for is galettes, but ",
+    "quote_type": "\""
+  },
+  {
+    "original": "my pumpkins are no slouch either!",
+    "translation": "my pumpkins are no slouch either!",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll be showing off my magnificent pumpkins at the",
+    "translation": "I'll be showing off my magnificent pumpkins at the",
+    "quote_type": "\""
+  },
+  {
+    "original": "harvest festival. ",
+    "translation": "harvest festival. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "They're reputed to look and taste great!",
+    "translation": "They're reputed to look and taste great!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Well, I think I have a daughter and son on the river",
+    "translation": "Well, I think I have a daughter and son on the river",
+    "quote_type": "'"
+  },
+  {
+    "original": "side. ",
+    "translation": "side. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "They don't look too much alike!",
+    "translation": "They don't look too much alike!",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm glad my son is doing well, but ",
+    "translation": "I'm glad my son is doing well, but ",
+    "quote_type": "\""
+  },
+  {
+    "original": "my daughter is a bit reserved!",
+    "translation": "my daughter is a bit reserved!",
+    "quote_type": "'"
+  },
+  {
+    "original": "A little more bravado would make me ",
+    "translation": "A little more bravado would make me ",
+    "quote_type": "'"
+  },
+  {
+    "original": "feel more secure as a father!",
+    "translation": "feel more secure as a father!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, bem-vindo à nossa vila! ",
+    "translation": "Ah, bem-vindo à nossa vila! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu estava só preparando o fertilizante!`",
+    "translation": "Eu estava só preparando o fertilizante!`",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ultimamente só me conhecem pelas galettes, mas ",
+    "translation": "Ultimamente só me conhecem pelas galettes, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "minhas abóboras também não ficam atrás!",
+    "translation": "minhas abóboras também não ficam atrás!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou exibir minhas abóboras magníficas no",
+    "translation": "Vou exibir minhas abóboras magníficas no",
+    "quote_type": "'"
+  },
+  {
+    "original": "festival da colheita. ",
+    "translation": "festival da colheita. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dizem que a aparência e o gosto são ótimos!",
+    "translation": "Dizem que a aparência e o gosto são ótimos!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bom, acho que tenho uma filha e um filho na beira",
+    "translation": "Bom, acho que tenho uma filha e um filho na beira",
+    "quote_type": "'"
+  },
+  {
+    "original": "do rio. ",
+    "translation": "do rio. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eles não são muito parecidos!",
+    "translation": "Eles não são muito parecidos!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fico feliz que meu filho esteja bem, mas ",
+    "translation": "Fico feliz que meu filho esteja bem, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "minha filha é um pouco reservada!",
+    "translation": "minha filha é um pouco reservada!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Um pouco mais de coragem me faria ",
+    "translation": "Um pouco mais de coragem me faria ",
+    "quote_type": "'"
+  },
+  {
+    "original": "sentir mais seguro como pai!",
+    "translation": "sentir mais seguro como pai!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, are they tourists? ",
+    "translation": "Oh, are they tourists? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "They don't seem to be the same as the bus people.",
+    "translation": "They don't seem to be the same as the bus people.",
+    "quote_type": "\""
+  },
+  {
+    "original": "There is no entertainment, but it is a nice village to",
+    "translation": "There is no entertainment, but it is a nice village to",
+    "quote_type": "'"
+  },
+  {
+    "original": "relax. ",
+    "translation": "relax. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Whatever you do, take your time.",
+    "translation": "Whatever you do, take your time.",
+    "quote_type": "'"
+  },
+  {
+    "original": "How about some of Martha's direct-sale vegetables",
+    "translation": "How about some of Martha's direct-sale vegetables",
+    "quote_type": "\""
+  },
+  {
+    "original": "here? ",
+    "translation": "here? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "They're all good quality and a hidden gem.",
+    "translation": "They're all good quality and a hidden gem.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I make them at my place ",
+    "translation": "I make them at my place ",
+    "quote_type": "'"
+  },
+  {
+    "original": "And of course there are pumpkins.",
+    "translation": "And of course there are pumpkins.",
+    "quote_type": "'"
+  },
+  {
+    "original": "The galette is especially famous, but our village is also",
+    "translation": "The galette is especially famous, but our village is also",
+    "quote_type": "'"
+  },
+  {
+    "original": "famous for many other products.",
+    "translation": "famous for many other products.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Even the pumpkins my sloppy husband makes ",
+    "translation": "Even the pumpkins my sloppy husband makes ",
+    "quote_type": "'"
+  },
+  {
+    "original": "are said to be better quality than most.",
+    "translation": "are said to be better quality than most.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, são turistas? ",
+    "translation": "Oh, são turistas? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não parecem ser a mesma galera do ônibus.",
+    "translation": "Não parecem ser a mesma galera do ônibus.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não tem entretenimento, mas é uma vila boa pra",
+    "translation": "Não tem entretenimento, mas é uma vila boa pra",
+    "quote_type": "'"
+  },
+  {
+    "original": "relaxar. ",
+    "translation": "relaxar. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "O que quer que façam, aproveitem com calma.",
+    "translation": "O que quer que façam, aproveitem com calma.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Que tal alguns vegetais da venda direta da Martha",
+    "translation": "Que tal alguns vegetais da venda direta da Martha",
+    "quote_type": "'"
+  },
+  {
+    "original": "aqui? ",
+    "translation": "aqui? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "São todos de boa qualidade e uma preciosidade.",
+    "translation": "São todos de boa qualidade e uma preciosidade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu cultivo eles no meu sítio ",
+    "translation": "Eu cultivo eles no meu sítio ",
+    "quote_type": "'"
+  },
+  {
+    "original": "E claro que tem abóboras.",
+    "translation": "E claro que tem abóboras.",
+    "quote_type": "'"
+  },
+  {
+    "original": "A galette é especialmente famosa, mas nossa vila também é",
+    "translation": "A galette é especialmente famosa, mas nossa vila também é",
+    "quote_type": "'"
+  },
+  {
+    "original": "famosa por muitos outros produtos.",
+    "translation": "famosa por muitos outros produtos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Até as abóboras que meu marido desleixado faz ",
+    "translation": "Até as abóboras que meu marido desleixado faz ",
+    "quote_type": "'"
+  },
+  {
+    "original": "dizem que são de melhor qualidade que a maioria.",
+    "translation": "dizem que são de melhor qualidade que a maioria.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kent, I know you're happy you found the crab, but ",
+    "translation": "Kent, I know you're happy you found the crab, but ",
+    "quote_type": "\""
+  },
+  {
+    "original": "you need to calm down a bit more: ......",
+    "translation": "you need to calm down a bit more: ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's dangerous if you slip and hit a rock. ...... ",
+    "translation": "It's dangerous if you slip and hit a rock. ...... ",
+    "quote_type": "\""
+  },
+  {
+    "original": "ugh, I'm so scared. ......",
+    "translation": "ugh, I'm so scared. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "Sometimes I envy my brother's energy and curiosity. ",
+    "translation": "Sometimes I envy my brother's energy and curiosity. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Sometimes I envy him. ......",
+    "translation": "Sometimes I envy him. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "When the scary people played with me the other",
+    "translation": "When the scary people played with me the other",
+    "quote_type": "'"
+  },
+  {
+    "original": "week, I thought it was ",
+    "translation": "week, I thought it was ",
+    "quote_type": "'"
+  },
+  {
+    "original": "quintessentially scary. ......",
+    "translation": "quintessentially scary. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Kent, sei que está feliz por ter achado o caranguejo, mas ",
+    "translation": "Kent, sei que está feliz por ter achado o caranguejo, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "você precisa se acalmar um pouco mais: ......",
+    "translation": "você precisa se acalmar um pouco mais: ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "É perigoso se você escorregar e bater numa pedra. ...... ",
+    "translation": "É perigoso se você escorregar e bater numa pedra. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ugh, eu tenho tanto medo. ......",
+    "translation": "ugh, eu tenho tanto medo. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Às vezes invejo a energia e a curiosidade do meu irmão. ",
+    "translation": "Às vezes invejo a energia e a curiosidade do meu irmão. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Às vezes invejo ele. ......",
+    "translation": "Às vezes invejo ele. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quando aquelas pessoas assustadoras brincaram comigo na outra",
+    "translation": "Quando aquelas pessoas assustadoras brincaram comigo na outra",
+    "quote_type": "'"
+  },
+  {
+    "original": "semana, eu achei ",
+    "translation": "semana, eu achei ",
+    "quote_type": "'"
+  },
+  {
+    "original": "assustador demais. ......",
+    "translation": "assustador demais. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "No way! There really was a freshwater crab here.",
+    "translation": "No way! There really was a freshwater crab here.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's hiding in the ",
+    "translation": "It's hiding in the ",
+    "quote_type": "\""
+  },
+  {
+    "original": "place, just like the fishing boss said it would be!",
+    "translation": "place, just like the fishing boss said it would be!",
+    "quote_type": "'"
+  },
+  {
+    "original": "I see Mr. Medaka all the time, but there are all kinds",
+    "translation": "I see Mr. Medaka all the time, but there are all kinds",
+    "quote_type": "'"
+  },
+  {
+    "original": "of ",
+    "translation": "of ",
+    "quote_type": "'"
+  },
+  {
+    "original": "creatures under the rocks too!",
+    "translation": "creatures under the rocks too!",
+    "quote_type": "'"
+  },
+  {
+    "original": "That fishing guy sure knows his stuff!",
+    "translation": "That fishing guy sure knows his stuff!",
+    "quote_type": "'"
+  },
+  {
+    "original": "The other day, we had a lot of ",
+    "translation": "The other day, we had a lot of ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ryohee people come over and play with us!",
+    "translation": "Ryohee people come over and play with us!",
+    "quote_type": "'"
+  },
+  {
+    "original": "He was more powerful than my dad and would lift",
+    "translation": "He was more powerful than my dad and would lift",
+    "quote_type": "'"
+  },
+  {
+    "original": "me up and play ",
+    "translation": "me up and play ",
+    "quote_type": "'"
+  },
+  {
+    "original": "amphibian with me!",
+    "translation": "amphibian with me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não creio! Tinha mesmo um caranguejo de água doce aqui.",
+    "translation": "Não creio! Tinha mesmo um caranguejo de água doce aqui.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ele tá se escondendo no ",
+    "translation": "Ele tá se escondendo no ",
+    "quote_type": "'"
+  },
+  {
+    "original": "lugar, igualzinho o chefe da pesca disse que estaria!",
+    "translation": "lugar, igualzinho o chefe da pesca disse que estaria!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu vejo o Sr. Medaka o tempo todo, mas tem todo tipo",
+    "translation": "Eu vejo o Sr. Medaka o tempo todo, mas tem todo tipo",
+    "quote_type": "'"
+  },
+  {
+    "original": "de ",
+    "translation": "de ",
+    "quote_type": "'"
+  },
+  {
+    "original": "criaturas debaixo das pedras também!",
+    "translation": "criaturas debaixo das pedras também!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Aquele cara da pesca com certeza manja das coisas!",
+    "translation": "Aquele cara da pesca com certeza manja das coisas!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Outro dia, um monte de ",
+    "translation": "Outro dia, um monte de ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Caçadores veio aqui e brincou com a gente!",
+    "translation": "Caçadores veio aqui e brincou com a gente!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ele era mais forte que meu pai e me levantava",
+    "translation": "Ele era mais forte que meu pai e me levantava",
+    "quote_type": "'"
+  },
+  {
+    "original": "e brincava de ",
+    "translation": "e brincava de ",
+    "quote_type": "'"
+  },
+  {
+    "original": "aviãozinho comigo!",
+    "translation": "aviãozinho comigo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, traveler, ",
+    "translation": "Oh, traveler, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "you care for windmills?",
+    "translation": "you care for windmills?",
+    "quote_type": "'"
+  },
+  {
+    "original": "This guy is my buddy, ",
+    "translation": "This guy is my buddy, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I use him to thresh wheat and stuff.",
+    "translation": "I use him to thresh wheat and stuff.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vegetables and buckwheat noodle galette are",
+    "translation": "Vegetables and buckwheat noodle galette are",
+    "quote_type": "'"
+  },
+  {
+    "original": "delicious, but ",
+    "translation": "delicious, but ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I think it's because bread is the staple food.",
+    "translation": "I think it's because bread is the staple food.",
+    "quote_type": "\""
+  },
+  {
+    "original": "In a way, it's like we're the ",
+    "translation": "In a way, it's like we're the ",
+    "quote_type": "\""
+  },
+  {
+    "original": "stomach of the Republic.",
+    "translation": "stomach of the Republic.",
+    "quote_type": "'"
+  },
+  {
+    "original": "For us peasants, any crop is ",
+    "translation": "For us peasants, any crop is ",
+    "quote_type": "'"
+  },
+  {
+    "original": "worth growing, but wheat is different in response.",
+    "translation": "worth growing, but wheat is different in response.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's exciting to think of that dynamic ...... substitute",
+    "translation": "It's exciting to think of that dynamic ...... substitute",
+    "quote_type": "\""
+  },
+  {
+    "original": "for a whole field of golden wheat ",
+    "translation": "for a whole field of golden wheat ",
+    "quote_type": "'"
+  },
+  {
+    "original": "becoming a loaf of bread.",
+    "translation": "becoming a loaf of bread.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Besides... You can't make a beer without the right",
+    "translation": "Besides... You can't make a beer without the right",
+    "quote_type": "\""
+  },
+  {
+    "original": "grains!",
+    "translation": "grains!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, viajante, ",
+    "translation": "Ah, viajante, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "você gosta de moinhos?",
+    "translation": "você gosta de moinhos?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esse cara é meu parceiro, ",
+    "translation": "Esse cara é meu parceiro, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "eu uso ele pra debulhar trigo e tal.",
+    "translation": "eu uso ele pra debulhar trigo e tal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vegetais e galette de macarrão de trigo sarraceno são",
+    "translation": "Vegetais e galette de macarrão de trigo sarraceno são",
+    "quote_type": "'"
+  },
+  {
+    "original": "deliciosos, mas ",
+    "translation": "deliciosos, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "eu acho que é porque pão é o alimento básico.",
+    "translation": "eu acho que é porque pão é o alimento básico.",
+    "quote_type": "'"
+  },
+  {
+    "original": "De certa forma, é como se fôssemos o ",
+    "translation": "De certa forma, é como se fôssemos o ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estômago da República.",
+    "translation": "estômago da República.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pra nós camponeses, qualquer colheita vale ",
+    "translation": "Pra nós camponeses, qualquer colheita vale ",
+    "quote_type": "'"
+  },
+  {
+    "original": "a pena cultivar, mas o trigo tem um retorno diferente.",
+    "translation": "a pena cultivar, mas o trigo tem um retorno diferente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É empolgante pensar nessa dinâmica ...... substituir",
+    "translation": "É empolgante pensar nessa dinâmica ...... substituir",
+    "quote_type": "'"
+  },
+  {
+    "original": "todo um campo de trigo dourado ",
+    "translation": "todo um campo de trigo dourado ",
+    "quote_type": "'"
+  },
+  {
+    "original": "virando um pão.",
+    "translation": "virando um pão.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Além disso... Não dá pra fazer cerveja sem os grãos",
+    "translation": "Além disso... Não dá pra fazer cerveja sem os grãos",
+    "quote_type": "'"
+  },
+  {
+    "original": "certos!",
+    "translation": "certos!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anchan, everyone in the village said something about",
+    "translation": "Anchan, everyone in the village said something about",
+    "quote_type": "'"
+  },
+  {
+    "original": "a request ",
+    "translation": "a request ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", are you a ranger?",
+    "translation": ", are you a ranger?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Actually, I wanna be a bracer, too...",
+    "translation": "Actually, I wanna be a bracer, too...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sorry to disappoint, but I'm no bracer.",
+    "translation": "<K>Sorry to disappoint, but I'm no bracer.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_0#M_A#B_0>",
+    "translation": "<#E_0#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>And I'm not the kind of guy you'd want as a role",
+    "translation": "<K>And I'm not the kind of guy you'd want as a role",
+    "quote_type": "\""
+  },
+  {
+    "original": "model, either.",
+    "translation": "model, either.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Is that so?\\u3000Well, if you ask me, ",
+    "translation": "Is that so?\\u3000Well, if you ask me, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "it certainly doesn't have the right atmosphere or",
+    "translation": "it certainly doesn't have the right atmosphere or",
+    "quote_type": "\""
+  },
+  {
+    "original": "anything like that.",
+    "translation": "anything like that.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm, guess I jumped to conclusions.",
+    "translation": "Hmm, guess I jumped to conclusions.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Man though... Annie's such a grownup.",
+    "translation": "Man though... Annie's such a grownup.",
+    "quote_type": "\""
+  },
+  {
+    "original": "The way she's always watching out for that little brat",
+    "translation": "The way she's always watching out for that little brat",
+    "quote_type": "\""
+  },
+  {
+    "original": "of a brother she's got, you know?",
+    "translation": "of a brother she's got, you know?",
+    "quote_type": "\""
+  },
+  {
+    "original": "Sometimes people say I look feeble, but ",
+    "translation": "Sometimes people say I look feeble, but ",
+    "quote_type": "'"
+  },
+  {
+    "original": "you have to have a strong core to serve.",
+    "translation": "you have to have a strong core to serve.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...I've gotta get stronger, too.",
+    "translation": "...I've gotta get stronger, too.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Moço, todo mundo na vila falou algo sobre",
+    "translation": "Moço, todo mundo na vila falou algo sobre",
+    "quote_type": "'"
+  },
+  {
+    "original": "um pedido ",
+    "translation": "um pedido ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", você é um bracer?",
+    "translation": ", você é um bracer?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Na verdade, eu quero ser um bracer também...",
+    "translation": "Na verdade, eu quero ser um bracer também...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Desculpe desapontar, mas não sou bracer.",
+    "translation": "<K>Desculpe desapontar, mas não sou bracer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>E também não sou o tipo de cara que você ia querer",
+    "translation": "<K>E também não sou o tipo de cara que você ia querer",
+    "quote_type": "'"
+  },
+  {
+    "original": "como modelo.",
+    "translation": "como modelo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É mesmo?\\\\u3000Bom, se quer saber, ",
+    "translation": "É mesmo?\\\\u3000Bom, se quer saber, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "com certeza não tem a atmosfera certa ou",
+    "translation": "com certeza não tem a atmosfera certa ou",
+    "quote_type": "'"
+  },
+  {
+    "original": "coisa do tipo.",
+    "translation": "coisa do tipo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm, acho que tirei conclusões precipitadas.",
+    "translation": "Hmm, acho que tirei conclusões precipitadas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Cara, mas... a Annie é tão adulta.",
+    "translation": "Cara, mas... a Annie é tão adulta.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O jeito que ela tá sempre cuidando daquele pirralho",
+    "translation": "O jeito que ela tá sempre cuidando daquele pirralho",
+    "quote_type": "'"
+  },
+  {
+    "original": "do irmão dela, sabe?",
+    "translation": "do irmão dela, sabe?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Às vezes dizem que pareço frágil, mas ",
+    "translation": "Às vezes dizem que pareço frágil, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "tem que ter um núcleo forte para servir.",
+    "translation": "tem que ter um núcleo forte para servir.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Eu tenho que ficar mais forte também.",
+    "translation": "...Eu tenho que ficar mais forte também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Welcome. Are you looking to buy something?",
+    "translation": "Welcome. Are you looking to buy something?",
+    "quote_type": "'"
+  },
+  {
+    "original": "The vegetables in this village have a good reputation",
+    "translation": "The vegetables in this village have a good reputation",
+    "quote_type": "'"
+  },
+  {
+    "original": "in town, but the best are the ones that are so freshly",
+    "translation": "in town, but the best are the ones that are so freshly",
+    "quote_type": "'"
+  },
+  {
+    "original": "picked that you can smell the ",
+    "translation": "picked that you can smell the ",
+    "quote_type": "'"
+  },
+  {
+    "original": "soil.",
+    "translation": "soil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm selling directly here, so if you'd like, ",
+    "translation": "I'm selling directly here, so if you'd like, ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'd be happy to buy some for you.",
+    "translation": "I'd be happy to buy some for you.",
+    "quote_type": "\""
+  },
+  {
+    "original": "By the way, in addition to vegetables, ",
+    "translation": "By the way, in addition to vegetables, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "also sells some small items.",
+    "translation": "also sells some small items.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmmy are all accessories I made ",
+    "translation": "Hmmmy are all accessories I made ",
+    "quote_type": "'"
+  },
+  {
+    "original": "with my crafting hobby.",
+    "translation": "with my crafting hobby.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem-vindo. Tá procurando algo pra comprar?",
+    "translation": "Bem-vindo. Tá procurando algo pra comprar?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Os vegetais desta vila têm boa fama",
+    "translation": "Os vegetais desta vila têm boa fama",
+    "quote_type": "'"
+  },
+  {
+    "original": "na cidade, mas os melhores são os tão recém",
+    "translation": "na cidade, mas os melhores são os tão recém",
+    "quote_type": "'"
+  },
+  {
+    "original": "colhidos que dá pra sentir o cheiro da ",
+    "translation": "colhidos que dá pra sentir o cheiro da ",
+    "quote_type": "'"
+  },
+  {
+    "original": "terra.",
+    "translation": "terra.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estou vendendo direto aqui, então se quiser, ",
+    "translation": "Estou vendendo direto aqui, então se quiser, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ficaria feliz em vender um pouco pra você.",
+    "translation": "ficaria feliz em vender um pouco pra você.",
+    "quote_type": "'"
+  },
+  {
+    "original": "A propósito, além de vegetais, ",
+    "translation": "A propósito, além de vegetais, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "também vendo alguns itens pequenos.",
+    "translation": "também vendo alguns itens pequenos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esses são todos acessórios que fiz ",
+    "translation": "Esses são todos acessórios que fiz ",
+    "quote_type": "'"
+  },
+  {
+    "original": "com meu hobby de artesanato.",
+    "translation": "com meu hobby de artesanato.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm... ...... I didn't realize you couldn't even read",
+    "translation": "Hmmm... ...... I didn't realize you couldn't even read",
+    "quote_type": "\""
+  },
+  {
+    "original": "the ledger ",
+    "translation": "the ledger ",
+    "quote_type": "'"
+  },
+  {
+    "original": "before you knew it... ......",
+    "translation": "before you knew it... ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "I've grown old. Sad as it is to say.",
+    "translation": "I've grown old. Sad as it is to say.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm simply glad I have such a capable grandson...",
+    "translation": "I'm simply glad I have such a capable grandson...",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hmmm... ...... Não percebi que você já nem conseguia ler",
+    "translation": "Hmmm... ...... Não percebi que você já nem conseguia ler",
+    "quote_type": "'"
+  },
+  {
+    "original": "o livro de registros ",
+    "translation": "o livro de registros ",
+    "quote_type": "'"
+  },
+  {
+    "original": "antes que se desse conta... ......",
+    "translation": "antes que se desse conta... ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fiquei velho. É triste dizer isso.",
+    "translation": "Fiquei velho. É triste dizer isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Só fico feliz por ter um neto tão capaz...",
+    "translation": "Só fico feliz por ter um neto tão capaz...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, by the way, customer, ",
+    "translation": "Oh, by the way, customer, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "have we met somewhere before?",
+    "translation": "have we met somewhere before?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Have you ever been to ",
+    "translation": "Have you ever been to ",
+    "quote_type": "'"
+  },
+  {
+    "original": "by any chance?",
+    "translation": "by any chance?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sorry, but this is actually my first visit.",
+    "translation": "<K>Sorry, but this is actually my first visit.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm, it does feel like we've met before, though...",
+    "translation": "Hmm, it does feel like we've met before, though...",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm so sorry ",
+    "translation": "I'm so sorry ",
+    "quote_type": "\""
+  },
+  {
+    "original": "that it takes you so long to remember your customers",
+    "translation": "that it takes you so long to remember your customers",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sorry you had to see that.",
+    "translation": "Sorry you had to see that.",
+    "quote_type": "'"
+  },
+  {
+    "original": "My grandfather passed away after my parents were in",
+    "translation": "My grandfather passed away after my parents were in",
+    "quote_type": "'"
+  },
+  {
+    "original": "a car accident, and since then ",
+    "translation": "a car accident, and since then ",
+    "quote_type": "'"
+  },
+  {
+    "original": "he's been suffering from blurred vision and",
+    "translation": "he's been suffering from blurred vision and",
+    "quote_type": "\""
+  },
+  {
+    "original": "presbyopia. ......",
+    "translation": "presbyopia. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'd really like to be close by and follow you all the",
+    "translation": "I'd really like to be close by and follow you all the",
+    "quote_type": "\""
+  },
+  {
+    "original": "time, but ",
+    "translation": "time, but ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm doing the transportation and such on behalf of",
+    "translation": "I'm doing the transportation and such on behalf of",
+    "quote_type": "\""
+  },
+  {
+    "original": "my parents, so I can't help but ......",
+    "translation": "my parents, so I can't help but ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ah, a propósito, cliente, ",
+    "translation": "Ah, a propósito, cliente, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "já nos encontramos em algum lugar antes?",
+    "translation": "já nos encontramos em algum lugar antes?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você já esteve em ",
+    "translation": "Você já esteve em ",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Foi mal, mas na verdade esta é minha primeira visita.",
+    "translation": "<K>Foi mal, mas na verdade esta é minha primeira visita.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm, mas tenho a sensação de que já nos vimos antes...",
+    "translation": "Hmm, mas tenho a sensação de que já nos vimos antes...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sinto muito ",
+    "translation": "Sinto muito ",
+    "quote_type": "'"
+  },
+  {
+    "original": "que você demore tanto para lembrar dos seus clientes",
+    "translation": "que você demore tanto para lembrar dos seus clientes",
+    "quote_type": "'"
+  },
+  {
+    "original": "Desculpe por ter que ver isso.",
+    "translation": "Desculpe por ter que ver isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meus pais faleceram num acidente de carro,",
+    "translation": "Meus pais faleceram num acidente de carro,",
+    "quote_type": "'"
+  },
+  {
+    "original": "e desde então meu avô tem sofrido com",
+    "translation": "e desde então meu avô tem sofrido com",
+    "quote_type": "'"
+  },
+  {
+    "original": "visão turva e vista cansada.",
+    "translation": "visão turva e vista cansada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu realmente gostaria de estar por perto e acompanhá-lo o tempo",
+    "translation": "Eu realmente gostaria de estar por perto e acompanhá-lo o tempo",
+    "quote_type": "'"
+  },
+  {
+    "original": "todo, mas ",
+    "translation": "todo, mas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estou cuidando do transporte e tal em nome dos",
+    "translation": "estou cuidando do transporte e tal em nome dos",
+    "quote_type": "'"
+  },
+  {
+    "original": "meus pais, então não tenho escolha a não ser......",
+    "translation": "meus pais, então não tenho escolha a não ser......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Thanks for your business. Did you like the galettes?",
+    "translation": "Thanks for your business. Did you like the galettes?",
+    "quote_type": "'"
+  },
+  {
+    "original": "They also serve excellent food at night, so if you are",
+    "translation": "They also serve excellent food at night, so if you are",
+    "quote_type": "'"
+  },
+  {
+    "original": "staying at ",
+    "translation": "staying at ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", you should eat at our restaurant at night as well.",
+    "translation": ", you should eat at our restaurant at night as well.",
+    "quote_type": "'"
+  },
+  {
+    "original": "There was an accident. ",
+    "translation": "There was an accident. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "You guys don't have to worry about it.",
+    "translation": "You guys don't have to worry about it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'll take care of the stranded people, too. ",
+    "translation": "I'll take care of the stranded people, too. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'll take care of them.",
+    "translation": "I'll take care of them.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Well, our famous galette. ",
+    "translation": "Well, our famous galette. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "My daughter has been baking more and more lately.",
+    "translation": "My daughter has been baking more and more lately.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's looking like you're going to be better than me",
+    "translation": "It's looking like you're going to be better than me",
+    "quote_type": "\""
+  },
+  {
+    "original": "sooner than later, ",
+    "translation": "sooner than later, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm looking forward to seeing you later.",
+    "translation": "I'm looking forward to seeing you later.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Obrigado pela preferência. Gostou das galettes?",
+    "translation": "Obrigado pela preferência. Gostou das galettes?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eles também servem comida excelente à noite, então se você",
+    "translation": "Eles também servem comida excelente à noite, então se você",
+    "quote_type": "'"
+  },
+  {
+    "original": "estiver hospedado no ",
+    "translation": "estiver hospedado no ",
+    "quote_type": "'"
+  },
+  {
+    "original": ", deveria comer no nosso restaurante à noite também.",
+    "translation": ", deveria comer no nosso restaurante à noite também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Houve um acidente. ",
+    "translation": "Houve um acidente. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vocês não precisam se preocupar com isso.",
+    "translation": "Vocês não precisam se preocupar com isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou cuidar das pessoas que ficaram presas também. ",
+    "translation": "Vou cuidar das pessoas que ficaram presas também. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pode deixar comigo.",
+    "translation": "Pode deixar comigo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, nossa famosa galette. ",
+    "translation": "Bem, nossa famosa galette. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Minha filha tem assado cada vez mais ultimamente.",
+    "translation": "Minha filha tem assado cada vez mais ultimamente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece que você vai ficar melhor nisso do que eu",
+    "translation": "Parece que você vai ficar melhor nisso do que eu",
+    "quote_type": "'"
+  },
+  {
+    "original": "mais cedo ou mais tarde, ",
+    "translation": "mais cedo ou mais tarde, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estou ansioso para ver isso depois.",
+    "translation": "estou ansioso para ver isso depois.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Actually, those people often stop by the village ",
+    "translation": "Actually, those people often stop by the village ",
+    "quote_type": "'"
+  },
+  {
+    "original": "and we're used to it.",
+    "translation": "and we're used to it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "The last time I saw these peopley got along ",
+    "translation": "The last time I saw these peopley got along ",
+    "quote_type": "'"
+  },
+  {
+    "original": "well with the captain's sister.",
+    "translation": "well with the captain's sister.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Oh, by the way, are you having trouble with Orbment",
+    "translation": "Oh, by the way, are you having trouble with Orbment",
+    "quote_type": "'"
+  },
+  {
+    "original": "Settings or anything like that? ",
+    "translation": "Settings or anything like that? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm in the country, but I do have a decent workshop.",
+    "translation": "I'm in the country, but I do have a decent workshop.",
+    "quote_type": "\""
+  },
+  {
+    "original": "My master does bus repair, but I'm a store keeper ",
+    "translation": "My master does bus repair, but I'm a store keeper ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I can vouch for my friend's skills as well.",
+    "translation": "I can vouch for my friend's skills as well.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Na verdade, essas pessoas costumam parar na vila ",
+    "translation": "Na verdade, essas pessoas costumam parar na vila ",
+    "quote_type": "'"
+  },
+  {
+    "original": "e já estamos acostumados.",
+    "translation": "e já estamos acostumados.",
+    "quote_type": "'"
+  },
+  {
+    "original": "A última vez que vi esse pessoal, eles se deram ",
+    "translation": "A última vez que vi esse pessoal, eles se deram ",
+    "quote_type": "'"
+  },
+  {
+    "original": "bem com a irmã do capitão.",
+    "translation": "bem com a irmã do capitão.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, a propósito, está tendo problemas com as configurações",
+    "translation": "Ah, a propósito, está tendo problemas com as configurações",
+    "quote_type": "'"
+  },
+  {
+    "original": "do Orbment ou algo assim? ",
+    "translation": "do Orbment ou algo assim? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Moro no interior, mas tenho uma oficina decente.",
+    "translation": "Moro no interior, mas tenho uma oficina decente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meu mestre conserta ônibus, mas eu sou lojista. ",
+    "translation": "Meu mestre conserta ônibus, mas eu sou lojista. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Posso atestar as habilidades do meu amigo também.",
+    "translation": "Posso atestar as habilidades do meu amigo também.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm a remiferian, ",
+    "translation": "I'm a remiferian, ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm preparing for a business meeting related to",
+    "translation": "I'm preparing for a business meeting related to",
+    "quote_type": "\""
+  },
+  {
+    "original": "nutritional supplements ......",
+    "translation": "nutritional supplements ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "I was initially impatient with this Delay, but I",
+    "translation": "I was initially impatient with this Delay, but I",
+    "quote_type": "'"
+  },
+  {
+    "original": "managed to convince the destination ",
+    "translation": "managed to convince the destination ",
+    "quote_type": "'"
+  },
+  {
+    "original": "by borrowing a communicator at the inn.",
+    "translation": "by borrowing a communicator at the inn.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Now I'm under even more pressure to clinch the deal.",
+    "translation": "Now I'm under even more pressure to clinch the deal.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Come to think of it, this village is also just a farming",
+    "translation": "Come to think of it, this village is also just a farming",
+    "quote_type": "'"
+  },
+  {
+    "original": "village ",
+    "translation": "village ",
+    "quote_type": "'"
+  },
+  {
+    "original": "There seem to be a lot of middle-aged and older",
+    "translation": "There seem to be a lot of middle-aged and older",
+    "quote_type": "'"
+  },
+  {
+    "original": "people who do manual labor ......",
+    "translation": "people who do manual labor ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm, could be a promising market for",
+    "translation": "Hmmm, could be a promising market for",
+    "quote_type": "'"
+  },
+  {
+    "original": "supplements. ",
+    "translation": "supplements. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll have to look around a bit to make the most of",
+    "translation": "I'll have to look around a bit to make the most of",
+    "quote_type": "\""
+  },
+  {
+    "original": "my time.",
+    "translation": "my time.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sou de Remiferia, ",
+    "translation": "Sou de Remiferia, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estou me preparando para uma reunião de negócios sobre",
+    "translation": "estou me preparando para uma reunião de negócios sobre",
+    "quote_type": "'"
+  },
+  {
+    "original": "suplementos nutricionais ......",
+    "translation": "suplementos nutricionais ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "No começo fiquei impaciente com esse atraso, mas",
+    "translation": "No começo fiquei impaciente com esse atraso, mas",
+    "quote_type": "'"
+  },
+  {
+    "original": "consegui convencer o destinatário ",
+    "translation": "consegui convencer o destinatário ",
+    "quote_type": "'"
+  },
+  {
+    "original": "pegando um comunicador emprestado na pousada.",
+    "translation": "pegando um comunicador emprestado na pousada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Agora estou sob ainda mais pressão para fechar o negócio.",
+    "translation": "Agora estou sob ainda mais pressão para fechar o negócio.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pensando bem, esta vila é apenas uma vila",
+    "translation": "Pensando bem, esta vila é apenas uma vila",
+    "quote_type": "'"
+  },
+  {
+    "original": "agrícola. ",
+    "translation": "agrícola. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece ter muitas pessoas de meia-idade e idosos",
+    "translation": "Parece ter muitas pessoas de meia-idade e idosos",
+    "quote_type": "'"
+  },
+  {
+    "original": "que fazem trabalho braçal ......",
+    "translation": "que fazem trabalho braçal ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm, pode ser um mercado promissor para",
+    "translation": "Hmmm, pode ser um mercado promissor para",
+    "quote_type": "'"
+  },
+  {
+    "original": "suplementos. ",
+    "translation": "suplementos. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Terei que dar uma olhada para aproveitar ao máximo",
+    "translation": "Terei que dar uma olhada para aproveitar ao máximo",
+    "quote_type": "'"
+  },
+  {
+    "original": "meu tempo.",
+    "translation": "meu tempo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "At first I thought I was going to ",
+    "translation": "At first I thought I was going to ",
+    "quote_type": "'"
+  },
+  {
+    "original": "fix the bus, but my master wouldn't let me.",
+    "translation": "fix the bus, but my master wouldn't let me.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hmph. I guess they're still treating me like an",
+    "translation": "Hmph. I guess they're still treating me like an",
+    "quote_type": "\""
+  },
+  {
+    "original": "amateur.",
+    "translation": "amateur.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I've mastered the adjustments and ",
+    "translation": "I've mastered the adjustments and ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm ready to move on to the next phase.",
+    "translation": "I'm ready to move on to the next phase.",
+    "quote_type": "\""
+  },
+  {
+    "original": "No começo achei que eu ia ",
+    "translation": "No começo achei que eu ia ",
+    "quote_type": "'"
+  },
+  {
+    "original": "consertar o ônibus, mas meu mestre não deixou.",
+    "translation": "consertar o ônibus, mas meu mestre não deixou.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmph. Acho que ainda estão me tratando como um",
+    "translation": "Hmph. Acho que ainda estão me tratando como um",
+    "quote_type": "'"
+  },
+  {
+    "original": "amador.",
+    "translation": "amador.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Já dominei os ajustes e ",
+    "translation": "Já dominei os ajustes e ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estou pronto para passar para a próxima fase.",
+    "translation": "estou pronto para passar para a próxima fase.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, are you a guest? ",
+    "translation": "Oh, are you a guest? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "If you need anything else, I'll be happy to help you.",
+    "translation": "If you need anything else, I'll be happy to help you.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Lots of people from the city come here these days,",
+    "translation": "Lots of people from the city come here these days,",
+    "quote_type": "'"
+  },
+  {
+    "original": "and ",
+    "translation": "and ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm getting more opportunities to respond to them.",
+    "translation": "I'm getting more opportunities to respond to them.",
+    "quote_type": "\""
+  },
+  {
+    "original": "As you can see, we are an old-fashioned farming",
+    "translation": "As you can see, we are an old-fashioned farming",
+    "quote_type": "'"
+  },
+  {
+    "original": "village. ",
+    "translation": "village. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "We are also increasingly wholesaling vegetables and",
+    "translation": "We are also increasingly wholesaling vegetables and",
+    "quote_type": "'"
+  },
+  {
+    "original": "grains to urban areas.",
+    "translation": "grains to urban areas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, everyone in the village is also good-natured. ",
+    "translation": "Well, everyone in the village is also good-natured. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Please do not hesitate to take your time.",
+    "translation": "Please do not hesitate to take your time.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I've heard about the bus accident.",
+    "translation": "I've heard about the bus accident.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Nowadays, sales channels to urban areas are",
+    "translation": "Nowadays, sales channels to urban areas are",
+    "quote_type": "'"
+  },
+  {
+    "original": "becoming an essential part of ",
+    "translation": "becoming an essential part of ",
+    "quote_type": "'"
+  },
+  {
+    "original": "If there is such an accident ",
+    "translation": "If there is such an accident ",
+    "quote_type": "'"
+  },
+  {
+    "original": "villagers who are in charge of transportation are also",
+    "translation": "villagers who are in charge of transportation are also",
+    "quote_type": "'"
+  },
+  {
+    "original": "worried, let's talk about it just in case.",
+    "translation": "worried, let's talk about it just in case.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ah, você é um hóspede? ",
+    "translation": "Ah, você é um hóspede? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se precisar de mais alguma coisa, ficarei feliz em ajudar.",
+    "translation": "Se precisar de mais alguma coisa, ficarei feliz em ajudar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Muita gente da cidade vem aqui hoje em dia,",
+    "translation": "Muita gente da cidade vem aqui hoje em dia,",
+    "quote_type": "'"
+  },
+  {
+    "original": "e ",
+    "translation": "e ",
+    "quote_type": "'"
+  },
+  {
+    "original": "estou tendo mais oportunidades de atendê-los.",
+    "translation": "estou tendo mais oportunidades de atendê-los.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como pode ver, somos uma vila agrícola à moda",
+    "translation": "Como pode ver, somos uma vila agrícola à moda",
+    "quote_type": "'"
+  },
+  {
+    "original": "antiga. ",
+    "translation": "antiga. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Também estamos vendendo cada vez mais vegetais e",
+    "translation": "Também estamos vendendo cada vez mais vegetais e",
+    "quote_type": "'"
+  },
+  {
+    "original": "grãos no atacado para áreas urbanas.",
+    "translation": "grãos no atacado para áreas urbanas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, todos na vila também são de boa índole. ",
+    "translation": "Bem, todos na vila também são de boa índole. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por favor, não hesite em ficar à vontade.",
+    "translation": "Por favor, não hesite em ficar à vontade.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ouvi falar sobre o acidente de ônibus.",
+    "translation": "Ouvi falar sobre o acidente de ônibus.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hoje em dia, os canais de vendas para áreas urbanas estão",
+    "translation": "Hoje em dia, os canais de vendas para áreas urbanas estão",
+    "quote_type": "'"
+  },
+  {
+    "original": "se tornando uma parte essencial de ",
+    "translation": "se tornando uma parte essencial de ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se houver um acidente desses, ",
+    "translation": "Se houver um acidente desses, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "os moradores encarregados do transporte também ficam",
+    "translation": "os moradores encarregados do transporte também ficam",
+    "quote_type": "'"
+  },
+  {
+    "original": "preocupados, vamos conversar sobre isso só por precaução.",
+    "translation": "preocupados, vamos conversar sobre isso só por precaução.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Welcome, I wonder if you guys came from the capital",
+    "translation": "Welcome, I wonder if you guys came from the capital",
+    "quote_type": "'"
+  },
+  {
+    "original": "too?",
+    "translation": "too?",
+    "quote_type": "'"
+  },
+  {
+    "original": "As you can see, it is a modest village. ",
+    "translation": "As you can see, it is a modest village. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Recently, more and more people are coming all the",
+    "translation": "Recently, more and more people are coming all the",
+    "quote_type": "'"
+  },
+  {
+    "original": "way here to see the sights.",
+    "translation": "way here to see the sights.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I heard that the charm of the village is spreading ",
+    "translation": "I heard that the charm of the village is spreading ",
+    "quote_type": "'"
+  },
+  {
+    "original": "even in the city, probably because of the increased",
+    "translation": "even in the city, probably because of the increased",
+    "quote_type": "'"
+  },
+  {
+    "original": "traffic due to the shipment of crops.",
+    "translation": "traffic due to the shipment of crops.",
+    "quote_type": "'"
+  },
+  {
+    "original": "My husband has been expanding the sales channels",
+    "translation": "My husband has been expanding the sales channels",
+    "quote_type": "'"
+  },
+  {
+    "original": "for our crops to urban areas ",
+    "translation": "for our crops to urban areas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "But I've never neglected the traditions and everyone's",
+    "translation": "But I've never neglected the traditions and everyone's",
+    "quote_type": "\""
+  },
+  {
+    "original": "feelings ",
+    "translation": "feelings ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I guess this kind of balancing act is also the reason",
+    "translation": "I guess this kind of balancing act is also the reason",
+    "quote_type": "'"
+  },
+  {
+    "original": "why my husband was recommended for village head",
+    "translation": "why my husband was recommended for village head",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem-vindos, será que vocês vieram da capital",
+    "translation": "Bem-vindos, será que vocês vieram da capital",
+    "quote_type": "'"
+  },
+  {
+    "original": "também?",
+    "translation": "também?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como podem ver, é uma vila modesta. ",
+    "translation": "Como podem ver, é uma vila modesta. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Recentemente, cada vez mais pessoas estão vindo até",
+    "translation": "Recentemente, cada vez mais pessoas estão vindo até",
+    "quote_type": "'"
+  },
+  {
+    "original": "aqui para ver as atrações.",
+    "translation": "aqui para ver as atrações.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ouvi dizer que o charme da vila está se espalhando ",
+    "translation": "Ouvi dizer que o charme da vila está se espalhando ",
+    "quote_type": "'"
+  },
+  {
+    "original": "até na cidade, provavelmente pelo aumento do",
+    "translation": "até na cidade, provavelmente pelo aumento do",
+    "quote_type": "'"
+  },
+  {
+    "original": "tráfego devido ao envio das colheitas.",
+    "translation": "tráfego devido ao envio das colheitas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meu marido tem expandido os canais de venda",
+    "translation": "Meu marido tem expandido os canais de venda",
+    "quote_type": "'"
+  },
+  {
+    "original": "de nossas colheitas para áreas urbanas ",
+    "translation": "de nossas colheitas para áreas urbanas ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas nunca negligenciei as tradições e os sentimentos",
+    "translation": "Mas nunca negligenciei as tradições e os sentimentos",
+    "quote_type": "'"
+  },
+  {
+    "original": "de todos ",
+    "translation": "de todos ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Acho que esse tipo de equilíbrio também é a razão",
+    "translation": "Acho que esse tipo de equilíbrio também é a razão",
+    "quote_type": "'"
+  },
+  {
+    "original": "pela qual meu marido foi recomendado para chefe da vila",
+    "translation": "pela qual meu marido foi recomendado para chefe da vila",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, I don't recognize you. Are you traveling with us? ",
+    "translation": "Oh, I don't recognize you. Are you traveling with us? ",
+    "quote_type": "\""
+  },
+  {
+    "original": "How nice of you to come to our church.",
+    "translation": "How nice of you to come to our church.",
+    "quote_type": "'"
+  },
+  {
+    "original": "As you can see, it's a peaceful place here. ",
+    "translation": "As you can see, it's a peaceful place here. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Tourism is not uncommon these days.",
+    "translation": "Tourism is not uncommon these days.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Incidentallyre are some ancient remains in the ",
+    "translation": "Incidentallyre are some ancient remains in the ",
+    "quote_type": "'"
+  },
+  {
+    "original": "neighborhood that are not well known.",
+    "translation": "neighborhood that are not well known.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It seems to be a remnant of animism, and people in",
+    "translation": "It seems to be a remnant of animism, and people in",
+    "quote_type": "'"
+  },
+  {
+    "original": "this area ",
+    "translation": "this area ",
+    "quote_type": "'"
+  },
+  {
+    "original": "must have cherished nature since ancient times.",
+    "translation": "must have cherished nature since ancient times.",
+    "quote_type": "'"
+  },
+  {
+    "original": "In fact, in the past, a large stone statue has been ",
+    "translation": "In fact, in the past, a large stone statue has been ",
+    "quote_type": "'"
+  },
+  {
+    "original": "unearthed from the remains.",
+    "translation": "unearthed from the remains.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I was present when it was collected. ",
+    "translation": "I was present when it was collected. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well, it was truly a magnificent object.",
+    "translation": "Well, it was truly a magnificent object.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, não reconheço você. Estão viajando conosco? ",
+    "translation": "Ah, não reconheço você. Estão viajando conosco? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Que gentileza virem à nossa igreja.",
+    "translation": "Que gentileza virem à nossa igreja.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Como podem ver, é um lugar pacífico aqui. ",
+    "translation": "Como podem ver, é um lugar pacífico aqui. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Turismo não é incomum hoje em dia.",
+    "translation": "Turismo não é incomum hoje em dia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "A propósito, existem algumas ruínas antigas na ",
+    "translation": "A propósito, existem algumas ruínas antigas na ",
+    "quote_type": "'"
+  },
+  {
+    "original": "vizinhança que não são muito conhecidas.",
+    "translation": "vizinhança que não são muito conhecidas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece ser um resquício do animismo, e as pessoas nesta",
+    "translation": "Parece ser um resquício do animismo, e as pessoas nesta",
+    "quote_type": "'"
+  },
+  {
+    "original": "área ",
+    "translation": "área ",
+    "quote_type": "'"
+  },
+  {
+    "original": "devem ter valorizado a natureza desde os tempos antigos.",
+    "translation": "devem ter valorizado a natureza desde os tempos antigos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Na verdade, no passado, uma grande estátua de pedra foi ",
+    "translation": "Na verdade, no passado, uma grande estátua de pedra foi ",
+    "quote_type": "'"
+  },
+  {
+    "original": "desenterrada das ruínas.",
+    "translation": "desenterrada das ruínas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu estava presente quando foi recolhida. ",
+    "translation": "Eu estava presente quando foi recolhida. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem, era verdadeiramente um objeto magnífico.",
+    "translation": "Bem, era verdadeiramente um objeto magnífico.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#B_0#M_0>",
+    "translation": "<#E_8#B_0#M_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Oh, Van...",
+    "translation": "<K>Oh, Van...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#B_0#M_0>",
+    "translation": "<#E[9]#B_0#M_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I bumped into a childhood friend. ",
+    "translation": "<K>I bumped into a childhood friend. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Haha ...... Coincidences are amazing, aren't they?",
+    "translation": "Haha ...... Coincidences are amazing, aren't they?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Ah, Van...",
+    "translation": "<K>Ah, Van...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Esbarrei numa amiga de infância. ",
+    "translation": "<K>Esbarrei numa amiga de infância. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Haha ...... Coincidências são incríveis, né?",
+    "translation": "Haha ...... Coincidências são incríveis, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Welcome! ",
+    "translation": "Welcome! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Would you like to see something?",
+    "translation": "Would you like to see something?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Bem-vindo! ",
+    "translation": "Bem-vindo! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Gostaria de ver alguma coisa?",
+    "translation": "Gostaria de ver alguma coisa?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Phew, I haven't seen Agnès since ",
+    "translation": "Phew, I haven't seen Agnès since ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I wonder how long it's been since I've seen her!",
+    "translation": "I wonder how long it's been since I've seen her!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ufa, não vejo a Agnès desde ",
+    "translation": "Ufa, não vejo a Agnès desde ",
+    "quote_type": "'"
+  },
+  {
+    "original": "me pergunto quanto tempo faz que não a vejo!",
+    "translation": "me pergunto quanto tempo faz que não a vejo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... Oh, are you a traveler? ",
+    "translation": "...... Oh, are you a traveler? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I hope you are looking forward to this year's harvest",
+    "translation": "I hope you are looking forward to this year's harvest",
+    "quote_type": "\""
+  },
+  {
+    "original": "festival.",
+    "translation": "festival.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... Ah, você é um viajante? ",
+    "translation": "...... Ah, você é um viajante? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Espero que esteja ansioso pelo festival da colheita",
+    "translation": "Espero que esteja ansioso pelo festival da colheita",
+    "quote_type": "'"
+  },
+  {
+    "original": "deste ano.",
+    "translation": "deste ano.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm, great crowd. ...... ",
+    "translation": "Hmmm, great crowd. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hope they don't sell out. ......",
+    "translation": "Hope they don't sell out. ......",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hmmm, quanta gente. ...... ",
+    "translation": "Hmmm, quanta gente. ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Espero que não esgote. ......",
+    "translation": "Espero que não esgote. ......",
+    "quote_type": "'"
+  },
+  {
+    "original": "My son was really looking forward to the ",
+    "translation": "My son was really looking forward to the ",
+    "quote_type": "'"
+  },
+  {
+    "original": "bazaar.",
+    "translation": "bazaar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Meu filho estava realmente ansioso pelo ",
+    "translation": "Meu filho estava realmente ansioso pelo ",
+    "quote_type": "'"
+  },
+  {
+    "original": "bazar.",
+    "translation": "bazar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Phew, I've arrived, I've arrived ...... ",
+    "translation": "Phew, I've arrived, I've arrived ...... ",
+    "quote_type": "\""
+  },
+  {
+    "original": "It was quite a long trip.",
+    "translation": "It was quite a long trip.",
+    "quote_type": "'"
+  },
+  {
+    "original": "What?\\u3000You're a very dark guy, aren't you? ",
+    "translation": "What?\\u3000You're a very dark guy, aren't you? ",
+    "quote_type": "\""
+  },
+  {
+    "original": "...... It's none of your business!",
+    "translation": "...... It's none of your business!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ufa, cheguei, cheguei ...... ",
+    "translation": "Ufa, cheguei, cheguei ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Foi uma viagem bem longa.",
+    "translation": "Foi uma viagem bem longa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O quê?\\\\u3000Você é um cara bem sombrio, não é? ",
+    "translation": "O quê?\\\\u3000Você é um cara bem sombrio, não é? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "...... Não é da sua conta!",
+    "translation": "...... Não é da sua conta!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hurry up, Mom!!",
+    "translation": "Hurry up, Mom!!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anda logo, mãe!!",
+    "translation": "Anda logo, mãe!!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hi!\\u3000If you'd like to order, I'm at the counter at ",
+    "translation": "Hi!\\u3000If you'd like to order, I'm at the counter at ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Oi!\\\\u3000Se quiser pedir, estou no balcão em ",
+    "translation": "Oi!\\\\u3000Se quiser pedir, estou no balcão em ",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Who's this old geezer?",
+    "translation": "...Who's this old geezer?",
+    "quote_type": "\""
+  },
+  {
+    "original": "...Quem é esse velho?",
+    "translation": "...Quem é esse velho?",
+    "quote_type": "'"
+  },
+  {
+    "original": "We're on a family vacation. ",
+    "translation": "We're on a family vacation. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ha, looks like you two are having fun.",
+    "translation": "Ha, looks like you two are having fun.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estamos de férias em família. ",
+    "translation": "Estamos de férias em família. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ha, parece que vocês dois estão se divertindo.",
+    "translation": "Ha, parece que vocês dois estão se divertindo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmmm, it's more crowded than I thought it would",
+    "translation": "Hmmm, it's more crowded than I thought it would",
+    "quote_type": "\""
+  },
+  {
+    "original": "be... ",
+    "translation": "be... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Let's put our luggage down and get going!",
+    "translation": "Let's put our luggage down and get going!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Hmmm, está mais cheio do que eu pensei que estaria",
+    "translation": "Hmmm, está mais cheio do que eu pensei que estaria",
+    "quote_type": "'"
+  },
+  {
+    "original": "... ",
+    "translation": "... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos deixar a bagagem e ir andando!",
+    "translation": "Vamos deixar a bagagem e ir andando!",
+    "quote_type": "'"
+  },
+  {
+    "original": "(...... the girls next door ...... ",
+    "translation": "(...... the girls next door ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I wonder what they're talking about ......)",
+    "translation": "I wonder what they're talking about ......)",
+    "quote_type": "\""
+  },
+  {
+    "original": "(...... as garotas aqui ao lado ...... ",
+    "translation": "(...... as garotas aqui ao lado ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "sobre o que será que elas estão falando ......)",
+    "translation": "sobre o que será que elas estão falando ......)",
+    "quote_type": "'"
+  },
+  {
+    "original": "(...... this guy has been persistent for a while now ...... ",
+    "translation": "(...... this guy has been persistent for a while now ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "what should I do ......?)",
+    "translation": "what should I do ......?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "(...... esse cara está insistindo já faz um tempo ...... ",
+    "translation": "(...... esse cara está insistindo já faz um tempo ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "o que eu devo fazer ......?)",
+    "translation": "o que eu devo fazer ......?)",
+    "quote_type": "'"
+  },
+  {
+    "original": "I want to propose to you!!",
+    "translation": "I want to propose to you!!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu quero te pedir em casamento!!",
+    "translation": "Eu quero te pedir em casamento!!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mommy and Daddy are at ",
+    "translation": "Mommy and Daddy are at ",
+    "quote_type": "'"
+  },
+  {
+    "original": "praying every day!",
+    "translation": "praying every day!",
+    "quote_type": "'"
+  },
+  {
+    "original": "They're super into it.",
+    "translation": "They're super into it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Mamãe e papai estão no ",
+    "translation": "Mamãe e papai estão no ",
+    "quote_type": "'"
+  },
+  {
+    "original": "rezando todo dia!",
+    "translation": "rezando todo dia!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eles estão super empolgados.",
+    "translation": "Eles estão super empolgados.",
+    "quote_type": "'"
+  },
+  {
+    "original": "These kids are ...... ",
+    "translation": "These kids are ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "not going to move a lever if this happens.",
+    "translation": "not going to move a lever if this happens.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, well, never mind...",
+    "translation": "Oh, well, never mind...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essas crianças ...... ",
+    "translation": "Essas crianças ...... ",
+    "quote_type": "'"
+  },
+  {
+    "original": "não vão sair do lugar se continuar assim.",
+    "translation": "não vão sair do lugar se continuar assim.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, bem, deixa pra lá...",
+    "translation": "Ah, bem, deixa pra lá...",
+    "quote_type": "'"
+  },
+  {
+    "original": "I have a friend visiting me from the capital! ",
+    "translation": "I have a friend visiting me from the capital! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'll have to show him around!",
+    "translation": "I'll have to show him around!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Tenho um amigo da capital me visitando! ",
+    "translation": "Tenho um amigo da capital me visitando! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vou ter que mostrar o lugar pra ele!",
+    "translation": "Vou ter que mostrar o lugar pra ele!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Do you want something to eat?",
+    "translation": "Do you want something to eat?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Quer algo para comer?",
+    "translation": "Quer algo para comer?",
+    "quote_type": "'"
+  },
+  {
+    "original": "You've found it. ",
+    "translation": "You've found it. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "I'm loading the data for Face. ",
+    "translation": "I'm loading the data for Face. ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Don't worry, it will be programmed eventually.",
+    "translation": "Don't worry, it will be programmed eventually.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Você encontrou. ",
+    "translation": "Você encontrou. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Estou carregando os dados para a Face. ",
+    "translation": "Estou carregando os dados para a Face. ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não se preocupe, será programado eventualmente.",
+    "translation": "Não se preocupe, será programado eventualmente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Wow, I've been found! ",
+    "translation": "Wow, I've been found! ",
+    "quote_type": "\""
+  },
+  {
+    "original": "Ask Feri for more details~!",
+    "translation": "Ask Feri for more details~!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uau, me encontraram! ",
+    "translation": "Uau, me encontraram! ",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pergunte à Feri para mais detalhes~!",
+    "translation": "Pergunte à Feri para mais detalhes~!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Nice weather again today, isn't it?",
+    "translation": "Nice weather again today, isn't it?",
+    "quote_type": "\""
+  },
+  {
+    "original": "Tempo bom de novo hoje, né?",
+    "translation": "Tempo bom de novo hoje, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm, what should I pick?",
+    "translation": "Hmm, what should I pick?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Hmm, o que eu devo escolher?",
+    "translation": "Hmm, o que eu devo escolher?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Today's specialty is...",
+    "translation": "Today's specialty is...",
+    "quote_type": "\""
+  },
+  {
+    "original": "A especialidade de hoje é...",
+    "translation": "A especialidade de hoje é...",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's time to get that guy to ",
+    "translation": "It's time to get that guy to ",
+    "quote_type": "\""
+  },
+  {
+    "original": "help with the harvest.",
+    "translation": "help with the harvest.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tá na hora de fazer aquele cara ",
+    "translation": "Tá na hora de fazer aquele cara ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ajudar na colheita.",
+    "translation": "ajudar na colheita.",
+    "quote_type": "'"
+  },
+  {
+    "original": "The galettes here are second to none.",
+    "translation": "The galettes here are second to none.",
+    "quote_type": "'"
+  },
+  {
+    "original": "As galettes daqui são incomparáveis.",
+    "translation": "As galettes daqui são incomparáveis.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'm getting sleepy.",
+    "translation": "I'm getting sleepy.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Estou ficando com sono.",
+    "translation": "Estou ficando com sono.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I think it's about time I took a little rest.",
+    "translation": "I think it's about time I took a little rest.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Acho que já está na hora de descansar um pouco.",
+    "translation": "Acho que já está na hora de descansar um pouco.",
+    "quote_type": "'"
+  }
+]
