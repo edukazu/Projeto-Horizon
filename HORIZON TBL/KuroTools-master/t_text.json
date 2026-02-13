@@ -2851,15 +2851,15 @@
 				},
 				{
 					"key": "TXT_MAPJUMP_HELP_CAMERA_MOVE",
-					"value": "<s36><I1044><s24>Movimento da Câmera"
+					"value": "<s36><I1044><s24> Mover Câmera"
 				},
 				{
 					"key": "TXT_MAPJUMP_HELP_CAMERA_ZOOMOUT",
-					"value": "<s36><I1016><s24>Diminuir Zoom"
+					"value": "<s36><I1016><s24> - Zoom"
 				},
 				{
 					"key": "TXT_MAPJUMP_HELP_CAMERA_ZOOMIN",
-					"value": "<s36><I1017><s24>Aumentar Zoom"
+					"value": "<s36><I1017><s24> + Zoom"
 				},
 				{
 					"key": "TXT_ITEM_GET_DLG_TYPE_NONE",
@@ -3067,19 +3067,19 @@
 				},
 				{
 					"key": "TXT_MINIGAME_FISHING_KEYHELP_POINT_SELECT",
-					"value": "<s40><I1040><s24>Selecionar Ponto"
+					"value": "<s40><I1040><s24> Posicionar"
 				},
 				{
 					"key": "TXT_MINIGAME_FISHING_KEYHELP_CAMERA",
-					"value": "<s40><I1041><s24>Ajustar Câmera"
+					"value": "<s40><I1041><s24> Ajustar Câmera"
 				},
 				{
 					"key": "TXT_MINIGAME_FISHING_KEYHELP_CAST",
-					"value": "<s40><I900><s24>Lançar"
+					"value": "<s40><I900><s24> Jogar"
 				},
 				{
 					"key": "TXT_MINIGAME_FISHING_KEYHELP_CHANGE_FOOD",
-					"value": "<s40><I1016><I1017><s24>Trocar Isca"
+					"value": "<s40><I1016><I1017><s24> Trocar Isca"
 				},
 				{
 					"key": "TXT_MINIGAME_FISHING_KEYHELP_SEARCH",
@@ -3443,7 +3443,7 @@
 				},
 				{
 					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_SHOOT",
-					"value": "<s32><I900><s24>Arremessar (Segurar)"
+					"value": "<s32><I900><s24> Arremessar "
 				},
 				{
 					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_PAUSE",
@@ -3451,7 +3451,7 @@
 				},
 				{
 					"key": "TXT_MINIGAME_BASKETBALL_KEY_HELP_CANCEL",
-					"value": "<s24>Sair"
+					"value": "<s24> Sair"
 				},
 				{
 					"key": "TXT_MINIGAME_FIO_KEY_HELP_MOVE",

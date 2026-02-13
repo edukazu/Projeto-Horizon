@@ -1,0 +1,332 @@
+[
+  {
+    "original": "How to Play",
+    "translation": "How to Play",
+    "quote_type": "'"
+  },
+  {
+    "original": "Victory Conditions",
+    "translation": "Victory Conditions",
+    "quote_type": "'"
+  },
+  {
+    "original": "About Offense",
+    "translation": "About Offense",
+    "quote_type": "'"
+  },
+  {
+    "original": "About Defense",
+    "translation": "About Defense",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>The goal of offense is to shoot the ball into the hoop,",
+    "translation": "<C1>The goal of offense is to shoot the ball into the hoop,",
+    "quote_type": "'"
+  },
+  {
+    "original": "while the goal of defense is to block the shot. Offense",
+    "translation": "while the goal of defense is to block the shot. Offense",
+    "quote_type": "'"
+  },
+  {
+    "original": "and defense will switch when the <C2>time limit</C> expires.",
+    "translation": "and defense will switch when the <C2>time limit</C> expires.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Both players will play a round of offense and a round",
+    "translation": "<C1>Both players will play a round of offense and a round",
+    "quote_type": "'"
+  },
+  {
+    "original": "of defense in a set. The first player to win <C2>two sets<C1> is",
+    "translation": "of defense in a set. The first player to win <C2>two sets<C1> is",
+    "quote_type": "'"
+  },
+  {
+    "original": "the victor.",
+    "translation": "the victor.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>If a game is not won after nine sets, it will end in",
+    "translation": "<C1>If a game is not won after nine sets, it will end in",
+    "quote_type": "'"
+  },
+  {
+    "original": "a draw.",
+    "translation": "a draw.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1><C2>Hold and release <C1> to shoot the ball. Release when the",
+    "translation": "<C1><C2>Hold and release <C1> to shoot the ball. Release when the",
+    "quote_type": "'"
+  },
+  {
+    "original": "bar hits the green zone of the gauge to score a goal.",
+    "translation": "bar hits the green zone of the gauge to score a goal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Press <C0><I1010><C3><C1> to jump and block an opponent's shot.",
+    "translation": "<C1>Press <C0><I1010><C3><C1> to jump and block an opponent's shot.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Press <C0><I1011><C3><C1> to steal the ball and run down the clock.",
+    "translation": "Press <C0><I1011><C3><C1> to steal the ball and run down the clock.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Return to menu?",
+    "translation": "<C1>Return to menu?",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Doing this will forfeit the current match.)",
+    "translation": "(Doing this will forfeit the current match.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[222223333333333332]",
+    "translation": "#L[222223333333333332]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[2222233333332]#G[2]#g[2]",
+    "translation": "#L[2222233333332]#G[2]#g[2]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[11111222]#G[2]",
+    "translation": "#L[11111222]#G[2]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[111111111112]#G[2]#g[2]",
+    "translation": "#L[111111111112]#G[2]#g[2]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1]#G[0]#g[0]",
+    "translation": "#L[1]#G[0]#g[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[2]#G[2]#g[2]#M_4",
+    "translation": "#L[2]#G[2]#g[2]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[11112]#G[2]#g[2]#M_4",
+    "translation": "#L[11112]#G[2]#g[2]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[000033333333332]#G[2]#g[2]#M_4",
+    "translation": "#L[000033333333332]#G[2]#g[2]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[222223]#G[2]#g[2]#M_4",
+    "translation": "#L[222223]#G[2]#g[2]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[11112]#G[1]#g[1]#M_0",
+    "translation": "#L[11112]#G[1]#g[1]#M_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[00001]#G[00004]#g[00004]",
+    "translation": "#L[00001]#G[00004]#g[00004]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[00001]#G[00004]#gG[00004]",
+    "translation": "#L[00001]#G[00004]#gG[00004]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[4]#G[4]#M_F",
+    "translation": "#L[4]#G[4]#M_F",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[0000001]#G[4]#g[4]#M_0",
+    "translation": "#L[0000001]#G[4]#g[4]#M_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[01]#G[4]#g[4]#M_0",
+    "translation": "#L[01]#G[4]#g[4]#M_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[001]#l[001]#G[4]#g[4]#M_0",
+    "translation": "#L[001]#l[001]#G[4]#g[4]#M_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[0001]#G[4]#g[4]#M_0",
+    "translation": "#L[0001]#G[4]#g[4]#M_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#l_0#G_2#g_2#M_4#E_0#B_0#S[0]#P[0]#H[0]",
+    "translation": "#L_0#l_0#G_2#g_2#M_4#E_0#B_0#S[0]#P[0]#H[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#l_0#G_1#g_1#M_4#E_0#B_0#S[0]#P[0]#H[0]",
+    "translation": "#L_0#l_0#G_1#g_1#M_4#E_0#B_0#S[0]#P[0]#H[0]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[003333330]#l[003333330]#G_0#g_0#M_4",
+    "translation": "#L[003333330]#l[003333330]#G_0#g_0#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[010]#l[010]#G_3#g_3#M_4",
+    "translation": "#L[010]#l[010]#G_3#g_3#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[010]#l[010]#G[3#80w1]#g[3#80w1]#M_0",
+    "translation": "#L[010]#l[010]#G[3#80w1]#g[3#80w1]#M_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1#80w0]#l[1#80w0]#G[1]#g[1]#M_4",
+    "translation": "#L[1#80w0]#l[1#80w0]#G[1]#g[1]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[00010]#l[00010]#G[0002]#g[0002]#M_4",
+    "translation": "#L[00010]#l[00010]#G[0002]#g[0002]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L_0#l_0#G_1#g_1#M_4",
+    "translation": "#L_0#l_0#G_1#g_1#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1#80w0]#l[1#80w0]#G[4#80w2]#g[4#80w2]#M_4",
+    "translation": "#L[1#80w0]#l[1#80w0]#G[4#80w2]#g[4#80w2]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[1#60w0]#l[1#60w0]#G[1#60w1]#g[1#60w1]#M_4",
+    "translation": "#L[1#60w0]#l[1#60w0]#G[1#60w1]#g[1#60w1]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[3#80w0]#l[3#80w0]#G[0#60w2]#g[0#60w2]#M_4",
+    "translation": "#L[3#80w0]#l[3#80w0]#G[0#60w2]#g[0#60w2]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[0#30w3]#l[0#30w3]#G[2#30w0]#g[2#30w0]#M_4",
+    "translation": "#L[0#30w3]#l[0#30w3]#G[2#30w0]#g[2#30w0]#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[3#50w0]#l[3#50w0]#G_2#g_2#M_4",
+    "translation": "#L[3#50w0]#l[3#50w0]#G_2#g_2#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "#L[0#40w10]#l[0#40w10]#G_3#g_3#M_4",
+    "translation": "#L[0#40w10]#l[0#40w10]#G_3#g_3#M_4",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Please select a character.",
+    "translation": "<C1>Please select a character.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Please select an opponent.",
+    "translation": "<C1>Please select an opponent.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Please select two characters.",
+    "translation": "<C1>Please select two characters.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>Please select two opponents.",
+    "translation": "<C1>Please select two opponents.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>ヴァン\\u3000",
+    "translation": "<s30><I440><s30>ヴァン\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>アニエス\\u3000",
+    "translation": "<s30><I440><s30>アニエス\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>フェリ\\u3000",
+    "translation": "<s30><I440><s30>フェリ\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>アーロン\\u3000",
+    "translation": "<s30><I440><s30>アーロン\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>ジュディス\\u3000",
+    "translation": "<s30><I440><s30>ジュディス\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>カトル\\u3000",
+    "translation": "<s30><I440><s30>カトル\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>リゼット\\u3000",
+    "translation": "<s30><I440><s30>リゼット\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>キンケイド\\u3000",
+    "translation": "<s30><I440><s30>キンケイド\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>エレイン\\u3000",
+    "translation": "<s30><I440><s30>エレイン\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>シズナ\\u3000",
+    "translation": "<s30><I440><s30>シズナ\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>スウィン\\u3000",
+    "translation": "<s30><I440><s30>スウィン\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>ナーディア\\u3000",
+    "translation": "<s30><I440><s30>ナーディア\\u3000",
+    "quote_type": "'"
+  },
+  {
+    "original": "<s30><I440><s30>レン\\u3000",
+    "translation": "<s30><I440><s30>レン\\u3000",
+    "quote_type": "'"
+  }
+]

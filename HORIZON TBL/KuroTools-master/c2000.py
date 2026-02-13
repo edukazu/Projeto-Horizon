@@ -16635,7 +16635,7 @@ def script():
     CallFunction("flag", [INT(175)])
     JumpWhenFalse("Loc_404", isfalse(LoadResult(0)))
     CallFunction("TALK_BEGIN_CAM", [INT(0), FLOAT(1.1999998092651367), FLOAT(-1.0)])
-    Command("Cmd_text_06", [INT(1), '<#E_0#M_0#B_0>', '<k>Com licença, Professor...'])
+    Command("Cmd_text_06", [INT(1), '<#E_0#M_0#B_0>', '<k>Com licença, Professora...'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(140), '<#E_4#M_0#B_0>', '<k>Hmm? O que foi, Agnès?'])
     CallFunction("wait_prompt", [])
@@ -20158,7 +20158,7 @@ def script():
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
     Command("Cmd_text_06", [INT(11220), '<#E_0#M_0#B_0>', 'A Shannon e eu compramos scooters orbais pra gente', INT(10), 'recentemente.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11220), '<#E_0#M_0#B_0>', 'Heheh. Pensa em todos os lugares que nós dois podemos', INT(10), 'ir agora—todos os novos pontos de pesca pra descobrir! ♪'])
+    Command("Cmd_text_06", [INT(11220), '<#E_0#M_0#B_0>', 'Heheh. Pensa em todos os lugares que nós duas podemos', INT(10), 'ir agora—todos os novos pontos de pesca pra descobrir! ♪'])
     CallFunction("wait_prompt", [])
 
     Label("Loc_447")
@@ -35548,7 +35548,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11908), '<#E_0#M_0#B_0>', 'O editor disse na lata que minhas histórias tinham', INT(10), 'todo o apelo de ver tinta secar na parede.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11908), '<#E_0#M_0#B_0>', 'Ainda assim, admitiram que minha arte mostrava', INT(10), 'habilidade, se nada mais.'])
+    Command("Cmd_text_06", [INT(11908), '<#E_0#M_0#B_0>', 'Ainda assim, admitiram que minha arte mostrava', INT(10), 'habilidade, sem nada mais.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11908), '<#E_0#M_0#B_0>', 'O bastante para me contratarem como assistente', INT(10), 'de um quadrinista popular, para falar a verdade.'])
     CallFunction("wait_prompt", [])
@@ -48425,7 +48425,7 @@ def script():
     Command("Cmd_text_06", [INT(3), '<#E_0#M_0#B_0>', '<K>Só fica mais cheio a cada dia com a economia', INT(10), 'engrenando.'])
     CallFunction("wait_prompt", [])
     CallFunction("CHR_HEAD_YES", [INT(0), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
-    Command("Cmd_text_06", [INT(0), '<#E[1]#M_0#B_0>', '<KR>Bom, obviamente, um mercado é o primeiro lugar que você esperaria', INT(10), 'que isso afetasse.'])
+    Command("Cmd_text_06", [INT(0), '<#E[1]#M_0#B_0>', '<KR>Bom, obviamente, um mercado é o primeiro lugar ', INT(10), 'que você esperaria que isso afetasse.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(1), INT(2), 'AniEvTemune', INT(-1), FLOAT(1.0)])
     Command("Cmd_text_06", [INT(1), '<#E_0#M_0#B_0>', '<KR>Ainda assim, toda essa animação com certeza atrai gente', INT(10), 'de todo tipo.'])
@@ -64597,7 +64597,7 @@ def script():
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(2), INT(3), FLOAT(0.2999999523162842)])
     Command("SetAnimation", [INT(2), INT(2), 'AniEvGyu'])
-    Command("Cmd_text_06", [INT(2), '<#E_2#M_0#B_0>', '<K>É! Já tô ansioso pra testar isso!'])
+    Command("Cmd_text_06", [INT(2), '<#E_2#M_0#B_0>', '<K>É! Já tô ansiosa pra testar isso!'])
     CallFunction("wait_prompt", [])
     CallFunction("CHR_HEAD_YES", [INT(12112), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
     Command("Cmd_text_06", [INT(12112), '<#E[1]#M_0#B_0>', '<KR>Parece que temos um acordo.'])
@@ -65159,19 +65159,19 @@ def script():
     add_struct(
 	id = 524,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Leave the Limiter On', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Manter o limitador', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 524,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Remove It', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Removê-lo', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 523,
 	nb_sth1 = 0x0,
-	array2 = ['What should I do about the limiter?', UNDEF(0x0), INT(1), UNDEF(0x0)],
+	array2 = ['O que devo fazer quanto ao limitador?', UNDEF(0x0), INT(1), UNDEF(0x0)],
     )
 
     add_struct(
@@ -65207,19 +65207,19 @@ def script():
     add_struct(
 	id = 524,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Leave the Limiter On', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Manter o limitador', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 524,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Remove It', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Removê-lo', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 523,
 	nb_sth1 = 0x0,
-	array2 = ['What should I do about the limiter?', UNDEF(0x0), INT(1), UNDEF(0x0)],
+	array2 = ['O que devo fazer quanto ao limitador?', UNDEF(0x0), INT(1), UNDEF(0x0)],
     )
 
     add_struct(
@@ -65245,10 +65245,10 @@ def script():
     CallFunction("global_work", [INT(1)])
     JumpWhenFalse("Loc_974", equal(LoadResult(0), INT(-1)))
     CallFunctionFromAnotherScript("sound", "PortraitSound", [FLOAT(-6.0), FLOAT(-60.0), FLOAT(0.2999999523162842)])
-    CallFunction("ui_set_alignment_select_item", [INT(0), 'Leave the Limiter On'])
-    CallFunction("ui_set_alignment_select_item", [INT(1), 'Remove It'])
+    CallFunction("ui_set_alignment_select_item", [INT(0), 'Manter o limitador'])
+    CallFunction("ui_set_alignment_select_item", [INT(1), 'Removê-lo'])
     AssignVar("VAR_1", UNDEF(0x0))
-    CallFunction("ui_open_alignment_select", ['What should I do about the limiter?', INT(1)])
+    CallFunction("ui_open_alignment_select", ['O que devo fazer quanto ao limitador?', INT(1)])
     AssignVar("VAR_2", LoadResult(0))
     SetVarToAnotherVarValue("VAR_1", input="VAR_2")
     CallFunction("set_global_work", [INT(1), LoadVar("VAR_1")])
@@ -75576,7 +75576,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(1), '<#E_0#M_0#B_0>', '<KR>Eles não são aquela fabricante famosa de tênis do', INT(10), 'Estado de Leman?'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(4), '<#E_E#M_0#B_0><KR>', 'Ouvi dizer que eles tinham começado a fazer material esportivo', INT(10), 'um tempo atrás, mas...'])
+    Command("Cmd_text_06", [INT(4), '<#E_E#M_0#B_0><KR>', 'Ouvi dizer que eles tinham começado a fazer ', INT(10), 'material esportivo um tempo atrás, mas...'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(4), '<#E_0#M_A#B[7]><KR>', 'Acho que expandiram até pra equipamento de pesca', INT(10), 'agora, também.'])
     CallFunction("wait_prompt", [])
