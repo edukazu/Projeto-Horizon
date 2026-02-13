@@ -1,0 +1,167 @@
+FreeDungeonData|0|12|||◆妖魔の樹海
+FreeDungeonData|1|12|||◆氷晶回廊
+FreeDungeonData|2|12|||◆浮遊庭園
+FreeDungeonData|3|12|||◆浮遊庭園
+FreeDungeonData|4|12|||◆浮遊庭園
+FreeDungeonData|5|12|||◆浮遊庭園
+FreeDungeonData|6|12|||◆溶岩洞窟
+FreeDungeonData|7|12|||◆紅蓮群礁
+FreeDungeonData|8|12|||◆腐沼回廊
+FreeDungeonData|9|12|||◆鉄錆回廊
+FreeDungeonData|10|12|||◆灰枯樹海
+FreeDungeonData|11|12|||◆幽冥の匣
+FreeDungeonData|12|12|||◆幽冥の匣
+FreeDungeonMainMenuList|0|1|||Conquer the Garten
+FreeDungeonMainMenuList|0|2|||ߎ<C3>Interstitial Sanctum
+FreeDungeonMainMenuList|0|4|||ߎ<C3>Interstitial Sanctum
+FreeDungeonMainMenuList|0|6|||ߎ<C3>Interstitial Sanctum
+FreeDungeonMainMenuList|1|1|||<C3>Interstitial Sanctum
+FreeDungeonMainMenuList|1|2|||ڎGrimoire Decryption
+FreeDungeonMainMenuList|1|4|||ڎGrimoire Decryption
+FreeDungeonMainMenuList|1|6|||Grimoire Decryption
+FreeDungeonMainMenuList|2|1|||Grimoire Decryption
+FreeDungeonMainMenuList|2|2|||ێChange Avatar
+FreeDungeonMainMenuList|2|4|||ێChange Avatar
+FreeDungeonMainMenuList|2|6|||Change Avatar
+FreeDungeonMainMenuList|3|1|||Change Avatar
+FreeDungeonMainMenuList|3|2|||܎Exit
+FreeDungeonMainMenuList|3|4|||܎Exit
+FreeDungeonMainMenuList|3|6|||Exit
+FreeDungeonMainMenuList|4|1|||Exit
+FreeDungeonMainMenuList|4|2|||nߎUse Elixir
+FreeDungeonMainMenuList|4|4|||nߎUse Elixir
+FreeDungeonMainMenuList|4|6|||nߎUse Elixir
+FreeDungeonShopListItemData|0|1|||Use Elixir
+FreeDungeonShopListItemData|0|9|||Using an elixir will <c950>fully restore HP/EP/CP/Boost Gauges</C>.\nCost: <c950>1,000</C> mira
+FreeDungeonShopListItemData|1|1|||Use Thermae
+FreeDungeonShopListItemData|1|9|||Using the thermae will <c950>fully restore HP/EP/CP/Boost Gauges</C>.\nCost: <c950>%s</C>
+FreeDungeonShopListItemData|2|1|||Equipment/Items/Workshop
+FreeDungeonShopListItemData|2|9|||Use shop functions.
+FreeDungeonShopListItemData|3|1|||Use Workshop Points
+FreeDungeonShopListItemData|3|9|||Expend accumulated Workshop Points.
+FreeDungeonShopListItemData|4|1|||Grim Arena
+FreeDungeonShopListItemData|4|9|||Enjoy a variety of activities.
+FreeDungeonShopListItemData|5|1|||BGM Selection Service
+FreeDungeonShopListItemData|5|9|||Change what music plays within the Grim Garten.
+FreeDungeonShopListItemData|6|1|||Orbment Shop
+FreeDungeonShopListItemData|6|9|||Use sepith to synthesize quartz, purchase\narts plugins, and open orbment slots.
+FreeDungeonShopListItemData|7|1|||Buy Equipment/Customize
+FreeDungeonShopListItemData|7|9|||Purchase equipment and customize weapons.
+FreeDungeonShopListItemData|8|1|||Buy Items/Trade
+FreeDungeonShopListItemData|8|9|||Purchase and trade for items.
+FreeDungeonShopListItemData|9|1|||Onyx Steel Forge
+FreeDungeonShopListItemData|9|9|||Craft unique weapons using Onyx Steel.
+FreeDungeonShopListItemData|10|1|||Workshop Point Exchange
+FreeDungeonShopListItemData|10|9|||Exchange items for Workshop Points\nor vice-versa.
+FreeDungeonShopListItemData|11|1|||Shop Discount
+FreeDungeonShopListItemData|11|9|||Use Workshop Points to increase discounts at supply shops.\nDiscount: <C2>%s<C0>%%<I165><C2>%s<C0>%% Required Pts: <C2>%s<C0> WP
+FreeDungeonShopListItemData|12|1|||Thermae Discount
+FreeDungeonShopListItemData|12|9|||Use Workshop Points to lower the cost of using the thermae.\nCost: <C2>%s<C0> mira<I165><C2>%s<C0> mira Required Pts: <C2>%s<C0> WP
+FreeDungeonShopListItemData|13|1|||Challenge Battle
+FreeDungeonShopListItemData|13|9|||Take on challenge battles.
+FreeDungeonShopListItemData|14|1|||Play Poker
+FreeDungeonShopListItemData|14|9|||Play poker.
+FreeDungeonShopListItemData|15|1|||Play Blackjack
+FreeDungeonShopListItemData|15|9|||Play blackjack.
+FreeDungeonShopListItemData|16|1|||Fishing Simulator
+FreeDungeonShopListItemData|16|9|||Cast a line at the Grim Garten's virtual fishing hole.
+FreeDungeonShopListItemData|17|1|||Redeem Prizes/Buy Tokens
+FreeDungeonShopListItemData|17|9|||Purchase casino tokens or exchange them for prizes.
+FreeDungeonShopListItemData|18|1|||Grim Garten Main Menu
+FreeDungeonShopListItemData|18|9|||<C1>Set the background music for the <C3>Grim Garten's main menu<C1>.\n<C2>(Current Song: %s)
+FreeDungeonShopListItemData|19|1|||Epstein Workshop Menu
+FreeDungeonShopListItemData|19|9|||<C1>Set the background music for the <C3>Epstein Workshop menu<C1>.\n<C2>(Current Song: %s)
+FreeDungeonShopListItemData|20|1|||Field Exploration
+FreeDungeonShopListItemData|20|9|||<C1>Set the background music for <C3>Stage Exploration in the Grim Garten<C1>.\n<C2>(Current Song: %s)
+FreeDungeonShopListItemData|21|1|||Field Battles
+FreeDungeonShopListItemData|21|9|||<C1>Set the background music for <C3>Field Battles in the Grim Garten<C1>.\n<C2>(Current Song: %s)
+FreeDungeonShopListItemData|22|1|||Command Battles
+FreeDungeonShopListItemData|22|9|||<C1>Set the background music for <C3>Command Battles in the Grim Garten<C1>.\n<C2>(Current Song: %s)
+FreeDungeonShopListItemData|23|1|||Reset All BGM Changes
+FreeDungeonShopListItemData|23|9|||<C1>Restore all BGM selections to their <C3>default<C1>.
+FreeDungeonShopTypeList|0|3|||How may I help you?
+FreeDungeonShopTypeList|0|4|||How can I help you?
+FreeDungeonShopTypeList|0|5|||Whatcha need?
+FreeDungeonShopTypeList|1|3|||We have an assortment of shops available.
+FreeDungeonShopTypeList|1|4|||We've got shops of all sorts for you to use.
+FreeDungeonShopTypeList|1|5|||We got shops aplenty, at your service.
+FreeDungeonShopTypeList|2|3|||Workshop Points can be expended here.
+FreeDungeonShopTypeList|2|4|||You can use your Workshop Points here.
+FreeDungeonShopTypeList|2|5|||You can spend your Workshop Points here.
+FreeDungeonShopTypeList|3|3|||Various challenges are available here.
+FreeDungeonShopTypeList|3|4|||You can take on various challenges here.
+FreeDungeonShopTypeList|3|5|||There's challenges galore, so take your pick!
+FreeDungeonShopTypeList|4|3|||Which track would you like to change?
+FreeDungeonShopTypeList|4|4|||Which track do you want to change?
+FreeDungeonShopTypeList|4|5|||Which track do you wanna switch up?
+FreeDungeonClearTargetText|0|1|||Slay the boss
+FreeDungeonClearTargetText|0|2|||Slay the boss
+FreeDungeonClearTargetText|1|1|||Slay %s powerful foe
+FreeDungeonClearTargetText|1|2|||Slay %s powerful foes
+FreeDungeonClearTargetText|1|3|||Slay powerful foes
+FreeDungeonClearTargetText|2|1|||Slay %s foe in a Field Battle
+FreeDungeonClearTargetText|2|2|||Slay %s foes in Field Battles
+FreeDungeonClearTargetText|2|3|||Slay foes in Field Battles
+FreeDungeonClearTargetText|3|1|||Slay %s foe in a Command Battle
+FreeDungeonClearTargetText|3|2|||Slay %s foes in Command Battles
+FreeDungeonClearTargetText|3|3|||Slay foes in Command Battles
+FreeDungeonClearTargetText|4|1|||Perform an S-Craft %s time
+FreeDungeonClearTargetText|4|2|||Perform S-Crafts %s times
+FreeDungeonClearTargetText|4|3|||Perform S-Crafts
+FreeDungeonClearTargetText|5|1|||Hit foes with a Quick Art %s time
+FreeDungeonClearTargetText|5|2|||Hit foes with Quick Arts %s times
+FreeDungeonClearTargetText|5|3|||Hit foes with Quick Arts
+FreeDungeonClearTargetText|6|1|||Hit foes with a charge attack %s time
+FreeDungeonClearTargetText|6|2|||Hit foes with charge attacks %s times
+FreeDungeonClearTargetText|6|3|||Hit foes with charge attacks
+FreeDungeonClearTargetText|7|1|||Activate %s device
+FreeDungeonClearTargetText|7|2|||Activate %s devices
+FreeDungeonClearTargetText|7|3|||Activate devices
+FreeDungeonClearTargetText|8|1|||Destroy %s breakable object
+FreeDungeonClearTargetText|8|2|||Destroy %s breakable objects
+FreeDungeonClearTargetText|8|3|||Destroy breakable objects
+FreeDungeonClearTargetText|9|1|||Slay monsters
+FreeDungeonClearTargetText|9|2|||Slay monsters
+FreeDungeonClearTargetText|10|1|||Slay monsters
+FreeDungeonClearTargetText|10|2|||Slay monsters
+FreeDungeonClearTargetText|11|1|||Win without anyone being KO'ed
+FreeDungeonClearTargetText|11|2|||Win without anyone being KO'ed
+FreeDungeonClearTargetText|12|1|||Deal over %s total damage
+FreeDungeonClearTargetText|12|2|||Deal over %s total damage
+FreeDungeonClearTargetText|13|1|||Win within %s turn
+FreeDungeonClearTargetText|13|2|||Win within %s turns
+FreeDungeonClearTargetText|14|1|||Clear %s time and complete all boss missions
+FreeDungeonClearTargetText|14|2|||Clear %s times and complete all boss missions
+FreeDungeonClearTargetText|15|1|||Clear %s time and complete all stage missions
+FreeDungeonClearTargetText|15|2|||Clear %s times and complete all stage missions
+FreeDungeonClearTargetText|16|1|||Defeat %s Pom
+FreeDungeonClearTargetText|16|2|||Defeat %s Poms
+FreeDungeonClearTargetText|17|1|||Select a Monster Chest Tile %s time
+FreeDungeonClearTargetText|17|2|||Select Monster Chest Tiles %s times
+FreeDungeonClearTargetText|18|1|||Select a Treasure Tile %s time
+FreeDungeonClearTargetText|18|2|||Select Treasure Tiles %s times
+FreeDungeonClearTargetText|19|1|||Select a Buff Tile %s time
+FreeDungeonClearTargetText|19|2|||Select Buff Tiles %s times
+FreeDungeonMassEffectText|0|1|||<C1> This tile grants more power with\n which to fell mighty foes.
+FreeDungeonMassEffectText|0|2|||<C3>Partywide STR+%s%%
+FreeDungeonMassEffectText|1|1|||<C1> This tile grants more fortitude with\n which to endure any attack.
+FreeDungeonMassEffectText|1|2|||<C3>Partywide DEF/ADF+%s%%
+FreeDungeonMassEffectText|2|1|||<C1> This tile grants more wisdom with\n which to annihilate evil.
+FreeDungeonMassEffectText|2|2|||<C3>Partywide ATS+%s%%
+FreeDungeonMassEffectText|3|1|||<C1> This tile grants more agility with\n which to stir up the battlefield.
+FreeDungeonMassEffectText|3|2|||<C3>Partywide SPD+%s%%
+FreeDungeonMassEffectText|4|1|||<C1> Some sort of glimmering, Pom-like\n creature is bouncing around here.
+FreeDungeonMassEffectText|5|1|||<C1> A wooden treasure chest.\n It should contain something decent.
+FreeDungeonMassEffectText|6|1|||<C1> A red, metallic treasure chest.\n It probably contains something\n good.
+FreeDungeonMassEffectText|7|1|||<C1> A treasure chest with a wicked\n presence. It must contain something\n incredible...
+FreeDungeonMassEffectText|8|1|||<C1> It feels like something will happen\n here...\n
+FreeDungeonMassEffectText|9|1|||Trigger Trap:　　　　　　　　　%s%%\n
+FreeDungeonMassEffectText|10|1|||Gain Healing:　　　　　　　　  %s%%\n
+FreeDungeonMassEffectText|11|1|||Gain Power:　　　　　　　　　 %s%%\n
+FreeDungeonMassEffectText|12|1|||Gain Wealth:　　　　　　　　　%s%%\n
+FreeDungeonMassEffectText|13|1|||<C1> There are coins here.\n More funds are always welcome.
+FreeDungeonMassEffectText|13|2|||%s Mira
+FreeDungeonMassEffectText|14|1|||<C1> There are purple stones here.\n They should prove useful.
+FreeDungeonMassEffectText|14|2|||Grim Tokens x%s
+FreeDungeonMassEffectText|15|1|||<C1> This teleportation portal connects\n from the domain's entrance to its\n depths. An absolute must when\n traveling in a hurry.
+FreeDungeonMassEffectText|16|1|||<C1> Now what could be here...?
