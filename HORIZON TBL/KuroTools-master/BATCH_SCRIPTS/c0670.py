@@ -21545,7 +21545,7 @@ def script():
     Command("SetAnimation", [INT(1), INT(2), 'AniEvSianEnd', INT(-1), FLOAT(1.0)])
     Command("Cmd_text_06", [INT(1), '<#E_0#M_4#B_0>', 'Eu tava pensando — o filme terminou com o Vince', INT(10), 'decidindo se juntar à Barbara nas viagens dela...'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(1), '<#E[5]#M_4#B_0>', 'Então, se decidirem fazer uma sequência, tô ansioso', INT(10), 'pra ver como vão desenvolver a relação', INT(10), 'deles a partir dali.'])
+    Command("Cmd_text_06", [INT(1), '<#E[5]#M_4#B_0>', 'Então, se decidirem fazer uma sequência, tô ansiosa', INT(10), 'pra ver como vão desenvolver a relação', INT(10), 'deles a partir dali.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_4#B_0>', '<KL>Digo o mesmo. Os personagens combinam muito bem,', INT(10), 'eles com certeza têm potencial pra ser uma', INT(10), 'dupla f***.'])
     CallFunction("wait_prompt", [])

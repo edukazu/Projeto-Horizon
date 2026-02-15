@@ -6607,7 +6607,7 @@ def script():
 
     Label("Loc_148")
 
-    AssignVar("PARAM_0", INT(0))
+    AssignVar("VAR_-1", INT(0))
     Return()
 #-------------------------
 #original file addr: 0x11799
@@ -15482,7 +15482,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(165), '<#E_0#M_0#B_0>', '<KR>A propósito, estou prestes a passar o comando da', INT(10), 'oficina para a Altina muito em breve.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(165), '<#E_0#M_0#B_0>', '<KR>Esta é a única vez que terá suporte desta que vos', INT(10), 'fala, então grave esses últimos momentos na memória enquanto', INT(10), 'pode!'])
+    Command("Cmd_text_06", [INT(165), '<#E_0#M_0#B_0>', '<KR>Esta é a única vez que terá suporte desta que vos fala, ', INT(10), 'então grave esses últimos momentos ', INT(10), 'na memória enquanto pode!'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>Heh. Pode deixar.'])
     CallFunction("wait_prompt", [])

@@ -9659,7 +9659,7 @@ def script():
     JumpWhenFalse("Loc_103", isfalse(LoadResult(0)))
     Command("Cmd_text_06", [INT(6), '<#E[1]#M_2#B_0>', '<KR>Sim... No entanto, a segurança na trava parece ser', INT(10), 'melhor que as anteriores.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(4), '<#E_0#M_0#B_0>', '<KR>Certo. Para esta caixa em particular, parece que só a', INT(10), 'FIO pode abri-la.'])
+    Command("Cmd_text_06", [INT(4), '<#E_0#M_0#B_0>', '<KR>Certo. Para esta caixa em particular, parece ', INT(10), 'que só o FIO pode abri-la.'])
     CallFunction("wait_prompt", [])
     JUMP('Loc_104')
 

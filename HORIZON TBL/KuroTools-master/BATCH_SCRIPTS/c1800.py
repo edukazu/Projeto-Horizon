@@ -15891,7 +15891,7 @@ def script():
     CallFunction("flag", [INT(177)])
     JumpWhenFalse("Loc_309", isfalse(LoadResult(0)))
     CallFunction("TALK_BEGIN_CAM", [INT(0), FLOAT(1.1999998092651367), FLOAT(-1.0)])
-    Command("Cmd_text_06", [INT(126), '<#E_0#M_0#B_0>', 'O CID está mobilizando todo o pessoal que pode reunir', INT(10), 'para fazer do programa espacial um sucesso.'])
+    Command("Cmd_text_06", [INT(126), '<#E_0#M_0#B_0>', 'A CID está mobilizando todo o pessoal que pode reunir', INT(10), 'para fazer do programa espacial um sucesso.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(126), '<#E[1]#M_0#B_0>', 'A vasta maioria deles, no entanto, são meros peões.', INT(10), 'Não mais que uma fração conhece o quadro completo.'])
     CallFunction("wait_prompt", [])
@@ -16428,9 +16428,9 @@ def script():
     CallFunction("TALK_BEGIN_CAM", [INT(0), FLOAT(1.1999998092651367), FLOAT(-1.0)])
     Command("Cmd_text_06", [INT(120), '<#E[9]#M_2#B_0>', '*suspiro* Eu subestimei os relatos sobre o jeito', INT(10), "fútil—aham, 'descontraído' do Príncipe Sherid..."])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(120), '<#E_8#M_A#B_0>', 'Isso me faz pensar quando serei designado para deveres', INT(10), 'pessoalmente mais adequados.'])
+    Command("Cmd_text_06", [INT(120), '<#E_8#M_A#B_0>', 'Isso me faz pensar quando serei designada para deveres', INT(10), 'pessoalmente mais adequados.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(120), '<#E_2#M_2#B[4]>', 'Mas deixa pra lá. Não importa como minha posição', INT(10), 'mude, ainda tenho uma obrigação a cumprir como um', INT(10), 'membro do CID.'])
+    Command("Cmd_text_06", [INT(120), '<#E_2#M_2#B[4]>', 'Mas deixa pra lá. Não importa como minha posição', INT(10), 'mude, ainda tenho uma obrigação a cumprir como um', INT(10), 'membro da CID.'])
     CallFunction("wait_prompt", [])
 
     Label("Loc_314")
@@ -18959,7 +18959,7 @@ def script():
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
     Command("Cmd_text_06", [INT(11026), '<#E_0#M_0#B_0>', 'Foguetes orbais, hein...? Tenho que admitir que essa', INT(10), 'tecnologia é de explodir a cabeça.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11026), '<#E_0#M_0#B_0>', 'Obviamente, como engenheiro, eu ainda teria muito', INT(10), 'o que aprender nessa área...'])
+    Command("Cmd_text_06", [INT(11026), '<#E_0#M_0#B_0>', 'Obviamente, como engenheira, eu ainda teria muito', INT(10), 'o que aprender nessa área...'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11026), '<#E_0#M_0#B_0>', '...mas trabalhar com desenvolvimento espacial', INT(10), 'tem seus atrativos.'])
     CallFunction("wait_prompt", [])
@@ -19131,7 +19131,7 @@ def script():
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
     Command("Cmd_text_06", [INT(12601), '<#E_0#M_0#B_0>', 'Nossa loja também possui uma grande variedade de', INT(10), 'acessórios, como capas para tPhone e', INT(10), 'fones de ouvido especiais.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(12601), '<#E_0#M_0#B_0>', 'Os mais populares são aqueles com tema', INT(10), 'espacial.'])
+    Command("Cmd_text_06", [INT(12601), '<#E_0#M_0#B_0>', 'Os mais populares são aqueles com tema', INT(10), 'do programa espacial.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(12601), '<#E_0#M_0#B_0>', 'Muitos também têm designs futuristas, que fazem', INT(10), 'sucesso com quem curte novidades.'])
     CallFunction("wait_prompt", [])
@@ -22726,7 +22726,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Sacred Journey,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Sacred Journey,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22738,7 +22738,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad, which comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad, which comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22750,7 +22750,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Bravely Legends: Awakening of', UNDEF(0x0), INT(10), UNDEF(0x0), 'the Flame, which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Bravely Legends: Awakening of', UNDEF(0x0), INT(10), UNDEF(0x0), 'the Flame, which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22762,7 +22762,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Crimson Fist,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Crimson Fist,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22774,7 +22774,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Shinobi Punk: Izayoi,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Shinobi Punk: Izayoi,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22786,7 +22786,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Human Game,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Human Game,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22798,7 +22798,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Cheer Star,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Cheer Star,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22810,7 +22810,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Mishy in Boots,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Mishy in Boots,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22822,7 +22822,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Golden Blood R-15,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Golden Blood R-15,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22834,7 +22834,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Perfect Driver 2,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Perfect Driver 2,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22846,7 +22846,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Gloria: Dawn of the Revolution,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Gloria: Dawn of the Revolution,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -22858,7 +22858,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), " tickets for Wolves' Requiem,", UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), " tickets para Wolves' Requiem,", UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25024,7 +25024,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Sacred Journey,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Sacred Journey,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25036,7 +25036,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad, which comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad, which comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25048,7 +25048,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Bravely Legends: Awakening of', UNDEF(0x0), INT(10), UNDEF(0x0), 'the Flame, which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Bravely Legends: Awakening of', UNDEF(0x0), INT(10), UNDEF(0x0), 'the Flame, which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25060,7 +25060,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Crimson Fist,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Crimson Fist,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25072,7 +25072,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Shinobi Punk: Izayoi,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Shinobi Punk: Izayoi,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25084,7 +25084,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Human Game,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Human Game,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25096,7 +25096,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Cheer Star,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Cheer Star,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25108,7 +25108,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Mishy in Boots,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Mishy in Boots,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25120,7 +25120,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Golden Blood R-15,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Golden Blood R-15,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25132,7 +25132,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Perfect Driver 2,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Perfect Driver 2,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25144,7 +25144,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets for Gloria: Dawn of the Revolution,', UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), ' tickets para Gloria: Dawn of the Revolution,', UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25156,7 +25156,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), " tickets for Wolves' Requiem,", UNDEF(0x0), INT(10), UNDEF(0x0), 'which comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira total.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "That's ", UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x1), " tickets para Wolves' Requiem,", UNDEF(0x0), INT(10), UNDEF(0x0), 'tudo vai ficar ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras no total.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -27331,146 +27331,146 @@ def script():
     SetVarToAnotherVarValue("VAR_7", input="VAR_8")
     CallFunction("chr_face", [INT(65534), '#E_0#B_0#M_4'])
     JumpWhenFalse("Loc_518", equal(LoadVar("VAR_2"), INT(0)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Sacred Journey,')
+    AssignVar("VAR_13", ' tickets para Sacred Journey,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_518")
 
     JumpWhenFalse("Loc_519", equal(LoadVar("VAR_2"), INT(1)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
     AssignVar("VAR_11", INT(10))
     AssignVar("VAR_12", 'Transcontinental Railroad, which comes out to ')
     AssignVar("VAR_13", INT(10))
-    AssignVar("VAR_14", ' tickets for Detective Scoirot: Murder on the')
+    AssignVar("VAR_14", ' tickets para Detective Scoirot: Murder on the')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"),TopVar("VAR_15"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_519")
 
     JumpWhenFalse("Loc_520", equal(LoadVar("VAR_2"), INT(2)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
     AssignVar("VAR_11", 'the Flame, which comes out to ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Bravely Legends: Awakening of')
+    AssignVar("VAR_13", ' tickets para Bravely Legends: Awakening of')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_520")
 
     JumpWhenFalse("Loc_521", equal(LoadVar("VAR_2"), INT(3)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Crimson Fist,')
+    AssignVar("VAR_13", ' tickets para Crimson Fist,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_521")
 
     JumpWhenFalse("Loc_522", equal(LoadVar("VAR_2"), INT(4)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Shinobi Punk: Izayoi,')
+    AssignVar("VAR_13", ' tickets para Shinobi Punk: Izayoi,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_522")
 
     JumpWhenFalse("Loc_523", equal(LoadVar("VAR_2"), INT(5)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
     AssignVar("VAR_11", INT(10))
     AssignVar("VAR_12", 'which comes out to')
     AssignVar("VAR_13", INT(10))
-    AssignVar("VAR_14", ' tickets for Human Game,')
+    AssignVar("VAR_14", ' tickets para Human Game,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"),TopVar("VAR_15"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_523")
 
     JumpWhenFalse("Loc_524", equal(LoadVar("VAR_2"), INT(6)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Cheer Star,')
+    AssignVar("VAR_13", ' tickets para Cheer Star,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_524")
 
     JumpWhenFalse("Loc_525", equal(LoadVar("VAR_2"), INT(7)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Mishy in Boots,')
+    AssignVar("VAR_13", ' tickets para Mishy in Boots,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_525")
 
     JumpWhenFalse("Loc_526", equal(LoadVar("VAR_2"), INT(8)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Golden Blood R-15,')
+    AssignVar("VAR_13", ' tickets para Golden Blood R-15,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_526")
 
     JumpWhenFalse("Loc_527", equal(LoadVar("VAR_2"), INT(9)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Perfect Driver 2,')
+    AssignVar("VAR_13", ' tickets para Perfect Driver 2,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_527")
 
     JumpWhenFalse("Loc_528", equal(LoadVar("VAR_2"), INT(10)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", ' tickets for Gloria: Dawn of the Revolution,')
+    AssignVar("VAR_13", ' tickets para Gloria: Dawn of the Revolution,')
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
     Label("Loc_528")
 
     JumpWhenFalse("Loc_529", equal(LoadVar("VAR_2"), INT(11)))
-    AssignVar("VAR_8", ' mira total.')
+    AssignVar("VAR_8", ' miras no total.')
     AssignVar("VAR_9", LoadVar("VAR_7"))
     AssignVar("VAR_10", INT(23))
-    AssignVar("VAR_11", 'which comes out to ')
+    AssignVar("VAR_11", 'tudo vai ficar ')
     AssignVar("VAR_12", INT(10))
-    AssignVar("VAR_13", " tickets for Wolves' Requiem,")
+    AssignVar("VAR_13", " tickets para Wolves' Requiem,")
     CallFunction("party_get_chr_count", [INT(4)])
     Command("Cmd_text_06", [TopVar("VAR_9"),TopVar("VAR_10"),TopVar("VAR_11"),TopVar("VAR_12"),TopVar("VAR_13"),TopVar("VAR_14"), INT(65534), 'Isso é ', INT(23), LoadResult(0)])
 
@@ -30263,7 +30263,7 @@ def script():
     CallFunction("flag", [INT(160)])
     JumpWhenFalse("Loc_608", isfalse(LoadResult(0)))
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
-    Command("Cmd_text_06", [INT(12620), '<#E_0#M_0#B_0>', 'Sou designer publicitário freelancer e, ultimamente,', INT(10), 'o trabalho tem se acumulado.'])
+    Command("Cmd_text_06", [INT(12620), '<#E_0#M_0#B_0>', 'Sou designer publicitária freelancer e, ultimamente,', INT(10), 'o trabalho tem se acumulado.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(12620), '<#E_0#M_0#B_0>', 'Isso me fez perceber uma coisa essencial', INT(10), 'nesse ramo de trabalho: versatilidade.'])
     CallFunction("wait_prompt", [])
@@ -30283,7 +30283,7 @@ def script():
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
     Command("Cmd_text_06", [INT(12620), '<#E_0#M_0#B_0>', 'De qualquer forma, o mundo todo parece ter pegado', INT(10), 'a febre espacial agora.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(12620), '<#E_0#M_0#B_0>', 'É por isso que até um freelancer como eu está atolado', INT(10), 'com montanhas de trabalho de design de anúncios.'])
+    Command("Cmd_text_06", [INT(12620), '<#E_0#M_0#B_0>', 'É por isso que até uma freelancer como eu está atolado', INT(10), 'com montanhas de trabalho de design de anúncios.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(12620), '<#E_0#M_0#B_0>', 'Atribuir isso falsamente à minha habilidade só vai voltar', INT(10), 'para me assombrar mais tarde.'])
     CallFunction("wait_prompt", [])
@@ -58936,7 +58936,7 @@ def script():
     CallFunction("camera_lookat", [FLOAT(0.7559998035430908), FLOAT(-0.2279999852180481), FLOAT(26.462997436523438), FLOAT(2.5), INT(3), INT(-1)])
     CallFunction("camera_rotate", [FLOAT(4.018999099731445), FLOAT(164.55499267578125), FLOAT(-0.0), FLOAT(2.5), INT(3), INT(-1)])
     CallFunction("camera_wait", [INT(65535), INT(-1)])
-    Command("Cmd_text_06", [INT(3), '<#E_0#M_0#B_0>', '<KR>Caramba. O pessoal tá ficando bem empolgado com isso,', INT(10), 'hein? Parece que as ídolos estão ganhando força', INT(10), 'ultimamente.'])
+    Command("Cmd_text_06", [INT(3), '<#E_0#M_0#B_0>', '<KR>Caramba. O pessoal tá ficando bem empolgado com isso,', INT(10), 'hein? Parece que as idols estão ganhando força', INT(10), 'ultimamente.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(1), '<#E_0#M_0#B_0>', '<K>Essa dupla em particular ficou famosa rápido depois de ser', INT(10), 'selecionada como embaixadoras do programa espacial.'])
     CallFunction("wait_prompt", [])
@@ -59134,10 +59134,10 @@ def script():
     CallFunction("sound_set_voice_volume", [INT(0), FLOAT(0.0), FLOAT(0.5)])
     CallFunction("SOUND_PLAY_BGM", [INT(5210), FLOAT(0.5), INT(0), INT(0), INT(0), INT(0), INT(244)])
     Command("SetAnimation", [INT(0), INT(2), 'AniEvAtamakakiSit', INT(-1), FLOAT(1.0)])
-    Command("Cmd_text_06", [INT(0), '<#E[9]#M_2#B_0>', '<KR>Então, o que o príncipe herdeiro de Elsaim tá fazendo com a', INT(10), 'Andorinha Voadora da CID?'])
+    Command("Cmd_text_06", [INT(0), '<#E[9]#M_2#B_0>', '<KR>Então, o que o príncipe herdeiro de Elsaim tá fazendo ', INT(10), 'com a Andorinha Voadora da CID?'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(0), INT(108), FLOAT(0.2999999523162842)])
-    Command("Cmd_text_06", [INT(0), '<#E_8#M_0#B_0>', '<KR>Deixa eu adivinhar: dando uma espiada no programa', INT(10), 'espacial? E pra onde foi seu guarda-costas de sempre?'])
+    Command("Cmd_text_06", [INT(0), '<#E_8#M_0#B_0>', '<KR>Deixa eu adivinhar: dando uma espiada no programa', INT(10), 'espacial? E pra onde foi sua guarda-costas de sempre?'])
     CallFunction("wait_prompt", [])
     CallFunction("camera_set_calc_mode", [INT(0), INT(-1)])
     CallFunction("camera_lookat", [FLOAT(-7.467998504638672), FLOAT(0.1369999647140503), FLOAT(54.68598937988281), INT(0), INT(3), INT(-1)])
@@ -59174,7 +59174,7 @@ def script():
     CallFunction("chr_look_chr", [INT(0), INT(126), FLOAT(0.5)])
     CallFunction("chr_set_flag", [INT(0), INT(16)])
     Command("SetAnimation", [INT(0), INT(2), 'AniEvUdegumiSit', INT(-1), FLOAT(1.0)])
-    Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B_0>', '<KR>Imagino que o CID esteja sobrecarregado?'])
+    Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B_0>', '<KR>Imagino que a CID esteja sobrecarregada?'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(126), INT(0), FLOAT(0.5)])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B[7]>', "<KR>Parece que vocês estão sendo 'empurrados' a canalizar todo", INT(10), 'seu foco no programa espacial, deixando as facções', INT(10), 'internas de lado.'])
@@ -59216,7 +59216,7 @@ def script():
     CallFunction("camera_fov", [FLOAT(27.099998474121094), INT(0), INT(3), INT(-1)])
     CallFunction("PTRT_ERASE", [INT(0), FLOAT(1.0)])
     CallFunction("wait", [FLOAT(1.0)])
-    Command("Cmd_text_06", [INT(126), '<#E_8#M_0#B[7]>', 'Nesse aspecto, é só questão de tempo até que todo', INT(10), 'membro do CID seja arrastado para o projeto.'])
+    Command("Cmd_text_06", [INT(126), '<#E_8#M_0#B[7]>', 'Nesse aspecto, é só questão de tempo até que todo', INT(10), 'membro da CID seja arrastado para o projeto.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(120), '<#E[3]#M_2#B_0>', 'Falando pessoalmente, chamar isso de um golpe no meu', INT(10), 'orgulho seria um eufemismo.'])
     CallFunction("wait_prompt", [])
@@ -59247,7 +59247,7 @@ def script():
     Command("SetAnimation", [INT(1), INT(2), 'AniEvHuanSitEnd', INT(-1), FLOAT(1.0)])
     Command("Cmd_text_06", [INT(1), '<#E[9]#M[2]#B[3]>', '...'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(126), '<#E_0#M_0#B_0>', 'Não há necessidade de você se sentir culpado por nossa causa.'])
+    Command("Cmd_text_06", [INT(126), '<#E_0#M_0#B_0>', 'Não há necessidade de você se sentir culpada por nossa causa.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_dir", [INT(1), FLOAT(0.0), FLOAT(0.0), FLOAT(0.5)])
     CallFunction("chr_look_chr", [INT(1), INT(126), FLOAT(0.2999999523162842)])
@@ -59279,7 +59279,7 @@ def script():
     Command("Cmd_text_06", [INT(120), '<#E[1]#M_2#B_0>', 'Certo. E isso é algo em que me recuso a ceder', INT(10), 'também.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(120), INT(2), 'AniEvHuan', INT(-1), FLOAT(1.0)])
-    Command("Cmd_text_06", [INT(120), '<#E_0#M_2#B_0>', 'Com relação àquele golpe não realizado, estou comprometido a', INT(10), 'fazer o que puder para não só compensar os', INT(10), 'erros que cometi, mas crescer com eles também.'])
+    Command("Cmd_text_06", [INT(120), '<#E_0#M_2#B_0>', 'Com relação àquele golpe não realizado, estou comprometida a', INT(10), 'fazer o que puder para não só compensar os', INT(10), 'erros que cometi, mas crescer com eles também.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(2), INT(120), FLOAT(0.2999999523162842)])
     Command("Cmd_text_06", [INT(2), '<KR>Uau. Mandou bem!', '<#E_8#M_0#B_0>'])
@@ -59289,7 +59289,7 @@ def script():
     CallFunction("camera_distance", [FLOAT(2.5279998779296875), INT(0), INT(3), INT(-1)])
     CallFunction("camera_fov", [FLOAT(27.199996948242188), INT(0), INT(3), INT(-1)])
     CallFunction("chr_face", [INT(1), '#E_4#M_4#B_0'])
-    Command("Cmd_text_06", [INT(0), '<#E[1]#M_0#B_0>', 'Putz. Um certo alguém que conheço provavelmente', INT(10), 'diria a mesma coisa no seu lugar. Vocês do CID são mesmo', INT(10), 'farinha do mesmo saco.'])
+    Command("Cmd_text_06", [INT(0), '<#E[1]#M_0#B_0>', 'Putz. Um certo alguém que conheço provavelmente', INT(10), 'diria a mesma coisa no seu lugar. Vocês da CID são mesmo', INT(10), 'farinha do mesmo saco.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(0), INT(2), 'AniEvTeburiSit', INT(-1), FLOAT(1.0)])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', 'Enfim, eu topo continuar trabalhando junto onde', INT(10), 'fizer sentido, se você topar.'])
@@ -59357,7 +59357,7 @@ def script():
     CallFunction("chr_stop_move", [INT(120), FLOAT(0.0)])
     CallFunction("chr_set_pos", [INT(108), FLOAT(-4.804998397827148), FLOAT(-1.0), FLOAT(47.572998046875), FLOAT(179.97900390625)])
     CallFunction("chr_set_pos", [INT(120), FLOAT(-5.671998977661133), FLOAT(-1.0), FLOAT(48.795989990234375), FLOAT(180.0)])
-    Command("Cmd_text_06", [INT(1), '<#E[G]#M_0#B_0>', '<K>Ahaha... Vou admitir, não invejo nem um pouco o segundo', INT(10), 'tenente agora.'])
+    Command("Cmd_text_06", [INT(1), '<#E[G]#M_0#B_0>', '<K>Ahaha... Vou admitir, não invejo nem um pouco, ', INT(10), 'nem por um segundo a tenente agora.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_8#M_0#B_0>', 'Parece que ele se soltou um pouco recentemente. O cara', INT(10), 'lembra o Príncipe Libertino cada vez mais que o', INT(10), 'vejo.'])
     CallFunction("wait_prompt", [])
@@ -60354,7 +60354,7 @@ def script():
     CallFunction("wait_prompt", [])
     CallFunction("CHR_LOOK_RESET", [INT(0), FLOAT(0.5999999046325684)])
     Command("SetAnimation", [INT(0), INT(2), 'AniEvTekosi', INT(-1), FLOAT(1.0)])
-    Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B_0>', '<KR>Mas o que realmente tá na minha cabeça é como as empresas e', INT(10), 'os países estrangeiros estão reagindo às coisas.'])
+    Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B_0>', '<KR>Mas o que realmente tá na minha cabeça é como as ', INT(10), 'empresas e os países estrangeiros estão reagindo às coisas.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(1), INT(0), FLOAT(0.2999999523162842)])
     Command("Cmd_text_06", [INT(1), '<#E[1]#M_2#B_0>', '<K>Bom, tem alguns lugares aqui onde a gente pode', INT(10), 'acompanhar essas frentes.'])
@@ -65361,7 +65361,7 @@ def script():
     JumpWhenFalse("Loc_776", or2(TopVar("VAR_0"), isfalse(LoadResult(0))))
     Command("Cmd_text_06", [INT(1), '<#E_2#M_2#B_0>', '<KR>Tem um 4SPG no quadro de avisos.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(3), '<#E_2#M_0#B_0>', '<KR>Um negócio espacial? Tô começando a ver uma tendência aqui.'])
+    Command("Cmd_text_06", [INT(3), '<#E_2#M_0#B_0>', '<KR>Negócio espacial? Tô vendo uma tendência aqui. '])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>É. Não tô sentindo muito cheiro de nada aqui, mas', INT(10), 'tá tranquilo. Suponho que não custa nada ficar de olho', INT(10), 'nisso.'])
     CallFunction("wait_prompt", [])
@@ -67137,7 +67137,7 @@ def script():
     Command("SetAnimation", [INT(1), INT(2), 'AniEvRyoteMae'])
     Command("Cmd_text_06", [INT(1), '<#E[1]#M_2#B_0>', '<KR>Você disse algo sobre ter se envolvido em um', INT(10), 'golpe de investimento?'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(1), '<#E_8#M_2#B_0>', '<KR>Honestamente, não tenho certeza se um 4SPG é o jeito certo.'])
+    Command("Cmd_text_06", [INT(1), '<#E_8#M_2#B_0>', '<KR>Honestamente, talvez um 4SPG não é o jeito certo.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_2#B_0>', '<KR>Bom, vamos te ouvir, pelo menos.'])
     CallFunction("wait_prompt", [])
@@ -67184,7 +67184,7 @@ def script():
     Command("Cmd_text_06", [INT(3), '<#E_A#M_2#B_0>', '<K>Hah. Parece que você foi descuidado.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(8128), INT(2), 'AniEvAtamakakiSit'])
-    Command("Cmd_text_06", [INT(8128), '<#E[9]#M_2#B_0>', '<KR>Claro, é óbvio olhando pra trás... Mas na', INT(10), 'época, acho que só me deixei levar pelo fervor do programa', INT(10), 'espacial.'])
+    Command("Cmd_text_06", [INT(8128), '<#E[9]#M_2#B_0>', '<KR>Claro, é óbvio olhando pra trás... Mas na época, ', INT(10), 'acho que só me deixei levar pelo fervor', INT(10), 'do programa espacial.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[9]#M_2#B_0>', '<K>Não é incomum que esse tipo de golpista aproveite', INT(10), 'a onda de grandes eventos.'])
     CallFunction("wait_prompt", [])
@@ -67204,7 +67204,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_2#B_0>', '<K>Hmm... É verdade que isso é mais adequado para a', INT(10), 'linha de trabalho da polícia.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B_0>', '<K>Mas pode valer a pena fazer. Apenas considere como outra', INT(10), 'coisa caindo no esquecimento, graças ao programa', INT(10), 'espacial.'])
+    Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B_0>', '<K>Mas pode valer a pena fazer. Apenas considere como outra', INT(10), 'coisa caindo no esquecimento, graças ao programa', INT(10), 'do programa espacial.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(1), '<#E[1]#M_2#B_0>', '<K>De fato... Essa pode ser uma chance de dar uma olhada melhor', INT(10), 'na influência que o programa espacial tem na', INT(10), 'economia.'])
     CallFunction("wait_prompt", [])
@@ -67307,7 +67307,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(8128), '<#E_8#M_2#B[3]>', '<KR>Sim, o satélite que foi lançado outro dia.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(8128), '<#E[9]#M_2#B_0>', '<KR>Me disseram que eles têm uma patente relacionada à sua tecnologia', INT(10), 'principal.'])
+    Command("Cmd_text_06", [INT(8128), '<#E[9]#M_2#B_0>', '<KR>Me disseram que eles têm uma patente relacionada ', INT(10), 'à sua tecnologia principal.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(8128), '<#E_8#M_2#B_0>', '<KR>E como esperam mais projetos espaciais no', INT(10), 'futuro, decidiram abrir o capital durante o Project', INT(10), 'Startaker para aproveitar a explosão no preço das ações.'])
     CallFunction("wait_prompt", [])
@@ -67374,7 +67374,7 @@ def script():
     Command("SetAnimation", [INT(6), INT(2), 'AniEvSianFEnd'])
     Command("Cmd_text_06", [INT(6), '<#E[1]#M_0#B_0>', '<KR>Tem o Valis Investment Bank também.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(6), '<#E_0#M_0#B_0>', '<KR>Eles devem ser capazes de nos dar uma visão não só sobre', INT(10), 'a negociação da StellaTech, mas talvez até alguma informação', INT(10), 'sobre a Marduk.'])
+    Command("Cmd_text_06", [INT(6), '<#E_0#M_0#B_0>', '<KR>Eles devem ser capazes de nos dar uma visão não só sobre', INT(10), 'a negociação da StellaTech, mas talvez ', INT(10), 'até alguma informação sobre a Marduk.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(0), INT(6), FLOAT(0.2999999523162842)])
     JUMP('Loc_795')
@@ -70777,7 +70777,7 @@ def script():
     Command("Cmd_text_06", [INT(4), '<#E[1]#M_0#B_0>', '<KR>Exato. O golpista claramente não sabia quase nada', INT(10), 'sobre a StellaTech. O nome deles poderia muito bem ter', INT(10), 'sido tirado da cartola.'])
     CallFunction("wait_prompt", [])
     CallFunction("CHR_HEAD_YES", [INT(4), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
-    Command("Cmd_text_06", [INT(4), '<#E_2#M_0#B_0>', '<KR>Como o Van disse, é provável que seja porque quase ninguém', INT(10), 'conhece, e tá rolando essa onda de hype do programa espacial.'])
+    Command("Cmd_text_06", [INT(4), '<#E_2#M_0#B_0>', '<KR>Como vimos, é provável que seja porque quase ninguém', INT(10), 'conhece, e tem essa onda de hype do programa espacial.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(2), INT(2), 'AniEvHuan'])
     Command("Cmd_text_06", [INT(2), '<#E_2#M_2#B_0>', '<KR>Então você acha que o culpado também não sabe do que', INT(10), 'tá falando?'])
@@ -71865,7 +71865,7 @@ def script():
     CallFunction("fade_wait", [INT(0)])
     CallFunction("CHR_HEAD_YES", [INT(8128), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
     Command("SetAnimation", [INT(8128), INT(2), 'AniEvGyuRyote'])
-    Command("Cmd_text_06", [INT(8128), '<#E_8#M_4#B_0>', '<KR>Eu simplesmente não tenho como agradecer o suficiente! É difícil', INT(10), 'acreditar que vocês conseguiram recuperar todo o meu dinheiro!'])
+    Command("Cmd_text_06", [INT(8128), '<#E_8#M_4#B_0>', '<KR>Eu não tenho como agradecer o suficiente! É difícil', INT(10), 'acreditar que vocês conseguiram recuperar meu dinheiro!'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(0), INT(2), 'AniEvTekosi'])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>Se não conseguíssemos fazer nem isso, ninguém se daria ao', INT(10), 'trabalho de vir até nós em vez da polícia ou da guilda.'])

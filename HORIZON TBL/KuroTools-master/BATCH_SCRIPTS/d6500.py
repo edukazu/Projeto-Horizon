@@ -18278,7 +18278,7 @@ def script():
     CallFunction("chr_face", [INT(3), '#E_0#M_0#B_0'])
     CallFunction("chr_face", [LoadVar("VAR_0"), '#E_0#M_0#B_0'])
     CallFunction("chr_face", [INT(4), '#E_0#M_0#B_0'])
-    Command("Cmd_text_06", [INT(11091), '<#E_2#M_0#B_0>', '<C1>Ah! Finalmente completou! Estou aliviada em ver que você', INT(10), 'está ileso.'])
+    Command("Cmd_text_06", [INT(11091), '<#E_2#M_0#B_0>', '<C1>Ah! Finalmente completou! Estou aliviado em ver que você', INT(10), 'está ileso.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11091), '<#E_8#M_0#B_0>', '<C1>Imagino que o Arkride seja em parte responsável por isso.'])
     CallFunction("wait_prompt", [])

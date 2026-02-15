@@ -9687,7 +9687,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Girl in Green', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Garota de Verde', UNDEF(0x0)],
     )
 
     add_struct(
@@ -9795,7 +9795,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Blue-Haired Man', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Homen de Cabelo Azul', UNDEF(0x0)],
     )
 
     add_struct(
@@ -9837,7 +9837,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(5), UNDEF(0x0), 'Man With Eyepatch', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), 'Homen com Tapa-Olho', UNDEF(0x0)],
     )
 
     add_struct(
@@ -10059,7 +10059,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Girl in Green', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Garota de Verde', UNDEF(0x0)],
     )
 
     add_struct(
@@ -10245,7 +10245,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Blue-Haired Man', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Homen de Cabelo Azul', UNDEF(0x0)],
     )
 
     add_struct(
@@ -10910,7 +10910,7 @@ def script():
     CallFunctionFromAnotherScript("sound", "PlayEnvSeEvent", [INT(36010)])
     CallFunction("fade_in", [FLOAT(1.0), INT(0), FLOAT(0.0), INT(0)])
     CallFunction("fade_wait", [INT(0)])
-    CallFunction("chr_set_display_name", [INT(2), 'Girl in Green'])
+    CallFunction("chr_set_display_name", [INT(2), 'Garota de Verde'])
     Command("Cmd_text_06", [INT(2), '<#E_2#M_2#B_0>', INT(11), INT(30010), 'Alvos hostis, tudo limpo!'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_set_display_name", [INT(2), ''])
@@ -10928,14 +10928,14 @@ def script():
     CallFunction("camera_lookat", [add(FLOAT(-83.76898193359375), INT(20)), add(FLOAT(-1.934000015258789), FLOAT(0.875)), subtract(FLOAT(327.31396484375), INT(80)), INT(5), INT(2), INT(-1)])
     CallFunction("camera_eye", [add(FLOAT(-81.84698486328125), INT(20)), add(FLOAT(-1.7059998512268066), FLOAT(0.875)), subtract(FLOAT(327.846923828125), INT(80)), INT(5), INT(2), INT(-1)])
     CallFunction("DOF_ON", [FLOAT(8.0), FLOAT(1.0)])
-    CallFunction("chr_set_display_name", [INT(0), 'Blue-Haired Man'])
+    CallFunction("chr_set_display_name", [INT(0), 'Homen de Cabelo Azul'])
     Command("Cmd_text_06", [INT(0), '<#E_8#M_2#B_0>', INT(11), INT(30011), 'Finalmente passamos... Fala sério, o que eles tão', INT(10), 'pensando, jogando coisas assim na gente logo de', INT(10), 'cara?'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_set_display_name", [INT(0), ''])
     CallFunction("chr_look_chr", [INT(5), INT(0), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.19999998807907104)])
     CallFunction("chr_turn_to", [INT(5), FLOAT(230.75396728515625), multiply(FLOAT(120.0), FLOAT(0.5)), INT(0), INT(3)])
-    CallFunction("chr_set_display_name", [INT(5), 'Man With Eyepatch'])
+    CallFunction("chr_set_display_name", [INT(5), 'Homen com Tapa-Olho'])
     Command("Cmd_text_06", [INT(5), '<#E_0#M_0#B_0>', INT(11), INT(30012), 'Bem, se quer saber, deviam ter nos dado algo', INT(10), 'ainda mais difícil. Especialmente considerando que', INT(10), 'nenhum de vocês sequer suou a camisa.'])
     CallFunction("wait_prompt", [])
     CallFunction("wait", [FLOAT(0.3999999761581421)])
@@ -10972,7 +10972,7 @@ def script():
     Command("Cmd_text_06", [INT(5), '<#E_0#M_0#B_0>', INT(11), INT(30014), 'Você também, Feri. E se esse meu velho olho não me engana,', INT(10), 'você cresceu um pouco, não é? Quase', INT(10), 'não te reconheci de primeira.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(2), INT(2), 'AniEvWait2', FLOAT(0.3999999761581421)])
-    CallFunction("chr_set_display_name", [INT(2), 'Girl in Green'])
+    CallFunction("chr_set_display_name", [INT(2), 'Garota de Verde'])
     Command("Cmd_text_06", [INT(2), '<#E[5]#M_0#B_0>', INT(11), INT(30015), 'Hehe. Sim! Mas só uns dois rege.'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
@@ -11003,7 +11003,7 @@ def script():
     CallFunction("camera_eye", [FLOAT(-64.82199096679688), FLOAT(-0.870999813079834), FLOAT(245.68798828125), INT(8), INT(2), INT(-1)])
     CallFunction("DOF_ON", [FLOAT(10.0), FLOAT(2.0)])
     CallFunction("chr_look_chr", [INT(0), INT(2), FLOAT(0.3999999761581421)])
-    CallFunction("chr_set_display_name", [INT(0), 'Blue-Haired Man'])
+    CallFunction("chr_set_display_name", [INT(0), 'Homen de Cabelo Azul'])
     Command("Cmd_text_06", [INT(0), '<#E_8#M_0#B_0>', INT(11), INT(30018), 'Eeeh, não sei se algum dos golpes dele vai adiantar', INT(10), 'muita coisa pra alguém da sua categoria de peso.'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
@@ -14182,7 +14182,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(23), UNDEF(0x0), 'Green-Haired Man', UNDEF(0x0)],
+	array2 = [INT(23), UNDEF(0x0), 'Homen de Cabelo Verde', UNDEF(0x0)],
     )
 
     add_struct(
@@ -14368,7 +14368,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(21), UNDEF(0x0), 'Silver-Haired Girl', UNDEF(0x0)],
+	array2 = [INT(21), UNDEF(0x0), 'Garota de Cabelo Prateado', UNDEF(0x0)],
     )
 
     add_struct(
@@ -14578,7 +14578,7 @@ def script():
     add_struct(
 	id = 177,
 	nb_sth1 = 0x0,
-	array2 = [INT(20), UNDEF(0x0), 'Black-Haired Young Man', UNDEF(0x0)],
+	array2 = [INT(20), UNDEF(0x0), 'Jovem Rapaz de Cabelo Preto', UNDEF(0x0)],
     )
 
     add_struct(
@@ -17524,7 +17524,7 @@ def script():
     CallFunctionFromAnotherScript("sound", "PlayEnvSeEvent", [INT(36010)])
     CallFunction("fade_in", [FLOAT(1.0), INT(0), FLOAT(0.0), INT(0)])
     CallFunction("fade_wait", [INT(0)])
-    CallFunction("chr_set_display_name", [INT(23), 'Green-Haired Man'])
+    CallFunction("chr_set_display_name", [INT(23), 'Homen de Cabelo Verde'])
     Command("Cmd_text_06", [INT(23), '<#E_8#M_0#B_0>', INT(11), INT(30089), 'Ufa, rapaz... Isso resolve o problema.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_set_display_name", [INT(23), ''])
@@ -17555,7 +17555,7 @@ def script():
     CallFunction("camera_lookat", [FLOAT(67.12298583984375), FLOAT(-1.369999885559082), FLOAT(241.6739501953125), INT(8), INT(2), INT(-1)])
     CallFunction("camera_eye", [FLOAT(67.73098754882812), FLOAT(-0.9269998073577881), FLOAT(243.94097900390625), INT(8), INT(2), INT(-1)])
     CallFunction("CHR_HEAD_YES", [INT(21), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
-    CallFunction("chr_set_display_name", [INT(21), 'Silver-Haired Girl'])
+    CallFunction("chr_set_display_name", [INT(21), 'Garota de Cabelo Prateado'])
     Command("Cmd_text_06", [INT(21), '<#E[9]#M_0#B_0>', INT(11), INT(30091), 'Concordo. Não era simplesmente um holograma.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(21), '<#E_2#M_2#B_0>', INT(11), INT(30092), 'Parece que estão usando projeção espacial para disfarçar', INT(10), 'suas máquinas de combate autônomas.'])
@@ -17590,7 +17590,7 @@ def script():
     CallFunction("chr_face", [INT(20), '#E[1]#M_A#B_0'])
     CallFunction("chr_look_chr", [INT(20), INT(21), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.19999998807907104)])
-    CallFunction("chr_set_display_name", [INT(20), 'Black-Haired Young Man'])
+    CallFunction("chr_set_display_name", [INT(20), 'Jovem Rapaz de Cabelo Preto'])
     Command("Cmd_text_06", [INT(20), '<#E_8#M_A#B_0>', INT(11), INT(30095), 'Haha. E aquilo já era incrivelmente difícil pra', INT(10), 'começar...'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_set_display_name", [INT(20), ''])
@@ -28480,7 +28480,7 @@ def script():
     CallFunction("chr_look_chr", [INT(23), INT(6), FLOAT(0.5)])
     CallFunction("chr_look_chr", [INT(5), INT(6), FLOAT(0.5)])
     CallFunction("chr_look_chr", [INT(165), INT(6), FLOAT(0.5)])
-    Command("Cmd_text_06", [INT(6), '<#E_0#M_0#B_0>', INT(11), INT(30240), 'Tô ansioso pra testar essas capacidades recém-adquiridas', INT(10), 'de uma forma, digamos, mais autêntica.'])
+    Command("Cmd_text_06", [INT(6), '<#E_0#M_0#B_0>', INT(11), INT(30240), 'Tô ansiosa pra testar essas capacidades recém-adquiridas', INT(10), 'de uma forma, digamos, mais autêntica.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(2), INT(2), 'AniEvOdoroki'])
     Command("Cmd_text_06", [INT(2), '<#L_7#G[4]#M_2#B_0>', INT(11), INT(30241), 'O quê?!'])
@@ -29075,7 +29075,7 @@ def script():
     CallFunction("DOF_ON", [FLOAT(7.0), FLOAT(2.0)])
     CallFunction("chr_look_reset", [INT(149), INT(0)])
     CallFunction("chr_set_pos", [INT(149), FLOAT(-0.5039999485015869), FLOAT(-2.625), FLOAT(-233.00994873046875), FLOAT(108.75299072265625)])
-    Command("Cmd_text_06", [INT(23), '<#E_2#M_0#B_0>', INT(11), INT(30289), 'Pronta pra começar essa bagaça!'])
+    Command("Cmd_text_06", [INT(23), '<#E_2#M_0#B_0>', INT(11), INT(30289), 'Pronto pra começar essa bagaça!'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(21), '<#E_2#M_2#B_0>', INT(11), INT(30290), 'Completei a integração de Shard com o Xipha.', INT(10), 'Estamos prontos para o combate!'])
     CallFunction("wait_prompt", [])
@@ -36991,7 +36991,7 @@ def script():
     Command("SetAnimation", [INT(2), INT(2), 'AniEvWait2'])
     CallFunction("chr_look_chr", [INT(5), INT(2), FLOAT(1.0)])
     CallFunction("wait", [FLOAT(0.5999999046325684)])
-    Command("Cmd_text_06", [INT(2), '<#E[G]#M_4#B_0>', INT(11), INT(30046), 'Ser convidado pra cá foi uma surpresa e tanto pra mim.'])
+    Command("Cmd_text_06", [INT(2), '<#E[G]#M_4#B_0>', INT(11), INT(30046), 'Ser convidada pra cá foi uma surpresa e tanto pra mim.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(2), '<#E_4#M_4#B_0>', INT(11), INT(30047), 'Mas, cara, a viagem de dez horas pra chegar até', INT(10), 'aqui em Ored foi bem puxada...'])
     CallFunction("wait_prompt", [])
@@ -37004,9 +37004,9 @@ def script():
     CallFunction("chr_set_pos", [INT(0), FLOAT(-138.28997802734375), FLOAT(-2.625), FLOAT(132.93096923828125), FLOAT(66.08599853515625)])
     Command("SetAnimation", [INT(5), INT(2), 'AniEvUdegumi'])
     CallFunction("wait", [FLOAT(0.5)])
-    Command("Cmd_text_06", [INT(5), '<#E[1]#M_4#B_0>', INT(11), INT(30049), 'Eu te disse—você vai descobrir em breve.'])
+    Command("Cmd_text_06", [INT(5), '<#E[1]#M_4#B_0>', INT(11), INT(30049), 'Eu te disse... Você vai descobrir em breve.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(5), '<#E_2#M_4#B_0>', INT(11), INT(30050), 'Assim que terminarmos esses testes, tenho certeza que tudo', INT(10), 'ficará claro—sem nem uma única palavra de', INT(10), 'explicação minha.'])
+    Command("Cmd_text_06", [INT(5), '<#E_2#M_4#B_0>', INT(11), INT(30050), 'Assim que terminarmos esses testes, tenho certeza que tudo', INT(10), 'ficará claro sem nem uma única palavra de', INT(10), 'explicação minha.'])
     CallFunction("wait_prompt", [])
     CallFunction("camera_lookat", [FLOAT(-138.05096435546875), FLOAT(-1.240999698638916), FLOAT(133.10400390625), INT(0), INT(3), INT(-1)])
     CallFunction("camera_rotate", [FLOAT(-3.542999267578125), FLOAT(22.18000030517578), FLOAT(-0.0), INT(0), INT(3), INT(-1)])
@@ -59856,7 +59856,7 @@ def script():
     CallFunction("sound_play_se", [INT(10554), FLOAT(-4.0), FLOAT(0.0), FLOAT(0.0), FLOAT(1.0), INT(-1), INT(0), INT(-1)])
     CallFunction("chr_wait_animeclip_frame", [LoadVar("VAR_3"), INT(150), INT(0)])
     CallFunction("chr_face", [LoadVar("VAR_4"), '#M[#1c[autoM4]]'])
-    Command("Cmd_text_06", [LoadVar("VAR_4"), INT(14), INT(15), INT(11), INT(30082), 'Um bom tiro. Obrigado pela assistência.'])
+    Command("Cmd_text_06", [LoadVar("VAR_4"), INT(14), INT(15), INT(11), INT(30082), 'Um bom tiro. Obrigada pela assistência.'])
     CallFunction("chr_wait_animeclip_frame", [LoadVar("VAR_3"), INT(158), INT(0)])
     CallFunction("fade_in", [FLOAT(0.19999998807907104), INT(2), FLOAT(0.0), INT(0)])
     CallFunction("fade_wait_capture", [])

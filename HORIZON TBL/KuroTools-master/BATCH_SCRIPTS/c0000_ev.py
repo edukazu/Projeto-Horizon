@@ -38125,7 +38125,7 @@ def script():
     CallFunction("chr_look_chr", [INT(5), INT(11), FLOAT(0.3999999761581421)])
     CallFunction("chr_look_chr", [INT(11), INT(0), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.19999998807907104)])
-    Command("Cmd_text_06", [INT(11), '<#E_0#M_2#B_0>', INT(11), INT(31209), 'Era a maior facção anti-imigração antes que a', INT(10), 'guilda, sua equipe e o CID prendessem até o', INT(10), 'último membro do grupo.'])
+    Command("Cmd_text_06", [INT(11), '<#E_0#M_2#B_0>', INT(11), INT(31209), 'Era a maior facção anti-imigração antes que a', INT(10), 'guilda, sua equipe e a CID prendessem até o', INT(10), 'último membro do grupo.'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
     CallFunction("camera_lookat", [FLOAT(-20.652999877929688), FLOAT(5.388999938964844), FLOAT(18.888999938964844), INT(0), INT(3), INT(-1)])
@@ -38334,7 +38334,7 @@ def script():
     CallFunction("chr_look_chr", [INT(4), INT(8), FLOAT(0.3999999761581421)])
     CallFunction("chr_look_chr", [INT(6), INT(8), FLOAT(0.3999999761581421)])
     CallFunction("chr_look_chr", [INT(10), INT(8), FLOAT(0.3999999761581421)])
-    Command("Cmd_text_06", [INT(8), '<#E_2#M_2#B_0>', INT(11), INT(31233), 'E embora eu tenha certeza de que eles têm seus motivos,', INT(10), 'estou surpreso que o CID esteja sentado de braços', INT(10), 'cruzados.'])
+    Command("Cmd_text_06", [INT(8), '<#E_2#M_2#B_0>', INT(11), INT(31233), 'E embora eu tenha certeza de que eles têm seus motivos,', INT(10), 'estou surpreso que a CID esteja sentado de braços', INT(10), 'cruzados.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_face", [INT(11), '#E_2#M_2#B_0'])
     CallFunction("chr_look_chr", [INT(11), INT(0), FLOAT(0.5)])
@@ -38365,7 +38365,7 @@ def script():
     CallFunction("chr_look_chr", [INT(4), INT(11), FLOAT(0.3999999761581421)])
     CallFunction("chr_look_chr", [INT(6), INT(11), FLOAT(0.3999999761581421)])
     CallFunction("chr_look_chr", [INT(10), INT(11), FLOAT(0.3999999761581421)])
-    Command("Cmd_text_06", [INT(11), '<#E_2#M_2#B_0>', 'Nós abordamos o CID e solicitamos', INT(10), 'assistência investigativa várias vezes, mas eles continuam', INT(10), 'nos recusando.'])
+    Command("Cmd_text_06", [INT(11), '<#E_2#M_2#B_0>', 'Nós abordamos a CID e solicitamos', INT(10), 'assistência investigativa várias vezes, mas eles continuam', INT(10), 'nos recusando.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11), '<#E[3]#M_2#B_0>', 'Talvez eles estejam simplesmente totalmente ocupados com', INT(10), 'o programa espacial agora.'])
     CallFunction("wait_prompt", [])
@@ -38375,7 +38375,7 @@ def script():
     CallFunction("camera_distance", [FLOAT(4.112998962402344), INT(0), INT(3), INT(-1)])
     CallFunction("camera_fov", [FLOAT(20.699996948242188), INT(0), INT(3), INT(-1)])
     Command("SetAnimation", [INT(2), INT(2), 'AniEvTeburiSit'])
-    Command("Cmd_text_06", [INT(2), '<#E_8#M_2#B_0>', 'Ehh. Isso parece estranho pra mim. Quer dizer, eles são', INT(10), 'o CID.'])
+    Command("Cmd_text_06", [INT(2), '<#E_8#M_2#B_0>', 'Ehh. Isso parece estranho pra mim. Quer dizer, eles são', INT(10), 'a CID.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_face", [INT(11), '#E_0#M_0#B_0'])
     CallFunction("chr_look_chr", [INT(11), INT(2), FLOAT(0.5999999046325684)])
@@ -38395,11 +38395,11 @@ def script():
     CallFunction("chr_face", [INT(10), '#E[3]#M_2#B_0'])
     CallFunction("chr_look_chr", [INT(10), INT(6), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.19999998807907104)])
-    Command("Cmd_text_06", [INT(10), '<#E_8#M_2#B_0>', '<KR>Tem alguma chance de eles terem pedido para a Marduk agir nisso', INT(10), 'em nome deles?'])
+    Command("Cmd_text_06", [INT(10), '<#E_8#M_2#B_0>', '<KR>Tem alguma chance de eles terem pedido para a Marduk ', INT(10), 'agir nisso em nome deles?'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_face", [INT(6), '#E[#70s332[autoE2]]#M_2#B_0'])
     CallFunction("chr_look_chr", [INT(6), INT(10), FLOAT(0.5)])
-    Command("Cmd_text_06", [INT(10), '<#E_2#M_2#B_0>', '<KR>Sabe como é, porque talvez eles estejam muito ocupados agora?'])
+    Command("Cmd_text_06", [INT(10), '<#E_2#M_2#B_0>', '<KR>Talvez, porque no momento eles estejam muito ocupados?'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_face", [INT(6), '#E[3]#M_2#B_0'])
     CallFunction("CHR_HEAD_NO", [INT(6), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
@@ -38415,7 +38415,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(6), '<#E_2#M_2#B_0>', 'Mesmo com o lançamento recente, eu fui pelo menos', INT(10), 'avisada momentos antes.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(0), '<#E[1]#M_2#B_0>', '<KR>Me parece que eles traçaram um limite. Então,', INT(10), 'já que o CID tá sendo tão útil quanto um carro', INT(10), 'sem rodas...'])
+    Command("Cmd_text_06", [INT(0), '<#E[1]#M_2#B_0>', '<KR>Me parece que eles traçaram um limite. Então,', INT(10), 'já que a CID tá sendo tão útil quanto um carro', INT(10), 'sem rodas...'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(0), INT(11), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.3999999761581421)])
@@ -38469,7 +38469,7 @@ def script():
     CallFunction("wait", [FLOAT(1.5)])
     Command("Cmd_text_06", [INT(11), '<#E[1]#M_2#B_0>', 'O que ele QUER DIZER é que esta é a opção mais', INT(10), 'eficiente, visto que já trabalhamos juntos no passado.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11), '<#E_8#M_A#B_0>', 'Se a Fie não estivesse fora em outra missão, eu', INT(10), 'poderia tê-la indicado para isso em vez dela.'])
+    Command("Cmd_text_06", [INT(11), '<#E_8#M_A#B_0>', 'Se a Fie não estivesse fora em outra missão, eu', INT(10), 'poderia tê-la indicado para isso em vez de mim.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(11), INT(2), 'AniEvSekibaraiSitEnd'])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
@@ -38595,7 +38595,7 @@ def script():
     Command("Cmd_text_06", [INT(11), '<#E_2#M_A#B_0>', INT(11), INT(31238), 'E isso é verdade especialmente para você, Bergard. Tenho certeza que', INT(10), 'vou aprender muito trabalhando contigo.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(5), INT(2), 'AniEvUdegumiEnd'])
-    Command("Cmd_text_06", [INT(5), '<#E_0#M_0#B_0>', INT(11), INT(31239), 'Assim como eu com você. Estou ansioso para ver a famosa', INT(10), 'Espada da Bela em ação mais uma vez.'])
+    Command("Cmd_text_06", [INT(5), '<#E_0#M_0#B_0>', INT(11), INT(31239), 'Assim como eu com você. Estou ansioso para ver a famosa', INT(10), 'Espada da Beleza em ação mais uma vez.'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
     CallFunction("sound_stop_bgm", [INT(3), INT(0)])
@@ -70509,7 +70509,7 @@ def script():
     Command("Cmd_text_06", [INT(12), '<#E[1]#M_0#B_0>', INT(11), INT(33360), 'Eles tão de bico fechado sobre tudo.', INT(10), 'Duvido que qualquer um dos nossos grupos consiga ver', INT(10), 'metade do quadro geral.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(12), INT(1), FLOAT(0.2999999523162842)])
-    Command("Cmd_text_06", [INT(12), '<#E_0#M_0#B_0>', INT(11), INT(33361), 'A gente tá basicamente dançando na palma da mão', INT(10), 'do presidente e do CID neste momento.'])
+    Command("Cmd_text_06", [INT(12), '<#E_0#M_0#B_0>', INT(11), INT(33361), 'A gente tá basicamente dançando na palma da mão', INT(10), 'do presidente e da CID neste momento.'])
     CallFunction("wait_prompt", [])
     CallFunction("camera_lookat", [FLOAT(-22.53399658203125), FLOAT(5.434999465942383), FLOAT(19.371994018554688), INT(0), INT(3), INT(-1)])
     CallFunction("camera_rotate", [FLOAT(-4.684999465942383), FLOAT(3.3369998931884766), FLOAT(-0.0), INT(0), INT(3), INT(-1)])
@@ -80652,7 +80652,7 @@ def script():
     CallFunction("wait", [FLOAT(0.2999999523162842)])
     Command("Cmd_text_08", [INT(65535), INT(19), INT(15), INT(13), 'Quanto à questão de quase trinta carros serem', INT(10), 'roubados repentinamente de vários distritos da cidade...'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(15), INT(13), 'O CID devolveu todos os veículos aos proprietários e', INT(10), 'o incidente acabou não sendo relatado, talvez devido', INT(10), 'ao encobrimento do CID e da Heiyue.'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(15), INT(13), 'O CID devolveu todos os veículos aos proprietários e', INT(10), 'o incidente acabou não sendo relatado, talvez devido', INT(10), 'ao encobrimento da CID e da Heiyue.'])
     CallFunction("wait_prompt", [])
     CallFunction("wait", [FLOAT(0.2999999523162842)])
     Command("Cmd_text_08", [INT(65535), INT(19), INT(15), INT(13), 'Porém, Jorda, que acabou desmaiando de', INT(10), 'dor, não podia ser deixada com a guilda ou a polícia...'])
@@ -80682,7 +80682,7 @@ def script():
     CallFunction("wait", [FLOAT(1.299999713897705)])
     Command("Cmd_text_08", [INT(65535), INT(19), INT(15), INT(13), 'Enquanto isso, as coordenadas do local para onde Ixs', INT(10), 'saltou foram identificadas — tudo graças ao sacrifício de', INT(10), 'Jorda.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(15), INT(13), 'Sem poder confiar mais no CID, Van e seus', INT(10), 'aliados decidiram ir atrás de Ixs, deixando a segurança da', INT(10), 'capital para a guilda e a polícia.'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(15), INT(13), 'Sem poder confiar mais na CID, Van e seus', INT(10), 'aliados decidiram ir atrás de Ixs, deixando a segurança da', INT(10), 'capital para a guilda e a polícia.'])
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_SHOW", [INT(0), INT(0), FLOAT(1.0), FLOAT(0.0)])
     CallFunction("fade_in", [FLOAT(1.0), INT(0), FLOAT(0.0), INT(0)])
@@ -134305,13 +134305,13 @@ def script():
 
     Command("Cmd_text_06", [INT(1), '<#E[1]#M_2#B_0>', '<KR>Tenho quase certeza que é o frequentador de cabelo verde', INT(10), 'com quem falamos antes.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(1), '<#E_2#M_2#B_0>', '<KR>As características dele batem com o relato da testemunha, e o', INT(10), 'cheiro cítrico entrega ele de bandeja.'])
+    Command("Cmd_text_06", [INT(1), '<#E_2#M_2#B_0>', '<KR>As características dele batem com o relato da testemunha,', INT(10), ' e o cheiro cítrico entrega ele de bandeja.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>É, e ele tem um motivo pra isso também.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(3), '<#E_A#M_2#B_0>', '<KR>Certo, aqueles banhistas babacas encheram o saco dele como', INT(10), 'ninguém.'])
+    Command("Cmd_text_06", [INT(3), '<#E_A#M_2#B_0>', '<KR>Certo, aqueles banhistas babacas encheram o saco dele ', INT(10), 'como ninguém.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(3), '<#E[9]#M_0#B_0>', '<KR>Acho que ele pensou que os amadores ficariam longe se ele', INT(10), 'fizesse a reputação do banho ir pro ralo. Daí ele', INT(10), 'poderia curtir o banho em paz.'])
+    Command("Cmd_text_06", [INT(3), '<#E[9]#M_0#B_0>', '<KR>Acho que ele pensou que os amadores ficariam longe ', INT(10), 'se ele fizesse a reputação do banho ir pro ralo. ', INT(10), 'Daí ele poderia curtir o banho em paz.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(2), '<#E_8#M_2#B_0>', '<K>Eu sabia que tinha algo estranho quando ele tentou jogar a', INT(10), 'culpa nos outros hóspedes.'])
     CallFunction("wait_prompt", [])
@@ -136180,7 +136180,7 @@ def script():
     CallFunction("fade_wait", [INT(0)])
     CallFunction("CHR_HEAD_NO", [INT(8132), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
     Command("SetAnimation", [INT(8132), INT(2), 'AniEvTeburi'])
-    Command("Cmd_text_06", [INT(8132), '<#E_8#M_2#B_0>', '<KR>Você não pode estar falando sério. Você acusaria A MIM de', INT(10), 'fazer aquela postagem?!'])
+    Command("Cmd_text_06", [INT(8132), '<#E_8#M_2#B_0>', '<KR>Você não pode estar falando sério. Você acusaria ', INT(10), 'A MIM de fazer aquela postagem?!'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(8132), '<#E_K#M_2#B_0>', '<KR>Exijo ver sua prova. E aí?'])
     CallFunction("wait_prompt", [])
@@ -136264,13 +136264,13 @@ def script():
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(11065), INT(0), FLOAT(0.2999999523162842)])
     Command("SetAnimation", [INT(11065), INT(2), 'AniEvSianF'])
-    Command("Cmd_text_06", [INT(11065), '<#E[9]#M_2#B_0>', '<KR>Hum. Honestamente, eu realmente não acho que precisamos fazer', INT(10), "tempestade em copo d'água."])
+    Command("Cmd_text_06", [INT(11065), '<#E[9]#M_2#B_0>', '<KR>Hum. Honestamente, eu realmente não acho que ', INT(10), "precisamos fazer tempestade em copo d'água."])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(11065), INT(8132), FLOAT(0.2999999523162842)])
     Command("Cmd_text_06", [INT(11065), '<#E_8#M_0#B_0>', '<KR>Na verdade, eu entendo o seu lado.'])
     CallFunction("wait_prompt", [])
     CallFunction("CHR_HEAD_NO", [INT(11062), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
-    Command("Cmd_text_06", [INT(11062), '<#E_8#M_2#B_0>', '<KR>Além disso, a gente meio que deixou hóspedes mal-educados', INT(10), 'fazerem o que queriam, tenho que admitir.'])
+    Command("Cmd_text_06", [INT(11062), '<#E_8#M_2#B_0>', '<KR>Além disso, a gente meio que deixou hóspedes ', INT(10), 'mal-educados fazerem o que queriam, tenho que admitir.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(11065), INT(2), 'AniEvSianFEnd'])
     Command("Cmd_text_06", [INT(11065), '<#E_8#M_0#B_0>', '<KR>Sendo assim, não diremos uma palavra à polícia.'])
@@ -136524,25 +136524,25 @@ def script():
     add_struct(
 	id = 443,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Perform Cleaning Duty', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Fazer o serviço de limpeza', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 443,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Hand Out Flyers', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Distribuir panfletos', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 443,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Banned from the Premises', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Banido do estabelecimento', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 440,
 	nb_sth1 = 0x0,
-	array2 = ['What should his punishment be?', UNDEF(0x0)],
+	array2 = ['Qual deve ser a punição dele?', UNDEF(0x0)],
     )
 
     add_struct(
@@ -136572,25 +136572,25 @@ def script():
     add_struct(
 	id = 443,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Perform Cleaning Duty', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Fazer o serviço de limpeza', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 443,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Hand Out Flyers', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Distribuir panfletos', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 443,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Banned from the Premises', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Banido do estabelecimento', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 440,
 	nb_sth1 = 0x0,
-	array2 = ['What should his punishment be?', UNDEF(0x0)],
+	array2 = ['Qual deve ser a punição dele?', UNDEF(0x0)],
     )
 
     add_struct(
@@ -136610,11 +136610,11 @@ def script():
     CallFunction("global_work", [INT(0)])
     JumpWhenFalse("Loc_281", equal(LoadResult(0), INT(-1)))
     CallFunctionFromAnotherScript("sound", "PortraitSound", [FLOAT(-6.0), FLOAT(-60.0), FLOAT(0.2999999523162842)])
-    CallFunction("ui_set_alignment_select_item", [INT(0), 'Perform Cleaning Duty'])
-    CallFunction("ui_set_alignment_select_item", [INT(1), 'Hand Out Flyers'])
-    CallFunction("ui_set_alignment_select_item", [INT(2), 'Banned from the Premises'])
+    CallFunction("ui_set_alignment_select_item", [INT(0), 'Fazer o serviço de limpeza'])
+    CallFunction("ui_set_alignment_select_item", [INT(1), 'Distribuir panfletos'])
+    CallFunction("ui_set_alignment_select_item", [INT(2), 'Banido do estabelecimento'])
     AssignVar("VAR_0", UNDEF(0x0))
-    CallFunction("ui_open_alignment_select", ['What should his punishment be?', INT(0)])
+    CallFunction("ui_open_alignment_select", ['Qual deve ser a punição dele?', INT(0)])
     AssignVar("VAR_1", LoadResult(0))
     SetVarToAnotherVarValue("VAR_0", input="VAR_1")
     CallFunction("set_global_work", [INT(0), LoadVar("VAR_0")])

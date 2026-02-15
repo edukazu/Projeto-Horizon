@@ -1,0 +1,2572 @@
+[
+  {
+    "original": "system.StopperPlay",
+    "translation": "system.StopperPlay",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventBegin",
+    "translation": "system.OnEventBegin",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd1",
+    "translation": "system.OnEventEnd1",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventEnd2",
+    "translation": "system.OnEventEnd2",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventFinalize",
+    "translation": "system.OnEventFinalize",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnEventNext",
+    "translation": "system.OnEventNext",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayBGM",
+    "translation": "sound.PlayBGM",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headyes",
+    "translation": "system.FC_Headyes",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.FC_Headno",
+    "translation": "system.FC_Headno",
+    "quote_type": "'"
+  },
+  {
+    "original": "door.Open",
+    "translation": "door.Open",
+    "quote_type": "'"
+  },
+  {
+    "original": "door.Close",
+    "translation": "door.Close",
+    "quote_type": "'"
+  },
+  {
+    "original": "system.OnMapReinit",
+    "translation": "system.OnMapReinit",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_2#B_0",
+    "translation": "#E_0#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_8#M_2#B_0",
+    "translation": "#E_8#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PlayEnvSeEvent",
+    "translation": "sound.PlayEnvSeEvent",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_2#B_0>",
+    "translation": "<#E_0#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Looks like she ran in here. The Underground",
+    "translation": "Looks like she ran in here. The Underground",
+    "quote_type": "'"
+  },
+  {
+    "original": "Maintenance Tunnel...",
+    "translation": "Maintenance Tunnel...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B_0>",
+    "translation": "<#E_2#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confirmed. Judging by the footprints, she's gone",
+    "translation": "Confirmed. Judging by the footprints, she's gone",
+    "quote_type": "\""
+  },
+  {
+    "original": "quite a ways in.",
+    "translation": "quite a ways in.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B_0>",
+    "translation": "<#E_8#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It doesn't feel like she's running blind.",
+    "translation": "It doesn't feel like she's running blind.",
+    "quote_type": "\""
+  },
+  {
+    "original": "That's Lady Silence, for ya... It's no surprise she's",
+    "translation": "That's Lady Silence, for ya... It's no surprise she's",
+    "quote_type": "\""
+  },
+  {
+    "original": "good at losing a tail.",
+    "translation": "good at losing a tail.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[D]#M_2#B_0>",
+    "translation": "<#E[D]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Dang it. Why are you running, Mom? It's me!",
+    "translation": "Dang it. Why are you running, Mom? It's me!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Let's hurry, before we lose her.",
+    "translation": "Let's hurry, before we lose her.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Parece que ela correu pra cá. O Túnel de",
+    "translation": "Parece que ela correu pra cá. O Túnel de",
+    "quote_type": "'"
+  },
+  {
+    "original": "Manutenção Subterrâneo...",
+    "translation": "Manutenção Subterrâneo...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confirmado. Julgando pelas pegadas, ela já entrou",
+    "translation": "Confirmado. Julgando pelas pegadas, ela já entrou",
+    "quote_type": "'"
+  },
+  {
+    "original": "bem fundo.",
+    "translation": "bem fundo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não parece que ela tá correndo sem rumo.",
+    "translation": "Não parece que ela tá correndo sem rumo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Essa é a Lady Silence pra você... Não é surpresa ela ser",
+    "translation": "Essa é a Lady Silence pra você... Não é surpresa ela ser",
+    "quote_type": "'"
+  },
+  {
+    "original": "boa em despistar.",
+    "translation": "boa em despistar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Droga. Por que você tá correndo, Mãe? Sou eu!",
+    "translation": "Droga. Por que você tá correndo, Mãe? Sou eu!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vamos logo, antes que a gente perca ela.",
+    "translation": "Vamos logo, antes que a gente perca ela.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_2#M_2#B_0",
+    "translation": "#E_2#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_6#B_0>",
+    "translation": "<#E_8#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mom! Please listen!",
+    "translation": "Mom! Please listen!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9999999999998]#M_6#B_0>",
+    "translation": "<#E[9999999999998]#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "These guys aren't trying to kill you!",
+    "translation": "These guys aren't trying to kill you!",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[3]#M_2#B_0",
+    "translation": "#E[3]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_2#B_0>",
+    "translation": "<#E_6#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Get down, Stan!",
+    "translation": "Get down, Stan!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[776]#M_2#B[08]",
+    "translation": "#E[776]#M_2#B[08]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#70sCCCCC76]#M[#70sHHHHH2F]#B[#70s000002]",
+    "translation": "#E[#70sCCCCC76]#M[#70sHHHHH2F]#B[#70s000002]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[2]#M_2#B_0",
+    "translation": "#E[2]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[#50s332]#M[2]#B_0",
+    "translation": "#E[#50s332]#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Risette!",
+    "translation": "Risette!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Leave it to me!",
+    "translation": "Leave it to me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[C]#e[I]#M[F]#B_0",
+    "translation": "#E[C]#e[I]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[6]#M[2]#B_0",
+    "translation": "#E[6]#M[2]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_6#M[F]#B_0",
+    "translation": "#E_6#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[6]#M[F]#B[1]",
+    "translation": "#E[6]#M[F]#B[1]",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[7]#e[6]#M[F]#B_0",
+    "translation": "#E[7]#e[6]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[C]#e[I]#M[E]#B_0",
+    "translation": "#E[C]#e[I]#M[E]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B_0>",
+    "translation": "<#E_8#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "What was that?",
+    "translation": "What was that?",
+    "quote_type": "'"
+  },
+  {
+    "original": "A shard trap linked to containers...",
+    "translation": "A shard trap linked to containers...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sure pays to be prepared.",
+    "translation": "Sure pays to be prepared.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's always good to be prepared.",
+    "translation": "It's always good to be prepared.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Phew. Made that one by the skin of our teeth...",
+    "translation": "<K>Phew. Made that one by the skin of our teeth...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_0#B_0>",
+    "translation": "<#E_0#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>It would seem our party's been separated, however.",
+    "translation": "<K>It would seem our party's been separated, however.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>At least the young man is still safe.",
+    "translation": "<K>At least the young man is still safe.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M[223322]#B_0>",
+    "translation": "<#E_2#M[223322]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Hmm...",
+    "translation": "<K>Hmm...",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Looks like she's pushing her son away on purpose.)",
+    "translation": "(Looks like she's pushing her son away on purpose.)",
+    "quote_type": "\""
+  },
+  {
+    "original": "Mom! Wait for me!",
+    "translation": "Mom! Wait for me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Leave him to us!",
+    "translation": "<KR>Leave him to us!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>You can leave him to us!",
+    "translation": "<KR>You can leave him to us!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[11111110]#M_0#B_0>",
+    "translation": "<#E[11111110]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Thanks. I'm counting on you!",
+    "translation": "<K>Thanks. I'm counting on you!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Let's chase after Candace!",
+    "translation": "<K>Let's chase after Candace!",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[3]#e[2]#M_2#B_0",
+    "translation": "#E[3]#e[2]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Oops...!",
+    "translation": "<KR>Oops...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Are you okay, Van?",
+    "translation": "<KR>Are you okay, Van?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Yeah... But dang, her aim is precise.",
+    "translation": "<KR>Yeah... But dang, her aim is precise.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>She's doing it to keep us from getting near her.",
+    "translation": "<KR>She's doing it to keep us from getting near her.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[1]#M_2#B_0>",
+    "translation": "<#E[1]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Hmm... There's something I'd like to confirm, and",
+    "translation": "<KR>Hmm... There's something I'd like to confirm, and",
+    "quote_type": "\""
+  },
+  {
+    "original": "this seems as good a time as any.",
+    "translation": "this seems as good a time as any.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Tell me, Van—what's your impression of this job?",
+    "translation": "<KR>Tell me, Van—what's your impression of this job?",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Now that you ask...",
+    "translation": "<K>Now that you ask...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>I knew it seemed strange... It's like that, is it?",
+    "translation": "<KR>I knew it seemed strange... It's like that, is it?",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[E]#M_2#B_0",
+    "translation": "#E[E]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Which means...?",
+    "translation": "<K>Which means...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_2#B_0>",
+    "translation": "<#E[3]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I could just be goin' out on a limb here, but it seems",
+    "translation": "I could just be goin' out on a limb here, but it seems",
+    "quote_type": "\""
+  },
+  {
+    "original": "to me that the person who sent the original request...",
+    "translation": "to me that the person who sent the original request...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...was none other than Candace herself.",
+    "translation": "...was none other than Candace herself.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[E]#M_2#B_0>",
+    "translation": "<#E[E]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Are you serious?",
+    "translation": "<KR>Are you serious?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Huh... But then, what about Stan?",
+    "translation": "<KR>Huh... But then, what about Stan?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>That last little trap was probably put in place to make",
+    "translation": "<KR>That last little trap was probably put in place to make",
+    "quote_type": "'"
+  },
+  {
+    "original": "sure he wouldn't get dragged into it.",
+    "translation": "sure he wouldn't get dragged into it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>She's been leadin' us around by the noses all by",
+    "translation": "<K>She's been leadin' us around by the noses all by",
+    "quote_type": "\""
+  },
+  {
+    "original": "herself. What more proof do you need?",
+    "translation": "herself. What more proof do you need?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>So far, everything's been goin' exactly as Candace",
+    "translation": "<K>So far, everything's been goin' exactly as Candace",
+    "quote_type": "\""
+  },
+  {
+    "original": "planned.",
+    "translation": "planned.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1]#M_0#B_0>",
+    "translation": "<#E[1]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Assisted suicide isn't the sort of job we'd normally",
+    "translation": "...Assisted suicide isn't the sort of job we'd normally",
+    "quote_type": "\""
+  },
+  {
+    "original": "accept.",
+    "translation": "accept.",
+    "quote_type": "'"
+  },
+  {
+    "original": "So she made it something else.",
+    "translation": "So she made it something else.",
+    "quote_type": "'"
+  },
+  {
+    "original": "In other words, she has a death wish.",
+    "translation": "In other words, she has a death wish.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...It seems highly likely.",
+    "translation": "...It seems highly likely.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_0#B_0>",
+    "translation": "<#E[9]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "She's sure askin' a lot...",
+    "translation": "She's sure askin' a lot...",
+    "quote_type": "\""
+  },
+  {
+    "original": "Here's a thought...",
+    "translation": "Here's a thought...",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_2#M_0#B_0>",
+    "translation": "<#E_2#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Master, can I get you and the others to pursue",
+    "translation": "Master, can I get you and the others to pursue",
+    "quote_type": "'"
+  },
+  {
+    "original": "the target?",
+    "translation": "the target?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>That won't be a problem.",
+    "translation": "<KR>That won't be a problem.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>I said this at the start, but I won't allow any killing.",
+    "translation": "<K>I said this at the start, but I won't allow any killing.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_8#M_A#B_0>",
+    "translation": "<#E_8#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Trust me, I know.",
+    "translation": "Trust me, I know.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>...Then we'll see you later.",
+    "translation": "<KR>...Then we'll see you later.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_6#M_2#B_0",
+    "translation": "#E_6#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>My goodness... These guys are persistent, aren't they?",
+    "translation": "<KR>My goodness... These guys are persistent, aren't they?",
+    "quote_type": "\""
+  },
+  {
+    "original": "You have no way out.",
+    "translation": "You have no way out.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Just stay there and turn yourself in!",
+    "translation": "Just stay there and turn yourself in!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[332]#M_0#B[3]>",
+    "translation": "<#E[332]#M_0#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van... You caught up.",
+    "translation": "Van... You caught up.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Spriggan...",
+    "translation": "<KR>Spriggan...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Pleasure makin' your acquaintance, Lady Silence.",
+    "translation": "<K>Pleasure makin' your acquaintance, Lady Silence.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>You do know why we're pursuin' you, right?",
+    "translation": "<K>You do know why we're pursuin' you, right?",
+    "quote_type": "\""
+  },
+  {
+    "original": "You came to take the life of a cold-blooded killer.",
+    "translation": "You came to take the life of a cold-blooded killer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "What else?",
+    "translation": "What else?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sure, but something doesn't add up...",
+    "translation": "Sure, but something doesn't add up...",
+    "quote_type": "\""
+  },
+  {
+    "original": "Why would such a proficient assassin, who's been so",
+    "translation": "Why would such a proficient assassin, who's been so",
+    "quote_type": "\""
+  },
+  {
+    "original": "successful in concealing her identity, suddenly reveal",
+    "translation": "successful in concealing her identity, suddenly reveal",
+    "quote_type": "'"
+  },
+  {
+    "original": "herself so easily?",
+    "translation": "herself so easily?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[7]#M_A#B_0>",
+    "translation": "<#E[7]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Isn't it obvious? Until now, I've always been working",
+    "translation": "Isn't it obvious? Until now, I've always been working",
+    "quote_type": "\""
+  },
+  {
+    "original": "for someone.",
+    "translation": "for someone.",
+    "quote_type": "'"
+  },
+  {
+    "original": "But without a place to go, I can no longer wear the",
+    "translation": "But without a place to go, I can no longer wear the",
+    "quote_type": "'"
+  },
+  {
+    "original": "mask of Lady Silence. That's all there is to it.",
+    "translation": "mask of Lady Silence. That's all there is to it.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>So, that's the angle you want to take.",
+    "translation": "<K>So, that's the angle you want to take.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[3]#M_0#B_0>",
+    "translation": "<#E[3]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>I don't know what you were trying to say earlier...",
+    "translation": "<KR>I don't know what you were trying to say earlier...",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[D]#M[F]#B_0",
+    "translation": "#E[D]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_2#B[3]>",
+    "translation": "<#E_2#M_2#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But honestly, I've just grown tired of certain things.",
+    "translation": "But honestly, I've just grown tired of certain things.",
+    "quote_type": "\""
+  },
+  {
+    "original": "If you're going to do it, then do it already.",
+    "translation": "If you're going to do it, then do it already.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Youth's Voice",
+    "translation": "Youth's Voice",
+    "quote_type": "\""
+  },
+  {
+    "original": "<S2>...What? But that...",
+    "translation": "<S2>...What? But that...",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_0#M_0#B_0",
+    "translation": "#E_0#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>That makes it sound like you WANT to die!",
+    "translation": "<S5>That makes it sound like you WANT to die!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Hmph... Here's trouble.",
+    "translation": "<KR>Hmph... Here's trouble.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>It looks like you weren't able to stop him like you",
+    "translation": "<KR>It looks like you weren't able to stop him like you",
+    "quote_type": "\""
+  },
+  {
+    "original": "hoped.",
+    "translation": "hoped.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_2#M_A#B_0>",
+    "translation": "<#E_2#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sorry to keep everyone waiting.",
+    "translation": "<KR>Sorry to keep everyone waiting.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_0#M_A#B_0>",
+    "translation": "<#E_0#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sorry to keep everyone waiting.",
+    "translation": "<K>Sorry to keep everyone waiting.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>We brought the kid as quick as we could.",
+    "translation": "<K>We brought the kid as quick as we could.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>We brought Stan as soon as we could.",
+    "translation": "<K>We brought Stan as soon as we could.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Well done, guys.",
+    "translation": "Well done, guys.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Now, do you still intend to make things difficult?",
+    "translation": "Now, do you still intend to make things difficult?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_2#B_0>",
+    "translation": "<#E[9]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's not true, is it, Mom? Tell me it's not true...",
+    "translation": "It's not true, is it, Mom? Tell me it's not true...",
+    "quote_type": "\""
+  },
+  {
+    "original": "I refuse to believe you'd request to have someone",
+    "translation": "I refuse to believe you'd request to have someone",
+    "quote_type": "\""
+  },
+  {
+    "original": "kill you!",
+    "translation": "kill you!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[9]#M_A#B_0>",
+    "translation": "<#E[9]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I haven't admitted a thing.",
+    "translation": "I haven't admitted a thing.",
+    "quote_type": "\""
+  },
+  {
+    "original": "If I die here, I'm simply getting what's coming to me.",
+    "translation": "If I die here, I'm simply getting what's coming to me.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_6#M_A#B_0>",
+    "translation": "<#E_6#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "You don't have to be sad, Stan. If anything, you",
+    "translation": "You don't have to be sad, Stan. If anything, you",
+    "quote_type": "\""
+  },
+  {
+    "original": "should be relieved that you'll finally be free of the",
+    "translation": "should be relieved that you'll finally be free of the",
+    "quote_type": "\""
+  },
+  {
+    "original": "restrictions living with me has forced on you.",
+    "translation": "restrictions living with me has forced on you.",
+    "quote_type": "'"
+  },
+  {
+    "original": "What are you even saying?! There's no way I'll be",
+    "translation": "What are you even saying?! There's no way I'll be",
+    "quote_type": "\""
+  },
+  {
+    "original": "relieved!",
+    "translation": "relieved!",
+    "quote_type": "'"
+  },
+  {
+    "original": "I see... You know, Candace, I think what you're",
+    "translation": "I see... You know, Candace, I think what you're",
+    "quote_type": "\""
+  },
+  {
+    "original": "saying is right.",
+    "translation": "saying is right.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6#B_0>",
+    "translation": "<#E_6#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "N-No! I overwrote her request, remember?!",
+    "translation": "N-No! I overwrote her request, remember?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>He's charging up the stun caliber...!",
+    "translation": "<KR>He's charging up the stun caliber...!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_6#M[0]#B_0>",
+    "translation": "<#E_6#M[0]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...",
+    "translation": "...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Impressive bloodlust, spriggan.",
+    "translation": "Impressive bloodlust, spriggan.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[3]#M_A#B_0>",
+    "translation": "<#E[3]#M_A#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But no matter how you look at it, I'm an assassin. I",
+    "translation": "But no matter how you look at it, I'm an assassin. I",
+    "quote_type": "\""
+  },
+  {
+    "original": "won't give my life for free.",
+    "translation": "won't give my life for free.",
+    "quote_type": "\""
+  },
+  {
+    "original": "If you don't get serious, you'll be the one to see the",
+    "translation": "If you don't get serious, you'll be the one to see the",
+    "quote_type": "\""
+  },
+  {
+    "original": "Goddess!",
+    "translation": "Goddess!",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E_6#M_0#B_0",
+    "translation": "#E_6#M_0#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[H]#M_6#B_0>",
+    "translation": "<#E[H]#M_6#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stop! Please, stop!",
+    "translation": "Stop! Please, stop!",
+    "quote_type": "'"
+  },
+  {
+    "original": "...After all that, you still used blanks? Guess you're",
+    "translation": "...After all that, you still used blanks? Guess you're",
+    "quote_type": "\""
+  },
+  {
+    "original": "naïve after all.",
+    "translation": "naïve after all.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_6#B[7]>",
+    "translation": "<#E_6#M_6#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tch, I should be the one saying that!",
+    "translation": "Tch, I should be the one saying that!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[H]#M_2#B[7]>",
+    "translation": "<#E[H]#M_2#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Why... Why won't you kill me?!",
+    "translation": "Why... Why won't you kill me?!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Haha... Hah...",
+    "translation": "Haha... Hah...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Don't get it twisted. I'm not nearly as naïve as you.",
+    "translation": "Don't get it twisted. I'm not nearly as naïve as you.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Which is why I'm not going to fulfill your wishes.",
+    "translation": "Which is why I'm not going to fulfill your wishes.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_6#M_0#B[7]>",
+    "translation": "<#E_6#M_0#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "...What DO you intend to do, then?",
+    "translation": "...What DO you intend to do, then?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mãe! Por favor, escuta!",
+    "translation": "Mãe! Por favor, escuta!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Esses caras não tão tentando te matar!",
+    "translation": "Esses caras não tão tentando te matar!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Abaixa, Stan!",
+    "translation": "Abaixa, Stan!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Deixa comigo!",
+    "translation": "Deixa comigo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "O que foi isso?",
+    "translation": "O que foi isso?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uma armadilha de fragmentos ligada aos contêineres...",
+    "translation": "Uma armadilha de fragmentos ligada aos contêineres...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Compensa estar preparado.",
+    "translation": "Compensa estar preparado.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É sempre bom estar preparado.",
+    "translation": "É sempre bom estar preparada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ufa. Passamos dessa por um triz...",
+    "translation": "<K>Ufa. Passamos dessa por um triz...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Parece que nosso grupo se separou, no entanto.",
+    "translation": "<K>Parece que nosso grupo se separou, no entanto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Pelo menos o garoto ainda está seguro.",
+    "translation": "<K>Pelo menos o garoto ainda está seguro.",
+    "quote_type": "'"
+  },
+  {
+    "original": "(Parece que ela tá afastando o filho de propósito.)",
+    "translation": "(Parece que ela tá afastando o filho de propósito.)",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mãe! Me espera!",
+    "translation": "Mãe! Me espera!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Deixa ele com a gente!",
+    "translation": "<KR>Deixa ele com a gente!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Pode deixar ele com a gente!",
+    "translation": "<KR>Pode deixar ele com a gente!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Obrigada. Conto com vocês!",
+    "translation": "<K>Obrigado. Conto com vocês!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Vamos atrás da Candace!",
+    "translation": "<K>Vamos atrás da Candace!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Opa...!",
+    "translation": "<KR>Opa...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Você tá bem, Van?",
+    "translation": "<KR>Você tá bem, Van?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sim... Mas caramba, a mira dela é precisa.",
+    "translation": "<KR>Sim... Mas caramba, a mira dela é precisa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Ela tá fazendo isso pra impedir que a gente chegue perto.",
+    "translation": "<KR>Ela tá fazendo isso pra impedir que a gente chegue perto.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Hmm... Tem algo que eu gostaria de confirmar, e",
+    "translation": "<KR>Hmm... Tem algo que eu gostaria de confirmar, e",
+    "quote_type": "'"
+  },
+  {
+    "original": "essa parece ser uma boa hora.",
+    "translation": "essa parece ser uma boa hora.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Me diga, Van—qual é sua impressão desse trabalho?",
+    "translation": "<KR>Me diga, Van—qual é sua impressão desse trabalho?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Agora que você perguntou...",
+    "translation": "<K>Agora que você perguntou...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Eu sabia que parecia estranho... É assim então, é?",
+    "translation": "<KR>Eu sabia que parecia estranho... É assim então, é?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>O que significa...?",
+    "translation": "<K>O que significa...?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Posso estar arriscando um palpite, mas me parece",
+    "translation": "Posso estar arriscando um palpite, mas me parece",
+    "quote_type": "'"
+  },
+  {
+    "original": "que a pessoa que enviou o pedido original...",
+    "translation": "que a pessoa que enviou o pedido original...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...não foi ninguém menos que a própria Candace.",
+    "translation": "...não foi ninguém menos que a própria Candace.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sério mesmo?",
+    "translation": "<KR>Sério mesmo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Hã... Mas então, e o Stan?",
+    "translation": "<KR>Hã... Mas então, e o Stan?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Aquela última armadilha provavelmente foi colocada pra",
+    "translation": "<KR>Aquela última armadilha provavelmente foi colocada pra",
+    "quote_type": "'"
+  },
+  {
+    "original": "garantir que ele não fosse arrastado pra isso.",
+    "translation": "garantir que ele não fosse arrastado pra isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ela tá fazendo a gente de bobo sozinha esse tempo",
+    "translation": "<K>Ela tá fazendo a gente de bobo sozinha esse tempo",
+    "quote_type": "'"
+  },
+  {
+    "original": "todo. Que prova mais você precisa?",
+    "translation": "todo. Que prova mais você precisa?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Até agora, tudo tá indo exatamente como a Candace",
+    "translation": "<K>Até agora, tudo tá indo exatamente como a Candace",
+    "quote_type": "'"
+  },
+  {
+    "original": "planejou.",
+    "translation": "planejou.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Suicídio assistido não é o tipo de trabalho que a gente",
+    "translation": "...Suicídio assistido não é o tipo de trabalho que a gente",
+    "quote_type": "'"
+  },
+  {
+    "original": "costuma aceitar.",
+    "translation": "costuma aceitar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então ela fez parecer outra coisa.",
+    "translation": "Então ela fez parecer outra coisa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Em outras palavras, ela quer morrer.",
+    "translation": "Em outras palavras, ela quer morrer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Parece muito provável.",
+    "translation": "...Parece muito provável.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ela tá pedindo demais...",
+    "translation": "Ela tá pedindo demais...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tive uma ideia...",
+    "translation": "Tive uma ideia...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mestre, posso pedir pra você e os outros perseguirem",
+    "translation": "Mestre, posso pedir pra você e os outros perseguirem",
+    "quote_type": "'"
+  },
+  {
+    "original": "o alvo?",
+    "translation": "o alvo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Isso não será problema.",
+    "translation": "<KR>Isso não será problema.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Eu disse isso no começo, mas não vou permitir nenhuma morte.",
+    "translation": "<K>Eu disse isso no começo, mas não vou permitir nenhuma morte.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Confia em mim, eu sei.",
+    "translation": "Confia em mim, eu sei.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>...Então a gente se vê mais tarde.",
+    "translation": "<KR>...Então a gente se vê mais tarde.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Meu Deus... Esses caras são persistentes, né?",
+    "translation": "<KR>Meu Deus... Esses caras são persistentes, né?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você não tem saída.",
+    "translation": "Você não tem saída.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Fique aí e se entregue!",
+    "translation": "Fique aí e se entregue!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Van... Você nos alcançou.",
+    "translation": "Van... Você nos alcançou.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Prazer em te conhecer, Lady Silence.",
+    "translation": "<K>Prazer em te conhecer, Lady Silence.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Você sabe por que estamos te perseguindo, certo?",
+    "translation": "<K>Você sabe por que estamos te perseguindo, certo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Vocês vieram tirar a vida de uma assassina de sangue frio.",
+    "translation": "Vocês vieram tirar a vida de uma assassina de sangue frio.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O que mais?",
+    "translation": "O que mais?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Claro, mas tem algo que não bate...",
+    "translation": "Claro, mas tem algo que não bate...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por que uma assassina tão proficiente, que teve tanto",
+    "translation": "Por que uma assassina tão proficiente, que teve tanto",
+    "quote_type": "'"
+  },
+  {
+    "original": "sucesso em esconder sua identidade, de repente se",
+    "translation": "sucesso em esconder sua identidade, de repente se",
+    "quote_type": "'"
+  },
+  {
+    "original": "revelaria tão facilmente?",
+    "translation": "revelaria tão facilmente?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não é óbvio? Até agora, eu sempre estive trabalhando",
+    "translation": "Não é óbvio? Até agora, eu sempre estive trabalhando",
+    "quote_type": "'"
+  },
+  {
+    "original": "pra alguém.",
+    "translation": "pra alguém.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas sem um lugar pra ir, não posso mais usar a",
+    "translation": "Mas sem um lugar pra ir, não posso mais usar a",
+    "quote_type": "'"
+  },
+  {
+    "original": "máscara de Lady Silence. É só isso.",
+    "translation": "máscara de Lady Silence. É só isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Então, é esse o papinho que você quer usar.",
+    "translation": "<K>Então, é esse o papinho que você quer usar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Eu não sei o que você tava tentando dizer antes...",
+    "translation": "<KR>Eu não sei o que você tava tentando dizer antes...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas honestamente, eu só me cansei de certas coisas.",
+    "translation": "Mas honestamente, eu só me cansei de certas coisas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se você vai fazer isso, então faz logo.",
+    "translation": "Se você vai fazer isso, então faz logo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Voz de Jovem",
+    "translation": "Voz de Jovem",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S2>...O quê? Mas isso...",
+    "translation": "<S2>...O quê? Mas isso...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Isso faz parecer que você QUER morrer!",
+    "translation": "<S5>Isso faz parecer que você QUER morrer!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Hmph... Aí vem problema.",
+    "translation": "<KR>Hmph... Aí vem problema.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Parece que você não conseguiu parar ele como",
+    "translation": "<KR>Parece que você não conseguiu parar ele como",
+    "quote_type": "'"
+  },
+  {
+    "original": "esperava.",
+    "translation": "esperava.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Desculpem deixar todo mundo esperando.",
+    "translation": "<KR>Desculpem deixar todo mundo esperando.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Desculpem deixar todo mundo esperando.",
+    "translation": "<K>Desculpem deixar todo mundo esperando.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Trouxemos o garoto o mais rápido que pudemos.",
+    "translation": "<K>Trouxemos o garoto o mais rápido que pudemos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Trouxemos o Stan assim que pudemos.",
+    "translation": "<K>Trouxemos o Stan assim que pudemos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mandaram bem, pessoal.",
+    "translation": "Mandaram bem, pessoal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Agora, você ainda pretende dificultar as coisas?",
+    "translation": "Agora, você ainda pretende dificultar as coisas?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não é verdade, né, Mãe? Diz que não é verdade...",
+    "translation": "Não é verdade, né, Mãe? Diz que não é verdade...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu me recuso a acreditar que você pediu pra alguém",
+    "translation": "Eu me recuso a acreditar que você pediu pra alguém",
+    "quote_type": "'"
+  },
+  {
+    "original": "te matar!",
+    "translation": "te matar!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu não admiti nada.",
+    "translation": "Eu não admiti nada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se eu morrer aqui, só estarei recebendo o que mereço.",
+    "translation": "Se eu morrer aqui, só estarei recebendo o que mereço.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você não precisa ficar triste, Stan. Pelo contrário, você",
+    "translation": "Você não precisa ficar triste, Stan. Pelo contrário, você",
+    "quote_type": "'"
+  },
+  {
+    "original": "devia estar aliviado por finalmente estar livre das",
+    "translation": "devia estar aliviado por finalmente estar livre das",
+    "quote_type": "'"
+  },
+  {
+    "original": "restrições que viver comigo te forçou.",
+    "translation": "restrições que viver comigo te forçou.",
+    "quote_type": "'"
+  },
+  {
+    "original": "O que você tá dizendo?! De jeito nenhum que eu vou ficar",
+    "translation": "O que você tá dizendo?! De jeito nenhum que eu vou ficar",
+    "quote_type": "'"
+  },
+  {
+    "original": "aliviado!",
+    "translation": "aliviado!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Entendi... Sabe, Candace, acho que o que você tá",
+    "translation": "Entendi... Sabe, Candace, acho que o que você tá",
+    "quote_type": "'"
+  },
+  {
+    "original": "dizendo tá certo.",
+    "translation": "dizendo tá certo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "N-Não! Eu sobrescrevi o pedido dela, lembra?!",
+    "translation": "N-Não! Eu sobrescrevi o pedido dela, lembra?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Ele tá carregando o calibre de atordoamento...!",
+    "translation": "<KR>Ele tá carregando o calibre de atordoamento...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sede de sangue impressionante, spriggan.",
+    "translation": "Sede de sangue impressionante, spriggan.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas não importa como você veja, sou uma assassina. Não",
+    "translation": "Mas não importa como você veja, sou uma assassina. Não",
+    "quote_type": "'"
+  },
+  {
+    "original": "vou entregar minha vida de graça.",
+    "translation": "vou entregar minha vida de graça.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se não levar a sério, é você quem vai ver a",
+    "translation": "Se não levar a sério, é você quem vai ver a",
+    "quote_type": "'"
+  },
+  {
+    "original": "Deusa!",
+    "translation": "Deusa!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parem! Por favor, parem!",
+    "translation": "Parem! Por favor, parem!",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Depois de tudo isso, ainda usou balas de festim? Acho que você é",
+    "translation": "...Depois de tudo isso, ainda usou balas de festim? ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ingênuo afinal.",
+    "translation": "Acho que você é ingênua afinal.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Tsc, eu que devia estar dizendo isso!",
+    "translation": "Tsc, eu que devia estar dizendo isso!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Por que... Por que você não me mata?!",
+    "translation": "Por que... Por que você não me mata?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Não entenda mal. Não sou nem de longe tão ingênuo quanto você.",
+    "translation": "Não entenda mal. Não sou nem de longe tão ingênuo quanto você.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E é por isso que não vou realizar seus desejos.",
+    "translation": "E é por isso que não vou realizar seus desejos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "...O que você pretende fazer, ENTÃO?",
+    "translation": "...O que você pretende fazer, ENTÃO?",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.PortraitSound",
+    "translation": "sound.PortraitSound",
+    "quote_type": "'"
+  },
+  {
+    "original": "Arrest Her as a Criminal",
+    "translation": "Prendê-la como uma criminosa",
+    "quote_type": "'"
+  },
+  {
+    "original": "Send Her to the Eisenschild",
+    "translation": "Enviá-la para a Eisenschild",
+    "quote_type": "'"
+  },
+  {
+    "original": "What will you do with Candace?",
+    "translation": "O que fazer com a Candace?",
+    "quote_type": "'"
+  },
+  {
+    "original": "#_6#M_6#B_0",
+    "translation": "#_6#M_6#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Sorry, but I'm giving you to the police.",
+    "translation": "<KR>Sorry, but I'm giving you to the police.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E_E#M_2#B_0",
+    "translation": "#E_E#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>What?!",
+    "translation": "<K>What?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_6#M_2#B[3]>",
+    "translation": "<#E_6#M_2#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>...What a predictable answer.",
+    "translation": "<KR>...What a predictable answer.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Perhaps. But it's also the most appropriate.",
+    "translation": "<K>Perhaps. But it's also the most appropriate.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Sure is.",
+    "translation": "<K>Sure is.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yeah, I think so, too.",
+    "translation": "<K>Yeah, I think so, too.",
+    "quote_type": "'"
+  },
+  {
+    "original": "#E[3]#M[F]#B_0",
+    "translation": "#E[3]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "Damn it! That's not what we talked about!",
+    "translation": "Damn it! That's not what we talked about!",
+    "quote_type": "\""
+  },
+  {
+    "original": "Weren't you going to help us esca—",
+    "translation": "Weren't you going to help us esca—",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[332]#M_2#B_0",
+    "translation": "#E[332]#M_2#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Don't be so naïve!",
+    "translation": "<S5>Don't be so naïve!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[D]#M[F]#B_0>",
+    "translation": "<#E[D]#M[F]#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...!",
+    "translation": "<K>...!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Van...",
+    "translation": "<K>Van...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Have you even thought about what would happen",
+    "translation": "Have you even thought about what would happen",
+    "quote_type": "'"
+  },
+  {
+    "original": "next if I even granted your wish?",
+    "translation": "next if I even granted your wish?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[7]#M_2#B_0>",
+    "translation": "<#E[7]#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "A life of lie after lie. The thing waiting for you could",
+    "translation": "A life of lie after lie. The thing waiting for you could",
+    "quote_type": "'"
+  },
+  {
+    "original": "hardly be called a life.",
+    "translation": "hardly be called a life.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...I get that.",
+    "translation": "<K>...I get that.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>But what'll happen to my mom?!",
+    "translation": "<K>But what'll happen to my mom?!",
+    "quote_type": "\""
+  },
+  {
+    "original": "She's going to jail.",
+    "translation": "She's going to jail.",
+    "quote_type": "\""
+  },
+  {
+    "original": "But once she's paid for her crimes, she'll have a",
+    "translation": "But once she's paid for her crimes, she'll have a",
+    "quote_type": "\""
+  },
+  {
+    "original": "chance for a fresh start.",
+    "translation": "chance for a fresh start.",
+    "quote_type": "'"
+  },
+  {
+    "original": "I was wondering what you would say...",
+    "translation": "I was wondering what you would say...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Come to think of it, you did send us on ahead.",
+    "translation": "<KR>Come to think of it, you did send us on ahead.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>It would appear you called someone in advance. The",
+    "translation": "<KR>It would appear you called someone in advance. The",
+    "quote_type": "'"
+  },
+  {
+    "original": "police, I take it?",
+    "translation": "police, I take it?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[1111110]#M_0#B_0>",
+    "translation": "<#E[1111110]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yeah, I had a quick conversation with Inspector",
+    "translation": "<K>Yeah, I had a quick conversation with Inspector",
+    "quote_type": "'"
+  },
+  {
+    "original": "Daswani.",
+    "translation": "Daswani.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>So that's how it is.",
+    "translation": "<KR>So that's how it is.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I asked him a bit about your crimes...",
+    "translation": "I asked him a bit about your crimes...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Sounds like there's few cases with any solid evidence.",
+    "translation": "Sounds like there's few cases with any solid evidence.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Considering the circumstances, he said there may be",
+    "translation": "Considering the circumstances, he said there may be",
+    "quote_type": "'"
+  },
+  {
+    "original": "some wiggle room.",
+    "translation": "some wiggle room.",
+    "quote_type": "'"
+  },
+  {
+    "original": "At worst, she'd have to serve about 10 years, give or",
+    "translation": "At worst, she'd have to serve about 10 years, give or",
+    "quote_type": "\""
+  },
+  {
+    "original": "take. Maybe less.",
+    "translation": "take. Maybe less.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>10 years... That's a really long time.",
+    "translation": "<K>10 years... That's a really long time.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E_8#M_0#B[7]>",
+    "translation": "<#E_8#M_0#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Even the cops are fools. They should be giving me",
+    "translation": "Even the cops are fools. They should be giving me",
+    "quote_type": "'"
+  },
+  {
+    "original": "the death penalty.",
+    "translation": "the death penalty.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Oh, can it! Don't go thinking you can take the easy",
+    "translation": "Oh, can it! Don't go thinking you can take the easy",
+    "quote_type": "\""
+  },
+  {
+    "original": "way out.",
+    "translation": "way out.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>He's right. You have to keep living no matter what.",
+    "translation": "<K>He's right. You have to keep living no matter what.",
+    "quote_type": "\""
+  },
+  {
+    "original": "To atone for your crimes.",
+    "translation": "To atone for your crimes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_0#B[3]>",
+    "translation": "<#E_8#M_0#B[3]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But that's just my intuition talking. Maybe with a",
+    "translation": "But that's just my intuition talking. Maybe with a",
+    "quote_type": "\""
+  },
+  {
+    "original": "sprinkle of wishful thinking.",
+    "translation": "sprinkle of wishful thinking.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[998]#M_0#B[30]>",
+    "translation": "<#E[998]#M_0#B[30]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Still, I believe you and your son deserve a life outside",
+    "translation": "Still, I believe you and your son deserve a life outside",
+    "quote_type": "'"
+  },
+  {
+    "original": "of the shadows.",
+    "translation": "of the shadows.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Spriggan...",
+    "translation": "<K>Spriggan...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh... It's strange, but listening to you, I don't feel so",
+    "translation": "Heh... It's strange, but listening to you, I don't feel so",
+    "quote_type": "\""
+  },
+  {
+    "original": "bad about it.",
+    "translation": "bad about it.",
+    "quote_type": "'"
+  },
+  {
+    "original": "sound.StopEnvSe",
+    "translation": "sound.StopEnvSe",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>And so Van contacted Inspector Daswani once again,",
+    "translation": "<C1>And so Van contacted Inspector Daswani once again,",
+    "quote_type": "'"
+  },
+  {
+    "original": "and handed Candace over to police.",
+    "translation": "and handed Candace over to police.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Desculpa, mas vou te entregar pra polícia.",
+    "translation": "<KR>Desculpa, mas vou te entregar pra polícia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>O quê?!",
+    "translation": "<K>O quê?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>...Que resposta previsível.",
+    "translation": "<KR>...Que resposta previsível.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Talvez. Mas também é a mais apropriada.",
+    "translation": "<K>Talvez. Mas também é a mais apropriada.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Com certeza é.",
+    "translation": "<K>Com certeza é.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É, eu também acho.",
+    "translation": "<K>É, eu também acho.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Droga! Não foi isso que a gente combinou!",
+    "translation": "Droga! Não foi isso que a gente combinou!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você não ia ajudar a gente a fug—",
+    "translation": "Você não ia ajudar a gente a fug—",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Não seja tão ingênuo!",
+    "translation": "<S5>Não seja tão ingênuo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você sequer pensou no que aconteceria",
+    "translation": "Você sequer pensou no que aconteceria",
+    "quote_type": "'"
+  },
+  {
+    "original": "depois se eu realizasse seu desejo?",
+    "translation": "depois se eu realizasse seu desejo?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Uma vida de mentira atrás de mentira. O que te espera",
+    "translation": "Uma vida de mentira atrás de mentira. O que te espera",
+    "quote_type": "'"
+  },
+  {
+    "original": "dificilmente poderia ser chamado de vida.",
+    "translation": "dificilmente poderia ser chamado de vida.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>...Eu entendo.",
+    "translation": "<K>...Eu entendo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mas o que vai acontecer com a minha mãe?!",
+    "translation": "<K>Mas o que vai acontecer com a minha mãe?!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ela vai pra cadeia.",
+    "translation": "Ela vai pra cadeia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas assim que ela pagar pelos crimes, ela vai ter a",
+    "translation": "Mas assim que ela pagar pelos crimes, ela vai ter a",
+    "quote_type": "'"
+  },
+  {
+    "original": "chance de recomeçar.",
+    "translation": "chance de recomeçar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu estava imaginando o que você diria...",
+    "translation": "Eu estava imaginando o que você diria...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Pensando bem, você mandou a gente na frente.",
+    "translation": "<KR>Pensando bem, você mandou a gente na frente.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Parece que você ligou pra alguém antes. A",
+    "translation": "<KR>Parece que você ligou pra alguém antes. A",
+    "quote_type": "'"
+  },
+  {
+    "original": "polícia, eu suponho?",
+    "translation": "polícia, eu suponho?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>É, eu tive uma conversa rápida com o Inspetor",
+    "translation": "<K>É, eu tive uma conversa rápida com o Inspetor",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Então é assim que vai ser.",
+    "translation": "<KR>Então é assim que vai ser.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu perguntei um pouco sobre seus crimes...",
+    "translation": "Eu perguntei um pouco sobre seus crimes...",
+    "quote_type": "'"
+  },
+  {
+    "original": "Parece que tem poucos casos com provas sólidas.",
+    "translation": "Parece que tem poucos casos com provas sólidas.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Considerando as circunstâncias, ele disse que talvez dê",
+    "translation": "Considerando as circunstâncias, ele disse que talvez dê",
+    "quote_type": "'"
+  },
+  {
+    "original": "pra dar um jeito.",
+    "translation": "pra dar um jeito.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Na pior das hipóteses, ela pegaria uns 10 anos,",
+    "translation": "Na pior das hipóteses, ela pegaria uns 10 anos,",
+    "quote_type": "'"
+  },
+  {
+    "original": "mais ou menos. Talvez menos.",
+    "translation": "mais ou menos. Talvez menos.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>10 anos... É muito tempo mesmo.",
+    "translation": "<K>10 anos... É muito tempo mesmo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Até os policiais são tolos. Eles deviam me dar",
+    "translation": "Até os policiais são tolos. Eles deviam me dar",
+    "quote_type": "'"
+  },
+  {
+    "original": "a pena de morte.",
+    "translation": "a pena de morte.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ah, cala essa boca! Não vá pensando que pode sair",
+    "translation": "Ah, cala essa boca! Não vá pensando que pode sair",
+    "quote_type": "'"
+  },
+  {
+    "original": "pela saída mais fácil.",
+    "translation": "pela saída mais fácil.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Ele tá certo. Você tem que continuar vivendo não importa o quê.",
+    "translation": "<K>Ele tá certo. Você tem que continuar vivendo não importa o quê.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Pra pagar pelos seus crimes.",
+    "translation": "Pra pagar pelos seus crimes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas isso é só minha intuição falando. Talvez com uma",
+    "translation": "Mas isso é só minha intuição falando. Talvez com uma",
+    "quote_type": "'"
+  },
+  {
+    "original": "pitada de pensamento positivo.",
+    "translation": "pitada de pensamento positivo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Ainda assim, acredito que você e seu filho merecem uma vida fora",
+    "translation": "Ainda assim, acredito que você e seu filho merecem uma vida fora",
+    "quote_type": "'"
+  },
+  {
+    "original": "das sombras.",
+    "translation": "das sombras.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Heh... É estranho, mas te ouvindo, eu não me sinto tão",
+    "translation": "Heh... É estranho, mas te ouvindo, eu não me sinto tão",
+    "quote_type": "'"
+  },
+  {
+    "original": "mal com isso.",
+    "translation": "mal com isso.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>E assim, Van contatou o Inspetor Daswani mais uma vez,",
+    "translation": "<C1>E assim, Van contatou o Inspetor Daswani mais uma vez,",
+    "quote_type": "'"
+  },
+  {
+    "original": "e entregou Candace para a polícia.",
+    "translation": "e entregou Candace para a polícia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>It's ultimately up to you, but why not take refuge with",
+    "translation": "<KR>It's ultimately up to you, but why not take refuge with",
+    "quote_type": "\""
+  },
+  {
+    "original": "the Eisenschild?",
+    "translation": "the Eisenschild?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Th-That's...",
+    "translation": "<K>Th-That's...",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>I wondered what your big idea would be...",
+    "translation": "<KR>I wondered what your big idea would be...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I can't say I'm totally satisfied, but it might be one",
+    "translation": "<K>I can't say I'm totally satisfied, but it might be one",
+    "quote_type": "\""
+  },
+  {
+    "original": "solution.",
+    "translation": "solution.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Well, it's not the worst idea.",
+    "translation": "<K>Well, it's not the worst idea.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>That could be a good plan.",
+    "translation": "<K>That could be a good plan.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Eisenschild...",
+    "translation": "<KR>Eisenschild...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>They're a top-tier jaeger corps comprised mostly of",
+    "translation": "<KR>They're a top-tier jaeger corps comprised mostly of",
+    "quote_type": "\""
+  },
+  {
+    "original": "former military and based in the free cities.",
+    "translation": "former military and based in the free cities.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Not only would that meet Stan's request of getting",
+    "translation": "<KR>Not only would that meet Stan's request of getting",
+    "quote_type": "\""
+  },
+  {
+    "original": "you out of the country, but it'd also give you a job.",
+    "translation": "you out of the country, but it'd also give you a job.",
+    "quote_type": "\""
+  },
+  {
+    "original": "#E[7]#M[F]#B_0",
+    "translation": "#E[7]#M[F]#B_0",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>It seems like you called someone in advance.",
+    "translation": "<KR>It seems like you called someone in advance.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E[111110]#M_0#B_0>",
+    "translation": "<#E[111110]#M_0#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Yep. I had a short conversation with Commander",
+    "translation": "<K>Yep. I had a short conversation with Commander",
+    "quote_type": "'"
+  },
+  {
+    "original": "Geraint.",
+    "translation": "Geraint.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>It's not really what I had in mind...but maybe it'll be a",
+    "translation": "<KR>It's not really what I had in mind...but maybe it'll be a",
+    "quote_type": "\""
+  },
+  {
+    "original": "good thing.",
+    "translation": "good thing.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Right, Mom?",
+    "translation": "<KR>Right, Mom?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Are you kidding me?! Just kill me!",
+    "translation": "Are you kidding me?! Just kill me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B[0]>",
+    "translation": "<#E_8#M_2#B[0]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "If you don't, then Stan will... My boy will still be",
+    "translation": "If you don't, then Stan will... My boy will still be",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[I]#M_2#B[0]>",
+    "translation": "<#E[I]#M_2#B[0]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Stuck with an angel of death! Me!",
+    "translation": "<S5>Stuck with an angel of death! Me!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mom...",
+    "translation": "<K>Mom...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>You said something like that before.",
+    "translation": "<K>You said something like that before.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Angel of death, huh? Look, I get what you're saying.",
+    "translation": "Angel of death, huh? Look, I get what you're saying.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<#E[998]#M_0#B[07]>",
+    "translation": "<#E[998]#M_0#B[07]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "But no matter how you put it, your kid's got nowhere",
+    "translation": "But no matter how you put it, your kid's got nowhere",
+    "quote_type": "\""
+  },
+  {
+    "original": "else he'd rather be.",
+    "translation": "else he'd rather be.",
+    "quote_type": "\""
+  },
+  {
+    "original": "And just so we're clear, I don't want some mama's",
+    "translation": "And just so we're clear, I don't want some mama's",
+    "quote_type": "\""
+  },
+  {
+    "original": "boy hatin' me for the rest of his life.",
+    "translation": "boy hatin' me for the rest of his life.",
+    "quote_type": "\""
+  },
+  {
+    "original": "I would, too!",
+    "translation": "I would, too!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_C#M_2#B_0>",
+    "translation": "<#E_C#M_2#B_0>",
+    "quote_type": "'"
+  },
+  {
+    "original": "I'd never forgive anyone who killed my mom!",
+    "translation": "I'd never forgive anyone who killed my mom!",
+    "quote_type": "\""
+  },
+  {
+    "original": "<KR>Stan...",
+    "translation": "<KR>Stan...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Why would you cling to someone as horrible as me?",
+    "translation": "<KR>Why would you cling to someone as horrible as me?",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's your fault for raisin' him that way.",
+    "translation": "It's your fault for raisin' him that way.",
+    "quote_type": "\""
+  },
+  {
+    "original": "Of course, I can't just let a criminal like you",
+    "translation": "Of course, I can't just let a criminal like you",
+    "quote_type": "\""
+  },
+  {
+    "original": "roam free.",
+    "translation": "roam free.",
+    "quote_type": "'"
+  },
+  {
+    "original": "So either give yourself to the Eisenschild, or turn",
+    "translation": "So either give yourself to the Eisenschild, or turn",
+    "quote_type": "'"
+  },
+  {
+    "original": "yourself in to the police.",
+    "translation": "yourself in to the police.",
+    "quote_type": "'"
+  },
+  {
+    "original": "It's time to choose.",
+    "translation": "It's time to choose.",
+    "quote_type": "\""
+  },
+  {
+    "original": "<K>Mom... Please...",
+    "translation": "<K>Mom... Please...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<#E_8#M_2#B[7]>",
+    "translation": "<#E_8#M_2#B[7]>",
+    "quote_type": "'"
+  },
+  {
+    "original": "Stan...",
+    "translation": "Stan...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...I guess it can't be helped. I'll take refuge with the",
+    "translation": "...I guess it can't be helped. I'll take refuge with the",
+    "quote_type": "\""
+  },
+  {
+    "original": "Eisenschild.",
+    "translation": "Eisenschild.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>And so, Van contacted Commander Geraint once",
+    "translation": "<C1>And so, Van contacted Commander Geraint once",
+    "quote_type": "'"
+  },
+  {
+    "original": "again and handed Candace and Stan over to the",
+    "translation": "again and handed Candace and Stan over to the",
+    "quote_type": "'"
+  },
+  {
+    "original": "jaeger corps.",
+    "translation": "jaeger corps.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>No fim das contas depende de você, mas por que não se refugiar com",
+    "translation": "<KR>No fim das contas depende de você, mas por que não ",
+    "quote_type": "'"
+  },
+  {
+    "original": "a Eisenschild?",
+    "translation": "se refugiar com a Eisenschild?",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>I-Isso é...",
+    "translation": "<K>I-Isso é...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Eu imaginava qual seria sua grande ideia...",
+    "translation": "<KR>Eu imaginava qual seria sua grande ideia...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Não posso dizer que estou totalmente satisfeito, mas pode ser uma",
+    "translation": "<K>Não posso dizer que estou totalmente satisfeita, ",
+    "quote_type": "'"
+  },
+  {
+    "original": "solução.",
+    "translation": "mas pode ser uma solução.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Bom, não é a pior das ideias.",
+    "translation": "<K>Bom, não é a pior das ideias.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Esse pode ser um bom plano.",
+    "translation": "<K>Esse pode ser um bom plano.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Eles são uma corporação jaeger de ponta formada principalmente por",
+    "translation": "<KR>Eles são uma corporação jaeger de ponta formada ",
+    "quote_type": "'"
+  },
+  {
+    "original": "ex-militares e baseada nas cidades livres.",
+    "translation": "principalmente por ex-militares e baseada nas cidades livres.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Isso não só atenderia ao pedido do Stan de te tirar",
+    "translation": "<KR>Isso não só atenderia ao pedido do Stan de te tirar",
+    "quote_type": "'"
+  },
+  {
+    "original": "do país, mas também te daria um emprego.",
+    "translation": "do país, mas também te daria um emprego.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Parece que você ligou pra alguém antes.",
+    "translation": "<KR>Parece que você ligou pra alguém antes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Sim. Eu tive uma conversa rápida com o Comandante",
+    "translation": "<K>Sim. Eu tive uma conversa rápida com o Comandante",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Não é bem o que eu tinha em mente... mas talvez seja uma",
+    "translation": "<KR>Não é bem o que eu tinha em mente... mas talvez seja uma",
+    "quote_type": "'"
+  },
+  {
+    "original": "coisa boa.",
+    "translation": "coisa boa.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Né, mãe?",
+    "translation": "<KR>Né, mãe?",
+    "quote_type": "'"
+  },
+  {
+    "original": "Você tá brincando comigo?! Apenas me matem!",
+    "translation": "Você tá brincando comigo?! Apenas me matem!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Se não fizerem isso, o Stan vai... Meu menino ainda vai ficar",
+    "translation": "Se não fizerem isso, o Stan vai... Meu menino ainda vai ficar",
+    "quote_type": "'"
+  },
+  {
+    "original": "<S5>Preso com um anjo da morte! Eu!",
+    "translation": "<S5>Preso com um anjo da morte! Eu!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mãe...",
+    "translation": "<K>Mãe...",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Você disse algo assim antes.",
+    "translation": "<K>Você disse algo assim antes.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Anjo da morte, é? Olha, eu entendo o que você tá dizendo.",
+    "translation": "Anjo da morte, é? Olha, eu entendo o que você tá dizendo.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Mas não importa como você veja, seu filho não tem nenhum",
+    "translation": "Mas não importa como você veja, seu filho não tem nenhum",
+    "quote_type": "'"
+  },
+  {
+    "original": "outro lugar onde ele preferiria estar.",
+    "translation": "outro lugar onde ele preferiria estar.",
+    "quote_type": "'"
+  },
+  {
+    "original": "E só pra deixar claro, eu não quero nenhum filhinho",
+    "translation": "E só pra deixar claro, eu não quero nenhum filhinho",
+    "quote_type": "'"
+  },
+  {
+    "original": "da mamãe me odiando pelo resto da vida.",
+    "translation": "da mamãe me odiando pelo resto da vida.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu odiaria mesmo!",
+    "translation": "Eu odiaria mesmo!",
+    "quote_type": "'"
+  },
+  {
+    "original": "Eu nunca perdoaria ninguém que matasse minha mãe!",
+    "translation": "Eu nunca perdoaria ninguém que matasse minha mãe!",
+    "quote_type": "'"
+  },
+  {
+    "original": "<KR>Por que você se apegaria a alguém tão horrível quanto eu?",
+    "translation": "<KR>Por que você se apegaria a alguém tão horrível quanto eu?",
+    "quote_type": "'"
+  },
+  {
+    "original": "A culpa é sua por criar ele desse jeito.",
+    "translation": "A culpa é sua por criar ele desse jeito.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Claro, eu não posso simplesmente deixar uma criminosa como você",
+    "translation": "Claro, eu não posso simplesmente deixar uma criminosa como você",
+    "quote_type": "'"
+  },
+  {
+    "original": "andar solta por aí.",
+    "translation": "andar solta por aí.",
+    "quote_type": "'"
+  },
+  {
+    "original": "Então ou você se entrega pra Eisenschild, ou se",
+    "translation": "Então ou você se entrega pra Eisenschild, ou se",
+    "quote_type": "'"
+  },
+  {
+    "original": "entrega pra polícia.",
+    "translation": "entrega pra polícia.",
+    "quote_type": "'"
+  },
+  {
+    "original": "É hora de escolher.",
+    "translation": "É hora de escolher.",
+    "quote_type": "'"
+  },
+  {
+    "original": "<K>Mãe... Por favor...",
+    "translation": "<K>Mãe... Por favor...",
+    "quote_type": "'"
+  },
+  {
+    "original": "...Acho que não tem jeito. Vou me refugiar com a",
+    "translation": "...Acho que não tem jeito. Vou me refugiar com a",
+    "quote_type": "'"
+  },
+  {
+    "original": "<C1>E assim, Van contatou o Comandante Geraint mais uma",
+    "translation": "<C1>E assim, Van contatou o Comandante Geraint mais uma",
+    "quote_type": "'"
+  },
+  {
+    "original": "vez e entregou Candace e Stan para a",
+    "translation": "vez e entregou Candace e Stan para a",
+    "quote_type": "'"
+  },
+  {
+    "original": "corporação jaeger.",
+    "translation": "corporação jaeger.",
+    "quote_type": "'"
+  }
+]

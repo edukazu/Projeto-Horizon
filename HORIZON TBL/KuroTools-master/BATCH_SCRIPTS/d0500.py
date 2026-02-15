@@ -3339,7 +3339,7 @@ def script():
     CallFunction("wait_prompt", [])
     CallFunction("CHR_HEAD_NO", [INT(3), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
     Command("SetAnimation", [INT(3), INT(2), 'AniEvYareyare'])
-    Command("Cmd_text_06", [INT(3), '<#E[A]#M_0#B_0>', '<KR>E eu aqui, todo empolgado para um confronto com um grande', INT(10), 'vilão, mas vocês são só o mesmo lixo de máfia de terceira', INT(10), 'que já enfrentamos um milhão de vezes.'])
+    Command("Cmd_text_06", [INT(3), '<#E[A]#M_0#B_0>', '<KR>E eu aqui, todo empolgado para um confronto com ', INT(10), 'um grande vilão, mas vocês são só o mesmo lixo de ', INT(10), 'máfia de terceira que já enfrentamos um milhão de vezes.'])
     CallFunction("wait_prompt", [])
     CallFunction("camera_set_calc_mode", [INT(0), INT(-1)])
     CallFunction("camera_lookat", [FLOAT(180.35198974609375), FLOAT(0.9249999523162842), FLOAT(-609.458984375), INT(0), INT(3), INT(-1)])
@@ -5093,25 +5093,25 @@ def script():
     add_struct(
 	id = 56,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Wipe the Data and Leave Things to the Guild', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Apagar os dados e deixar o assunto para a Guilda', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 56,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Leave the Data to the Affected Parties', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Entregar os dados às partes afetadas', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 56,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Destroy the Hardware', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Destruir o hardware', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 55,
 	nb_sth1 = 0x0,
-	array2 = ['What should we do here?', UNDEF(0x0)],
+	array2 = ['O que devemos fazer aqui?', UNDEF(0x0)],
     )
 
     add_struct(
@@ -5141,25 +5141,25 @@ def script():
     add_struct(
 	id = 56,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Wipe the Data and Leave Things to the Guild', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Apagar os dados e deixar o assunto para a Guilda', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 56,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Leave the Data to the Affected Parties', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Entregar os dados às partes afetadas', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 56,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Destroy the Hardware', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Destruir o hardware', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 55,
 	nb_sth1 = 0x0,
-	array2 = ['What should we do here?', UNDEF(0x0)],
+	array2 = ['O que devemos fazer aqui?', UNDEF(0x0)],
     )
 
     add_struct(
@@ -5179,11 +5179,11 @@ def script():
     CallFunction("global_work", [INT(0)])
     JumpWhenFalse("Loc_24", equal(LoadResult(0), INT(-1)))
     CallFunctionFromAnotherScript("sound", "PortraitSound", [FLOAT(-6.0), FLOAT(-60.0), FLOAT(0.2999999523162842)])
-    CallFunction("ui_set_alignment_select_item", [INT(0), 'Wipe the Data and Leave Things to the Guild'])
-    CallFunction("ui_set_alignment_select_item", [INT(1), 'Leave the Data to the Affected Parties'])
-    CallFunction("ui_set_alignment_select_item", [INT(2), 'Destroy the Hardware'])
+    CallFunction("ui_set_alignment_select_item", [INT(0), 'Apagar os dados e deixar o assunto para a Guilda'])
+    CallFunction("ui_set_alignment_select_item", [INT(1), 'Entregar os dados às partes afetadas'])
+    CallFunction("ui_set_alignment_select_item", [INT(2), 'Destruir o hardware'])
     AssignVar("VAR_0", UNDEF(0x0))
-    CallFunction("ui_open_alignment_select", ['What should we do here?', INT(0)])
+    CallFunction("ui_open_alignment_select", ['O que devemos fazer aqui?', INT(0)])
     AssignVar("VAR_1", LoadResult(0))
     SetVarToAnotherVarValue("VAR_0", input="VAR_1")
     CallFunction("set_global_work", [INT(0), LoadVar("VAR_0")])
