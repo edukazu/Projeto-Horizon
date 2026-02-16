@@ -14456,7 +14456,7 @@ def script():
     CallFunction("DOF_ON", [FLOAT(15.0), FLOAT(1.0)])
     Command("Cmd_text_06", [INT(6), '<#L_0#G[5]#M_2#B_0><KR>', 'Parece ser vestuário de baixa qualidade de um grande', INT(10), 'fabricante de armas.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(6), '<#L[1]#G[5]#M_2#B_0><KR>', 'Provavelmente pertence a algum tipo de força armada de pequena', INT(10), 'escala... desistentes de jaeger, talvez.'])
+    Command("Cmd_text_06", [INT(6), '<#L[1]#G[5]#M_2#B_0><KR>', 'Provavelmente pertence a algum tipo de força armada ', INT(10), 'de pequena escala... desistentes de jaeger, talvez.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_reset", [INT(0), FLOAT(0.5)])
     CallFunction("chr_look_chr", [INT(0), INT(6), FLOAT(0.5)])

@@ -61499,7 +61499,7 @@ def script():
     Command("Cmd_text_06", [INT(10), '<#E_8#M_0#B_0>', '<K>Beleza, então. Te ligo hoje à noite, se estiver tudo bem.'])
     CallFunction("wait_prompt", [])
     CallFunction("CHR_HEAD_YES", [INT(11057), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
-    Command("Cmd_text_06", [INT(11057), '<#E[3]#M_2#B_0>', '<KR>O Gien e eu somos farinha do mesmo saco. Nossa relação é', INT(10), "do tipo 'uma mão lava a outra'."])
+    Command("Cmd_text_06", [INT(11057), '<#E[3]#M_2#B_0>', '<KR>O Gien e eu somos farinha do mesmo saco. ', INT(10), "Nossa relação é do tipo 'uma mão lava a outra'."])
     CallFunction("wait_prompt", [])
     CallFunction("camera_lookat", [FLOAT(23.63800048828125), FLOAT(5.0019989013671875), FLOAT(39.56098937988281), INT(0), INT(3), INT(-1)])
     CallFunction("camera_rotate", [FLOAT(15.504997253417969), FLOAT(64.35598754882812), FLOAT(-0.0), INT(0), INT(3), INT(-1)])
