@@ -25837,7 +25837,7 @@ def script():
     CallFunction("chr_face", [INT(21), '#E_4#M_4#B_0'])
     Command("Cmd_text_06", [INT(21), '<#E_4#M_4#B_0>', '<C1>Seus esforços são muito apreciados, assim como sua', INT(10), 'cooperação contínua.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(21), '<#E[1]#M_4#B_0>', '<C1>Adeus por enquanto. Entrarei em contato novamente', INT(10), 'esta tarde.'])
+    Command("Cmd_text_06", [INT(21), '<#E[1]#M_4#B_0>', '<C1>Ficamos assim por enquanto. ', INT(10), 'Entrarei em contato novamente esta tarde.'])
     CallFunction("wait_prompt", [])
     CallFunction("wait", [FLOAT(0.19999998807907104)])
     CallFunction("camera_distance", [FLOAT(1.4519996643066406), INT(2), INT(3), INT(-1)])
