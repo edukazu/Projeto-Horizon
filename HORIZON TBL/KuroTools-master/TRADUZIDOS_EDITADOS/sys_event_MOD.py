@@ -14893,7 +14893,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(17), '<#E_A#M_0#B_0>', '<KR>Odeio te contar isso, mas acho que ele tá dizendo que', INT(10), 'o cabelo de outra pessoa parece mais uma cebola do que', INT(10), 'o dele.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(24), '<#E_0#M_0#B[7]>', '<KR>Ele está se referindo ao homem que chefia uma das principais', INT(10), 'firmas de pesquisa de Liberl. A gestão de crise', INT(10), 'deles só perde para a da Marduk.'])
+    Command("Cmd_text_06", [INT(24), '<#E_0#M_0#B[7]>', '<KR>Ele está se referindo ao homem que chefia ', INT(10), 'uma das principais firmas de pesquisa de Liberl. ', INT(10), 'A gestão de crise deles só perde para a da Marduk.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(23), '<#E[G]#M_0#B_0>', '<K>Claro que vocês dois conhecem...', INT(10), '(Aposto que se dão bem, também.)'])
     CallFunction("wait_prompt", [])

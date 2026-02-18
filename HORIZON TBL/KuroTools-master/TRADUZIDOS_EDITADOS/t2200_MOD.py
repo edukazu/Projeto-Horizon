@@ -81322,7 +81322,7 @@ def script():
     Command("SetAnimation", [INT(17), INT(2), 'AniEvSian'])
     Command("Cmd_text_06", [INT(17), '<#E[11111110[autoE0]]#M_2#B_0>', '<K>Talvez não, mas... Já que vamos trabalhar', INT(10), 'juntos, não podemos só esperar pra ver como as', INT(10), 'coisas vão se desenrolar?'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(18), '<#E_N#M_2#B[3]>', 'Podééééramos, mas ele estava totalmente nos', INT(10), 'subestimando. Ficou todo "Vou ficar de olho', INT(10), 'em vocês"!'])
+    Command("Cmd_text_06", [INT(18), '<#E_N#M_2#B[3]>', 'Podeeríííamos, mas ele estava totalmente nos', INT(10), 'subestimando. Ficou todo "Vou ficar de olho', INT(10), 'em vocês"!'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(18), '<#E[1]#M_4#B_0>', 'Não deve ter nada de errado em retribuir o', INT(10), 'favor, né?'])
     CallFunction("wait_prompt", [])
@@ -106444,7 +106444,7 @@ def script():
     CallFunction("camera_distance", [FLOAT(1.554999828338623), INT(0), INT(3), INT(-1)])
     CallFunction("camera_fov", [FLOAT(27.199996948242188), INT(0), INT(3), INT(-1)])
     CallFunction("chr_look_chr", [INT(8020), INT(8021), FLOAT(0.5)])
-    Command("Cmd_text_06", [INT(8020), '<#E_8#M_2#B_0><KR>', 'Bom, considerando quanto tempo ele está em Tharbad, imagino', INT(10), 'que as pessoas já conheçam bem o rosto dele.'])
+    Command("Cmd_text_06", [INT(8020), '<#E_8#M_2#B_0><KR>', 'Bom, considerando quanto tempo ele está em Tharbad, ', INT(10), 'imagino que as pessoas já conheçam bem o rosto dele.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(8020), '<#E_8#M_A#B_0><KR>', 'E... no mundo dos negócios, é importante manter', INT(10), 'a imagem a todo custo. Você entende.'])
     CallFunction("wait_prompt", [])
@@ -106977,25 +106977,25 @@ def script():
     add_struct(
 	id = 520,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Ask Fazil to Recommend a Job', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Pedir a Fazil que recomende um emprego', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 520,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Suggest Nasri Go to Jail', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Sugerir que Nasri vá para a prisão', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 520,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Suggest Nasri Leave Tharbad', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Sugerir que Nasri deixe Tharbad', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 516,
 	nb_sth1 = 0x0,
-	array2 = ['How should we deal with Nasri?', UNDEF(0x0), INT(4), UNDEF(0x0)],
+	array2 = ['Como devemos lidar com o Nasri?', UNDEF(0x0), INT(4), UNDEF(0x0)],
     )
 
     add_struct(
@@ -107025,25 +107025,25 @@ def script():
     add_struct(
 	id = 520,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Ask Fazil to Recommend a Job', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Pedir a Fazil que recomende um emprego', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 520,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Suggest Nasri Go to Jail', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Sugerir que Nasri vá para a prisão', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 520,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Suggest Nasri Leave Tharbad', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Sugerir que Nasri deixe Tharbad', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 516,
 	nb_sth1 = 0x0,
-	array2 = ['How should we deal with Nasri?', UNDEF(0x0), INT(4), UNDEF(0x0)],
+	array2 = ['Como devemos lidar com o Nasri?', UNDEF(0x0), INT(4), UNDEF(0x0)],
     )
 
     add_struct(
@@ -107063,11 +107063,11 @@ def script():
     CallFunction("global_work", [INT(0)])
     JumpWhenFalse("Loc_404", equal(LoadResult(0), INT(-1)))
     CallFunctionFromAnotherScript("sound", "PortraitSound", [FLOAT(-6.0), FLOAT(-60.0), FLOAT(0.2999999523162842)])
-    CallFunction("ui_set_alignment_select_item", [INT(0), 'Ask Fazil to Recommend a Job'])
-    CallFunction("ui_set_alignment_select_item", [INT(1), 'Suggest Nasri Go to Jail'])
-    CallFunction("ui_set_alignment_select_item", [INT(2), 'Suggest Nasri Leave Tharbad'])
+    CallFunction("ui_set_alignment_select_item", [INT(0), 'Pedir a Fazil que recomende um emprego'])
+    CallFunction("ui_set_alignment_select_item", [INT(1), 'Sugerir que Nasri vá para a prisão'])
+    CallFunction("ui_set_alignment_select_item", [INT(2), 'Sugerir que Nasri deixe Tharbad'])
     AssignVar("VAR_0", UNDEF(0x0))
-    CallFunction("ui_open_alignment_select", ['How should we deal with Nasri?', INT(4)])
+    CallFunction("ui_open_alignment_select", ['Como devemos lidar com o Nasri?', INT(4)])
     AssignVar("VAR_1", LoadResult(0))
     SetVarToAnotherVarValue("VAR_0", input="VAR_1")
     CallFunction("set_global_work", [INT(0), LoadVar("VAR_0")])
