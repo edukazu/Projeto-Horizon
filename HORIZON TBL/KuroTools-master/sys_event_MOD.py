@@ -13047,7 +13047,7 @@ def script():
     CallFunction("sound_play_se", [INT(40223), FLOAT(-3.0), FLOAT(0.0), FLOAT(0.0), FLOAT(1.0), INT(-1), INT(0), INT(-1)])
     CallFunction("ui_close_cutin", [INT(1), FLOAT(0.0)])
     CallFunction("wait", [INT(1)])
-    Command("Cmd_text_06", [INT(22), '<#E_0#M_0#B_0>', '<KR>Não é como se fôssemos lutar fora dos mechas, mas acho', INT(10), 'que não custa nada conferir nossas configurações', INT(10), 'do Xipha.'])
+    Command("Cmd_text_06", [INT(22), '<#E_0#M_0#B_0>', '<KR>Não é como se fôssemos lutar fora dos mechas, ', INT(10), 'mas acho que não custa nada conferir nossas ', INT(10), 'configurações do Xipha.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(20), '<#E_0#M_A#B[3]>', '<K>É, bem pensado. Assim que estivermos prontos, vamos entrar em', INT(10), 'contato com ele pra podermos ir para o campo de', INT(10), 'testes.'])
     CallFunction("wait_prompt", [])
