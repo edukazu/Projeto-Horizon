@@ -86332,7 +86332,7 @@ def script():
     CallFunction("chr_face", [INT(0), '#E_0#M_2#B_0'])
     CallFunction("chr_look_pos", [INT(0), FLOAT(4.065999984741211), FLOAT(1.4989995956420898), FLOAT(18.00799560546875), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.2999999523162842)])
-    Command("Cmd_text_06", [INT(0), '<#E_0#M[2]#B_0><K>', '(Também tô curioso pra ver como o Distrito da Luz Negra', INT(10), 'tá se saindo.)'])
+    Command("Cmd_text_06", [INT(0), '<#E_0#M[2]#B_0><K>', '(Também tô curioso pra ver como o Distrito Blacklight', INT(10), 'tá se saindo.)'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
     CallFunction("camera_set_calc_mode", [INT(0), INT(-1)])
