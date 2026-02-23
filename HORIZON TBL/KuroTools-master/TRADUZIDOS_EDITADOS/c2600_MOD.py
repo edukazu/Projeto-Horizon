@@ -95081,7 +95081,7 @@ def script():
     CallFunction("chr_face", [INT(12), '#E_0#M_2#B_0'])
     Command("Cmd_text_06", [INT(0), '<#E_N#M_2#B_0><KR>', 'Fala sério...?'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(3), '<#E[9]#M_2#B_0><KR>', 'Esse é o tipo de coisa que a gente precisava que você tivesse', INT(10), 'lembrado, tipo, quinze minutos atrás.'])
+    Command("Cmd_text_06", [INT(3), '<#E[9]#M_2#B_0><KR>', 'Esse é o tipo de coisa que a gente precisava ', INT(10), 'que você tivesse lembrado, tipo, quinze minutos atrás.'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
     CallFunction("camera_lookat", [FLOAT(-18.954994201660156), FLOAT(1.5709996223449707), FLOAT(-18.936996459960938), INT(0), INT(3), INT(-1)])

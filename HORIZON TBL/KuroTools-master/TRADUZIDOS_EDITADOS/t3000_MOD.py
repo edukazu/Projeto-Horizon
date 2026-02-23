@@ -43428,7 +43428,7 @@ def script():
     Command("Cmd_text_06", [INT(169), '<#E[9#80w8[autoE8]]#M_0#B[003]>', '(Não, nem um pouco... Mas tá parecendo que o George e', INT(10), 'o Professor Schmidt podem estar.)'])
     CallFunction("wait_prompt", [])
     CallFunction("CHR_HEAD_NO", [INT(21), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0), FLOAT(0.0)])
-    Command("Cmd_text_06", [INT(21), '<#E[9]#M_A#B[007]>', '(Eu não tenho envolvimento também... Embora eu ouça', INT(10), 'que o Chefe Plato anda bem ocupado.)'])
+    Command("Cmd_text_06", [INT(21), '<#E[9]#M_A#B[007]>', '(Eu não tenho envolvimento também... Embora eu ouça', INT(10), 'que a Chefe Plato anda bem ocupado.)'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(22), INT(183), FLOAT(0.2999999523162842)])
     Command("Cmd_text_06", [INT(22), '<#E[P#80w4[autoE4]]#M_0#B_0>', '(Bom, provavelmente vão nos sondar uma hora.', INT(10), 'Vamos deixar isso com a nossa mecânica baixinha por enquanto.)'])

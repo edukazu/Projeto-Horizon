@@ -11639,9 +11639,9 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11), '<#E_0#M_0#B_0>', '<KR>Qual o problema, Van?'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(10), '<#E_8#M_2#B_0>', '<K>Essa sua cara me diz que você tá encucada com', INT(10), 'alguma coisa.'])
+    Command("Cmd_text_06", [INT(10), '<#E_8#M_2#B_0>', '<K>Essa sua cara me diz que você tá encucado com', INT(10), 'alguma coisa.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(6), '<#E_2#M_2#B_0>', '<KR>Talvez ele esteja apenas refletindo sobre tudo o que aprendemos,', INT(10), 'agora que visitamos todos os distritos da lista—', INT(10), 'exceto Chardin.'])
+    Command("Cmd_text_06", [INT(6), '<#E_2#M_2#B_0>', '<KR>Talvez ele esteja apenas refletindo sobre tudo o que ', INT(10), 'aprendemos, agora que visitamos todos os distritos ', INT(10), 'da lista—exceto Chardin.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_face", [INT(0), '#E_8#M_0#B_0'])
     Command("Cmd_text_06", [INT(5), '<#E_0#M_2#B_0>', '<KR>Junto com as informações obtidas nesta', INT(10), 'manhã, ele pode muito bem ter compreendido o cenário', INT(10), 'geral—ou captado um cheiro, se preferir.'])
@@ -11679,7 +11679,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(10), '<#E_2#M_2#B_0>', '<K>Os gângsteres, mafiosos e jaegers não estão só', INT(10), 'vadiando por lá sem fazer nada?'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(6), '<#E_2#M_2#B_0>', '<KR>Ou será possível que você acredita que encontraremos uma pista sobre', INT(10), 'os desaparecimentos lá?'])
+    Command("Cmd_text_06", [INT(6), '<#E_2#M_2#B_0>', '<KR>Ou será possível que você acredita que encontraremos ', INT(10), 'uma pista sobre os desaparecimentos lá?'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_2#B_0>', '<K>Não, se caras novas de outros países começassem a', INT(10), 'surgir pela cidade, já teríamos ouvido falar', INT(10), 'a essa altura.'])
     CallFunction("wait_prompt", [])
@@ -11693,7 +11693,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(6), '<#E[1]#M_2#B_0>', '<KR>Nenhuma das informações reunidas até agora poderia ser', INT(10), 'considerada alarmante.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(6), '<#E_2#M_2#B_0>', '<KR>No entanto, com a causa raiz ainda desconhecida, o gerenciamento de', INT(10), 'risco adequado exige que todos os pontos cegos em potencial passem', INT(10), 'por um exame minucioso.'])
+    Command("Cmd_text_06", [INT(6), '<#E_2#M_2#B_0>', '<KR>No entanto, com a causa raiz ainda desconhecida, ', INT(10), 'o gerenciamento de risco adequado exige que todos os ', INT(10), 'pontos cegos em potencial passem por um exame minucioso.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_2#M_2#B_0>', '<K>O que ela disse. Onde há fumaça, há fogo.'])
     CallFunction("wait_prompt", [])
@@ -13047,7 +13047,7 @@ def script():
     CallFunction("sound_play_se", [INT(40223), FLOAT(-3.0), FLOAT(0.0), FLOAT(0.0), FLOAT(1.0), INT(-1), INT(0), INT(-1)])
     CallFunction("ui_close_cutin", [INT(1), FLOAT(0.0)])
     CallFunction("wait", [INT(1)])
-    Command("Cmd_text_06", [INT(22), '<#E_0#M_0#B_0>', '<KR>Não é como se fôssemos lutar fora dos mechas, mas acho', INT(10), 'que não custa nada conferir nossas configurações', INT(10), 'do Xipha.'])
+    Command("Cmd_text_06", [INT(22), '<#E_0#M_0#B_0>', '<KR>Não é como se fôssemos lutar fora dos mechas, ', INT(10), 'mas acho que não custa nada conferir nossas ', INT(10), 'configurações do Xipha.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(20), '<#E_0#M_A#B[3]>', '<K>É, bem pensado. Assim que estivermos prontos, vamos entrar em', INT(10), 'contato com ele pra podermos ir para o campo de', INT(10), 'testes.'])
     CallFunction("wait_prompt", [])
@@ -13563,7 +13563,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(20), '<#E_0#M_A#B_0>', '<K>Valeu. Depois daquela recepção de tapete vermelho que nos deram,', INT(10), 'é melhor não decepcionarmos eles.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(22), '<#E_0#M_0#B_0>', '<KR>Tenho certeza que vamos arrasar. E como o lutador de mecha', INT(10), 'mais experiente, pode deixar todo o trabalho', INT(10), 'pesado comigo.'])
+    Command("Cmd_text_06", [INT(22), '<#E_0#M_0#B_0>', '<KR>Tenho certeza que vamos arrasar. E como o lutador ', INT(10), 'de mecha mais experiente, pode deixar todo ', INT(10), 'o trabalho pesado comigo.'])
     CallFunction("wait_prompt", [])
     CallFunction("wait", [FLOAT(0.2999999523162842)])
     CallFunction("sound_play_se", [INT(40222), FLOAT(-3.0), FLOAT(0.0), FLOAT(0.0), FLOAT(1.0), INT(-1), INT(0), INT(-1)])
@@ -14893,7 +14893,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(17), '<#E_A#M_0#B_0>', '<KR>Odeio te contar isso, mas acho que ele tá dizendo que', INT(10), 'o cabelo de outra pessoa parece mais uma cebola do que', INT(10), 'o dele.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(24), '<#E_0#M_0#B[7]>', '<KR>Ele está se referindo ao homem que chefia uma das principais', INT(10), 'firmas de pesquisa de Liberl. A gestão de crise', INT(10), 'deles só perde para a da Marduk.'])
+    Command("Cmd_text_06", [INT(24), '<#E_0#M_0#B[7]>', '<KR>Ele está se referindo ao homem que chefia ', INT(10), 'uma das principais firmas de pesquisa de Liberl. ', INT(10), 'A gestão de crise deles só perde para a da Marduk.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(23), '<#E[G]#M_0#B_0>', '<K>Claro que vocês dois conhecem...', INT(10), '(Aposto que se dão bem, também.)'])
     CallFunction("wait_prompt", [])
@@ -15446,7 +15446,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>The white device will be put up for auction at', UNDEF(0x0), INT(10), UNDEF(0x0), 'The Chardin this morning as the last item.', UNDEF(0x0), INT(10), UNDEF(0x0), "Don't miss it! ♪ ヽ(*ﾟ∀ﾟ)ﾉ", UNDEF(0x0), INT(10), UNDEF(0x0), '\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000-CC', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>The white device will be put up for auction at', UNDEF(0x0), INT(10), UNDEF(0x0), 'The Chardin this morning as the last item.', UNDEF(0x0), INT(10), UNDEF(0x0), "Don't miss it! ♪ ヽ(*ﾟ∀ﾟ)ﾉ", UNDEF(0x0), INT(10), UNDEF(0x0), '                                                    -CC', UNDEF(0x0)],
     )
 
     add_struct(
@@ -15566,7 +15566,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>Be on guard for the seventh Genesis at the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Revolution Festival tomorrow.', UNDEF(0x0), INT(10), UNDEF(0x0), '\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000-C', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>Be on guard for the seventh Genesis at the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Revolution Festival tomorrow.', UNDEF(0x0), INT(10), UNDEF(0x0), '                                    -C', UNDEF(0x0)],
     )
 
     add_struct(
@@ -15602,7 +15602,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>If you desire the truth and wish to bring an end', UNDEF(0x0), INT(10), UNDEF(0x0), 'to the oncoming tragedy, investigate Aramis.', UNDEF(0x0), INT(10), UNDEF(0x0), '\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000-C', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>If you desire the truth and wish to bring an end', UNDEF(0x0), INT(10), UNDEF(0x0), 'to the oncoming tragedy, investigate Aramis.', UNDEF(0x0), INT(10), UNDEF(0x0), '                                    -C', UNDEF(0x0)],
     )
 
     add_struct(
@@ -15970,7 +15970,7 @@ def script():
     CallFunction("fade_wait", [INT(0)])
     CallFunction("wait", [FLOAT(0.7999999523162842)])
     CallFunction("mes_coordinate", [INT(-1), INT(800), INT(-1), INT(-1)])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>O dispositivo branco será leiloado no', INT(10), 'Chardin esta manhã como o último item.', INT(10), 'Não perca! ♪ ヽ(*ﾟ∀ﾟ)ﾉ', INT(10), '\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000-CC'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>O dispositivo branco será leiloado no', INT(10), 'Chardin esta manhã como o último item.', INT(10), 'Não perca! ♪ ヽ(*ﾟ∀ﾟ)ﾉ', INT(10), '                                                                           -CC'])
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_ERASE", [INT(0), INT(1)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
@@ -15998,13 +15998,13 @@ def script():
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_SHOW", [INT(1), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Esteja atento ao sétimo Genesis no', INT(10), 'Festival da Revolução amanhã.', INT(10), '\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000-C'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Esteja atento ao sétimo Genesis no', INT(10), 'Festival da Revolução amanhã.', INT(10), '                                                      -C'])
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_ERASE", [INT(1), INT(1)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
     CallFunction("PTRT_SHOW", [INT(2), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Se você deseja a verdade e quer dar um fim', INT(10), 'à tragédia iminente, investigue a Aramis.', INT(10), '\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000-C'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Se você deseja a verdade e quer dar um fim', INT(10), 'à tragédia iminente, investigue a Aramis.', INT(10), '                                                      -C'])
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_ERASE", [INT(2), INT(1)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
@@ -22627,7 +22627,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_2#B_0>', '<K>Provavelmente é melhor conferir pessoalmente, então.', INT(10), 'Beleza. Estaremos lá.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(21), '<#E_2#M_0#B_0>', '<C1>Obrigado. E desculpe pelo incômodo.'])
+    Command("Cmd_text_06", [INT(21), '<#E_2#M_0#B_0>', '<C1>Obrigada. E desculpe pelo incômodo.'])
     CallFunction("wait_prompt", [])
     CallFunction("sound_play_se", [INT(40223), FLOAT(-3.0), FLOAT(0.0), FLOAT(0.0), FLOAT(1.0), INT(-1), INT(0), INT(-1)])
     CallFunction("ui_close_cutin", [INT(1), FLOAT(0.0)])
@@ -26931,7 +26931,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_0#B_0>', '<K>Ouvido e entendido. Valeu pelo toque.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>Ah, e manda um oi pro Chefe Plato também.'])
+    Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>Ah, e manda um oi pra Chefe Plato também.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(193), '<#E_0#M_0#B_0>', '<C1>Claro, por que não?'])
     CallFunction("wait_prompt", [])
@@ -32639,9 +32639,9 @@ def script():
     CallFunction("map_wait_delay_load", [FLOAT(8.0), FLOAT(1.0)])
     Command("Cmd_text_06", [INT(6), '<#E_0#M_0#B_0>', '<K>Nossos esforços estão começando a dar frutos, parece.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11), '<#E[1]#M_2#B_0>', '<KR>Pelo que ouvimos, a pessoa mais próxima do', INT(10), 'chefão parece ser a implacável negociante de', INT(10), 'falsificações, Magisa.'])
+    Command("Cmd_text_06", [INT(11), '<#E[1]#M_2#B_0>', '<KR>Pelo que ouvimos, a pessoa mais próxima da', INT(10), 'chefona parece ser a implacável negociante de', INT(10), 'falsificações, Magisa.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11), '<#E_0#M_A#B_0>', '<KR>Com ela, podemos jogar a isca e forçar o chefão a', INT(10), 'sair das sombras.'])
+    Command("Cmd_text_06", [INT(11), '<#E_0#M_A#B_0>', '<KR>Com ela, podemos jogar a isca e forçar a chefona a', INT(10), 'sair das sombras.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_2#M_0#B_0>', '<K>Isso. Só precisamos achá-la e preparar a', INT(10), 'armadilha, rapidinho.'])
     CallFunction("wait_prompt", [])
@@ -50501,9 +50501,9 @@ def script():
     CallFunction("flag", [INT(35190)])
     JumpWhenFalse("Loc_364", isfalse(LoadResult(0)))
     CallFunction("TU_EVENT_END_HEADER", [])
-    Command("Cmd_text_06", [INT(23), '<#E[1]#M[2]#B_0><K>', '(Ah, é mesmo. Tinha aquela nova função do shard de<C2>Despertar<C0>.', INT(10), 'Algo sobre canalizar a', INT(10), 'fonte de poder do usuário?)'])
+    Command("Cmd_text_06", [INT(23), '<#E[1]#M[2]#B_0><K>', '(Ah, é mesmo. Tinha aquela nova função do shard de <C2>Despertar<C0>.', INT(10), 'Algo sobre canalizar a', INT(10), 'fonte de poder do usuário?)'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(23), '<#E_0#M[0]#B_0><K>', '(Será que agora seria uma boa hora para fazer um test', INT(10), 'drive?)'])
+    Command("Cmd_text_06", [INT(23), '<#E_0#M[0]#B_0><K>', '(Será que agora seria uma boa hora para fazer um teste', INT(10), 'drive?)'])
     CallFunction("wait_prompt", [])
     CallFunction("wait", [FLOAT(0.5)])
     CallFunction("HELP_SHOW", [INT(124), INT(0), INT(0), INT(0)])

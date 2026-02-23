@@ -6378,7 +6378,7 @@ def script():
     Label("Loc_51")
 
     JumpWhenFalse("Loc_52", LoadVar("VAR_1"))
-    Command("Cmd_text_06", [INT(3), '<#E[3]#M_2#B_0>', 'Devem ser um bando escorregidio se nem os heróis de guerra do', INT(10), 'Império conseguem achá-los.'])
+    Command("Cmd_text_06", [INT(3), '<#E[3]#M_2#B_0>', 'Devem ser um bando escorregadio se nem os heróis de guerra do', INT(10), 'Império conseguem achá-los.'])
     CallFunction("wait_prompt", [])
 
     Label("Loc_52")
