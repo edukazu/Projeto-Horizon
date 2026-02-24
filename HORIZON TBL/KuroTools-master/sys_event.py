@@ -15446,7 +15446,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>The white device will be put up for auction at', UNDEF(0x0), INT(10), UNDEF(0x0), 'The Chardin this morning as the last item.', UNDEF(0x0), INT(10), UNDEF(0x0), "Don't miss it! ♪ ヽ(*ﾟ∀ﾟ)ﾉ", UNDEF(0x0), INT(10), UNDEF(0x0), '\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000-CC', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>The white device will be put up for auction at', UNDEF(0x0), INT(10), UNDEF(0x0), 'The Chardin this morning as the last item.', UNDEF(0x0), INT(10), UNDEF(0x0), "Don't miss it! ♪ ヽ(*ﾟ∀ﾟ)ﾉ", UNDEF(0x0), INT(10), UNDEF(0x0), '                                                    -CC', UNDEF(0x0)],
     )
 
     add_struct(
@@ -15566,7 +15566,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>Be on guard for the seventh Genesis at the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Revolution Festival tomorrow.', UNDEF(0x0), INT(10), UNDEF(0x0), '\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000-C', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>Be on guard for the seventh Genesis at the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Revolution Festival tomorrow.', UNDEF(0x0), INT(10), UNDEF(0x0), '                                    -C', UNDEF(0x0)],
     )
 
     add_struct(
@@ -15602,7 +15602,7 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>If you desire the truth and wish to bring an end', UNDEF(0x0), INT(10), UNDEF(0x0), 'to the oncoming tragedy, investigate Aramis.', UNDEF(0x0), INT(10), UNDEF(0x0), '\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000\u3000-C', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(8), UNDEF(0x0), INT(65535), UNDEF(0x0), INT(19), UNDEF(0x0), INT(13), UNDEF(0x0), INT(16), UNDEF(0x0), '<C1>If you desire the truth and wish to bring an end', UNDEF(0x0), INT(10), UNDEF(0x0), 'to the oncoming tragedy, investigate Aramis.', UNDEF(0x0), INT(10), UNDEF(0x0), '                                    -C', UNDEF(0x0)],
     )
 
     add_struct(
@@ -15970,7 +15970,7 @@ def script():
     CallFunction("fade_wait", [INT(0)])
     CallFunction("wait", [FLOAT(0.7999999523162842)])
     CallFunction("mes_coordinate", [INT(-1), INT(800), INT(-1), INT(-1)])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>O dispositivo branco será leiloado no', INT(10), 'Chardin esta manhã como o último item.', INT(10), 'Não perca! ♪ ヽ(*ﾟ∀ﾟ)ﾉ', INT(10), '\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000-CC'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>O dispositivo branco será leiloado no', INT(10), 'Chardin esta manhã como o último item.', INT(10), 'Não perca! ♪ ヽ(*ﾟ∀ﾟ)ﾉ', INT(10), '                                                                           -CC'])
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_ERASE", [INT(0), INT(1)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
@@ -15998,13 +15998,13 @@ def script():
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_SHOW", [INT(1), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Esteja atento ao sétimo Genesis no', INT(10), 'Festival da Revolução amanhã.', INT(10), '\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000-C'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Esteja atento ao sétimo Genesis no', INT(10), 'Festival da Revolução amanhã.', INT(10), '                                                      -C'])
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_ERASE", [INT(1), INT(1)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
     CallFunction("PTRT_SHOW", [INT(2), FLOAT(1.0), FLOAT(1.0), FLOAT(0.0)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
-    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Se você deseja a verdade e quer dar um fim', INT(10), 'à tragédia iminente, investigue a Aramis.', INT(10), '\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000-C'])
+    Command("Cmd_text_08", [INT(65535), INT(19), INT(13), INT(16), '<C1>Se você deseja a verdade e quer dar um fim', INT(10), 'à tragédia iminente, investigue a Aramis.', INT(10), '                                                      -C'])
     CallFunction("wait_prompt", [])
     CallFunction("PTRT_ERASE", [INT(2), INT(1)])
     CallFunction("wait", [FLOAT(1.299999713897705)])
@@ -26931,7 +26931,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_0#B_0>', '<K>Ouvido e entendido. Valeu pelo toque.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>Ah, e manda um oi pro Chefe Plato também.'])
+    Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<K>Ah, e manda um oi pra Chefe Plato também.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(193), '<#E_0#M_0#B_0>', '<C1>Claro, por que não?'])
     CallFunction("wait_prompt", [])

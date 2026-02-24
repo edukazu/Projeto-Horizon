@@ -4178,7 +4178,7 @@ def script():
 
     Label("Loc_54")
 
-    Command("Cmd_text_08", [INT(65535), '<C1>Pagar', INT(23), LoadVar("VAR_3"), '  mira para se banhar na Fonte do Espírito Santo?', INT(16), INT(22), INT(8)])
+    Command("Cmd_text_08", [INT(65535), '<C1>Pagar ', INT(23), LoadVar("VAR_3"), ' miras para se banhar na Fonte do Espírito Santo?', INT(16), INT(22), INT(8)])
 
     Label("Loc_55")
 
@@ -6607,7 +6607,7 @@ def script():
 
     Label("Loc_148")
 
-    AssignVar("PARAM_0", INT(0))
+    AssignVar("VAR_3", INT(0))
     Return()
 #-------------------------
 #original file addr: 0x11799
