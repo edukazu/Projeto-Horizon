@@ -14602,7 +14602,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11592), '<#E_0#M_0#B_0>', "E a 'Grande Conjunção' em particular é", INT(10), 'extremamente rara. É quando o sol, a lua e os', INT(10), 'planetas Septianos se alinham todos juntos...'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11592), '<#E_0#M_0#B_0>', 'Esse espetáculo celestial só acontece uma vez a cada', INT(10), 'mil anos.', INT(10), '\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000\\u3000—Professora Latoya Hamilton'])
+    Command("Cmd_text_06", [INT(11592), '<#E_0#M_0#B_0>', 'Esse espetáculo celestial só acontece uma vez a cada', INT(10), 'mil anos.', INT(10), '                                  —Professora Latoya Hamilton'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11592), '<#E_0#M_0#B_0>', 'Esse artigo foi escrito quase cinquenta anos atrás, mas a', INT(10), 'conjunção sobre a qual ela escreveu vai acontecer neste', INT(10), 'verão, se não me falha a memória.'])
     CallFunction("wait_prompt", [])

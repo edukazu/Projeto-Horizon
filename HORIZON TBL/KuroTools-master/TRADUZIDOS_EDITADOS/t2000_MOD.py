@@ -25224,73 +25224,73 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Sacred Journey?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Sacred Journey?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad? That comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad? That comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Bravely Legends: Awakening of the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Flame? That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Bravely Legends: Awakening of the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Flame? That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Crimson Fist?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Crimson Fist?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Shinobi Punk: Izayoi?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Shinobi Punk: Izayoi?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Human Game?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Human Game?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Cheer Star?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Cheer Star?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Mishy in Boots?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Mishy in Boots?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Golden Blood R-15?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Golden Blood R-15?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Perfect Driver 2?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Perfect Driver 2?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Gloria: Dawn of the Revolution?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Gloria: Dawn of the Revolution?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "Five tickets for Wolves' Requiem?", UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "Five tickets for Wolves' Requiem?", UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -25872,73 +25872,73 @@ def script():
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Sacred Journey?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Sacred Journey?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad? That comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Detective Scoirot: Murder on the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Transcontinental Railroad? That comes out to ', UNDEF(0x0), INT(10), UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Bravely Legends: Awakening of the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Flame? That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Bravely Legends: Awakening of the', UNDEF(0x0), INT(10), UNDEF(0x0), 'Flame? That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Crimson Fist?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Crimson Fist?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Shinobi Punk: Izayoi?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Shinobi Punk: Izayoi?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Human Game?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Human Game?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Cheer Star?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Cheer Star?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Mishy in Boots?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Mishy in Boots?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Golden Blood R-15?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Golden Blood R-15?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Perfect Driver 2?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Perfect Driver 2?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Gloria: Dawn of the Revolution?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), 'Five tickets for Gloria: Dawn of the Revolution?', UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
 	id = -1,
 	nb_sth1 = 0x3,
-	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "Five tickets for Wolves' Requiem?", UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' mira.', UNDEF(0x0)],
+	array2 = [INT(5), UNDEF(0x0), INT(6), UNDEF(0x0), INT(65534), UNDEF(0x0), "Five tickets for Wolves' Requiem?", UNDEF(0x0), INT(10), UNDEF(0x0), 'That comes out to ', UNDEF(0x0), INT(23), UNDEF(0x0), UNDEF(0x0), UNDEF(0x2), ' miras.', UNDEF(0x0)],
     )
 
     add_struct(
@@ -26425,62 +26425,62 @@ def script():
     CallFunctionFromAnotherScript("system", "CinemaPosterHide", [])
     CallFunction("chr_face", [INT(65534), '#E_0#B_0#M_4'])
     JumpWhenFalse("Loc_299", equal(LoadVar("VAR_1"), INT(0)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Jornada Sagrada?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Jornada Sagrada?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_299")
 
     JumpWhenFalse("Loc_300", equal(LoadVar("VAR_1"), INT(1)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Detetive Scoirot: Assassinato na', INT(10), 'Ferrovia Transcontinental? Isso dá um total de ', INT(10), INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Detetive Scoirot: Assassinato na', INT(10), 'Ferrovia Transcontinental? Isso dá um total de ', INT(10), INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_300")
 
     JumpWhenFalse("Loc_301", equal(LoadVar("VAR_1"), INT(2)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Lendas de Bravely: O Despertar da', INT(10), 'Chama? Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Lendas de Bravely: O Despertar da', INT(10), 'Chama? Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_301")
 
     JumpWhenFalse("Loc_302", equal(LoadVar("VAR_1"), INT(3)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Punho Carmesim?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Punho Carmesim?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_302")
 
     JumpWhenFalse("Loc_303", equal(LoadVar("VAR_1"), INT(4)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Shinobi Punk: Izayoi?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Shinobi Punk: Izayoi?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_303")
 
     JumpWhenFalse("Loc_304", equal(LoadVar("VAR_1"), INT(5)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Jogo Humano?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Jogo Humano?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_304")
 
     JumpWhenFalse("Loc_305", equal(LoadVar("VAR_1"), INT(6)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Cheer Star?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Cheer Star?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_305")
 
     JumpWhenFalse("Loc_306", equal(LoadVar("VAR_1"), INT(7)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Mishy de Botas?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Mishy de Botas?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_306")
 
     JumpWhenFalse("Loc_307", equal(LoadVar("VAR_1"), INT(8)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Sangue Dourado R-15?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Sangue Dourado R-15?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_307")
 
     JumpWhenFalse("Loc_308", equal(LoadVar("VAR_1"), INT(9)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Motorista Perfeito 2?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Motorista Perfeito 2?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_308")
 
     JumpWhenFalse("Loc_309", equal(LoadVar("VAR_1"), INT(10)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Gloria: Alvorada da Revolução?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Gloria: Alvorada da Revolução?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_309")
 
     JumpWhenFalse("Loc_310", equal(LoadVar("VAR_1"), INT(11)))
-    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Réquiem dos Lobos?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' mira.'])
+    Command("Cmd_text_06", [INT(65534), 'Cinco ingressos para Réquiem dos Lobos?', INT(10), 'Isso dá um total de ', INT(23), LoadVar("VAR_6"), ' miras.'])
 
     Label("Loc_310")
 

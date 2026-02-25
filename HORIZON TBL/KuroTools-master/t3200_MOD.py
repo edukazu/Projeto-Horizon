@@ -88745,7 +88745,7 @@ def script():
     CallFunction("chr_look_chr", [INT(22), INT(20), FLOAT(0.5)])
     Command("Cmd_text_06", [INT(22), '<#E_2#M_2#B_0>', '<KR>Pois é. Alguém se esforçou bastante pra', INT(10), "criar essa 'evidência'."])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(22), '<#E_0#M_2#B_0>', '<KR>Temos que manter isso em mente enquanto analisamos a situação.'])
+    Command("Cmd_text_06", [INT(22), '<#E_0#M_2#B_0>', '<KR>Vamaos anotar isso enquanto analisamos a situação.'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
     CallFunctionFromAnotherScript("sound", "StopEnvSe", [INT(1)])
