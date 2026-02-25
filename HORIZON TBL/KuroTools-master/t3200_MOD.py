@@ -22454,7 +22454,7 @@ def script():
     Label("Loc_292")
 
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
-    Command("Cmd_text_06", [INT(11558), '<#E_0#M_0#B_0>', 'Que baita sorte! Até cai uma lágrima do meu olho,', INT(10), 'sério mesmo...'])
+    Command("Cmd_text_06", [INT(11558), '<#E_0#M_0#B_0>', 'Que baita sorte! Até caiu uma lágrima do meu olho,', INT(10), 'sério mesmo...'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11558), '<#E_0#M_0#B_0>', 'Uma parte de mim suspeita que minha irmã tá tramando algo', INT(10), 'pra lucrar com isso, mas... Não, é só paranoia', INT(10), 'minha!'])
     CallFunction("wait_prompt", [])
@@ -46006,7 +46006,7 @@ def script():
     CallFunction("wait", [INT(1)])
     Command("Cmd_text_06", [INT(20), '<#E_E#M_0#B_0>', '<K>Major Emilia... e General Harring?!'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(169), '<#E_8#M_0#B_0>', '<KR>A-Ah, olá. Imagino que vocês dois estejam aqui pela sobremesa?'])
+    Command("Cmd_text_06", [INT(169), '<#E_8#M_0#B_0>', '<KR>A-Ah, olá. Imagino que estejam aqui pela sobremesa?'])
     CallFunction("wait_prompt", [])
     CallFunction("camera_set_calc_mode", [INT(0), INT(-1)])
     CallFunction("camera_lookat", [FLOAT(-190.27899169921875), FLOAT(34.20298767089844), FLOAT(-41.09199523925781), INT(0), INT(3), INT(-1)])
@@ -46051,7 +46051,7 @@ def script():
     CallFunction("wait", [FLOAT(1.299999713897705)])
     Command("Cmd_text_06", [INT(63), '<#E[1]#M_A#B_0>', 'Acho que podemos aceitar a oferta. Embora o', INT(10), 'professor já tenha nos pagado a mesma coisa no', INT(10), 'café da manhã.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(21), '<#E_A#M_2#B_0>', 'Pois é. Parece que cada família e restaurante tem', INT(10), 'sua própria receita de nusstorte. Estou ansioso para', INT(10), 'provar.'])
+    Command("Cmd_text_06", [INT(21), '<#E_A#M_2#B_0>', 'Pois é. Parece que cada família e restaurante tem', INT(10), 'sua própria receita de nusstorte. Estou ansiosa para', INT(10), 'provar.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(169), '<#E_2#M_2#B_0>', 'Será um prazer nos juntarmos a vocês.'])
     CallFunction("wait_prompt", [])
@@ -48699,7 +48699,7 @@ def script():
     add_struct(
 	id = 371,
 	nb_sth1 = 0x0,
-	array2 = [INT(151), UNDEF(0x0), 'Red-Haired Woman', UNDEF(0x0)],
+	array2 = [INT(151), UNDEF(0x0), 'Mulher de Cabelos Vermelhos', UNDEF(0x0)],
     )
 
     add_struct(
@@ -48723,7 +48723,7 @@ def script():
     add_struct(
 	id = 371,
 	nb_sth1 = 0x0,
-	array2 = [INT(152), UNDEF(0x0), 'Blue-Haired Man', UNDEF(0x0)],
+	array2 = [INT(152), UNDEF(0x0), 'Homem de Cabelos Azuis', UNDEF(0x0)],
     )
 
     add_struct(
@@ -48993,7 +48993,7 @@ def script():
     add_struct(
 	id = 371,
 	nb_sth1 = 0x0,
-	array2 = [INT(151), UNDEF(0x0), 'Red-Haired Woman', UNDEF(0x0)],
+	array2 = [INT(151), UNDEF(0x0), 'Mulher de Cabelos Vermelhos', UNDEF(0x0)],
     )
 
     add_struct(
@@ -52319,7 +52319,7 @@ def script():
     Command("Cmd_text_06", [INT(151), '<#E_2#M_0#B_0>', INT(11), INT(34556), 'Ah, ei. Vocês apareceram mesmo.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_set_display_name", [INT(151), ''])
-    CallFunction("chr_set_display_name", [INT(152), 'Blue-Haired Man'])
+    CallFunction("chr_set_display_name", [INT(152), 'Homem de Cabelos Azuis'])
     Command("Cmd_text_06", [INT(152), '<#E[1]#M_0#B_0>', INT(11), INT(34557), 'Desculpe fazer tudo de um jeito tão enrolado.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(152), INT(2), 'AniEvYareyare'])

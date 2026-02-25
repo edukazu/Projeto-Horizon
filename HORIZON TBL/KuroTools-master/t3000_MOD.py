@@ -62747,25 +62747,25 @@ def script():
     add_struct(
 	id = 468,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Take the Secretary and Ex-CEO to Court', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Levar o Secretário e o Ex-CEO à Justiça', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 468,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Corner the Ex-CEO at a Board Meeting', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Encurralar o Ex-CEO na Reunião da Diretoria', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 468,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Blackmail the Secretary and Ex-CEO', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Chantagear o Secretário e o Ex-CEO', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 467,
 	nb_sth1 = 0x0,
-	array2 = ['What should we recommend...?', UNDEF(0x0), INT(8), UNDEF(0x0)],
+	array2 = ['O que devemos recomendar...?', UNDEF(0x0), INT(8), UNDEF(0x0)],
     )
 
     add_struct(
@@ -62795,25 +62795,25 @@ def script():
     add_struct(
 	id = 468,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Take the Secretary and Ex-CEO to Court', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Levar o Secretário e o Ex-CEO à Justiça', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 468,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Corner the Ex-CEO at a Board Meeting', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Encurralar o Ex-CEO na Reunião da Diretoria', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 468,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Blackmail the Secretary and Ex-CEO', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Chantagear o Secretário e o Ex-CEO', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 467,
 	nb_sth1 = 0x0,
-	array2 = ['What should we recommend...?', UNDEF(0x0), INT(8), UNDEF(0x0)],
+	array2 = ['O que devemos recomendar...?', UNDEF(0x0), INT(8), UNDEF(0x0)],
     )
 
     add_struct(
@@ -62833,11 +62833,11 @@ def script():
     CallFunction("global_work", [INT(0)])
     JumpWhenFalse("Loc_453", equal(LoadResult(0), INT(-1)))
     CallFunctionFromAnotherScript("sound", "PortraitSound", [FLOAT(-6.0), FLOAT(-60.0), FLOAT(0.2999999523162842)])
-    CallFunction("ui_set_alignment_select_item", [INT(0), 'Take the Secretary and Ex-CEO to Court'])
-    CallFunction("ui_set_alignment_select_item", [INT(1), 'Corner the Ex-CEO at a Board Meeting'])
-    CallFunction("ui_set_alignment_select_item", [INT(2), 'Blackmail the Secretary and Ex-CEO'])
+    CallFunction("ui_set_alignment_select_item", [INT(0), 'Levar o Secretário e o Ex-CEO à Justiça'])
+    CallFunction("ui_set_alignment_select_item", [INT(1), 'Encurralar o Ex-CEO na Reunião da Diretoria'])
+    CallFunction("ui_set_alignment_select_item", [INT(2), 'Chantagear o Secretário e o Ex-CEO'])
     AssignVar("VAR_0", UNDEF(0x0))
-    CallFunction("ui_open_alignment_select", ['What should we recommend...?', INT(8)])
+    CallFunction("ui_open_alignment_select", ['O que devemos recomendar...?', INT(8)])
     AssignVar("VAR_1", LoadResult(0))
     SetVarToAnotherVarValue("VAR_0", input="VAR_1")
     CallFunction("set_global_work", [INT(0), LoadVar("VAR_0")])
