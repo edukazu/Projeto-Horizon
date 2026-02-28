@@ -39182,7 +39182,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11079), '<#E_2#M_2#B_0>', 'Mas isso não quer dizer que eu queria que as coisas terminassem assim,', INT(10), 'especialmente depois dele decidir compensar pelo que', INT(10), 'fez.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11079), '<#E_0#M_A#B_0>', 'Nem sei como agradecer por todas as vezes que vocês', INT(10), 'nos salvaram, mas vou dizer de novo mesmo assim. Obrigada.'])
+    Command("Cmd_text_06", [INT(11079), '<#E_0#M_A#B_0>', 'Nem sei como agradecer por todas as vezes que vocês', INT(10), 'nos salvaram, mas vou dizer de novo mesmo assim. Obrigado.'])
     CallFunction("wait_prompt", [])
     JUMP('Loc_777')
 

@@ -142011,7 +142011,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(1), '<#E_2#M_2#B_0>', '<K>Será que é isso que ouvimos falar no The Chardin?'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(4), '<#E_0#M_0#B_0>', '<KR>Acho que sim, embora o hóspede provavelmente só tenha notado', INT(10), 'por acaso.'])
+    Command("Cmd_text_06", [INT(4), '<#E_0#M_0#B_0>', '<KR>Acho que sim, embora o hóspede provavelmente ', INT(10), 'só tenha notado por acaso.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_dir", [INT(4), FLOAT(-10.0), FLOAT(0.0), FLOAT(0.2999999523162842)])
     Command("Cmd_text_06", [INT(4), '<#E[1]#M_0#B_0>', '<KR>Parece que isso foi inserido entre os quadros no', INT(10), 'vídeo através da rede orbal.'])

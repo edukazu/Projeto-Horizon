@@ -28779,11 +28779,11 @@ def script():
     Label("Loc_633")
 
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
-    Command("Cmd_text_06", [INT(12771), '<#E_0#M_0#B_0>', 'Jogos de aposta são uma novidade para mim... mas eu simplesmente não consigo olhar', INT(10), 'nos olhos do Connie e dizer não.'])
+    Command("Cmd_text_06", [INT(12771), '<#E_0#M_0#B_0>', 'Jogos de aposta são uma novidade para mim... mas eu simplesmente ', INT(10), 'não consigo olhar nos olhos do Connie e dizer não.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(12771), '<#E_0#M_0#B_0>', 'Ah, bem. Nada de errado com um morador da cidade tendo', INT(10), 'alguma diversão urbana. Além disso, o que o garoto realmente', INT(10), 'quer é aquele chaveirinho que eles têm como prêmio.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(12771), '<#E_0#M_0#B_0>', 'Imagine: toda aquela imploração por um foguete de brinquedo chique, apenas', INT(10), 'para ficar satisfeito com alguma lembrancinha barata, haha!'])
+    Command("Cmd_text_06", [INT(12771), '<#E_0#M_0#B_0>', 'Imagine: toda aquela imploração por um foguete de brinquedo chique, ', INT(10), 'apenas para ficar satisfeito com alguma lembrancinha barata, haha!'])
     CallFunction("wait_prompt", [])
 
     Label("Loc_634")
@@ -170451,7 +170451,7 @@ def script():
     Command("SetAnimation", [INT(12778), INT(2), 'AniEvRyoteMae'])
     Command("Cmd_text_06", [INT(12778), '<#E_0#M_2#B_0>', '<KR>Eu ouvi um convidado mencionar algo que viu no', INT(10), 'monitor.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(12778), '<#E_8#M_2#B_0>', '<KR>Ele afirmou ter visto uma imagem branca piscar nele por apenas', INT(10), 'um segundo.'])
+    Command("Cmd_text_06", [INT(12778), '<#E_8#M_2#B_0>', '<KR>Ele afirmou ter visto uma imagem branca piscar nele ', INT(10), 'por apenas um segundo.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(11), INT(2), 'AniEvSian'])
     Command("Cmd_text_06", [INT(11), '<#E_0#M_0#B_0>', '<K>Uma imagem branca?'])
