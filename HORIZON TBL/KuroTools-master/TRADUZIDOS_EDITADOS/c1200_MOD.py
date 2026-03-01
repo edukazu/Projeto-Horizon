@@ -25817,7 +25817,7 @@ def script():
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
     Command("Cmd_text_06", [INT(11132), '<#E_8#M_2#B_0>', 'Valeu por me salvar mais cedo.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11132), '<#E_8#M_2#B_0>', 'Mas... será que o Yota vai ficar bem? Eu não devia me preocupar se', INT(10), 'o chefão tá com ele, mas não consigo evitar...'])
+    Command("Cmd_text_06", [INT(11132), '<#E_8#M_2#B_0>', 'Mas... será que o Yota vai ficar bem? Eu não devia me preocupar se', INT(10), 'a chefona tá com ele, mas não consigo evitar...'])
     CallFunction("wait_prompt", [])
     JUMP('Loc_594')
 
@@ -30992,7 +30992,7 @@ def script():
     CallFunction("TALK_BEGIN", [INT(0), FLOAT(4.0)])
     Command("Cmd_text_06", [INT(11124), '<#E_0#M_0#B_0>', 'Não se preocupem—é só um arranhão.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(11124), '<#E_0#M_0#B_0>', 'Estou mais preocupada com o chefão. Isso obviamente', INT(10), 'não é só um simples tumulto.'])
+    Command("Cmd_text_06", [INT(11124), '<#E_0#M_0#B_0>', 'Estou mais preocupada com a chefona. Isso obviamente', INT(10), 'não é só um simples tumulto.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(11124), '<#E_0#M_0#B_0>', 'Eu não ACHO que eles fariam alguma loucura. Mas...'])
     CallFunction("wait_prompt", [])

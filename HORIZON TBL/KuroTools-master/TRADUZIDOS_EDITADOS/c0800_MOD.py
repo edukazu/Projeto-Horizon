@@ -46621,7 +46621,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(19), '<#E_0#M_0#B[7]>', '<KR>Hihi. Sim, mas não para ir à escola.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(19), '<#E_0#M_0#B_0>', '<KR>É ótima para passeios casuais, e como tem uma boa', INT(10), 'dirigibilidade, imaginei que poderia pilotar por Liberl também.'])
+    Command("Cmd_text_06", [INT(19), '<#E_0#M_0#B_0>', '<KR>É ótima para passeios casuais, e como tem uma boa', INT(10), 'dirigibilidade, posso ir pilotar por Liberl também.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_8#M_0#B_0>', '<K>Não é má ideia. Tá me deixando com vontade de ter uma.'])
     CallFunction("wait_prompt", [])

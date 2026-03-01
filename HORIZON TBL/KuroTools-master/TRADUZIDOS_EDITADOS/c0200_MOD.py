@@ -53556,9 +53556,9 @@ def script():
     CallFunction("chr_face", [INT(2), '#E_0#M_2#B_0'])
     CallFunction("chr_look_chr", [INT(5850), INT(6), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.19999998807907104)])
-    Command("Cmd_text_06", [INT(5850), '<#E[3]#M_2#B_0><KR>', 'Correto. Eu fui investigar o Plano de Erradicação', INT(10), 'do Culto que ocorreu na época em que o Partido Republicano', INT(10), 'estava no poder.'])
+    Command("Cmd_text_06", [INT(5850), '<#E[3]#M_2#B_0><KR>', 'Correto. Eu fui investigar o Plano de Erradicação', INT(10), 'do Culto que ocorreu na época em que ', INT(10), 'o Partido Republicano estava no poder.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(5850), '<#E_0#M_0#B_0><KR>', 'E eu tenho laços com Crossbell, então estou ciente do', INT(10), 'que aconteceu durante a tentativa de independência de Crois e o', INT(10), 'incidente da Torre Retributiva.'])
+    Command("Cmd_text_06", [INT(5850), '<#E_0#M_0#B_0><KR>', 'E eu tenho laços com Crossbell, então estou ciente do', INT(10), 'que aconteceu durante a tentativa de independência ', INT(10), 'de Crois e o incidente da Torre Retributiva.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(1), '<#E[9]#M_0#B_0>', 'Ah, isso certamente explica as coisas.'])
     CallFunction("wait_prompt", [])
@@ -53604,7 +53604,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(5850), '<#E_0#M_0#B_0>', 'É um prazer genuíno conhecê-la,', INT(10), 'Judith.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(10), '<#E_8#M_0#B_0><KR>', 'Aha, o p-prazer é todo meu!', INT(10), '(Bom, pelo menos ele tem bom gosto, então talvez esteja tudo bem.)'])
+    Command("Cmd_text_06", [INT(10), '<#E_8#M_0#B_0><KR>', 'Aha, o p-prazer é todo meu! (Bom, pelo menos ele ', INT(10), 'tem bom gosto, então talvez esteja tudo bem.)'])
     CallFunction("wait_prompt", [])
     JUMP('Loc_767')
 
@@ -53729,7 +53729,7 @@ def script():
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(5850), INT(2), FLOAT(0.5)])
     CallFunction("wait", [FLOAT(0.19999998807907104)])
-    Command("Cmd_text_06", [INT(5850), '<#E_2#M_2#B[7]><KR>', 'Isso é dizer pouco. Como membro da', INT(10), 'equipe de inspeção do partido da oposição, eu realmente visitei', INT(10), 'a Base Espacial Zeku outro dia.'])
+    Command("Cmd_text_06", [INT(5850), '<#E_2#M_2#B[7]><KR>', 'Isso é dizer pouco. Como membro da equipe de inspeção ', INT(10), 'do partido da oposição, eu realmente visitei', INT(10), 'a Base Espacial Zeku outro dia.'])
     CallFunction("wait_prompt", [])
     CallFunction("mes_subtitle_close_wait", [INT(65535)])
     CallFunction("camera_lookat", [FLOAT(22.218994140625), FLOAT(5.52400016784668), FLOAT(25.781997680664062), INT(0), INT(3), INT(-1)])
@@ -53887,7 +53887,7 @@ def script():
     CallFunction("chr_look_chr", [INT(5850), INT(11), FLOAT(0.5)])
     Command("Cmd_text_06", [INT(5850), '<#E[7]#M_2#B_0><KR>', 'Correto. Eles marcaram como despesas', INT(10), 'confidenciais, mas o tamanho absurdo já diz tudo.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(5850), '<#E_6#M_2#B_0><KR>', 'Eu diria que provavelmente é o suficiente pra financiar uma grande', INT(10), 'fortaleza e uma frota aérea.'])
+    Command("Cmd_text_06", [INT(5850), '<#E_6#M_2#B_0><KR>', 'Eu diria que provavelmente é o suficiente pra financiar ', INT(10), 'uma grande fortaleza e uma frota aérea.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#L_7#G[1]#M_2#B_0>', 'É grana pra caramba...'])
     CallFunction("wait_prompt", [])
@@ -54047,7 +54047,7 @@ def script():
     CallFunction("camera_fov", [FLOAT(20.699996948242188), INT(0), INT(3), INT(-1)])
     CallFunction("chr_set_pos", [INT(2), FLOAT(23.107994079589844), FLOAT(4.299999237060547), FLOAT(27.393997192382812), FLOAT(245.4739990234375)])
     CallFunction("chr_look_chr", [INT(5850), INT(0), FLOAT(0.5)])
-    Command("Cmd_text_06", [INT(5850), '<#E[3]#M_2#B_0><KR>', 'Dado o jeito que o Escritório Presidencial e o CID', INT(10), 'têm agido...'])
+    Command("Cmd_text_06", [INT(5850), '<#E[3]#M_2#B_0><KR>', 'Dado o jeito que o Escritório Presidencial e a CID', INT(10), 'têm agido...'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(5850), '<#E_2#M_2#B_0><KR>', 'Quase me pergunto se eles não estão recebendo os', INT(10), 'relatórios vindo de Crossbell, Liberl e do', INT(10), 'Império.'])
     CallFunction("wait_prompt", [])
@@ -54165,7 +54165,7 @@ def script():
 
     CallFunction("flag", [INT(9016)])
     JumpWhenFalse("Loc_778", isfalse(LoadResult(0)))
-    Command("Cmd_text_06", [INT(10), '<#L_7#G[4]#M_2#B_0><KR>', 'Você tá dizendo que toda essa gente tá correndo pra se juntar', INT(10), 'à A∵D por conta própria?!'])
+    Command("Cmd_text_06", [INT(10), '<#L_7#G[4]#M_2#B_0><KR>', 'Você tá dizendo que toda essa gente tá correndo pra ', INT(10), 'se juntar à A∵D por conta própria?!'])
     CallFunction("wait_prompt", [])
     JUMP('Loc_777')
 
@@ -57861,7 +57861,7 @@ def script():
     Command("Cmd_text_06", [INT(11), '<#E_0#M_A#B_0>', 'Conversei com sua filha um tempo atrás, e ela me', INT(10), 'contou umas histórias sobre você.'])
     CallFunction("wait_prompt", [])
     CallFunction("chr_look_chr", [INT(5850), INT(11), FLOAT(0.2999999523162842)])
-    Command("Cmd_text_06", [INT(5850), '<#E[1]#M_0#B_0>', '<K>Ah, então você conheceu a Elie? Imagino que eu deveria', INT(10), 'ter esperado que vocês dois se dessem bem.'])
+    Command("Cmd_text_06", [INT(5850), '<#E[1]#M_0#B_0>', '<K>Ah, então você conheceu a Elie? Imagino que eu deveria', INT(10), 'ter esperado que vocês duas se dessem bem.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(5850), '<#E_8#M_0#B_0>', '<K>Embora eu tenha dito que era ex-militar, eu fui apenas', INT(10), 'um inspetor lá em Crossbell...'])
     CallFunction("wait_prompt", [])
@@ -68965,25 +68965,25 @@ def script():
     add_struct(
 	id = 549,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Express Her Bright Side', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Expressar seu lado luminoso', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 549,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Express Her Dark Side', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Expressar seu lado sombrio', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 549,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Express Both Sides', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Expressar ambos os lados', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 547,
 	nb_sth1 = 0x0,
-	array2 = ['What should we suggest Kisara do?', UNDEF(0x0)],
+	array2 = ['O que devemos sugerir que a Kisara faça?', UNDEF(0x0)],
     )
 
     add_struct(
@@ -69013,25 +69013,25 @@ def script():
     add_struct(
 	id = 549,
 	nb_sth1 = 0x0,
-	array2 = [INT(0), UNDEF(0x0), 'Express Her Bright Side', UNDEF(0x0)],
+	array2 = [INT(0), UNDEF(0x0), 'Expressar seu lado luminoso', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 549,
 	nb_sth1 = 0x0,
-	array2 = [INT(1), UNDEF(0x0), 'Express Her Dark Side', UNDEF(0x0)],
+	array2 = [INT(1), UNDEF(0x0), 'Expressar seu lado sombrio', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 549,
 	nb_sth1 = 0x0,
-	array2 = [INT(2), UNDEF(0x0), 'Express Both Sides', UNDEF(0x0)],
+	array2 = [INT(2), UNDEF(0x0), 'Expressar ambos os lados', UNDEF(0x0)],
     )
 
     add_struct(
 	id = 547,
 	nb_sth1 = 0x0,
-	array2 = ['What should we suggest Kisara do?', UNDEF(0x0)],
+	array2 = ['O que devemos sugerir que a Kisara faça?', UNDEF(0x0)],
     )
 
     add_struct(
@@ -69051,11 +69051,11 @@ def script():
     CallFunction("global_work", [INT(0)])
     JumpWhenFalse("Loc_873", equal(LoadResult(0), INT(-1)))
     CallFunctionFromAnotherScript("sound", "PortraitSound", [FLOAT(-6.0), FLOAT(-60.0), FLOAT(0.2999999523162842)])
-    CallFunction("ui_set_alignment_select_item", [INT(0), 'Express Her Bright Side'])
-    CallFunction("ui_set_alignment_select_item", [INT(1), 'Express Her Dark Side'])
-    CallFunction("ui_set_alignment_select_item", [INT(2), 'Express Both Sides'])
+    CallFunction("ui_set_alignment_select_item", [INT(0), 'Expressar seu lado luminoso'])
+    CallFunction("ui_set_alignment_select_item", [INT(1), 'Expressar seu lado sombrio'])
+    CallFunction("ui_set_alignment_select_item", [INT(2), 'Expressar ambos os lados'])
     AssignVar("VAR_0", UNDEF(0x0))
-    CallFunction("ui_open_alignment_select", ['What should we suggest Kisara do?', INT(0)])
+    CallFunction("ui_open_alignment_select", ['O que devemos sugerir que a Kisara faça?', INT(0)])
     AssignVar("VAR_1", LoadResult(0))
     SetVarToAnotherVarValue("VAR_0", input="VAR_1")
     CallFunction("set_global_work", [INT(0), LoadVar("VAR_0")])
@@ -95010,7 +95010,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_2#B_0>', '<KR>É, e valeu por não me trucidar também.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(0), '<#E_8#M_0#B[7]>', '<KR>No fim, você ficou lá em casa por um tempo enquanto eu fazia', INT(10), 'o que podia pra manter o professor longe.'])
+    Command("Cmd_text_06", [INT(0), '<#E_8#M_0#B[7]>', '<KR>No fim, você ficou lá em casa por um tempo enquanto ', INT(10), 'eu fazia o que podia pra manter o professor longe.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<KR>A gente até conseguiu fazer dar certo até você conseguir', INT(10), 'entrar em Crossbell.'])
     CallFunction("wait_prompt", [])
@@ -95024,7 +95024,7 @@ def script():
     Command("Cmd_text_06", [INT(19), '<#E_8#M_0#B_0>', 'Ele deve ter sentido que nos daríamos bem porque', INT(10), 'compartilhávamos uma escuridão parecida no coração.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(0), INT(2), 'AniEvAtamakaki', INT(-1), FLOAT(1.0)])
-    Command("Cmd_text_06", [INT(0), '<#E_8#M_A#B_0>', '<KR>Fala sério, aquele cara... Não é como se eu tivesse tornado meu passado', INT(10), 'conhecimento público.'])
+    Command("Cmd_text_06", [INT(0), '<#E_8#M_A#B_0>', '<KR>Fala sério, aquele cara... Não é como se eu tivesse tornado ', INT(10), 'meu passado conhecimento público.'])
     CallFunction("wait_prompt", [])
     Command("SetAnimation", [INT(19), INT(2), 'AniEvUdegumiF', INT(-1), FLOAT(1.0)])
     Command("Cmd_text_06", [INT(19), '<#E[P]#M_0#B_0>', 'Enfim... É verdade que eu me senti confortável', INT(10), 'com você.'])
@@ -95045,7 +95045,7 @@ def script():
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(0), '<#E[1]#M_0#B_0>', '<KR>Não tem o que agradecer. Você me contratou pra um', INT(10), 'trabalho, e nós dois nos ajudamos no final.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<KR>Tenho que dizer, fico feliz pra caramba por ter pego aquele serviço.'])
+    Command("Cmd_text_06", [INT(0), '<#E_0#M_0#B_0>', '<KR>Dito isso, fico feliz demais por ter pego aquele serviço.'])
     CallFunction("wait_prompt", [])
     Command("Cmd_text_06", [INT(19), '<#E[5]#M_4#B_0>', INT(11), INT(42195), 'Hihi.'])
     CallFunction("wait_prompt", [])
