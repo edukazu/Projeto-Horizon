@@ -45846,7 +45846,7 @@ def script():
     CallFunction("chr_set_display_name", [INT(40301), 'Voz'])
     Command("Cmd_text_06", [INT(40301), '<#E_0#M_0#B_0>', INT(11), INT(35506), '<C1>A evidência encontrada sob o observatório de Basel é', INT(10), 'irrefutável. A hora da arbitragem se aproxima.'])
     CallFunction("wait_prompt", [])
-    Command("Cmd_text_06", [INT(40301), '<#E_0#M_0#B_0>', INT(11), INT(35507), '<C1>Considerando que tanto o Padre Leon quanto a Mãe Celis', INT(10), 'decidiram agir por conta própria, no entanto...'])
+    Command("Cmd_text_06", [INT(40301), '<#E_0#M_0#B_0>', INT(11), INT(35507), '<C1>Considerando que tanto o Padre Leon quanto a Madre Celis', INT(10), 'decidiram agir por conta própria, no entanto...'])
     CallFunction("wait_prompt", [])
     CallFunction("wait", [FLOAT(0.3999999761581421)])
     CallFunction("chr_set_display_name", [INT(40301), ''])
